@@ -39,6 +39,9 @@ by hand in prose.
 | `gate_backbones` | `experiments/sparse_gate_backbones/results.csv` | sparsemax vs softmax vs dense gate, three backbones, both fills | `experiments/sparse_gate_backbones/score.py` | no |
 | `ensemble_family` | `experiments/missingness/results/ensemble_family.csv` | tree, deep and mixed votes under both fills | `experiments/missingness/ensemble.py` | no |
 | `ensemble_triples` | `experiments/missingness/results/ensemble_triples.csv` | three-member votes | `experiments/missingness/ensemble.py` | no |
+| `phenology_medians` | `experiments/phenology/results/phenology_medians.csv` | per-crop monthly medians, training and holdout (supplement S-G) | `experiments/phenology/phenology_curves.py` | no |
+| `separability` | `experiments/phenology/results/separability_best_band.csv` | max |Cohen's d| per crop pair, training region (S-G) | `experiments/phenology/phenology_curves.py` | no |
+| `class_counts` | `writeup/study_area_class_counts.csv` | labelled fields per crop and region | `writeup/figures/study_area_stats.py` | no |
 | `learning_curves` | `experiments/missingness/results/learning_curves.csv` | unpaired learning curves 5 to 100 percent | `experiments/missingness/learning_curves/summarize.py` | yes |
 | `lc_100` | `experiments/missingness/results/learning_curve_100pct.csv` | single-seed vs ensemble at 100 percent | `experiments/missingness/learning_curves/single_seed_100.py` | yes |
 | `paired_summary` | `experiments/missingness/learning_curves/paired/results/paired_summary.csv` | paired 5 to 15 percent means | `experiments/missingness/learning_curves/paired/summarize.py` | yes |

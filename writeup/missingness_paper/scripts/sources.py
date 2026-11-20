@@ -58,6 +58,12 @@ ALLOW = {
                         "experiments/sparse_gate_backbones/score.py", False),
     "ensemble_family": S(f"{MIS}/results/ensemble_family.csv", "tree, deep and mixed votes under both fills", f"{MIS}/ensemble.py", False),
     "ensemble_triples": S(f"{MIS}/results/ensemble_triples.csv", "three-member votes", f"{MIS}/ensemble.py", False),
+    # fill-independent descriptive sources
+    "phenology_medians": S("experiments/phenology/results/phenology_medians.csv", "per-crop monthly medians, training and holdout (supplement S-G)",
+                           "experiments/phenology/phenology_curves.py", False),
+    "separability": S("experiments/phenology/results/separability_best_band.csv", "max |Cohen's d| per crop pair, training region (S-G)",
+                      "experiments/phenology/phenology_curves.py", False),
+    "class_counts": S("writeup/study_area_class_counts.csv", "labelled fields per crop and region", "writeup/figures/study_area_stats.py", False),
     # data efficiency
     "learning_curves": S(f"{MIS}/results/learning_curves.csv", "unpaired learning curves 5 to 100 percent", f"{MIS}/learning_curves/summarize.py", True),
     "lc_100": S(f"{MIS}/results/learning_curve_100pct.csv", "single-seed vs ensemble at 100 percent", f"{MIS}/learning_curves/single_seed_100.py", True),
