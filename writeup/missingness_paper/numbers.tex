@@ -13,6 +13,8 @@
 \newcommand{\nCerealTopMax}{0.85\xspace}
 \newcommand{\nCerealTopMin}{0.85\xspace}
 \newcommand{\nCerealTopModel}{CNN-BiLSTM, pixel\xspace}
+\newcommand{\nCnnBilstmDeltaFill}{$+0.143$\xspace}
+\newcommand{\nCnnBilstmFieldDeltaFill}{$+0.085$\xspace}
 \newcommand{\nCnnBilstmFieldFilled}{0.591\xspace}
 \newcommand{\nCnnBilstmFieldFilledCI}{$[0.568, 0.614]$\xspace}
 \newcommand{\nCnnBilstmFieldGapFilled}{0.05\xspace}
@@ -30,6 +32,7 @@
 \newcommand{\nCnnBilstmObsRank}{1\xspace}
 \newcommand{\nCnnBilstmRankFilled}{1\xspace}
 \newcommand{\nCnnBilstmRankNative}{19\xspace}
+\newcommand{\nCnnThreeDDeltaFill}{$+0.089$\xspace}
 \newcommand{\nCnnThreeDFilled}{0.592\xspace}
 \newcommand{\nCnnThreeDFilledCI}{$[0.569, 0.615]$\xspace}
 \newcommand{\nCnnThreeDGapFilled}{0.11\xspace}
@@ -44,8 +47,11 @@
 \newcommand{\nDDenseLrMin}{0.047\xspace}
 \newcommand{\nDDenseXgbMax}{0.044\xspace}
 \newcommand{\nDDenseXgbMin}{0.040\xspace}
+\newcommand{\nDLgbmFieldPixel}{$+0.013$\xspace}
+\newcommand{\nDLgbmFieldPixelCI}{$[-0.008, 0.034]$\xspace}
+\newcommand{\nDLgbmFieldPixelP}{0.848\xspace}
 \newcommand{\nDLtaeSFieldLtaeField}{$-0.001$\xspace}
-\newcommand{\nDLtaeSFieldLtaeFieldCI}{$[-0.021, 0.019]$\xspace}
+\newcommand{\nDLtaeSFieldLtaeFieldCI}{$[-0.021, 0.018]$\xspace}
 \newcommand{\nDLtaeSFieldLtaeFieldP}{0.002\xspace}
 \newcommand{\nDLtaeSLtae}{$-0.010$\xspace}
 \newcommand{\nDLtaeSLtaeCI}{$[-0.025, 0.006]$\xspace}
@@ -53,7 +59,7 @@
 \newcommand{\nDLtaeTabNet}{$+0.036$\xspace}
 \newcommand{\nDLtaeTabNetCI}{$[0.015, 0.058]$\xspace}
 \newcommand{\nDLtaeTabNetP}{0.002\xspace}
-\newcommand{\nDMiniRocketLr}{$+0.000$\xspace}
+\newcommand{\nDMiniRocketLr}{0.000\xspace}
 \newcommand{\nDMiniRocketLrCI}{$[-0.024, 0.024]$\xspace}
 \newcommand{\nDMiniRocketLrP}{0.038\xspace}
 \newcommand{\nDTabNetLr}{$+0.011$\xspace}
@@ -62,9 +68,18 @@
 \newcommand{\nDTempCnnTabNet}{$+0.038$\xspace}
 \newcommand{\nDTempCnnTabNetCI}{$[0.017, 0.059]$\xspace}
 \newcommand{\nDTempCnnTabNetP}{0.001\xspace}
+\newcommand{\nDTimesNetLr}{$+0.027$\xspace}
+\newcommand{\nDTimesNetLrCI}{$[0.003, 0.052]$\xspace}
+\newcommand{\nDTimesNetLrP}{0.000\xspace}
+\newcommand{\nDTimesNetTabNet}{$+0.017$\xspace}
+\newcommand{\nDTimesNetTabNetCI}{$[-0.005, 0.038]$\xspace}
+\newcommand{\nDTimesNetTabNetP}{0.288\xspace}
 \newcommand{\nDTransformerLtae}{$-0.012$\xspace}
 \newcommand{\nDTransformerLtaeCI}{$[-0.028, 0.004]$\xspace}
 \newcommand{\nDTransformerLtaeP}{0.821\xspace}
+\newcommand{\nDTransformerTabNet}{$+0.025$\xspace}
+\newcommand{\nDTransformerTabNetCI}{$[0.004, 0.045]$\xspace}
+\newcommand{\nDTransformerTabNetP}{0.002\xspace}
 \newcommand{\nDXgbLr}{$+0.007$\xspace}
 \newcommand{\nDXgbLrCI}{$[-0.015, 0.029]$\xspace}
 \newcommand{\nDXgbLrP}{0.000\xspace}
@@ -74,11 +89,14 @@
 \newcommand{\nDensePixelMin}{0.63\xspace}
 \newcommand{\nDropoutGainMedianCnnBilstm}{$+0.005$\xspace}
 \newcommand{\nDropoutGainMedianLtae}{$+0.012$\xspace}
+\newcommand{\nDropoutGainMedianLtaeCI}{$[-0.002, 0.025]$\xspace}
 \newcommand{\nDropoutGainMedianTempCnn}{$-0.005$\xspace}
 \newcommand{\nDropoutGainZeroCnnBilstm}{0.162\xspace}
 \newcommand{\nDropoutGainZeroLtae}{0.117\xspace}
 \newcommand{\nDropoutGainZeroTempCnn}{0.085\xspace}
+\newcommand{\nDropoutMedianDenseCnnBilstmF}{0.647\xspace}
 \newcommand{\nDropoutMedianDenseLtaeZero}{0.656\xspace}
+\newcommand{\nDropoutMedianDenseTempCnnF}{0.647\xspace}
 \newcommand{\nEnsFiveCnnBilstmField}{0.591\xspace}
 \newcommand{\nEnsFiveLtaeSField}{0.599\xspace}
 \newcommand{\nEnsOneCnnBilstmField}{0.578\xspace}
@@ -107,20 +125,39 @@
 \newcommand{\nGateVsDenseMedianTempCnn}{$-0.001$\xspace}
 \newcommand{\nGateVsDenseZeroCnnBilstm}{$+0.063$\xspace}
 \newcommand{\nGateVsDenseZeroTempCnn}{$-0.005$\xspace}
-\newcommand{\nHoldoutFields}{2,417\xspace}
+\newcommand{\nHoldoutFields}{2,415\xspace}
+\newcommand{\nHoldoutFieldsPatch}{2,417\xspace}
 \newcommand{\nIgRatioMax}{2.4\xspace}
 \newcommand{\nIgRatioMin}{2.2\xspace}
+\newcommand{\nIgRatioNoDropMax}{2.4\xspace}
+\newcommand{\nIgRatioNoDropMin}{1.5\xspace}
 \newcommand{\nInjDropoutZeroMeanWorst}{0.01\xspace}
 \newcommand{\nInjMedianMeanWorst}{0.07\xspace}
 \newcommand{\nInjMedianOctBest}{0.06\xspace}
+\newcommand{\nInjMedianOctHoldoutMax}{0.13\xspace}
+\newcommand{\nInjMedianOctHoldoutMin}{0.06\xspace}
 \newcommand{\nInjMedianOctWorst}{0.16\xspace}
+\newcommand{\nInjMedianOtherHoldoutMax}{0.04\xspace}
+\newcommand{\nInjMedianOtherInregMax}{0.10\xspace}
+\newcommand{\nInjMedianOtherInregModel}{CNN-BiLSTM, dense\xspace}
+\newcommand{\nInjMedianOtherInregMonth}{February\xspace}
+\newcommand{\nInjNonDropoutModels}{7\xspace}
 \newcommand{\nInjZeroMeanBest}{0.08\xspace}
+\newcommand{\nInjZeroMeanHoldoutBest}{0.08\xspace}
+\newcommand{\nInjZeroMeanHoldoutWorst}{0.28\xspace}
+\newcommand{\nInjZeroMeanInregBest}{0.09\xspace}
+\newcommand{\nInjZeroMeanInregWorst}{0.35\xspace}
 \newcommand{\nInjZeroMeanWorst}{0.35\xspace}
+\newcommand{\nInjZeroSingleMin}{0.015\xspace}
 \newcommand{\nInjZeroWorstBest}{0.18\xspace}
 \newcommand{\nInjZeroWorstWorst}{0.60\xspace}
+\newcommand{\nLcDrawsLow}{10\xspace}
+\newcommand{\nLcDrawsMid}{5\xspace}
 \newcommand{\nLcFullLeadTempCnn}{0.03\xspace}
+\newcommand{\nLcFullLeadTempCnnEns}{0.05\xspace}
 \newcommand{\nLcLowMax}{0.59\xspace}
 \newcommand{\nLcLowMin}{0.43\xspace}
+\newcommand{\nLgbmFieldDeltaFill}{$+0.047$\xspace}
 \newcommand{\nLgbmFieldFilled}{0.606\xspace}
 \newcommand{\nLgbmFieldFilledCI}{$[0.581, 0.630]$\xspace}
 \newcommand{\nLgbmFieldGapFilled}{0.07\xspace}
@@ -128,6 +165,7 @@
 \newcommand{\nLgbmFieldNative}{0.559\xspace}
 \newcommand{\nLgbmFieldRankFilled}{10\xspace}
 \newcommand{\nLgbmFieldRankNative}{11\xspace}
+\newcommand{\nLgbmPixelDeltaFill}{$+0.030$\xspace}
 \newcommand{\nLgbmPixelFilled}{0.594\xspace}
 \newcommand{\nLgbmPixelFilledCI}{$[0.569, 0.616]$\xspace}
 \newcommand{\nLgbmPixelGapFilled}{0.03\xspace}
@@ -150,6 +188,7 @@
 \newcommand{\nLossTabNetXrMin}{0.388\xspace}
 \newcommand{\nLossTabNetXrNativeMax}{0.463\xspace}
 \newcommand{\nLossTabNetXrNativeMin}{0.350\xspace}
+\newcommand{\nLrDeltaFill}{$+0.022$\xspace}
 \newcommand{\nLrFilled}{0.605\xspace}
 \newcommand{\nLrFilledCI}{$[0.582, 0.628]$\xspace}
 \newcommand{\nLrGapFilled}{0.00\xspace}
@@ -157,6 +196,8 @@
 \newcommand{\nLrNative}{0.563\xspace}
 \newcommand{\nLrRankFilled}{12\xspace}
 \newcommand{\nLrRankNative}{10\xspace}
+\newcommand{\nLtaeDeltaFill}{$+0.113$\xspace}
+\newcommand{\nLtaeFieldDeltaFill}{$+0.006$\xspace}
 \newcommand{\nLtaeFieldFilled}{0.600\xspace}
 \newcommand{\nLtaeFieldFilledCI}{$[0.576, 0.622]$\xspace}
 \newcommand{\nLtaeFieldGapFilled}{0.07\xspace}
@@ -171,6 +212,8 @@
 \newcommand{\nLtaeNative}{0.539\xspace}
 \newcommand{\nLtaeRankFilled}{3\xspace}
 \newcommand{\nLtaeRankNative}{15\xspace}
+\newcommand{\nLtaeSDeltaFill}{$+0.044$\xspace}
+\newcommand{\nLtaeSFieldDeltaFill}{$-0.002$\xspace}
 \newcommand{\nLtaeSFieldFilled}{0.599\xspace}
 \newcommand{\nLtaeSFieldFilledCI}{$[0.575, 0.622]$\xspace}
 \newcommand{\nLtaeSFieldGapFilled}{0.04\xspace}
@@ -185,6 +228,7 @@
 \newcommand{\nLtaeSNative}{0.599\xspace}
 \newcommand{\nLtaeSRankFilled}{4\xspace}
 \newcommand{\nLtaeSRankNative}{3\xspace}
+\newcommand{\nMcTwoDDeltaFill}{$+0.143$\xspace}
 \newcommand{\nMcTwoDFilled}{0.589\xspace}
 \newcommand{\nMcTwoDFilledCI}{$[0.565, 0.612]$\xspace}
 \newcommand{\nMcTwoDGapFilled}{0.04\xspace}
@@ -192,6 +236,7 @@
 \newcommand{\nMcTwoDNative}{0.446\xspace}
 \newcommand{\nMcTwoDRankFilled}{19\xspace}
 \newcommand{\nMcTwoDRankNative}{25\xspace}
+\newcommand{\nMiniRocketDeltaFill}{$+0.105$\xspace}
 \newcommand{\nMiniRocketFilled}{0.605\xspace}
 \newcommand{\nMiniRocketFilledCI}{$[0.582, 0.628]$\xspace}
 \newcommand{\nMiniRocketGapFilled}{0.12\xspace}
@@ -257,6 +302,7 @@
 \newcommand{\nSeptObsFields}{1,352\xspace}
 \newcommand{\nSeptPixAllBandsPct}{40.6\xspace}
 \newcommand{\nSeptPixPct}{41.5\xspace}
+\newcommand{\nSmoteStackedDeltaFill}{$+0.051$\xspace}
 \newcommand{\nSmoteStackedFilled}{0.543\xspace}
 \newcommand{\nSmoteStackedFilledCI}{$[0.518, 0.568]$\xspace}
 \newcommand{\nSmoteStackedGapFilled}{0.15\xspace}
@@ -272,6 +318,7 @@
 \newcommand{\nSpearmanInregNativeTwentyFive}{0.36\xspace}
 \newcommand{\nSpearmanNativeFilled}{0.61\xspace}
 \newcommand{\nSpearmanObsMiss}{$-0.08$\xspace}
+\newcommand{\nStackingDeltaFill}{$+0.022$\xspace}
 \newcommand{\nStackingFilled}{0.555\xspace}
 \newcommand{\nStackingFilledCI}{$[0.530, 0.579]$\xspace}
 \newcommand{\nStackingGapFilled}{0.09\xspace}
@@ -282,6 +329,8 @@
 \newcommand{\nStepDelGainVsZeroMax}{0.11\xspace}
 \newcommand{\nStepDelGainVsZeroMin}{0.04\xspace}
 \newcommand{\nStepDelMaxAbsVsMedian}{0.008\xspace}
+\newcommand{\nTabNetDeltaFill}{$+0.007$\xspace}
+\newcommand{\nTabNetFieldAvgDeltaFill}{$+0.056$\xspace}
 \newcommand{\nTabNetFieldAvgFilled}{0.489\xspace}
 \newcommand{\nTabNetFieldAvgFilledCI}{$[0.464, 0.513]$\xspace}
 \newcommand{\nTabNetFieldAvgGapFilled}{0.14\xspace}
@@ -299,6 +348,7 @@
 \newcommand{\nTabNetObsRank}{14\xspace}
 \newcommand{\nTabNetRankFilled}{7\xspace}
 \newcommand{\nTabNetRankNative}{1\xspace}
+\newcommand{\nTabNetXrDeltaFill}{$-0.023$\xspace}
 \newcommand{\nTabNetXrFilled}{0.405\xspace}
 \newcommand{\nTabNetXrFilledCI}{$[0.381, 0.428]$\xspace}
 \newcommand{\nTabNetXrGapFilled}{0.11\xspace}
@@ -306,6 +356,8 @@
 \newcommand{\nTabNetXrNative}{0.370\xspace}
 \newcommand{\nTabNetXrRankFilled}{27\xspace}
 \newcommand{\nTabNetXrRankNative}{27\xspace}
+\newcommand{\nTempCnnDeltaFill}{$+0.081$\xspace}
+\newcommand{\nTempCnnFieldDeltaFill}{$+0.079$\xspace}
 \newcommand{\nTempCnnFieldFilled}{0.614\xspace}
 \newcommand{\nTempCnnFieldFilledCI}{$[0.590, 0.637]$\xspace}
 \newcommand{\nTempCnnFieldGapFilled}{0.06\xspace}
@@ -320,6 +372,8 @@
 \newcommand{\nTempCnnNative}{0.574\xspace}
 \newcommand{\nTempCnnRankFilled}{2\xspace}
 \newcommand{\nTempCnnRankNative}{6\xspace}
+\newcommand{\nTimesNetDeltaFill}{$+0.068$\xspace}
+\newcommand{\nTimesNetFieldDeltaFill}{$+0.069$\xspace}
 \newcommand{\nTimesNetFieldFilled}{0.586\xspace}
 \newcommand{\nTimesNetFieldFilledCI}{$[0.560, 0.610]$\xspace}
 \newcommand{\nTimesNetFieldGapFilled}{0.11\xspace}
@@ -335,6 +389,7 @@
 \newcommand{\nTimesNetRankFilled}{6\xspace}
 \newcommand{\nTimesNetRankNative}{7\xspace}
 \newcommand{\nTrainMayPct}{100\xspace}
+\newcommand{\nTransformerDeltaFill}{$+0.063$\xspace}
 \newcommand{\nTransformerFilled}{0.641\xspace}
 \newcommand{\nTransformerFilledCI}{$[0.617, 0.663]$\xspace}
 \newcommand{\nTransformerGapFilled}{0.14\xspace}
@@ -349,6 +404,7 @@
 \newcommand{\nVoteMixedMinusDeepZero}{$+0.032$\xspace}
 \newcommand{\nVoteMixedZero}{0.603\xspace}
 \newcommand{\nVoteTreeMedian}{0.611\xspace}
+\newcommand{\nXgbFieldDeltaFill}{$+0.030$\xspace}
 \newcommand{\nXgbFieldFilled}{0.612\xspace}
 \newcommand{\nXgbFieldFilledCI}{$[0.588, 0.635]$\xspace}
 \newcommand{\nXgbFieldGapFilled}{0.08\xspace}
@@ -356,6 +412,7 @@
 \newcommand{\nXgbFieldNative}{0.565\xspace}
 \newcommand{\nXgbFieldRankFilled}{9\xspace}
 \newcommand{\nXgbFieldRankNative}{8\xspace}
+\newcommand{\nXgbPixelDeltaFill}{$+0.038$\xspace}
 \newcommand{\nXgbPixelFilled}{0.558\xspace}
 \newcommand{\nXgbPixelFilledCI}{$[0.535, 0.581]$\xspace}
 \newcommand{\nXgbPixelGapFilled}{0.08\xspace}

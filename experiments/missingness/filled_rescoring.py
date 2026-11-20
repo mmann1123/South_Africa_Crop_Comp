@@ -47,6 +47,8 @@ PAIRS = [
     ("L-TAE, pixel", "Logistic Regression, pixel"), ("Transformer, pixel", "Logistic Regression, pixel"),
     ("TabNet (raw), pixel", "Logistic Regression, pixel"), ("XGBoost, field", "Logistic Regression, pixel"),
     ("MiniRocket, pixel", "Logistic Regression, pixel"),
+    ("TimesNet, pixel", "TabNet (raw), pixel"), ("TimesNet, pixel", "Logistic Regression, pixel"),
+    ("Transformer, pixel", "TabNet (raw), pixel"),
     # the published headline claims, re-tested on filled inputs
     ("TabNet (raw), pixel", "CNN-BiLSTM, pixel"), ("L-TAE-S, pixel", "L-TAE, pixel"),
     ("L-TAE-S, field", "L-TAE, field"), ("Transformer, pixel", "L-TAE, pixel"),

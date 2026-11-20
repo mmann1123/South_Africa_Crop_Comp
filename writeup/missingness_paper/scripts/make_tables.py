@@ -39,8 +39,10 @@ def f(x, dp=3):
 
 
 def sg(x, dp=3):
-    """signed value in math mode (proper minus sign)."""
-    return "--" if pd.isna(x) else f"${x:+.{dp}f}$"
+    """signed value in math mode (proper minus sign); a value that rounds to zero is unsigned."""
+    if pd.isna(x):
+        return "--"
+    return f"{0:.{dp}f}" if abs(x) < 0.5 * 10 ** (-dp) else f"${x:+.{dp}f}$"
 
 
 def ci(lo, hi, dp=3):
@@ -151,13 +153,15 @@ def tab_gap():
             + f(r27[("in_region_f1m", "oor_pub_f1m")], 2) + ", in-region vs filled " + f(r27[("in_region_f1m", "oor_filled_f1m")], 2)
             + ", native vs filled " + f(r27[("oor_pub_f1m", "oor_filled_f1m")], 2) + ". "
             r"$^{\dagger}$The re-run under the native rule differs from the published prediction file on some fields "
-            r"(library versions; the pixel TabNet checkpoint postdates its published file), see Supplementary Table~\Sref{stab:fill}.")
+            r"(library versions; the pixel TabNet checkpoint postdates its published file), see Supplementary Table~\Sref{stab:fill}. "
+            r"The patch CNNs score all 2,417 holdout fields; every other model scores the 2,415 with pixel series.")
     table("tab_gap", ["table1", "rank_corr"], "tab:gap",
           "In-region and out-of-region macro-F1 of the 27 models under each pipeline's native fill and under the consistent training-median fill",
           "llcc ccc c cc c", head, rows, note, size=r"\scriptsize", tabcolsep="3pt", resize=True)
     # macros
     num("NModels", "27")
-    num("HoldoutFields", f"{int(t['n_fields'].max()):,}")
+    num("HoldoutFields", f"{int(t['n_fields'].min()):,}")
+    num("HoldoutFieldsPatch", f"{int(t['n_fields'].max()):,}")
     num("SpearmanInregNative", f(r27[("in_region_f1m", "oor_pub_f1m")], 2))
     num("SpearmanInregFilled", f(r27[("in_region_f1m", "oor_filled_f1m")], 2))
     num("SpearmanNativeFilled", f(r27[("oor_pub_f1m", "oor_filled_f1m")], 2))
@@ -178,6 +182,7 @@ def tab_gap():
         num(nm + "RankNative", str(int(r["rank_published"])))
         num(nm + "RankFilled", str(int(r["rank_filled"])))
         num(nm + "GapFilled", f(abs(r["gap_filled"]), 2))
+        num(nm + "DeltaFill", sg(r["delta_filled_minus_orig"]))
     dense = t[(t["family"] == "deep temporal") & (t["level"] == "pixel")]
     num("DensePixelMin", f(dense["oor_filled_f1m"].min(), 2))
     num("DensePixelMax", f(dense["oor_filled_f1m"].max(), 2))
@@ -232,9 +237,11 @@ def tab_repr():
             r = x[(x["representation"] == rep) & (x["split"] == sp)].iloc[0]
             rows.append(" & ".join([lab[rep], split[sp], f(r["f1m"]), f(r["wf1"]), f(r["kappa"]), f(r["acc"]), f"{int(r['n']):,}"]))
             num(("Raw" if rep == "raw_reflectance" else "Xr") + ("Inreg" if sp == "in_region" else "Oor") + "Xgb", f(r["f1m"]))
-    note = (r"Field-level XGBoost with the same tuning on the two input representations. The raw-reflectance model reads the "
-            r"holdout's missing September through XGBoost's native missing-value branch (no fill); the \texttt{xr\_fresh} "
-            r"statistics are NaN-aware. Neither is affected by the fill question, so these values are unchanged from the earlier version.")
+    note = (r"Field-level XGBoost with the same tuning on the two input representations, both scored with native missing-value "
+            r"handling and no fill: the raw-reflectance model reads the holdout's missing September through XGBoost's missing-value "
+            r"branch, the \texttt{xr\_fresh} statistics are computed on the nine observed months. The field XGBoost of Table~\ref{tab:gap} "
+            r"is a separately tuned configuration on the same statistics; its filled column uses features rebuilt from the "
+            r"training-median-filled series. The raw model was not re-run under a fill.")
     table("tab_repr", ["xrfresh_vs_raw"], "tab:repr", "Raw reflectance versus engineered time-series features with the same learner",
           "llccccr", r"\textbf{Representation} & \textbf{Split} & \textbf{F1$_m$} & \textbf{wF1} & \textbf{$\kappa$} & \textbf{Acc.} & \textbf{Fields}",
           rows, note)
@@ -507,6 +514,10 @@ def tab_dropout():
         num("GateNoDropoutZero" + nm, sg(ki.loc[(b, "zero", "gate | no dropout"), "delta"], 3))
         num("GateNoDropoutMedian" + nm, sg(ki.loc[(b, "train_median", "gate | no dropout"), "delta"], 3))
     num("BestSingleDropoutF", f(ci_.loc[("ltae", "train_median", 1, "dense"), "f1m"]))
+    num("DropoutMedianDenseTempCnnF", f(ci_.loc[("tempcnn", "train_median", 1, "dense"), "f1m"]))
+    num("DropoutMedianDenseCnnBilstmF", f(ci_.loc[("cnn_bilstm", "train_median", 1, "dense"), "f1m"]))
+    r = ki.loc[("ltae", "train_median", "dropout | dense")]
+    num("DropoutGainMedianLtaeCI", ci(r["ci_lo"], r["ci_hi"]))
     num("DropoutMedianDenseLtaeZero", f(ci_.loc[("ltae", "zero", 1, "dense"), "f1m"]))
 
 
@@ -549,8 +560,9 @@ def stab_learning_curve():
     psm = ps.set_index(["model", "fraction"])["mean_f1m"]
     prow = [" & ".join([m] + [f(psm.loc[(m, x)]) for x in pfr]) for m in order if (m, 0.05) in psm.index]
     note = (r"Out-of-region F1$_m$ on the training-median-filled holdout as a function of the share of training fields. (a) Unpaired "
-            r"sweep: mean (SD) over ten random field draws per fraction, one training seed per draw; at 100\% the five-seed ensembles "
-            r"of the main benchmark (b: mean (SD) of the five single seeds against the ensemble). (c) Paired sweep at 5, 10 and 15\%: "
+            r"sweep: mean (SD) over random field draws, ten per fraction at 5 to 15\% and five at 25 to 75\%, one training seed per draw; "
+            r"at 100\% the five seeds of the full-data models trained in the same harness (b: mean (SD) of the five single seeds against "
+            r"their five-seed ensemble; the TempCNN and CNN-BiLSTM harness ensembles differ slightly from the published pipelines of Table~1). (c) Paired sweep at 5, 10 and 15\%: "
             r"every model trained on the identical ten field draws; mean of the ten paired differences against pixel logistic "
             r"regression with a $t$ interval and the number of draws favouring the model (bold: interval excludes zero); the last three "
             r"rows are the gated-minus-dense contrasts. (d) Paired-sweep means.")
@@ -560,6 +572,10 @@ def stab_learning_curve():
                  ("Paired contrasts against pixel logistic regression", "lccc", r"\textbf{Model} & 5\% & 10\% & 15\%", crow),
                  ("Paired sweep, mean F1$_m$", "lccc", r"\textbf{Model} & 5\% & 10\% & 15\%", prow)],
                 note, size=r"\scriptsize", resize=True)
+    ens = l100.groupby("model")["f1m_ensemble"].first()
+    num("LcFullLeadTempCnnEns", f(ens["TempCNN"] - p.loc[ref, 1.0], 2))
+    nd_ = lc.groupby("fraction")["n_draws"].max()
+    num("LcDrawsLow", str(int(nd_.loc[0.05]))); num("LcDrawsMid", str(int(nd_.loc[0.25])))
     tc = pcs.loc[("TempCNN", ref)]
     num("PairedTempCnnMin", f(tc["mean_diff"].min(), 3)); num("PairedTempCnnMax", f(tc["mean_diff"].max(), 3))
     num("PairedTempCnnDrawsMin", str(int(tc["draws_favouring_model"].min()))); num("PairedTempCnnDrawsMax", str(int(tc["draws_favouring_model"].max())))
@@ -698,6 +714,10 @@ def stab_paired_filled():
     mac("DTabNetLr", "TabNet (raw), pixel", "Logistic Regression, pixel")
     mac("DXgbLr", "XGBoost, field", "Logistic Regression, pixel")
     mac("DMiniRocketLr", "MiniRocket, pixel", "Logistic Regression, pixel")
+    mac("DLgbmFieldPixel", "LightGBM, field", "LightGBM, pixel")
+    mac("DTimesNetTabNet", "TimesNet, pixel", "TabNet (raw), pixel")
+    mac("DTimesNetLr", "TimesNet, pixel", "Logistic Regression, pixel")
+    mac("DTransformerTabNet", "Transformer, pixel", "TabNet (raw), pixel")
     dx = [pi.loc[(m, "XGBoost, field"), "Delta"] for m in ["CNN-BiLSTM, pixel", "TempCNN, pixel", "L-TAE, pixel"]]
     dl = [pi.loc[(m, "Logistic Regression, pixel"), "Delta"] for m in ["CNN-BiLSTM, pixel", "TempCNN, pixel", "L-TAE, pixel"]]
     num("DDenseXgbMin", f(min(dx), 3)); num("DDenseXgbMax", f(max(dx), 3))
@@ -772,6 +792,24 @@ def stab_injection():
                       "dropout": "dropout" in m})
     st = pd.DataFrame(stats)
     nd = st[~st["dropout"]]
+    # per-region ranges and single-month extremes for the models trained without month dropout
+    dz = d[d["treatment"] != "none"].merge(d[d["treatment"] == "none"][["model", "data", "f1m"]].rename(columns={"f1m": "base"}), on=["model", "data"])
+    dz["delta"] = dz["f1m"] - dz["base"]
+    dz = dz[~dz["model"].str.contains("dropout")]
+    z = dz[dz["treatment"] == "zero"]
+    for data, tag in [("holdout", "Holdout"), ("in-region", "Inreg")]:
+        zm = z[z["data"] == data].groupby("model")["delta"].mean()
+        num("InjZeroMean" + tag + "Best", f(-zm.max(), 2)); num("InjZeroMean" + tag + "Worst", f(-zm.min(), 2))
+    num("InjZeroSingleMin", f(-z["delta"].max(), 3))
+    md = dz[dz["treatment"] == "train_median"]
+    ho = md[md["data"] == "holdout"]
+    num("InjMedianOctHoldoutMin", f(-ho[ho["month"] == "October"]["delta"].max(), 2))
+    num("InjMedianOctHoldoutMax", f(-ho[ho["month"] == "October"]["delta"].min(), 2))
+    num("InjMedianOtherHoldoutMax", f(-ho[ho["month"] != "October"]["delta"].min(), 2))
+    ir = md[(md["data"] == "in-region") & (md["month"] != "October")]
+    worst = ir.loc[ir["delta"].idxmin()]
+    num("InjMedianOtherInregMax", f(-worst["delta"], 2)); num("InjMedianOtherInregMonth", worst["month"]); num("InjMedianOtherInregModel", disp(worst["model"]))
+    num("InjNonDropoutModels", str(dz["model"].nunique()))
     note = (r"One month at a time is made missing for every pixel of the training-region test split (in-region) and of the holdout, and "
             r"the saved models are re-scored without retraining. Zero: the month set to zero reflectance before scaling, as the native "
             r"rule did for September; training median: filled from training-tile medians; deletion: the step removed from the "
@@ -802,6 +840,11 @@ def macros_attribution():
     o = a[(a["pixels"] == "observed") & (a["arm"] == "dense")].groupby("backbone")["ig_share_sept"].mean()
     ratio = (z / o)
     num("IgRatioMin", f(ratio.min(), 1)); num("IgRatioMax", f(ratio.max(), 1))
+    nodrop = a[(a["pixels"] == "missing") & (~a["arm"].str.contains("dropout"))]
+    zz = nodrop[nodrop["fill"] == "zero"].set_index(["backbone", "arm"])["ig_share_sept"]
+    oo = a[(a["pixels"] == "observed") & (~a["arm"].str.contains("dropout"))].groupby(["backbone", "arm"])["ig_share_sept"].mean()
+    r2 = (zz / oo).dropna()
+    num("IgRatioNoDropMin", f(r2.min(), 1)); num("IgRatioNoDropMax", f(r2.max(), 1))
     USED["macros_attribution"] = ["attribution"]
 
 
