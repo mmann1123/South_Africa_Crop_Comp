@@ -39,3 +39,11 @@ XGBoost (field),training-median fill,False,False,1136,70.07
 XGBoost (field),training-median fill,False,True,392,76.02
 XGBoost (field),training-median fill,True,False,216,67.59
 XGBoost (field),training-median fill,True,True,671,66.17
+L-TAE-S,published inputs,False,False,1136,69.98
+L-TAE-S,published inputs,False,True,392,77.04
+L-TAE-S,published inputs,True,False,216,69.44
+L-TAE-S,published inputs,True,True,671,70.64
+L-TAE-S,training-median fill,False,False,1136,69.98
+L-TAE-S,training-median fill,False,True,392,82.65
+L-TAE-S,training-median fill,True,False,216,69.44
+L-TAE-S,training-median fill,True,True,671,76.75

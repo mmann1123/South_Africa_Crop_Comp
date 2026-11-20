@@ -1,7 +1,7 @@
 # Missingness shift experiments
 
 Experiments for the manuscript in `writeup/missingness_paper/`. The holdout tile is missing
-September for 40.6% of pixels (39.3% of fields) and the training tiles miss no month the models
+September for 41.5% of pixels (B2; 40.6% with all six bands missing), 40.2% of fields entirely and 44.0% in part (39.3% if every band must be missing in every pixel) and the training tiles miss no month the models
 use; how each model filled that gap at inference decided the published ranking.
 
 ## Already done (separate folders, not moved because their scripts use relative paths)

@@ -9,7 +9,11 @@ fill, and for TabNet (pixel) as published. Fits, per model and fill, a logit of 
 on September-missing share, distance to the training region (per 10 km) and crop class, and
 tabulates accuracy inside and outside the 8 to 16 km zone split by September status.
 
-Writes figures/sept_gap_error_map.{pdf,png} and results/sept_gap_{logit,zone}.csv.
+Writes figures/sept_gap_error_map.{pdf,png} (mechanism figure, published vs filled),
+figures/holdout_error_maps_filled.{pdf,png} (the supplement's error maps, every model on the
+training-median fill; replaces the zero-fill holdout_error_maps.pdf of the CEA version),
+results/sept_gap_{logit,zone}.csv and results/sept_gap_zone_share.csv (September-missing share of
+fields inside and outside the 8 to 16 km zone).
 Run in the deep_field env: python experiments/missingness/sept_gap_map.py
 """
 import os
@@ -34,7 +38,7 @@ ZONE = (8, 16)  # km, as described in the CEA supplement
 # label -> prediction file stem in holdout_fill_check/predictions; fills scored for each
 RUNS = [("L-TAE", "ltae", ["orig", "trainmed"]), ("CNN-BiLSTM", "cnn_bilstm", ["orig", "trainmed"]),
         ("TempCNN", "tempcnn", ["orig", "trainmed"]), ("TabNet (pixel)", "tabnet", ["orig", "trainmed"]),
-        ("XGBoost (field)", "xgboost", ["orig", "trainmed"])]
+        ("XGBoost (field)", "xgboost", ["orig", "trainmed"]), ("L-TAE-S", "ltae_s", ["orig", "trainmed"])]
 FILL_LABEL = {"orig": "published inputs", "trainmed": "training-median fill"}
 
 
@@ -81,51 +85,81 @@ def main():
     lg.to_csv(os.path.join(HERE, "results", "sept_gap_logit.csv"), index=False)
     zn.to_csv(os.path.join(HERE, "results", "sept_gap_zone.csv"), index=False)
 
-    # figure
+    zf = te.groupby("zone")["sept_any"].agg(n_fields="size", sept_missing_any_share="mean").reset_index()
+    zf = zf.rename(columns={"zone": "zone_8_16km"}).round(4)
+    zf.to_csv(os.path.join(HERE, "results", "sept_gap_zone_share.csv"), index=False)
+
+    # figures
     sr.apply_style()
-    panels = [("L-TAE", "orig"), ("CNN-BiLSTM", "orig"), ("TabNet (pixel)", "orig"),
-              ("L-TAE", "trainmed"), ("CNN-BiLSTM", "trainmed")]
-    fig, axes = plt.subplots(2, 3, figsize=(11, 7.6))
     xmin, ymin, xmax, ymax = te.total_bounds
     pad = 1000
     rings = [sr.gpd.GeoSeries([union.buffer(k * 1000).boundary], crs=te.crs) for k in ZONE]
-    ax = axes[0, 0]
-    te.plot(ax=ax, color="#e6e6e6", linewidth=0)
-    te[te.sept_any].plot(ax=ax, column="sept_missing", cmap="Blues", vmin=0, vmax=1, linewidth=0)
-    cax = ax.inset_axes([0.62, 0.06, 0.32, 0.035])
-    cb = fig.colorbar(plt.cm.ScalarMappable(cmap="Blues", norm=plt.Normalize(0, 1)), cax=cax,
-                      orientation="horizontal", ticks=[0, 0.5, 1])
-    cb.ax.tick_params(labelsize=7)
-    cb.set_label("Share of field's pixels missing", fontsize=7)
-    ax.set_title(f"(a) September missing ({100 * te.sept_any.mean():.0f}% of fields)", fontsize=10)
-    for k, (axx, (lab, tag)) in enumerate(zip([axes[0, 1], axes[0, 2], axes[1, 0], axes[1, 1], axes[1, 2]],
-                                              panels)):
+    legend = [Patch(color="#bfbfbf", label="Correct"), Patch(color="#d55e00", label="Incorrect"),
+              Patch(color="#4c72b0", alpha=0.25, label="Training fields (edge)"),
+              plt.Line2D([], [], color="black", lw=0.6, ls="--", label=f"{ZONE[0]} km"),
+              plt.Line2D([], [], color="black", lw=0.6, ls="-.", label=f"{ZONE[1]} km")]
+
+    def draw_gap(fig, ax):
+        te.plot(ax=ax, color="#e6e6e6", linewidth=0)
+        te[te.sept_any].plot(ax=ax, column="sept_missing", cmap="Blues", vmin=0, vmax=1, linewidth=0)
+        cax = ax.inset_axes([0.62, 0.06, 0.32, 0.035])
+        cb = fig.colorbar(plt.cm.ScalarMappable(cmap="Blues", norm=plt.Normalize(0, 1)), cax=cax,
+                          orientation="horizontal", ticks=[0, 0.5, 1])
+        cb.ax.tick_params(labelsize=7)
+        cb.set_label("Share of field's pixels missing", fontsize=7)
+        ax.set_title(f"(a) September missing ({100 * te.sept_any.mean():.0f}% of fields)", fontsize=10)
+
+    def draw_model(ax, lab, tag, letter):
         g = te.set_index("fid").join(ok[(lab, tag)])
-        g[g.ok == 1].plot(ax=axx, color="#bfbfbf", linewidth=0)
-        g[g.ok == 0].plot(ax=axx, color="#d55e00", linewidth=0)
-        axx.set_title(f"({chr(98 + k)}) {lab}, {FILL_LABEL[tag]}: {g.ok.mean():.0%} correct", fontsize=9)
-    for ax in axes.flat:
-        tr.plot(ax=ax, color="#4c72b0", alpha=0.25, linewidth=0)
-        for r, ls in zip(rings, ["--", "-."]):
-            r.plot(ax=ax, color="black", linewidth=0.6, linestyle=ls)
-        ax.set_xlim(xmin - pad - 6000, xmax + pad)
-        ax.set_ylim(ymin - pad, ymax + pad)
-        ax.set_xticks([]); ax.set_yticks([])
-        for s in ax.spines.values():
-            s.set_visible(True); s.set_linewidth(0.5)
-    fig.legend(handles=[Patch(color="#bfbfbf", label="Correct"), Patch(color="#d55e00", label="Incorrect"),
-                        Patch(color="#4c72b0", alpha=0.25, label="Training fields (edge)"),
-                        plt.Line2D([], [], color="black", lw=0.6, ls="--", label=f"{ZONE[0]} km"),
-                        plt.Line2D([], [], color="black", lw=0.6, ls="-.", label=f"{ZONE[1]} km")],
-               loc="lower center", ncol=5, fontsize=8, frameon=False)
-    fig.tight_layout(rect=(0, 0.04, 1, 1))
-    for ext in ("pdf", "png"):
-        fig.savefig(os.path.join(HERE, "figures", f"sept_gap_error_map.{ext}"), dpi=300)
-    plt.close(fig)
+        g[g.ok == 1].plot(ax=ax, color="#bfbfbf", linewidth=0)
+        g[g.ok == 0].plot(ax=ax, color="#d55e00", linewidth=0)
+        ax.set_title(f"({letter}) {lab}, {FILL_LABEL[tag]}: {g.ok.mean():.0%} correct", fontsize=9)
+
+    def finish(fig, axes, used):
+        for ax in used:
+            tr.plot(ax=ax, color="#4c72b0", alpha=0.25, linewidth=0)
+            for r, ls in zip(rings, ["--", "-."]):
+                r.plot(ax=ax, color="black", linewidth=0.6, linestyle=ls)
+            ax.set_xlim(xmin - pad - 6000, xmax + pad)
+            ax.set_ylim(ymin - pad, ymax + pad)
+            ax.set_xticks([]); ax.set_yticks([])
+            for sp in ax.spines.values():
+                sp.set_visible(True); sp.set_linewidth(0.5)
+        for ax in axes.flat:
+            if ax not in used:
+                ax.axis("off")
+        fig.legend(handles=legend, loc="lower center", ncol=5, fontsize=8, frameon=False)
+        fig.tight_layout(rect=(0, 0.04, 1, 1))
+
+    def save(fig, stem):
+        for ext in ("pdf", "png"):
+            fig.savefig(os.path.join(HERE, "figures", f"{stem}.{ext}"), dpi=300)
+        plt.close(fig)
+
+    # (1) mechanism figure: published inputs vs training-median fill for the two most affected models
+    panels = [("L-TAE", "orig"), ("CNN-BiLSTM", "orig"), ("TabNet (pixel)", "orig"),
+              ("L-TAE", "trainmed"), ("CNN-BiLSTM", "trainmed")]
+    fig, axes = plt.subplots(2, 3, figsize=(11, 7.6))
+    draw_gap(fig, axes[0, 0])
+    model_axes = [axes[0, 1], axes[0, 2], axes[1, 0], axes[1, 1], axes[1, 2]]
+    for k, (axx, (lab, tag)) in enumerate(zip(model_axes, panels)):
+        draw_model(axx, lab, tag, chr(98 + k))
+    finish(fig, axes, list(axes.flat))
+    save(fig, "sept_gap_error_map")
+
+    # (2) supplement error maps: every model on the training-median fill
+    panels = [("L-TAE", "trainmed"), ("L-TAE-S", "trainmed"), ("CNN-BiLSTM", "trainmed"),
+              ("TempCNN", "trainmed"), ("TabNet (pixel)", "trainmed"), ("XGBoost (field)", "trainmed")]
+    fig, axes = plt.subplots(2, 4, figsize=(14, 7.6))
+    draw_gap(fig, axes[0, 0])
+    model_axes = [axes[0, 1], axes[0, 2], axes[0, 3], axes[1, 0], axes[1, 1], axes[1, 2]]
+    for k, (axx, (lab, tag)) in enumerate(zip(model_axes, panels)):
+        draw_model(axx, lab, tag, chr(98 + k))
+    finish(fig, axes, [axes[0, 0]] + model_axes)
+    save(fig, "holdout_error_maps_filled")
 
     pd.set_option("display.width", 200)
-    zf = te.groupby("zone")["sept_any"].agg(["size", "mean"])
-    print("September-missing share of fields, outside/inside the 8-16 km zone:\n", zf.round(3).to_string())
+    print("September-missing share of fields, outside/inside the 8-16 km zone:\n", zf.to_string(index=False))
     print(zn.pivot_table(index=["model", "inputs"], columns=["zone_8_16km", "sept_missing_any"],
                          values="pct_correct").round(0).to_string())
     print(lg.to_string(index=False))

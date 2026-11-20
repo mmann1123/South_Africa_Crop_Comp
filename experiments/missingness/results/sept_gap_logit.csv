@@ -29,3 +29,9 @@ XGBoost (field),published inputs,distance + September,sept_missing,-0.6604,-0.91
 XGBoost (field),training-median fill,distance only,I(dist_km / 10),-0.0727,-0.2184,0.0731,0.3284
 XGBoost (field),training-median fill,distance + September,I(dist_km / 10),0.0483,-0.1099,0.2065,0.5497
 XGBoost (field),training-median fill,distance + September,sept_missing,-0.5352,-0.7578,-0.3125,0.0
+L-TAE-S,published inputs,distance only,I(dist_km / 10),-0.186,-0.3402,-0.0319,0.018
+L-TAE-S,published inputs,distance + September,I(dist_km / 10),-0.1202,-0.2838,0.0435,0.15
+L-TAE-S,published inputs,distance + September,sept_missing,-0.3118,-0.5463,-0.0773,0.0091
+L-TAE-S,training-median fill,distance only,I(dist_km / 10),-0.1244,-0.2878,0.039,0.1357
+L-TAE-S,training-median fill,distance + September,I(dist_km / 10),-0.1532,-0.3246,0.0182,0.0799
+L-TAE-S,training-median fill,distance + September,sept_missing,0.1336,-0.1149,0.3821,0.2921

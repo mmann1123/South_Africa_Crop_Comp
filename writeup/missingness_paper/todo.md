@@ -94,8 +94,10 @@ found in our own pipeline. These three answer it.
   our 2017 tiles is near identical, so the September shift is sub-tile.
   - [ ] Reconcile with our 14-paper audit: the review ranks TimeMatch, Wijesingha, Sen4AgriNet and
     Kerner (GSN, NaN to 0 in code) higher than `summary.md` does.
-  - [ ] Reconcile the September figure: the review quotes 40.6% of holdout pixels, our table says
-    41.5% (B2) and 40.2% / 44.0% of fields.
+  - [x] Reconcile the September figure (2026-11-20): both are right under different definitions.
+    41.5% of pixels miss B2 (40.6% miss all six bands); 40.2% of fields miss September entirely and
+    44.0% in part (39.3% if every band must be missing in every pixel). The paper quotes 41.5 / 40.2 / 44.0
+    and gives the all-bands figure once in the data section.
   - [ ] **Prior art to engage:** Pham et al. 2024 (IJAEOG 129, 103867; and RSE 308, 114206) zero-fill
     cloudy days, show cross-year transfer fails with observation density, and fix it with Random
     Observation Selection (training-time observation dropout). That is close to our month-dropout

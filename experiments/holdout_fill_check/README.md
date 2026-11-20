@@ -2,8 +2,10 @@
 
 ## Why
 
-The holdout tile (`34S_20E_259N`) has no September observation for 40.6% of its pixels
-(39.3% of fields); the training tiles have none missing. The published pipelines filled
+The holdout tile (`34S_20E_259N`) has no September observation for 41.5% of its pixels
+(B2; 40.6% with all six bands missing), 40.2% of its fields entirely and 44.0% in part
+(39.3% of fields if every band must be missing in every pixel; `../missingness/results/missing_data_by_month.csv`);
+the training tiles have none missing. The published pipelines filled
 these gaps differently:
 
 | Pipeline | Fill of missing holdout values |

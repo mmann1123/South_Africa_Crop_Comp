@@ -154,7 +154,7 @@ def _interp(x, stats, observed):
         pairs.sort()
         pos = np.array([p for p, _ in pairs], dtype=float)
         bc = [c for _, c in pairs]
-        v = x[bc].to_numpy(dtype=float)
+        v = x[bc].to_numpy(dtype=float, copy=True)  # pandas 3 returns a read-only view
         miss = np.isnan(v)
         if not miss.any():
             continue
