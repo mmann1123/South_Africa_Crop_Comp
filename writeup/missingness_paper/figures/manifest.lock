@@ -1,0 +1,92 @@
+{
+ "Example_patches.pdf": {
+  "sha256": "0b9f1a3f226a42bdcee78f6b18219aa99640d129a930aa84a66b4baf9ab7340b",
+  "source": "writeup/figures/Example_patches.pdf",
+  "why": "illustration"
+ },
+ "Time_Series_Feature_Generation.pdf": {
+  "sha256": "ac13108e9cbb7120b489a9c9bec3d45fe6a89d6902d0d206837ad992c359df3d",
+  "source": "writeup/figures/Time_Series_Feature_Generation.pdf",
+  "why": "illustration"
+ },
+ "all_crops_boxplot.pdf": {
+  "sha256": "93d09dab963abba3e7ff0268a4e7ab244c5c9fb1d6b02f0c0d8069a7cba37131",
+  "source": "writeup/figures/all_crops_boxplot.pdf",
+  "why": "fill-independent: training-region spectra"
+ },
+ "attribution_september.pdf": {
+  "sha256": "e8d4cf6302793100b2c7318cfd8500e8e5d8134eabdbe95571e36c4f0a58c6f7",
+  "source": "experiments/missingness/figures/attribution_september.pdf",
+  "why": "integrated gradients at September (attribution.py)"
+ },
+ "avg_field_area.pdf": {
+  "sha256": "3576aa055d73e0150e43a0d48e383a59d791eede1d99726cb06cd0ed098bb1f1",
+  "source": "writeup/figures/avg_field_area.pdf",
+  "why": "fill-independent: field areas"
+ },
+ "cnn_bilstm.pdf": {
+  "sha256": "50f81bff6b86eef0588c73e6e369c202f9e402ce4f9186462208a4612f939d31",
+  "source": "writeup/figures/cnn_bilstm.pdf",
+  "why": "architecture diagram"
+ },
+ "crop_phenology.pdf": {
+  "sha256": "0e164be09ab4a53e6416e2ea7d3dac89f5b6f11828d284714bd6af939a32d361",
+  "source": "writeup/figures/crop_phenology.pdf",
+  "why": "fill-independent: training-region phenology"
+ },
+ "fields_count.pdf": {
+  "sha256": "6950b9873ff193e092d679ebbe1badb293396daae038e3b316479aab8ffe7e00",
+  "source": "writeup/figures/fields_count.pdf",
+  "why": "fill-independent: label counts"
+ },
+ "flip_rate.pdf": {
+  "sha256": "10518b38074a6172e7f871946a0c5091a94eee690cf1d6b0d344f647182fa2be",
+  "source": "experiments/missingness/figures/flip_rate.pdf",
+  "why": "flip rate zero vs median fill (flip_rate_figure.py)"
+ },
+ "holdout_error_maps_filled.pdf": {
+  "sha256": "84999e8d5423bed7f5b08d2e9940d255259290d775532054a17c437fe288ac76",
+  "source": "experiments/missingness/figures/holdout_error_maps_filled.pdf",
+  "why": "every model on the training-median fill (sept_gap_map.py)"
+ },
+ "learning_curves.pdf": {
+  "sha256": "938c7e80f29a78c128e475cd1c2c1ee1030bb74e8a05b4a188a6d58c53b5ed03",
+  "source": "experiments/missingness/figures/learning_curves.pdf",
+  "why": "learning curves on the filled holdout (learning_curves/summarize.py)"
+ },
+ "ltae_s.pdf": {
+  "sha256": "5b2d861d91f2e9067fbf922580c56a996804d64a696e344254e8e63c3741187d",
+  "source": "writeup/figures/ltae_s.pdf",
+  "why": "architecture diagram"
+ },
+ "month_injection.pdf": {
+  "sha256": "1490d99ccf59c3b49c0379cb1ebbd1a34b0f0725378d8a710ae53414ecc63bf6",
+  "source": "experiments/missingness/figures/month_injection.pdf",
+  "why": "month-by-month injection (month_injection.py)"
+ },
+ "patch_model.pdf": {
+  "sha256": "fe1e5f08f1a8bf15a3e7bcc0993b84fb9960747499fe791c5c8ed31fee963662",
+  "source": "writeup/figures/patch_model.pdf",
+  "why": "architecture diagram"
+ },
+ "per_class_f1_filled.pdf": {
+  "sha256": "599d8317202a4e94716dfdbc276969263ba51afe3d23eb43fddb023048b6b510",
+  "source": "experiments/missingness/figures/per_class_f1_filled.pdf",
+  "why": "filled predictions (filled_rescoring.py)"
+ },
+ "sept_gap_error_map.pdf": {
+  "sha256": "f92f3b2754e46b10ad8b2866254784ee4c6ec8f0ce5f6fd6ea8fd2bc74f9f4e1",
+  "source": "experiments/missingness/figures/sept_gap_error_map.pdf",
+  "why": "published vs filled, mechanism figure (sept_gap_map.py)"
+ },
+ "study_area_map.pdf": {
+  "sha256": "9cd4fed82ec40282705a04f0ac904ac6d7466f2e63fd8506dbfded0f10d542c4",
+  "source": "writeup/figures/study_area_map.pdf",
+  "why": "fill-independent: field geometry"
+ },
+ "wheat_barley_boxplot.pdf": {
+  "sha256": "34d0964a18604bb625890464917fe3f3d248491c2dba2774a62c184f32722cc5",
+  "source": "writeup/figures/wheat_barley_boxplot.pdf",
+  "why": "fill-independent: training-region spectra"
+ }
+}
