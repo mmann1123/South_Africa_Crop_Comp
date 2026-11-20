@@ -33,7 +33,9 @@ MONTHS = ["January", "February", "March", "April", "May", "June", "July", "Augus
 
 # ---------------------------------------------------------------- formatting helpers
 def f(x, dp=3):
-    return "--" if pd.isna(x) else f"{x:.{dp}f}"
+    if pd.isna(x):
+        return "--"
+    return f"${x:.{dp}f}$" if x < 0 else f"{x:.{dp}f}"
 
 
 def sg(x, dp=3):
@@ -42,7 +44,7 @@ def sg(x, dp=3):
 
 
 def ci(lo, hi, dp=3):
-    return "--" if pd.isna(lo) else f"[{lo:.{dp}f}, {hi:.{dp}f}]"
+    return "--" if pd.isna(lo) else f"$[{lo:.{dp}f}, {hi:.{dp}f}]$"
 
 
 def esc(s):
@@ -69,7 +71,7 @@ def header(frag, names):
 
 
 def table(frag, names, label, caption, colspec, head, rows, note, size=r"\footnotesize", star=False,
-          tabcolsep="4pt", extra_pre=""):
+          tabcolsep="4pt", extra_pre="", resize=False):
     env = "table*" if star else "table"
     width = r"\textwidth" if star else r"\linewidth"
     body = " \\\\\n".join(rows) + " \\\\"
@@ -78,12 +80,13 @@ def table(frag, names, label, caption, colspec, head, rows, note, size=r"\footno
     s = header(frag, names)
     s += f"\\begin{{{env}}}[!t]\n\\centering\n{size}\n\\setlength{{\\tabcolsep}}{{{tabcolsep}}}\n"
     s += f"\\caption{{{caption}}}\n\\label{{{label}}}\n{extra_pre}"
-    s += f"\\begin{{tabular}}{{{colspec}}}\n\\toprule\n{headtex}\n\\midrule\n{body}\n\\bottomrule\n\\end{{tabular}}\n"
+    tab = f"\\begin{{tabular}}{{{colspec}}}\n\\toprule\n{headtex}\n\\midrule\n{body}\n\\bottomrule\n\\end{{tabular}}"
+    s += (f"\\resizebox{{{width}}}{{!}}{{%\n{tab}}}\n" if resize else tab + "\n")
     s += f"\\par\\vspace{{3pt}}\n\\begin{{minipage}}{{{width}}}\\footnotesize\n{note}\n\\end{{minipage}}\n\\end{{{env}}}\n"
     write(frag, s)
 
 
-def panel_table(frag, names, label, caption, panels, note, size=r"\footnotesize", star=False, tabcolsep="4pt"):
+def panel_table(frag, names, label, caption, panels, note, size=r"\footnotesize", star=False, tabcolsep="4pt", resize=False):
     """Several tabulars (a), (b), ... in one float."""
     env = "table*" if star else "table"
     width = r"\textwidth" if star else r"\linewidth"
@@ -93,8 +96,9 @@ def panel_table(frag, names, label, caption, panels, note, size=r"\footnotesize"
     for k, (title, colspec, head, rows) in enumerate(panels):
         heads = head if isinstance(head, list) else [head]
         s += f"\\par\\smallskip\\noindent({chr(97 + k)}) {title}\\par\\smallskip\n"
-        s += f"\\begin{{tabular}}{{{colspec}}}\n\\toprule\n" + " \\\\\n".join(heads) + " \\\\\n\\midrule\n"
-        s += " \\\\\n".join(rows) + " \\\\\n\\bottomrule\n\\end{tabular}\n"
+        tab = f"\\begin{{tabular}}{{{colspec}}}\n\\toprule\n" + " \\\\\n".join(heads) + " \\\\\n\\midrule\n"
+        tab += " \\\\\n".join(rows) + " \\\\\n\\bottomrule\n\\end{tabular}"
+        s += (f"\\resizebox{{{width}}}{{!}}{{%\n{tab}}}\n" if resize else tab + "\n")
     s += f"\\par\\vspace{{3pt}}\n\\begin{{minipage}}{{{width}}}\\footnotesize\n{note}\n\\end{{minipage}}\n\\end{{{env}}}\n"
     write(frag, s)
 
@@ -140,17 +144,17 @@ def tab_gap():
             r"\textbf{F1$_m$, filled} & \textbf{95\% CI} & \textbf{Gap} & \textbf{$\kappa$} & \textbf{wF1} & \textbf{Rank, native}"]
     note = (r"Rows sorted by filled OOR F1$_m$. \emph{Native fill}: each pipeline's own handling of the holdout's missing "
             r"September (zero for the raw-sequence and patch models, the holdout's own medians for pixel TabNet, "
-            r"NaN-aware statistics for the \texttt{xr\_fresh} models; Table~S-fill); these are the values of the withdrawn earlier "
+            r"NaN-aware statistics for the \texttt{xr\_fresh} models; Supplementary Table~\Sref{stab:fill}); these are the values of the withdrawn earlier "
             r"version of this study. \emph{Filled}: September filled from training-tile medians in every pipeline, no retraining. "
             r"CI: percentile field bootstrap, $B = 10{,}000$. Gap: filled OOR minus in-region F1$_m$. $\kappa$ and wF1 on the filled "
             r"inputs. Spearman rank correlation across the 27 models: in-region vs native "
             + f(r27[("in_region_f1m", "oor_pub_f1m")], 2) + ", in-region vs filled " + f(r27[("in_region_f1m", "oor_filled_f1m")], 2)
             + ", native vs filled " + f(r27[("oor_pub_f1m", "oor_filled_f1m")], 2) + ". "
             r"$^{\dagger}$The re-run under the native rule differs from the published prediction file on some fields "
-            r"(library versions; the pixel TabNet checkpoint postdates its published file), see Table~S-fill.")
+            r"(library versions; the pixel TabNet checkpoint postdates its published file), see Supplementary Table~\Sref{stab:fill}.")
     table("tab_gap", ["table1", "rank_corr"], "tab:gap",
           "In-region and out-of-region macro-F1 of the 27 models under each pipeline's native fill and under the consistent training-median fill",
-          "llcc ccc c cc c", head, rows, note, size=r"\scriptsize", tabcolsep="3pt")
+          "llcc ccc c cc c", head, rows, note, size=r"\scriptsize", tabcolsep="3pt", resize=True)
     # macros
     num("NModels", "27")
     num("HoldoutFields", f"{int(t['n_fields'].max()):,}")
@@ -165,7 +169,7 @@ def tab_gap():
                     ("base_lr", "Lr"), ("minirocket", "MiniRocket"), ("cnn3d", "CnnThreeD"), ("mc2d", "McTwoD"),
                     ("ltae_field", "LtaeField"), ("ltae_s_field", "LtaeSField"), ("cnn_bilstm_field", "CnnBilstmField"),
                     ("tempcnn_field", "TempCnnField"), ("tabnet_field", "TabNetXr"), ("tabnet_temporal_field", "TabNetFieldAvg"),
-                    ("lgbm", "LgbmField"), ("smote_stacked", "SmoteStacked")]:
+                    ("lgbm", "LgbmField"), ("smote_stacked", "SmoteStacked"), ("base_xgb", "XgbPixel"), ("base_lgbm", "LgbmPixel"), ("stacking", "Stacking"), ("timesnet_field", "TimesNetField")]:
         r = ti.loc[key]
         num(nm + "Native", f(r["oor_pub_f1m"]))
         num(nm + "Filled", f(r["oor_filled_f1m"]))
@@ -186,7 +190,7 @@ def tab_gap():
     num("NTopDense", str(int((t.head(6)["family"] == "deep temporal").sum())))
 
 
-def tab_pixfield():
+def stab_pixfield():
     t = S.load("table1").set_index("key")
     pb = S.load("paired_filled")
     pb = pb[pb["metric"] == "macro_f1"].set_index(["Model A", "Model B"])
@@ -211,7 +215,7 @@ def tab_pixfield():
             r"of the raw series), under the native and the training-median fill. $\Delta$ and its paired field bootstrap CI "
             r"($B = 10{,}000$) and exact McNemar test are on the filled predictions. Field aggregation lowers filled F1$_m$ for "
             + f"{lowers} of {len(pairs)} architectures ({sig_lower} with the CI excluding zero).")
-    table("tab_pixfield", ["table1", "paired_filled"], "tab:pixfield",
+    table("stab_pixfield", ["table1", "paired_filled"], "stab:pixfield",
           "Pixel-level versus field-level training for the architectures run at both levels", "lcccccc c", head, rows, note)
     num("AggLowersCount", str(lowers))
     num("AggLowersSig", str(sig_lower))
@@ -417,23 +421,25 @@ def stab_fill_sweep():
     zrows = [" & ".join([disp(r["model"]), f(r["f1m_zero"]), f(r["f1m_train_median"]), sg(r["delta"]), ci(r["ci_lo"], r["ci_hi"]),
                          str(int(r["fields_changed"])), f(r["mcnemar_p"], 3)]) for _, r in z.sort_values("delta").iterrows()]
     cost = z.groupby("family")["delta"].mean()
+    xr_key = next((k for k in cost.index if "xr" in str(k).lower()), None)
+    raw_key = next((k for k in cost.index if "raw" in str(k).lower()), None)
     note = (r"(a) Out-of-region F1$_m$ of every model under five fills of the holdout's missing September, no retraining; "
             r"\emph{native} is each pipeline's own rule (blank where the native rule is one of the other columns). The last row is the Spearman "
             r"correlation of each column's ranking with the training-median ranking. The median per-model range across the four "
             r"in-range fills is " + f(spread.median(), 3) + r". (b) Zero fill against training-median fill applied to the same model: "
             r"paired field bootstrap CI ($B = 10{,}000$), fields whose prediction changed, exact McNemar $p$. Mean cost of the zero fill: "
-            + f(cost.get("raw", np.nan), 3) + r" for raw-sequence models and " + f(cost.get("xr_fresh", np.nan), 3) + r" for \texttt{xr\_fresh} models.")
+            + f(cost.get(raw_key, np.nan), 3) + r" for raw-sequence models and " + f(cost.get(xr_key, np.nan), 3) + r" for \texttt{xr\_fresh} models.")
     panel_table("stab_fill_sweep", ["f1_by_fill", "zero_vs_median"], "stab:fillsweep", "Fill-value sweep",
                 [("F1$_m$ by fill", "ll" + "c" * len(fills), r"\textbf{Model} & \textbf{Inputs} & " + " & ".join(lab[c] for c in fills), rows),
                  ("Zero minus training-median fill, same model", "lccccrc",
                   r"\textbf{Model} & \textbf{F1$_m$ zero} & \textbf{F1$_m$ training median} & $\Delta$ & 95\% CI & fields changed & McNemar $p$", zrows)],
-                note, size=r"\scriptsize")
+                note, size=r"\scriptsize", resize=True)
     num("FillSpreadMedian", f(spread.median(), 3))
     num("FillSpearmanMin", f(min(rho[c] for c in inrange if c != "train_median"), 2))
     num("FillSpearmanMax", f(max(rho[c] for c in inrange if c != "train_median"), 2))
     num("FillSpearmanZero", f(rho["zero"], 2))
-    num("ZeroCostRaw", f(abs(cost.get("raw", np.nan)), 3))
-    num("ZeroCostXr", f(abs(cost.get("xr_fresh", np.nan)), 3))
+    num("ZeroCostRaw", f(abs(cost.get(raw_key, np.nan)), 3))
+    num("ZeroCostXr", f(abs(cost.get(xr_key, np.nan)), 3))
 
 
 def stab_step_deletion():
@@ -450,13 +456,14 @@ def stab_step_deletion():
     note = (r"Attention models scored with the missing September removed from the input sequence (the step masked out of attention, "
             r"no value substituted), inference only, against the two fills; " + f(pct, 1) + r"\% of holdout pixels lose one step. "
             r"Paired field bootstrap CIs, $B = 10{,}000$.")
-    table("stab_step_deletion", ["step_deletion"], "stab:stepdel", "Inference-time step deletion versus fills", "lccccccc", head, rows, note)
+    table("stab_step_deletion", ["step_deletion"], "stab:stepdel", "Inference-time step deletion versus fills", "lccccccc", head, rows, note, resize=True)
+    nd = d[~d["model"].str.contains("md0")]
     num("StepDelMaxAbsVsMedian", f(d["stepdel_minus_training-median fill"].abs().max(), 3))
-    num("StepDelGainVsZeroMin", f(d["stepdel_minus_zero fill"].min(), 2))
-    num("StepDelGainVsZeroMax", f(d["stepdel_minus_zero fill"].max(), 2))
+    num("StepDelGainVsZeroMin", f(nd["stepdel_minus_zero fill"].min(), 2))
+    num("StepDelGainVsZeroMax", f(nd["stepdel_minus_zero fill"].max(), 2))
 
 
-def stab_month_dropout():
+def tab_dropout():
     c = S.load("dropout_cells")
     k = S.load("dropout_contrasts")
     bb = [("tempcnn", "TempCNN"), ("cnn_bilstm", "CNN-BiLSTM"), ("ltae", "L-TAE")]
@@ -486,13 +493,13 @@ def stab_month_dropout():
             r"on or off, and a sparse channel gate (sparsemax) or none; five-seed ensembles; out-of-region F1$_m$ with the holdout's "
             r"September zero-filled or training-median-filled. (b) Paired field-bootstrap contrasts ($B = 10{,}000$), bold where the CI "
             r"excludes zero: the dropout effect within each gate arm, the gate effect within each dropout arm, and the interaction.")
-    panel_table("stab_month_dropout", ["dropout_cells", "dropout_contrasts"], "stab:dropout", "Month dropout and the sparse gate",
+    panel_table("tab_dropout", ["dropout_cells", "dropout_contrasts"], "tab:dropout", "Month dropout and the sparse gate",
                 [("F1$_m$ [95\\% CI] per cell", "llcccc",
                   [r" & & \multicolumn{2}{c}{\textbf{No dropout}} & \multicolumn{2}{c}{\textbf{Month dropout}} \\ \cmidrule(lr){3-4}\cmidrule(lr){5-6}",
                    r"\textbf{Backbone} & \textbf{Fill} & dense & gated & dense & gated"], rows),
                  ("Contrasts, $\\Delta$F1$_m$ [95\\% CI]", "llccccc",
                   r"\textbf{Backbone} & \textbf{Fill} & dropout $|$ dense & dropout $|$ gated & gate $|$ no dropout & gate $|$ dropout & interaction", krows)],
-                note, size=r"\scriptsize")
+                note, size=r"\scriptsize", resize=True)
     for b, nm in [("tempcnn", "TempCnn"), ("cnn_bilstm", "CnnBilstm"), ("ltae", "Ltae")]:
         num("DropoutGainZero" + nm, f(ki.loc[(b, "zero", "dropout | dense"), "delta"], 3))
         num("DropoutGainMedian" + nm, sg(ki.loc[(b, "train_median", "dropout | dense"), "delta"], 3))
@@ -552,7 +559,7 @@ def stab_learning_curve():
                  ("Single seeds versus ensemble at 100\\%", "lcc", r"\textbf{Model} & single seed, mean (SD) & five-seed ensemble", erows),
                  ("Paired contrasts against pixel logistic regression", "lccc", r"\textbf{Model} & 5\% & 10\% & 15\%", crow),
                  ("Paired sweep, mean F1$_m$", "lccc", r"\textbf{Model} & 5\% & 10\% & 15\%", prow)],
-                note, size=r"\scriptsize")
+                note, size=r"\scriptsize", resize=True)
     tc = pcs.loc[("TempCNN", ref)]
     num("PairedTempCnnMin", f(tc["mean_diff"].min(), 3)); num("PairedTempCnnMax", f(tc["mean_diff"].max(), 3))
     num("PairedTempCnnDrawsMin", str(int(tc["draws_favouring_model"].min()))); num("PairedTempCnnDrawsMax", str(int(tc["draws_favouring_model"].max())))
@@ -628,7 +635,7 @@ def stab_sept_zone():
                    r"\textbf{Model} & \textbf{Inputs} & Sept.\ observed & Sept.\ missing & Sept.\ observed & Sept.\ missing"], rows),
                  ("Logit coefficients", "llccc",
                   r"\textbf{Model} & \textbf{Inputs} & distance, alone & distance, with Sept.\ share & Sept.\ share", lrows)],
-                note, size=r"\scriptsize")
+                note, size=r"\scriptsize", resize=True)
     num("ZoneSeptShareIn", f(100 * sh[True], 0)); num("ZoneSeptShareOut", f(100 * sh[False], 0))
     dense = ["L-TAE", "CNN-BiLSTM", "TempCNN"]
     a = [li.loc[(m, "published inputs", "distance only", "I(dist_km / 10)"), "coef"] for m in dense]
@@ -677,7 +684,7 @@ def stab_paired_filled():
     note = (r"Out-of-region F1$_m$ on the training-median-filled predictions; $\Delta$ = A minus B with a paired field bootstrap CI "
             r"($B = 10{,}000$) and an exact McNemar test on field correctness.")
     table("stab_paired_filled", ["paired_filled"], "stab:paired", "Paired comparisons on the filled predictions", "llccccc",
-          r"\textbf{Model A} & \textbf{Model B} & F1$_m$ A & F1$_m$ B & $\Delta$ & 95\% CI & McNemar $p$", rows, note, size=r"\scriptsize")
+          r"\textbf{Model A} & \textbf{Model B} & F1$_m$ A & F1$_m$ B & $\Delta$ & 95\% CI & McNemar $p$", rows, note, size=r"\scriptsize", resize=True)
     pi = pb.set_index(["Model A", "Model B"])
     def mac(nm, a, b):
         r = pi.loc[(a, b)]
@@ -704,7 +711,7 @@ def stab_per_class():
     p = pc.pivot(index="model", columns="class", values="f1").loc[t["model"]]
     rows = [" & ".join([disp(i)] + [f(p.loc[i, c]) for c in classes]) for i in p.index]
     sup = pc[pc["model"] == p.index[0]].set_index("class")["support"]
-    note = (r"Per-class F1 on the training-median-filled predictions, models in Table~\ref{tab:gap} order. Holdout support: "
+    note = (r"Per-class F1 on the training-median-filled predictions, models in main Table~1 order. Holdout support: "
             + "; ".join(f"{c} {int(sup[c]):,}" for c in classes) + r". Field-bootstrap CIs are in \texttt{per\_class\_filled.csv}.")
     table("stab_per_class", ["per_class", "table1"], "stab:perclass", "Per-class F1, filled predictions", "lccccc",
           r"\textbf{Model} & " + " & ".join(classes), rows, note, size=r"\scriptsize")
@@ -739,11 +746,12 @@ def stab_gate_backbones():
     table("stab_gate_backbones", ["gate_backbones"], "stab:gate", "Sparse gate on three backbones", "llllccc",
           r"\textbf{Backbone} & \textbf{Fill} & A & B & F1$_m$ A & F1$_m$ B & $\Delta$ [95\% CI]", rows, note)
     di = d.set_index(["backbone", "fill", "A", "B"])["delta"]
-    for b, nm in bl.items():
+    camel = {"tempcnn": "TempCnn", "cnn_bilstm": "CnnBilstm", "ltae": "Ltae"}
+    for b in bl:
         for fv, tag in [("orig", "Zero"), ("trainmed", "Median")]:
             key = (b, fv, "sparsemax", "dense (published)")
             if key in di.index:
-                num("GateVsDense" + tag + nm.replace("-", ""), sg(di.loc[key]))
+                num("GateVsDense" + tag + camel[b], sg(di.loc[key]))
 
 
 def stab_injection():
@@ -769,17 +777,17 @@ def stab_injection():
             r"rule did for September; training median: filled from training-tile medians; deletion: the step removed from the "
             r"sequence (attention models only). Entries are F1$_m$ minus the no-injection baseline, averaged over the ten injected "
             r"months, with the worst month for the zero treatment and October for the in-range treatments. For models trained without "
-            r"month dropout the zero treatment costs " + f(nd["zero_mean"].max(), 2) + " to " + f(nd["zero_mean"].min(), 2) + r" on average and "
-            + f(nd["zero_min"].max(), 2) + " to " + f(nd["zero_min"].min(), 2) + r" in the worst month.")
+            r"month dropout the zero treatment costs " + f(-nd["zero_mean"].max(), 2) + " to " + f(-nd["zero_mean"].min(), 2) + r" macro-F1 on average and "
+            + f(-nd["zero_min"].max(), 2) + " to " + f(-nd["zero_min"].min(), 2) + r" in the worst month.")
     head = [r" & & & \multicolumn{2}{c}{\textbf{Zero}} & \multicolumn{2}{c}{\textbf{Training median}} & \textbf{Deletion} \\ \cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-8}",
             r"\textbf{Model} & \textbf{Data} & baseline & mean $\Delta$ & worst month & mean $\Delta$ & October & October"]
-    table("stab_injection", ["month_injection"], "stab:injection", "Month-by-month missing-month injection", "llcccccc", head, rows, note, size=r"\scriptsize")
-    num("InjZeroMeanBest", f(nd["zero_mean"].max(), 2)); num("InjZeroMeanWorst", f(nd["zero_mean"].min(), 2))
-    num("InjZeroWorstBest", f(nd["zero_min"].max(), 2)); num("InjZeroWorstWorst", f(nd["zero_min"].min(), 2))
-    num("InjMedianOctBest", f(nd["med_oct"].max(), 2)); num("InjMedianOctWorst", f(nd["med_oct"].min(), 2))
-    num("InjMedianMeanWorst", f(nd["med_mean"].min(), 2))
+    table("stab_injection", ["month_injection"], "stab:injection", "Month-by-month missing-month injection", "llcccccc", head, rows, note, size=r"\scriptsize", resize=True)
+    num("InjZeroMeanBest", f(-nd["zero_mean"].max(), 2)); num("InjZeroMeanWorst", f(-nd["zero_mean"].min(), 2))
+    num("InjZeroWorstBest", f(-nd["zero_min"].max(), 2)); num("InjZeroWorstWorst", f(-nd["zero_min"].min(), 2))
+    num("InjMedianOctBest", f(-nd["med_oct"].max(), 2)); num("InjMedianOctWorst", f(-nd["med_oct"].min(), 2))
+    num("InjMedianMeanWorst", f(-nd["med_mean"].min(), 2))
     dd = st[st["dropout"]]
-    num("InjDropoutZeroMeanWorst", f(dd["zero_mean"].min(), 2))
+    num("InjDropoutZeroMeanWorst", f(-dd["zero_mean"].min(), 2))
 
 
 def macros_attribution():
@@ -800,7 +808,7 @@ def macros_attribution():
 def write_numbers():
     s = (f"%% generated by scripts/make_tables.py on {date.today()}; do not edit. Every macro is a result number read from an\n"
          "%% allowlisted CSV (see SOURCES.md). Use as \\nSeptPixPct\\% or \\nBestFilledF{} in text; xspace handles following spaces.\n"
-         "\\usepackage{xspace}\n")
+         "\\usepackage{xspace}\n\\xspaceaddexceptions{\\%}\n")
     for k in sorted(NUM):
         s += f"\\newcommand{{\\n{k}}}{{{NUM[k]}\\xspace}}\n"
     out = os.path.join(PAPER, "numbers.tex")
@@ -813,8 +821,8 @@ def write_numbers():
     print(f"wrote numbers.tex ({len(NUM)} macros)")
 
 
-ALL = [tab_gap, tab_pixfield, tab_repr, stab_cost, stab_ens, stab_loss, stab_cereal, stab_mrsparse, stab_missing_month,
-       stab_fill_sheet, stab_fill_sweep, stab_step_deletion, stab_month_dropout, stab_learning_curve, stab_ensemble_vote,
+ALL = [tab_gap, stab_pixfield, tab_repr, stab_cost, stab_ens, stab_loss, stab_cereal, stab_mrsparse, stab_missing_month,
+       stab_fill_sheet, stab_fill_sweep, stab_step_deletion, tab_dropout, stab_learning_curve, stab_ensemble_vote,
        stab_sept_zone, stab_sept_subset, stab_paired_filled, stab_per_class, stab_per_seed, stab_gate_backbones, stab_injection,
        macros_attribution]
 

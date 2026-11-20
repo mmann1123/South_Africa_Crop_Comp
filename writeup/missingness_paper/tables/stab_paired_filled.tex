@@ -6,40 +6,41 @@
 \setlength{\tabcolsep}{4pt}
 \caption{Paired comparisons on the filled predictions}
 \label{stab:paired}
+\resizebox{\linewidth}{!}{%
 \begin{tabular}{llccccc}
 \toprule
 \textbf{Model A} & \textbf{Model B} & F1$_m$ A & F1$_m$ B & $\Delta$ & 95\% CI & McNemar $p$ \\
 \midrule
-CNN-BiLSTM, pixel & TabNet (raw), pixel & 0.656 & 0.616 & $+0.040$ & [0.021, 0.060] & 0.000 \\
-TempCNN, pixel & TabNet (raw), pixel & 0.655 & 0.616 & $+0.038$ & [0.017, 0.059] & 0.001 \\
-L-TAE, pixel & TabNet (raw), pixel & 0.652 & 0.616 & $+0.036$ & [0.015, 0.058] & 0.002 \\
-L-TAE-S, pixel & TabNet (raw), pixel & 0.643 & 0.616 & $+0.027$ & [0.003, 0.050] & 0.002 \\
-CNN-BiLSTM, pixel & XGBoost, field & 0.656 & 0.612 & $+0.044$ & [0.019, 0.069] & 0.000 \\
-TempCNN, pixel & XGBoost, field & 0.655 & 0.612 & $+0.042$ & [0.018, 0.067] & 0.000 \\
-L-TAE, pixel & XGBoost, field & 0.652 & 0.612 & $+0.040$ & [0.015, 0.065] & 0.000 \\
-CNN-BiLSTM, pixel & Logistic Regression, pixel & 0.656 & 0.605 & $+0.051$ & [0.026, 0.075] & 0.000 \\
-TempCNN, pixel & Logistic Regression, pixel & 0.655 & 0.605 & $+0.049$ & [0.027, 0.071] & 0.000 \\
-L-TAE, pixel & Logistic Regression, pixel & 0.652 & 0.605 & $+0.047$ & [0.024, 0.070] & 0.000 \\
-Transformer, pixel & Logistic Regression, pixel & 0.641 & 0.605 & $+0.035$ & [0.010, 0.060] & 0.000 \\
-TabNet (raw), pixel & Logistic Regression, pixel & 0.616 & 0.605 & $+0.011$ & [-0.015, 0.037] & 0.000 \\
-XGBoost, field & Logistic Regression, pixel & 0.612 & 0.605 & $+0.007$ & [-0.015, 0.029] & 0.000 \\
-MiniRocket, pixel & Logistic Regression, pixel & 0.605 & 0.605 & $+0.000$ & [-0.024, 0.024] & 0.038 \\
-TabNet (raw), pixel & CNN-BiLSTM, pixel & 0.616 & 0.656 & $-0.040$ & [-0.060, -0.020] & 0.000 \\
-L-TAE-S, pixel & L-TAE, pixel & 0.643 & 0.652 & $-0.010$ & [-0.025, 0.006] & 1.000 \\
-L-TAE-S, field & L-TAE, field & 0.599 & 0.600 & $-0.001$ & [-0.021, 0.019] & 0.002 \\
-Transformer, pixel & L-TAE, pixel & 0.641 & 0.652 & $-0.012$ & [-0.028, 0.004] & 0.821 \\
-L-TAE-S, pixel & Transformer, pixel & 0.643 & 0.641 & $+0.002$ & [-0.017, 0.020] & 0.835 \\
-TempCNN, field & TempCNN, pixel & 0.614 & 0.655 & $-0.040$ & [-0.064, -0.017] & 0.000 \\
-L-TAE, field & L-TAE, pixel & 0.600 & 0.652 & $-0.052$ & [-0.074, -0.030] & 0.000 \\
-L-TAE-S, field & L-TAE-S, pixel & 0.599 & 0.643 & $-0.044$ & [-0.068, -0.020] & 0.000 \\
-CNN-BiLSTM, field & CNN-BiLSTM, pixel & 0.591 & 0.656 & $-0.065$ & [-0.091, -0.039] & 0.000 \\
-TimesNet, field & TimesNet, pixel & 0.586 & 0.633 & $-0.047$ & [-0.071, -0.024] & 0.057 \\
-MiniRocket, field & MiniRocket, pixel & 0.586 & 0.605 & $-0.020$ & [-0.040, 0.000] & 0.015 \\
-TabNet (raw, field-avg), field & TabNet (raw), pixel & 0.489 & 0.616 & $-0.127$ & [-0.156, -0.099] & 0.000 \\
-XGBoost, field & XGBoost, pixel & 0.612 & 0.558 & $+0.054$ & [0.032, 0.077] & 0.000 \\
-LightGBM, field & LightGBM, pixel & 0.606 & 0.594 & $+0.013$ & [-0.008, 0.033] & 0.848 \\
+CNN-BiLSTM, pixel & TabNet (raw), pixel & 0.656 & 0.616 & $+0.040$ & $[0.021, 0.060]$ & 0.000 \\
+TempCNN, pixel & TabNet (raw), pixel & 0.655 & 0.616 & $+0.038$ & $[0.017, 0.059]$ & 0.001 \\
+L-TAE, pixel & TabNet (raw), pixel & 0.652 & 0.616 & $+0.036$ & $[0.015, 0.058]$ & 0.002 \\
+L-TAE-S, pixel & TabNet (raw), pixel & 0.643 & 0.616 & $+0.027$ & $[0.003, 0.050]$ & 0.002 \\
+CNN-BiLSTM, pixel & XGBoost, field & 0.656 & 0.612 & $+0.044$ & $[0.019, 0.069]$ & 0.000 \\
+TempCNN, pixel & XGBoost, field & 0.655 & 0.612 & $+0.042$ & $[0.018, 0.067]$ & 0.000 \\
+L-TAE, pixel & XGBoost, field & 0.652 & 0.612 & $+0.040$ & $[0.015, 0.065]$ & 0.000 \\
+CNN-BiLSTM, pixel & Logistic Regression, pixel & 0.656 & 0.605 & $+0.051$ & $[0.026, 0.075]$ & 0.000 \\
+TempCNN, pixel & Logistic Regression, pixel & 0.655 & 0.605 & $+0.049$ & $[0.027, 0.071]$ & 0.000 \\
+L-TAE, pixel & Logistic Regression, pixel & 0.652 & 0.605 & $+0.047$ & $[0.024, 0.070]$ & 0.000 \\
+Transformer, pixel & Logistic Regression, pixel & 0.641 & 0.605 & $+0.035$ & $[0.010, 0.060]$ & 0.000 \\
+TabNet (raw), pixel & Logistic Regression, pixel & 0.616 & 0.605 & $+0.011$ & $[-0.015, 0.037]$ & 0.000 \\
+XGBoost, field & Logistic Regression, pixel & 0.612 & 0.605 & $+0.007$ & $[-0.015, 0.029]$ & 0.000 \\
+MiniRocket, pixel & Logistic Regression, pixel & 0.605 & 0.605 & $+0.000$ & $[-0.024, 0.024]$ & 0.038 \\
+TabNet (raw), pixel & CNN-BiLSTM, pixel & 0.616 & 0.656 & $-0.040$ & $[-0.060, -0.020]$ & 0.000 \\
+L-TAE-S, pixel & L-TAE, pixel & 0.643 & 0.652 & $-0.010$ & $[-0.025, 0.006]$ & 1.000 \\
+L-TAE-S, field & L-TAE, field & 0.599 & 0.600 & $-0.001$ & $[-0.021, 0.019]$ & 0.002 \\
+Transformer, pixel & L-TAE, pixel & 0.641 & 0.652 & $-0.012$ & $[-0.028, 0.004]$ & 0.821 \\
+L-TAE-S, pixel & Transformer, pixel & 0.643 & 0.641 & $+0.002$ & $[-0.017, 0.020]$ & 0.835 \\
+TempCNN, field & TempCNN, pixel & 0.614 & 0.655 & $-0.040$ & $[-0.064, -0.017]$ & 0.000 \\
+L-TAE, field & L-TAE, pixel & 0.600 & 0.652 & $-0.052$ & $[-0.074, -0.030]$ & 0.000 \\
+L-TAE-S, field & L-TAE-S, pixel & 0.599 & 0.643 & $-0.044$ & $[-0.068, -0.020]$ & 0.000 \\
+CNN-BiLSTM, field & CNN-BiLSTM, pixel & 0.591 & 0.656 & $-0.065$ & $[-0.091, -0.039]$ & 0.000 \\
+TimesNet, field & TimesNet, pixel & 0.586 & 0.633 & $-0.047$ & $[-0.071, -0.024]$ & 0.057 \\
+MiniRocket, field & MiniRocket, pixel & 0.586 & 0.605 & $-0.020$ & $[-0.040, 0.000]$ & 0.015 \\
+TabNet (raw, field-avg), field & TabNet (raw), pixel & 0.489 & 0.616 & $-0.127$ & $[-0.156, -0.099]$ & 0.000 \\
+XGBoost, field & XGBoost, pixel & 0.612 & 0.558 & $+0.054$ & $[0.032, 0.077]$ & 0.000 \\
+LightGBM, field & LightGBM, pixel & 0.606 & 0.594 & $+0.013$ & $[-0.008, 0.033]$ & 0.848 \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \par\vspace{3pt}
 \begin{minipage}{\linewidth}\footnotesize
 Out-of-region F1$_m$ on the training-median-filled predictions; $\Delta$ = A minus B with a paired field bootstrap CI ($B = 10{,}000$) and an exact McNemar test on field correctness.

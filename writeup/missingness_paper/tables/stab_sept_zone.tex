@@ -7,6 +7,7 @@
 \caption{The 8 to 16 km error zone is the September gap}
 \label{stab:zone}
 \par\smallskip\noindent(a) Percent correct\par\smallskip
+\resizebox{\linewidth}{!}{%
 \begin{tabular}{llcccc}
 \toprule
  & & \multicolumn{2}{c}{\textbf{Outside zone}} & \multicolumn{2}{c}{\textbf{Inside zone}} \\ \cmidrule(lr){3-4}\cmidrule(lr){5-6} \\
@@ -25,26 +26,27 @@ TabNet (pixel) & training median & 70 & 80 & 68 & 70 \\
 XGBoost (field) & native fill & 70 & 74 & 68 & 70 \\
 XGBoost (field) & training median & 70 & 76 & 68 & 66 \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \par\smallskip\noindent(b) Logit coefficients\par\smallskip
+\resizebox{\linewidth}{!}{%
 \begin{tabular}{llccc}
 \toprule
 \textbf{Model} & \textbf{Inputs} & distance, alone & distance, with Sept.\ share & Sept.\ share \\
 \midrule
-L-TAE & native fill & $-0.32$ [-0.45, -0.20] & $-0.01$ [-0.16, 0.14] & $-1.50$ [-1.70, -1.29] \\
-L-TAE & training median & $-0.12$ [-0.28, 0.04] & $-0.13$ [-0.29, 0.04] & $+0.02$ [-0.21, 0.26] \\
-L-TAE-S & native fill & $-0.19$ [-0.34, -0.03] & $-0.12$ [-0.28, 0.04] & $-0.31$ [-0.55, -0.08] \\
-L-TAE-S & training median & $-0.12$ [-0.29, 0.04] & $-0.15$ [-0.32, 0.02] & $+0.13$ [-0.11, 0.38] \\
-CNN-BiLSTM & native fill & $-0.31$ [-0.44, -0.19] & $+0.10$ [-0.05, 0.26] & $-1.94$ [-2.16, -1.72] \\
-CNN-BiLSTM & training median & $-0.09$ [-0.25, 0.06] & $-0.06$ [-0.23, 0.11] & $-0.14$ [-0.38, 0.09] \\
-TempCNN & native fill & $-0.31$ [-0.46, -0.16] & $-0.11$ [-0.28, 0.05] & $-0.96$ [-1.20, -0.72] \\
-TempCNN & training median & $-0.07$ [-0.22, 0.09] & $-0.04$ [-0.21, 0.12] & $-0.12$ [-0.35, 0.12] \\
-TabNet (pixel) & native fill & $+0.07$ [-0.10, 0.24] & $+0.12$ [-0.06, 0.30] & $-0.23$ [-0.49, 0.03] \\
-TabNet (pixel) & training median & $+0.05$ [-0.10, 0.20] & $+0.14$ [-0.03, 0.30] & $-0.36$ [-0.60, -0.13] \\
-XGBoost (field) & native fill & $-0.27$ [-0.43, -0.10] & $-0.13$ [-0.30, 0.05] & $-0.66$ [-0.92, -0.40] \\
-XGBoost (field) & training median & $-0.07$ [-0.22, 0.07] & $+0.05$ [-0.11, 0.21] & $-0.54$ [-0.76, -0.31] \\
+L-TAE & native fill & $-0.32$ $[-0.45, -0.20]$ & $-0.01$ $[-0.16, 0.14]$ & $-1.50$ $[-1.70, -1.29]$ \\
+L-TAE & training median & $-0.12$ $[-0.28, 0.04]$ & $-0.13$ $[-0.29, 0.04]$ & $+0.02$ $[-0.21, 0.26]$ \\
+L-TAE-S & native fill & $-0.19$ $[-0.34, -0.03]$ & $-0.12$ $[-0.28, 0.04]$ & $-0.31$ $[-0.55, -0.08]$ \\
+L-TAE-S & training median & $-0.12$ $[-0.29, 0.04]$ & $-0.15$ $[-0.32, 0.02]$ & $+0.13$ $[-0.11, 0.38]$ \\
+CNN-BiLSTM & native fill & $-0.31$ $[-0.44, -0.19]$ & $+0.10$ $[-0.05, 0.26]$ & $-1.94$ $[-2.16, -1.72]$ \\
+CNN-BiLSTM & training median & $-0.09$ $[-0.25, 0.06]$ & $-0.06$ $[-0.23, 0.11]$ & $-0.14$ $[-0.38, 0.09]$ \\
+TempCNN & native fill & $-0.31$ $[-0.46, -0.16]$ & $-0.11$ $[-0.28, 0.05]$ & $-0.96$ $[-1.20, -0.72]$ \\
+TempCNN & training median & $-0.07$ $[-0.22, 0.09]$ & $-0.04$ $[-0.21, 0.12]$ & $-0.12$ $[-0.35, 0.12]$ \\
+TabNet (pixel) & native fill & $+0.07$ $[-0.10, 0.24]$ & $+0.12$ $[-0.06, 0.30]$ & $-0.23$ $[-0.49, 0.03]$ \\
+TabNet (pixel) & training median & $+0.05$ $[-0.10, 0.20]$ & $+0.14$ $[-0.03, 0.30]$ & $-0.36$ $[-0.60, -0.13]$ \\
+XGBoost (field) & native fill & $-0.27$ $[-0.43, -0.10]$ & $-0.13$ $[-0.30, 0.05]$ & $-0.66$ $[-0.92, -0.40]$ \\
+XGBoost (field) & training median & $-0.07$ $[-0.22, 0.07]$ & $+0.05$ $[-0.11, 0.21]$ & $-0.54$ $[-0.76, -0.31]$ \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \par\vspace{3pt}
 \begin{minipage}{\linewidth}\footnotesize
 (a) Percent of holdout fields classified correctly, split by whether the field lies 8 to 16 km from the training tiles (the earlier version's error zone) and whether any of its pixels lack September; $n$ = 1,136, 392, 216, 671 fields in column order. September is missing for 76\% of fields inside the zone and 26\% outside. (b) Logistic regression of field correctness on distance (per 10 km) with crop fixed effects, without and with the field's September-missing pixel share; coefficients in log-odds with 95\% CIs.

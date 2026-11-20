@@ -6,6 +6,7 @@
 \setlength{\tabcolsep}{4pt}
 \caption{Month-by-month missing-month injection}
 \label{stab:injection}
+\resizebox{\linewidth}{!}{%
 \begin{tabular}{llcccccc}
 \toprule
  & & & \multicolumn{2}{c}{\textbf{Zero}} & \multicolumn{2}{c}{\textbf{Training median}} & \textbf{Deletion} \\ \cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-8} \\
@@ -38,9 +39,9 @@ L-TAE + dropout & holdout & 0.655 & $-0.006$ & $-0.040$ (Oct) & $-0.018$ & $-0.0
 L-TAE-S + dropout & in-region & 0.764 & $-0.008$ & $-0.032$ (Oct) & $-0.018$ & $-0.062$ & $-0.035$ \\
 L-TAE-S + dropout & holdout & 0.646 & $+0.000$ & $-0.046$ (Oct) & $-0.002$ & $-0.037$ & $-0.036$ \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \par\vspace{3pt}
 \begin{minipage}{\linewidth}\footnotesize
-One month at a time is made missing for every pixel of the training-region test split (in-region) and of the holdout, and the saved models are re-scored without retraining. Zero: the month set to zero reflectance before scaling, as the native rule did for September; training median: filled from training-tile medians; deletion: the step removed from the sequence (attention models only). Entries are F1$_m$ minus the no-injection baseline, averaged over the ten injected months, with the worst month for the zero treatment and October for the in-range treatments. For models trained without month dropout the zero treatment costs -0.08 to -0.35 on average and -0.18 to -0.60 in the worst month.
+One month at a time is made missing for every pixel of the training-region test split (in-region) and of the holdout, and the saved models are re-scored without retraining. Zero: the month set to zero reflectance before scaling, as the native rule did for September; training median: filled from training-tile medians; deletion: the step removed from the sequence (attention models only). Entries are F1$_m$ minus the no-injection baseline, averaged over the ten injected months, with the worst month for the zero treatment and October for the in-range treatments. For models trained without month dropout the zero treatment costs 0.08 to 0.35 macro-F1 on average and 0.18 to 0.60 in the worst month.
 \end{minipage}
 \end{table}

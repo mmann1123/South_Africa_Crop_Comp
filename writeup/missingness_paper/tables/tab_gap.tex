@@ -6,42 +6,43 @@
 \setlength{\tabcolsep}{3pt}
 \caption{In-region and out-of-region macro-F1 of the 27 models under each pipeline's native fill and under the consistent training-median fill}
 \label{tab:gap}
+\resizebox{\linewidth}{!}{%
 \begin{tabular}{llcc ccc c cc c}
 \toprule
  & & & \textbf{In-region} & \multicolumn{6}{c}{\textbf{Out-of-region (OOR), 2,415 fields}} & \\ \cmidrule(lr){5-10} \\
 \textbf{Model} & \textbf{Level} & \textbf{Features} & \textbf{F1$_m$} & \textbf{F1$_m$, native fill} & \textbf{F1$_m$, filled} & \textbf{95\% CI} & \textbf{Gap} & \textbf{$\kappa$} & \textbf{wF1} & \textbf{Rank, native} \\
 \midrule
-CNN-BiLSTM & pixel & raw & 0.72 & 0.513 & \textbf{0.656} & [0.633, 0.678] & $-0.067$ & 0.58 & 0.73 & 19 \\
-TempCNN & pixel & raw & 0.77 & 0.574 & 0.655 & [0.631, 0.677] & $-0.120$ & 0.57 & 0.73 & 6 \\
-L-TAE & pixel & raw & 0.78 & 0.539 & 0.652 & [0.629, 0.675] & $-0.123$ & 0.57 & 0.73 & 15 \\
-L-TAE-S & pixel & raw & 0.77 & 0.599 & 0.643 & [0.619, 0.665] & $-0.130$ & 0.56 & 0.72 & 3 \\
-Transformer & pixel & raw & 0.78 & 0.577 & 0.641 & [0.617, 0.663] & $-0.140$ & 0.56 & 0.72 & 5 \\
-TimesNet & pixel & raw & 0.76 & 0.565 & 0.633 & [0.609, 0.656] & $-0.130$ & 0.55 & 0.72 & 7 \\
-TabNet (raw)$^{\dagger}$ & pixel & raw & 0.73 & 0.603 & 0.616 & [0.592, 0.638] & $-0.117$ & 0.53 & 0.71 & 1 \\
-TempCNN & field & raw & 0.67 & 0.535 & 0.614 & [0.590, 0.637] & $-0.061$ & 0.52 & 0.70 & 16 \\
-XGBoost$^{\dagger}$ & field & \texttt{xr\_fresh} & 0.70 & 0.565 & 0.612 & [0.588, 0.635] & $-0.083$ & 0.50 & 0.69 & 8 \\
-LightGBM & field & \texttt{xr\_fresh} & 0.68 & 0.559 & 0.606 & [0.581, 0.630] & $-0.073$ & 0.50 & 0.69 & 11 \\
-MiniRocket & pixel & raw & 0.72 & 0.500 & 0.605 & [0.582, 0.628] & $-0.117$ & 0.47 & 0.66 & 22 \\
-Logistic Regression$^{\dagger}$ & pixel & \texttt{xr\_fresh} & 0.61 & 0.563 & 0.605 & [0.582, 0.628] & $-0.004$ & 0.48 & 0.68 & 10 \\
-L-TAE & field & raw & 0.67 & 0.594 & 0.600 & [0.576, 0.622] & $-0.066$ & 0.50 & 0.68 & 4 \\
-L-TAE-S & field & raw & 0.64 & 0.601 & 0.599 & [0.575, 0.622] & $-0.044$ & 0.51 & 0.69 & 2 \\
-Random Forest$^{\dagger}$ & pixel & \texttt{xr\_fresh} & 0.65 & 0.548 & 0.597 & [0.573, 0.619] & $-0.048$ & 0.52 & 0.69 & 13 \\
-LightGBM$^{\dagger}$ & pixel & \texttt{xr\_fresh} & 0.62 & 0.563 & 0.594 & [0.569, 0.616] & $-0.031$ & 0.51 & 0.69 & 9 \\
-3D CNN$^{\dagger}$ & patch & raw & 0.70 & 0.503 & 0.592 & [0.569, 0.615] & $-0.107$ & 0.45 & 0.66 & 21 \\
-CNN-BiLSTM & field & raw & 0.64 & 0.506 & 0.591 & [0.568, 0.614] & $-0.052$ & 0.45 & 0.65 & 20 \\
-Multi-Channel 2D CNN & patch & raw & 0.63 & 0.446 & 0.589 & [0.565, 0.612] & $-0.037$ & 0.51 & 0.68 & 25 \\
-MiniRocket & field & raw & 0.67 & 0.482 & 0.586 & [0.562, 0.609] & $-0.084$ & 0.48 & 0.67 & 24 \\
-TimesNet & field & raw & 0.70 & 0.516 & 0.586 & [0.560, 0.610] & $-0.115$ & 0.52 & 0.69 & 18 \\
-Voting & pixel & \texttt{xr\_fresh} & 0.69 & 0.557 & 0.571 & [0.547, 0.594] & $-0.115$ & 0.50 & 0.67 & 12 \\
-XGBoost$^{\dagger}$ & pixel & \texttt{xr\_fresh} & 0.64 & 0.544 & 0.558 & [0.535, 0.581] & $-0.079$ & 0.43 & 0.64 & 14 \\
-Stacking & field & \texttt{xr\_fresh} & 0.64 & 0.533 & 0.555 & [0.530, 0.579] & $-0.088$ & 0.49 & 0.67 & 17 \\
-SMOTE Stacked$^{\dagger}$ & field & \texttt{xr\_fresh} & 0.69 & 0.489 & 0.543 & [0.518, 0.568] & $-0.151$ & 0.46 & 0.66 & 23 \\
-TabNet (raw, field-avg) & field & raw & 0.62 & 0.433 & 0.489 & [0.464, 0.513] & $-0.135$ & 0.37 & 0.60 & 26 \\
-TabNet (\texttt{xr\_fresh})$^{\dagger}$ & field & \texttt{xr\_fresh} & 0.51 & 0.370 & 0.405 & [0.381, 0.428] & $-0.110$ & 0.28 & 0.53 & 27 \\
+CNN-BiLSTM & pixel & raw & 0.72 & 0.513 & \textbf{0.656} & $[0.633, 0.678]$ & $-0.067$ & 0.58 & 0.73 & 19 \\
+TempCNN & pixel & raw & 0.77 & 0.574 & 0.655 & $[0.631, 0.677]$ & $-0.120$ & 0.57 & 0.73 & 6 \\
+L-TAE & pixel & raw & 0.78 & 0.539 & 0.652 & $[0.629, 0.675]$ & $-0.123$ & 0.57 & 0.73 & 15 \\
+L-TAE-S & pixel & raw & 0.77 & 0.599 & 0.643 & $[0.619, 0.665]$ & $-0.130$ & 0.56 & 0.72 & 3 \\
+Transformer & pixel & raw & 0.78 & 0.577 & 0.641 & $[0.617, 0.663]$ & $-0.140$ & 0.56 & 0.72 & 5 \\
+TimesNet & pixel & raw & 0.76 & 0.565 & 0.633 & $[0.609, 0.656]$ & $-0.130$ & 0.55 & 0.72 & 7 \\
+TabNet (raw)$^{\dagger}$ & pixel & raw & 0.73 & 0.603 & 0.616 & $[0.592, 0.638]$ & $-0.117$ & 0.53 & 0.71 & 1 \\
+TempCNN & field & raw & 0.67 & 0.535 & 0.614 & $[0.590, 0.637]$ & $-0.061$ & 0.52 & 0.70 & 16 \\
+XGBoost$^{\dagger}$ & field & \texttt{xr\_fresh} & 0.70 & 0.565 & 0.612 & $[0.588, 0.635]$ & $-0.083$ & 0.50 & 0.69 & 8 \\
+LightGBM & field & \texttt{xr\_fresh} & 0.68 & 0.559 & 0.606 & $[0.581, 0.630]$ & $-0.073$ & 0.50 & 0.69 & 11 \\
+MiniRocket & pixel & raw & 0.72 & 0.500 & 0.605 & $[0.582, 0.628]$ & $-0.117$ & 0.47 & 0.66 & 22 \\
+Logistic Regression$^{\dagger}$ & pixel & \texttt{xr\_fresh} & 0.61 & 0.563 & 0.605 & $[0.582, 0.628]$ & $-0.004$ & 0.48 & 0.68 & 10 \\
+L-TAE & field & raw & 0.67 & 0.594 & 0.600 & $[0.576, 0.622]$ & $-0.066$ & 0.50 & 0.68 & 4 \\
+L-TAE-S & field & raw & 0.64 & 0.601 & 0.599 & $[0.575, 0.622]$ & $-0.044$ & 0.51 & 0.69 & 2 \\
+Random Forest$^{\dagger}$ & pixel & \texttt{xr\_fresh} & 0.65 & 0.548 & 0.597 & $[0.573, 0.619]$ & $-0.048$ & 0.52 & 0.69 & 13 \\
+LightGBM$^{\dagger}$ & pixel & \texttt{xr\_fresh} & 0.62 & 0.563 & 0.594 & $[0.569, 0.616]$ & $-0.031$ & 0.51 & 0.69 & 9 \\
+3D CNN$^{\dagger}$ & patch & raw & 0.70 & 0.503 & 0.592 & $[0.569, 0.615]$ & $-0.107$ & 0.45 & 0.66 & 21 \\
+CNN-BiLSTM & field & raw & 0.64 & 0.506 & 0.591 & $[0.568, 0.614]$ & $-0.052$ & 0.45 & 0.65 & 20 \\
+Multi-Channel 2D CNN & patch & raw & 0.63 & 0.446 & 0.589 & $[0.565, 0.612]$ & $-0.037$ & 0.51 & 0.68 & 25 \\
+MiniRocket & field & raw & 0.67 & 0.482 & 0.586 & $[0.562, 0.609]$ & $-0.084$ & 0.48 & 0.67 & 24 \\
+TimesNet & field & raw & 0.70 & 0.516 & 0.586 & $[0.560, 0.610]$ & $-0.115$ & 0.52 & 0.69 & 18 \\
+Voting & pixel & \texttt{xr\_fresh} & 0.69 & 0.557 & 0.571 & $[0.547, 0.594]$ & $-0.115$ & 0.50 & 0.67 & 12 \\
+XGBoost$^{\dagger}$ & pixel & \texttt{xr\_fresh} & 0.64 & 0.544 & 0.558 & $[0.535, 0.581]$ & $-0.079$ & 0.43 & 0.64 & 14 \\
+Stacking & field & \texttt{xr\_fresh} & 0.64 & 0.533 & 0.555 & $[0.530, 0.579]$ & $-0.088$ & 0.49 & 0.67 & 17 \\
+SMOTE Stacked$^{\dagger}$ & field & \texttt{xr\_fresh} & 0.69 & 0.489 & 0.543 & $[0.518, 0.568]$ & $-0.151$ & 0.46 & 0.66 & 23 \\
+TabNet (raw, field-avg) & field & raw & 0.62 & 0.433 & 0.489 & $[0.464, 0.513]$ & $-0.135$ & 0.37 & 0.60 & 26 \\
+TabNet (\texttt{xr\_fresh})$^{\dagger}$ & field & \texttt{xr\_fresh} & 0.51 & 0.370 & 0.405 & $[0.381, 0.428]$ & $-0.110$ & 0.28 & 0.53 & 27 \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \par\vspace{3pt}
 \begin{minipage}{\linewidth}\footnotesize
-Rows sorted by filled OOR F1$_m$. \emph{Native fill}: each pipeline's own handling of the holdout's missing September (zero for the raw-sequence and patch models, the holdout's own medians for pixel TabNet, NaN-aware statistics for the \texttt{xr\_fresh} models; Table~S-fill); these are the values of the withdrawn earlier version of this study. \emph{Filled}: September filled from training-tile medians in every pipeline, no retraining. CI: percentile field bootstrap, $B = 10{,}000$. Gap: filled OOR minus in-region F1$_m$. $\kappa$ and wF1 on the filled inputs. Spearman rank correlation across the 27 models: in-region vs native 0.38, in-region vs filled 0.71, native vs filled 0.61. $^{\dagger}$The re-run under the native rule differs from the published prediction file on some fields (library versions; the pixel TabNet checkpoint postdates its published file), see Table~S-fill.
+Rows sorted by filled OOR F1$_m$. \emph{Native fill}: each pipeline's own handling of the holdout's missing September (zero for the raw-sequence and patch models, the holdout's own medians for pixel TabNet, NaN-aware statistics for the \texttt{xr\_fresh} models; Supplementary Table~\Sref{stab:fill}); these are the values of the withdrawn earlier version of this study. \emph{Filled}: September filled from training-tile medians in every pipeline, no retraining. CI: percentile field bootstrap, $B = 10{,}000$. Gap: filled OOR minus in-region F1$_m$. $\kappa$ and wF1 on the filled inputs. Spearman rank correlation across the 27 models: in-region vs native 0.38, in-region vs filled 0.71, native vs filled 0.61. $^{\dagger}$The re-run under the native rule differs from the published prediction file on some fields (library versions; the pixel TabNet checkpoint postdates its published file), see Supplementary Table~\Sref{stab:fill}.
 \end{minipage}
 \end{table}

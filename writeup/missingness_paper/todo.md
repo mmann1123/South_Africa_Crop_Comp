@@ -29,7 +29,7 @@ with the date and the files or commits that close them.
     `results/subset_bootstrap.csv`). Published all-field ranking correlates 0.86 with the
     September-missing ranking and 0.33 with the September-observed one; observed vs missing −0.08.
     Changed-field counts per fill are in `fill_sweep/results/zero_vs_median.csv`.
-  - [ ] Put it in the main text next to the before/after ranking.
+  - [x] Put it in the main text next to the before/after ranking (2026-11-20, Sec. 4.6.1).
 - [x] **Per-model fill sheet** for the supplement (2026-10-21; `experiments/missingness/fill_sheet.py`,
   `results/fill_sheet.md` and `.csv`). One row per model: fill value
   used, source of the fill statistic (training vs holdout), fill before or after scaling,
@@ -42,7 +42,7 @@ with the date and the files or commits that close them.
     fields fully and 44.0% partly missing; 0.96% of pixels miss only some bands; training tiles
     miss nothing but May (missing everywhere). Use 40.2% / 44.0% of fields, not the 39.3% quoted
     earlier (that required all six bands missing).
-  - [ ] State the fill rule in the Data section.
+  - [x] State the fill rule (2026-11-20, Sec. 3.3 and the fill sheet, Table S4).
   - [x] Overlay the September gap on the holdout error map (2026-10-23;
     `experiments/missingness/sept_gap_map.py`, `figures/sept_gap_error_map.pdf`). Confirmed: the
     gap covers 76% of the 8 to 16 km zone's fields (26% elsewhere); September-observed fields in
@@ -198,11 +198,8 @@ found in our own pipeline. These three answer it.
   reproducible. 174 features = 6 bands x 29 statistics; the 18 `autocorr_lag_k` columns duplicate
   `absolute_sum_of_changes`, so 156 are distinct. The new paper must say so, and must not list
   autocorrelation among the features (the CEA draft's Sec. 3 does, `cea-article.tex:85`).
-- [ ] Note the pixel TabNet checkpoint mismatch (published predictions predate the saved
-  checkpoints; 221 of 2,415 fields differ, 0.603 vs 0.609). Recorded in
-  `experiments/holdout_fill_check/README.md`; still to state in the paper's methods.
-- [ ] Do not carry over the Belgiu 2016 and Obadić 2022 citations as used in the CEA draft
-  (both mis-cited; see `writeup/literature/0_findings_summary.md`, Section 6).
+- [x] Note the pixel TabNet checkpoint mismatch (2026-11-20, Sec. 3.3 and Limitations).
+- [x] Belgiu 2016 and Obadić 2022 are not used in their CEA roles (2026-11-20; `obadic2022` and `mai2025` no longer cited).
 - [ ] Add the new papers to `missingness.bib` and to `writeup/literature/references.bib`
   (`briefer-bibliography` skill).
 - [ ] Get and brief BreizhCrops (Rußwurm et al. 2020) and Hoppe et al. 2024; regenerate the
@@ -211,8 +208,15 @@ found in our own pipeline. These three answer it.
 ## Writing
 
 - [x] Choose the target journal: Computers and Electronics in Agriculture (confirmed 2026-11-09).
-- [ ] Write the manuscript (`article.tex`) around the missingness-shift finding.
-- [ ] Supplement, figures, data and code availability, generative-AI declaration.
+- [x] Write the manuscript (2026-11-20; `article.tex`, benchmark framing with the missingness shift
+  as the methodological section; every table `\input` from `tables/`, every number a macro from
+  `numbers.tex`, both generated from the allowlist in `scripts/sources.py`; `build.sh` passes
+  `check_provenance.py --strict`). First full draft tagged `missingness-draft-v1`.
+- [x] Supplement (2026-11-20; `supplement.tex`, S-A to S-J, cross-referenced from the article through
+  `srefs.tex`), highlights, data and code availability, generative-AI declaration.
+- [ ] Graphical abstract rebuilt from `numbers.tex` (the old one is zero-fill and blocklisted).
+- [ ] Co-author read; humanize pass on the prose; cover letter to CEA referencing the withdrawal.
+- [ ] Table 3 (month dropout) panel (b) is small after resizing; consider splitting or landscape.
 
 ## Future work (discussion only)
 

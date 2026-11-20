@@ -151,6 +151,8 @@ State the error once, early, in the paper's own voice (Introduction, last paragr
 
 ## 5. Work still needed before drafting
 
+Drafting done 2026-11-20 (`article.tex`, `supplement.tex`, benchmark framing with a missingness section, chosen by the user over the re-analysis framing recommended in §4). The section fates above were applied passage by passage; every ported paragraph carries a `%% from cea-article.tex:NN` comment. Tables and numbers are generated (`scripts/make_tables.py`, `SOURCES.md`), so the numbers quoted in this plan may differ in the last digit from the paper; the paper is authoritative.
+
 Done 2026-11-19 (`experiments/missingness/filled_rescoring.py`): paired bootstraps between the top filled models and TabNet, XGBoost, logistic regression; per-class F1 figure on filled predictions; cereal merge on filled predictions; per-seed SD on filled holdout; raw-XGBoost September handling confirmed.
 
 Cheap, GPU (hours): ensemble-size and loss/sampler ablations under `HOLDOUT_FILL=train_median` (done 2026-11-19); MiniRocket gate re-score under the fill (done 2026-11-19, `experiments/recent_baselines/minirocket_sparsity/rescore_filled.py`). Nothing on the GPU list remains; the error maps (S-E) were redrawn from the filled predictions on 2026-11-20. Verification pass of 2026-11-20: every no-GPU scoring script reproduces its committed CSV byte for byte, the fill regression tests pass, and `tests/e2e_fill_pipeline.py` reports all six comparisons identical.
