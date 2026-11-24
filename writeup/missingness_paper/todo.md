@@ -214,7 +214,9 @@ found in our own pipeline. These three answer it.
   `check_provenance.py --strict`). First full draft tagged `missingness-draft-v1`.
 - [x] Supplement (2026-11-20; `supplement.tex`, S-A to S-J, cross-referenced from the article through
   `srefs.tex`), highlights, data and code availability, generative-AI declaration.
-- [ ] Graphical abstract rebuilt from `numbers.tex` (the old one is zero-fill and blocklisted).
+- [x] Graphical abstract rebuilt (2026-11-23; `scripts/make_graphical_abstract.py` reads `table1_filled.csv` and
+  `rank_correlations.csv` through the allowlist; three-column bump chart in-region, native, consistent fill;
+  byte-reproducible output hashed in `figures/manifest.lock`). The CEA one stays blocklisted.
 - [ ] Co-author read; humanize pass on the prose; cover letter to CEA referencing the withdrawal.
 - [ ] Table 3 (month dropout) panel (b) is small after resizing; consider splitting or landscape.
 

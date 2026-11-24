@@ -74,7 +74,7 @@ and pinned by the lock. Every other file was regenerated and found byte-identica
 | `field_reduction(_multidraw)?\.pdf` | CEA data-efficiency figure: zero fill (use learning_curves.pdf) |
 | `pixel_vs_field\.pdf` | zero fill |
 | `train_vs_oos_gap` | zero fill |
-| `graphical_abstract` | numbers hard-coded from the zero-fill run; rebuild from numbers.tex before use |
+| `writeup/figures/(make_)?graphical_abstract` | CEA graphical abstract and its script: numbers hard-coded from the zero-fill run (use scripts/make_graphical_abstract.py) |
 | `\.\./figures/` | the shared writeup/figures folder holds the zero-fill figures; use the local manifest copy |
 
 In-region scores are fill-independent (the training tiles miss only May, for every pixel); the one

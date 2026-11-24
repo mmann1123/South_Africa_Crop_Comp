@@ -44,6 +44,16 @@
   "source": "experiments/missingness/figures/flip_rate.pdf",
   "why": "flip rate zero vs median fill (flip_rate_figure.py)"
  },
+ "graphical_abstract.pdf": {
+  "sha256": "e02ee29bc87dc772fc3468c11d6cba79a2dd4965a60b3b22948e6ac205d69ed1",
+  "source": "writeup/missingness_paper/figures/graphical_abstract.pdf",
+  "why": "generated from table1_filled.csv and rank_correlations.csv (make_graphical_abstract.py)"
+ },
+ "graphical_abstract.png": {
+  "sha256": "7f4d09ff3feb4084cef27f4e640702bcf4bce6bba5dce138673b17fac3c206ca",
+  "source": "writeup/missingness_paper/figures/graphical_abstract.png",
+  "why": "PNG of the same (make_graphical_abstract.py)"
+ },
  "holdout_error_maps_filled.pdf": {
   "sha256": "84999e8d5423bed7f5b08d2e9940d255259290d775532054a17c437fe288ac76",
   "source": "experiments/missingness/figures/holdout_error_maps_filled.pdf",

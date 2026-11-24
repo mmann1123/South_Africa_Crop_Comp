@@ -23,6 +23,7 @@ LOCK = os.path.join(FIG, "manifest.lock")
 
 SHARED = "writeup/figures"
 MISS = "experiments/missingness/figures"
+LOCAL = "writeup/missingness_paper/figures"
 # destination name -> (source path relative to the repo, why it is safe to use)
 MANIFEST = {
     "study_area_map.pdf": (f"{SHARED}/study_area_map.pdf", "fill-independent: field geometry"),
@@ -43,6 +44,9 @@ MANIFEST = {
     "flip_rate.pdf": (f"{MISS}/flip_rate.pdf", "flip rate zero vs median fill (flip_rate_figure.py)"),
     "month_injection.pdf": (f"{MISS}/month_injection.pdf", "month-by-month injection (month_injection.py)"),
     "attribution_september.pdf": (f"{MISS}/attribution_september.pdf", "integrated gradients at September (attribution.py)"),
+    # generated in place by scripts/make_graphical_abstract.py from allowlisted CSVs; hashed, not copied
+    "graphical_abstract.pdf": (f"{LOCAL}/graphical_abstract.pdf", "generated from table1_filled.csv and rank_correlations.csv (make_graphical_abstract.py)"),
+    "graphical_abstract.png": (f"{LOCAL}/graphical_abstract.png", "PNG of the same (make_graphical_abstract.py)"),
 }
 
 
@@ -71,7 +75,8 @@ def main(check):
             if not os.path.exists(dp) or dest not in lock or sha256(dp) != lock[dest]["sha256"]:
                 print(f"STALE or unlocked {dest}"); bad += 1
             continue
-        shutil.copyfile(sp, dp)
+        if os.path.abspath(sp) != os.path.abspath(dp):
+            shutil.copyfile(sp, dp)
         lock[dest] = {"source": src, "sha256": sha256(dp), "why": why}
     if check:
         extra = sorted(f for f in os.listdir(FIG) if f not in MANIFEST and f != "manifest.lock")

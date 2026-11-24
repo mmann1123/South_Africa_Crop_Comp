@@ -5,6 +5,7 @@
 set -e
 cd "$(dirname "$0")"
 PY=${PY:-$HOME/miniconda3/envs/deep_field/bin/python}
+$PY scripts/make_graphical_abstract.py >/dev/null
 $PY scripts/make_figures.py --check
 $PY scripts/make_tables.py
 tex() { pdflatex -interaction=nonstopmode -halt-on-error "$1.tex" >/dev/null; bibtex "$1" >/dev/null || true;

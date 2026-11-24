@@ -98,7 +98,7 @@ BLOCK = [
     (r"field_reduction(_multidraw)?\.pdf", "CEA data-efficiency figure: zero fill (use learning_curves.pdf)"),
     (r"pixel_vs_field\.pdf", "zero fill"),
     (r"train_vs_oos_gap", "zero fill"),
-    (r"graphical_abstract", "numbers hard-coded from the zero-fill run; rebuild from numbers.tex before use"),
+    (r"writeup/figures/(make_)?graphical_abstract", "CEA graphical abstract and its script: numbers hard-coded from the zero-fill run (use scripts/make_graphical_abstract.py)"),
     (r"\.\./figures/", "the shared writeup/figures folder holds the zero-fill figures; use the local manifest copy"),
 ]
 
