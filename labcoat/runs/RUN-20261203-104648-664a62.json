@@ -1,0 +1,33 @@
+{
+ "id": "RUN-20261203-104648-664a62",
+ "experiment": "E-001",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "deep_learn/src/Deep Learning/Pixel_Field_Level/TabTransformer_Final_Field.py"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "3435724c16c3e3478be69857da6ffce960cc539c",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {
+  "data/merged_dl_train.parquet": "259088d725aab1ed1d7f5584f104a57cf9ccaff251c40aad87939e1d80b5ecd5"
+ },
+ "start": "2026-12-03T10:46:49",
+ "seconds": 8608.2,
+ "exit": 0,
+ "end": "2026-12-03T13:10:18",
+ "outputs": {
+  "deep_learn/src/saved_models_tabnet_v2/tabnet_seed_42.zip": "55b60fba7e378a3c2d548af52e72bc2205f5b613f6306fa9985a0e5723e5f0bf",
+  "deep_learn/src/saved_models_tabnet_v2/tabnet_seed_101.zip": "b65d63e759c869a7fbd76f7fd3ab06a935f9e0b7ca566e7aa05660404aefa078",
+  "deep_learn/src/saved_models_tabnet_v2/tabnet_seed_202.zip": "4a9c397a6f92d47f924dcb1e1bd63bda2b8e6c16f4f8df653a7ea02ef87afba4",
+  "deep_learn/src/saved_models_tabnet_v2/tabnet_seed_303.zip": "5560d043c0f02783304aaca5b2e5011477b8a192b919da1509d724ff3bd9134c",
+  "deep_learn/src/saved_models_tabnet_v2/tabnet_seed_404.zip": "0742367a94fe9f3e162fc52ffdc7ffd9365790fb478908fdff002f3af8812eb4",
+  "deep_learn/src/saved_models_tabnet_v2/tabnet_scaler.joblib": "6679c5930899a7e6ed0d12676b807b620b9919eec93584983b3e4cac69643c46",
+  "deep_learn/src/saved_models_tabnet_v2/tabnet_feature_columns.joblib": "eb0a1e15d7c2b855af35c8f92166518ac033d3b5853f09fa447cbd987fb79a74",
+  "deep_learn/src/saved_models_tabnet_v2/tabnet_label_encoder.joblib": "2e1dc10068f2c7f064b522e225db4b18d0ddcef3164173796ae9692b9fb2e20c"
+ }
+}

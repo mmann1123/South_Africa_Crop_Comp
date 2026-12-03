@@ -1,0 +1,2 @@
+model_name,accuracy,cohen_kappa,f1_weighted,f1_macro,level
+TabTransformer Ensemble (Field-Level),0.810843373493976,0.7335190172657426,0.810231659433338,0.7487148996974515,test

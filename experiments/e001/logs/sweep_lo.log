@@ -1,0 +1,58 @@
+[sweep] seed_sweep_tabnet variant=trainmed args=['--fractions', '0.05', '0.10', '0.15', '--subsample-seeds', '42', '101', '202', '303', '404', '505', '606', '707', '808', '909', '--out', '/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/holdout_fill_check/results/sweep_tabnet_trainmed.lo.csv']
+TabNet sweep: batch=4096, vbs=256, train_seed=42
+Loading train pixels...
+Loading holdout pixels...
+
+=== tabnet_pixel frac=0.05 sseed=42 | train 249630 px ===
+
+Early stopping occurred at epoch 33 with best_epoch = 23 and best_val_0_f1_macro = 0.50667
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/data_handlers/unified_dataset.py:33: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  self.x = torch.from_numpy(x)
+    -> OOS macro-F1=0.4025, kappa=0.3140  (34 epochs, 7.0 min)
+
+=== tabnet_pixel frac=0.05 sseed=101 | train 227769 px ===
+
+Early stopping occurred at epoch 40 with best_epoch = 30 and best_val_0_f1_macro = 0.50263
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4188, kappa=0.2935  (41 epochs, 8.0 min)
+
+=== tabnet_pixel frac=0.05 sseed=202 | train 235765 px ===
+
+Early stopping occurred at epoch 29 with best_epoch = 19 and best_val_0_f1_macro = 0.52626
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.3947, kappa=0.2853  (30 epochs, 6.1 min)
+
+=== tabnet_pixel frac=0.05 sseed=303 | train 192266 px ===
+
+Early stopping occurred at epoch 27 with best_epoch = 17 and best_val_0_f1_macro = 0.5064
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4444, kappa=0.3445  (28 epochs, 5.4 min)
+
+=== tabnet_pixel frac=0.05 sseed=404 | train 234970 px ===
+
+Early stopping occurred at epoch 15 with best_epoch = 5 and best_val_0_f1_macro = 0.44698
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4165, kappa=0.3644  (16 epochs, 3.5 min)
+
+=== tabnet_pixel frac=0.05 sseed=505 | train 239849 px ===
+
+Early stopping occurred at epoch 20 with best_epoch = 10 and best_val_0_f1_macro = 0.48468
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4123, kappa=0.3465  (21 epochs, 4.4 min)
+
+=== tabnet_pixel frac=0.05 sseed=606 | train 249537 px ===
+
+Early stopping occurred at epoch 26 with best_epoch = 16 and best_val_0_f1_macro = 0.51664
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4514, kappa=0.3855  (27 epochs, 5.7 min)
+
+=== tabnet_pixel frac=0.05 sseed=707 | train 220527 px ===
+RUN-20261203-133236-e1a34f: exit -15, 2789.9 s, 1 output file(s), env ec8dd25376f5 -> labcoat/runs/RUN-20261203-133236-e1a34f.json

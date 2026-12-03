@@ -16,7 +16,7 @@ model,key,level,in_region_f1m,source_file,source_column,source_row,note
 "MiniRocket, field",minirocket_field,field,0.6698,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),MiniRocket Field (field),fill-independent (training tiles miss only May)
 "SMOTE Stacked, field",smote_stacked,field,0.6945,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),SMOTE Stacked (field),fill-independent (training tiles miss only May)
 "Stacking, field",stacking,field,0.6428,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),Stacking (field),fill-independent (training tiles miss only May)
-"TabNet (raw), pixel",tabnet,pixel,0.7329,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),TabNet (pixel),fill-independent (training tiles miss only May)
+"TabNet (raw), pixel",tabnet,pixel,0.7487,deep_learn/src/reports/TabTransformer_Ensemble__Field-Level_20261203_131017/metrics.csv,f1_macro,TabTransformer Ensemble (Field-Level),v2 retrain (fill and scaler fitted on training fields); fill-independent
 "TabNet (xr_fresh), field",tabnet_field,field,0.5148,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),TabNet Field (field),fill-independent (training tiles miss only May)
 "TabNet (raw, field-avg), field",tabnet_temporal_field,field,0.6241,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),TabNet Temporal Field (field),fill-independent (training tiles miss only May)
 "TempCNN, pixel",tempcnn,pixel,0.7749,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),TempCNN (pixel),fill-independent (training tiles miss only May)

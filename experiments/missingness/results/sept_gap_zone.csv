@@ -23,14 +23,14 @@ TempCNN,training-median fill,False,False,1136,71.48
 TempCNN,training-median fill,False,True,392,81.63
 TempCNN,training-median fill,True,False,216,70.83
 TempCNN,training-median fill,True,True,671,74.22
-TabNet (pixel),published inputs,False,False,1136,70.33
-TabNet (pixel),published inputs,False,True,392,83.67
-TabNet (pixel),published inputs,True,False,216,68.06
-TabNet (pixel),published inputs,True,True,671,72.13
-TabNet (pixel),training-median fill,False,False,1136,70.33
-TabNet (pixel),training-median fill,False,True,392,79.85
-TabNet (pixel),training-median fill,True,False,216,68.06
-TabNet (pixel),training-median fill,True,True,671,69.6
+TabNet (pixel),published inputs,False,False,1136,70.86
+TabNet (pixel),published inputs,False,True,392,82.4
+TabNet (pixel),published inputs,True,False,216,69.44
+TabNet (pixel),published inputs,True,True,671,72.88
+TabNet (pixel),training-median fill,False,False,1136,70.86
+TabNet (pixel),training-median fill,False,True,392,74.49
+TabNet (pixel),training-median fill,True,False,216,69.44
+TabNet (pixel),training-median fill,True,True,671,65.42
 XGBoost (field),published inputs,False,False,1136,70.07
 XGBoost (field),published inputs,False,True,392,73.72
 XGBoost (field),published inputs,True,False,216,67.59

@@ -1,0 +1,46 @@
+{
+ "id": "RUN-20261203-133236-8d8cbf",
+ "experiment": "E-001",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/holdout_fill_check/run_sweep.py",
+  "--script",
+  "seed_sweep_tabnet",
+  "--variant",
+  "trainmed",
+  "--",
+  "--fractions",
+  "0.05",
+  "0.10",
+  "0.15",
+  "--subsample-seeds",
+  "42",
+  "101",
+  "202",
+  "303",
+  "404",
+  "505",
+  "606",
+  "707",
+  "808",
+  "909",
+  "--out",
+  "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/results/tabnet.csv"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "dfac8c6f8227681d6db774d28d427cf266a3af44",
+  "dirty": true,
+  "diff_sha": "b16d0f0a68cb"
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-03T13:32:36",
+ "seconds": 11656.2,
+ "exit": 0,
+ "end": "2026-12-03T16:46:52",
+ "outputs": {
+  "experiments/missingness/learning_curves/paired/results/tabnet.csv": "f74555ea9e5587867b55c0caa6dbdfa6ac89b92f68a97e10339602476946db89"
+ }
+}

@@ -31,3 +31,9 @@
 - alternatives: keep "September" throughout (reads as a regional peculiarity)
 - evidence: user request 2026-12-03; article.tex, supplement.tex, make_tables.py, figure scripts
 - revisit-if: a reviewer finds the generic term ambiguous next to the month-injection results, which name calendar months
+
+## D-005 2026-12-03 Unpaired 5-15% TabNet sweep rows copied from the paired sweep
+- decision: stop the unpaired 5/10/15% TabNet stream and fill its file from the paired results
+- alternatives: run both (doubles GPU time for identical numbers)
+- evidence: both use get_fid_split_dl and subsample_train_fids on the same frame; v1 paired and unpaired F1 identical on all 30 draws, v2 identical on the first 7 (experiments/e001/fill_lo_from_paired.sh asserts it again on the computed draws)
+- revisit-if: the paired splits.json is regenerated with a different split or draw function

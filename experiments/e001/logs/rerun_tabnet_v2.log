@@ -1,0 +1,619 @@
+=== 13:11:14 experiments/holdout_fill_check/run_deep_field.py --models tabnet
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/tab_models/tab_class.py:25: UserWarning: Device used : cuda
+  super(TabNetClassifier, self).__post_init__()
+=== TabNet Ensemble Inference ===
+Loading test data: /home/mmann1123/Documents/github/South_Africa_Crop_Comp/data/merged_dl_test.parquet
+Shape: (3409489, 71)
+Unique fields: 2415
+Loaded training artifacts: 68 feature columns
+Feature columns: 68
+
+Loading models...
+Loaded: tabnet_seed_42.zip
+Loaded: tabnet_seed_101.zip
+Loaded: tabnet_seed_202.zip
+Loaded: tabnet_seed_303.zip
+Loaded: tabnet_seed_404.zip
+Loaded 5 models
+
+Running inference...
+  Model 1/5 complete
+  Model 2/5 complete
+  Model 3/5 complete
+  Model 4/5 complete
+  Model 5/5 complete
+Total pixel predictions: 3409489
+
+Aggregating to field level...
+Total fields: 2415
+
+Saved: /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/holdout_fill_check/predictions/tabnet_orig.csv
+Saved per-seed predictions: /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/holdout_fill_check/predictions/tabnet_orig_seed*.csv
+
+=== Prediction Distribution ===
+crop_name
+Lucerne/Medics         1510
+Wheat                   274
+Small grain grazing     272
+Barley                  224
+Canola                  135
+Name: count, dtype: int64
+[done] tabnet orig -> /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/holdout_fill_check/predictions/tabnet_orig.csv
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/tab_models/tab_class.py:25: UserWarning: Device used : cuda
+  super(TabNetClassifier, self).__post_init__()
+=== TabNet Ensemble Inference ===
+Loading test data: /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/holdout_fill_check/data/merged_dl_test_trainmedian.parquet
+Shape: (3409489, 71)
+Unique fields: 2415
+Loaded training artifacts: 68 feature columns
+Feature columns: 68
+
+Loading models...
+Loaded: tabnet_seed_42.zip
+Loaded: tabnet_seed_101.zip
+Loaded: tabnet_seed_202.zip
+Loaded: tabnet_seed_303.zip
+Loaded: tabnet_seed_404.zip
+Loaded 5 models
+
+Running inference...
+  Model 1/5 complete
+  Model 2/5 complete
+  Model 3/5 complete
+  Model 4/5 complete
+  Model 5/5 complete
+Total pixel predictions: 3409489
+
+Aggregating to field level...
+Total fields: 2415
+
+Saved: /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/holdout_fill_check/predictions/tabnet_trainmed.csv
+Saved per-seed predictions: /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/holdout_fill_check/predictions/tabnet_trainmed_seed*.csv
+
+=== Prediction Distribution ===
+crop_name
+Lucerne/Medics         1383
+Small grain grazing     419
+Wheat                   260
+Barley                  221
+Canola                  132
+Name: count, dtype: int64
+[done] tabnet trainmed -> /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/holdout_fill_check/predictions/tabnet_trainmed.csv
+=== 13:14:42 experiments/missingness/fill_sweep.py --group deep --models tabnet
+[reused] tabnet self_median
+[reused] tabnet train_median
+3 runs to do
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/tab_models/tab_class.py:25: UserWarning: Device used : cuda
+  super(TabNetClassifier, self).__post_init__()
+=== TabNet Ensemble Inference ===
+Loading test data: /home/mmann1123/Documents/github/South_Africa_Crop_Comp/data/merged_dl_test.parquet
+Shape: (3409489, 71)
+Unique fields: 2415
+Loaded training artifacts: 68 feature columns
+Feature columns: 68
+
+Loading models...
+Loaded: tabnet_seed_42.zip
+Loaded: tabnet_seed_101.zip
+Loaded: tabnet_seed_202.zip
+Loaded: tabnet_seed_303.zip
+Loaded: tabnet_seed_404.zip
+Loaded 5 models
+
+Running inference...
+  Model 1/5 complete
+  Model 2/5 complete
+  Model 3/5 complete
+  Model 4/5 complete
+  Model 5/5 complete
+Total pixel predictions: 3409489
+
+Aggregating to field level...
+Total fields: 2415
+
+Saved: /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/fill_sweep/predictions/tabnet_zero.csv
+Saved per-seed predictions: /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/fill_sweep/predictions/tabnet_zero_seed*.csv
+
+=== Prediction Distribution ===
+crop_name
+Lucerne/Medics         1108
+Small grain grazing     610
+Wheat                   319
+Barley                  290
+Canola                   88
+Name: count, dtype: int64
+[done] tabnet zero
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/tab_models/tab_class.py:25: UserWarning: Device used : cuda
+  super(TabNetClassifier, self).__post_init__()
+=== TabNet Ensemble Inference ===
+Loading test data: /home/mmann1123/Documents/github/South_Africa_Crop_Comp/data/merged_dl_test.parquet
+Shape: (3409489, 71)
+Unique fields: 2415
+Loaded training artifacts: 68 feature columns
+Feature columns: 68
+
+Loading models...
+Loaded: tabnet_seed_42.zip
+Loaded: tabnet_seed_101.zip
+Loaded: tabnet_seed_202.zip
+Loaded: tabnet_seed_303.zip
+Loaded: tabnet_seed_404.zip
+Loaded 5 models
+
+Running inference...
+  Model 1/5 complete
+  Model 2/5 complete
+  Model 3/5 complete
+  Model 4/5 complete
+  Model 5/5 complete
+Total pixel predictions: 3409489
+
+Aggregating to field level...
+Total fields: 2415
+
+Saved: /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/fill_sweep/predictions/tabnet_train_mean.csv
+Saved per-seed predictions: /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/fill_sweep/predictions/tabnet_train_mean_seed*.csv
+
+=== Prediction Distribution ===
+crop_name
+Lucerne/Medics         1480
+Small grain grazing     305
+Wheat                   269
+Barley                  223
+Canola                  138
+Name: count, dtype: int64
+[done] tabnet train_mean
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/tab_models/tab_class.py:25: UserWarning: Device used : cuda
+  super(TabNetClassifier, self).__post_init__()
+=== TabNet Ensemble Inference ===
+Loading test data: /home/mmann1123/Documents/github/South_Africa_Crop_Comp/data/merged_dl_test.parquet
+Shape: (3409489, 71)
+Unique fields: 2415
+Loaded training artifacts: 68 feature columns
+Feature columns: 68
+
+Loading models...
+Loaded: tabnet_seed_42.zip
+Loaded: tabnet_seed_101.zip
+Loaded: tabnet_seed_202.zip
+Loaded: tabnet_seed_303.zip
+Loaded: tabnet_seed_404.zip
+Loaded 5 models
+
+Running inference...
+  Model 1/5 complete
+  Model 2/5 complete
+  Model 3/5 complete
+  Model 4/5 complete
+  Model 5/5 complete
+Total pixel predictions: 3409489
+
+Aggregating to field level...
+Total fields: 2415
+
+Saved: /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/fill_sweep/predictions/tabnet_interp.csv
+Saved per-seed predictions: /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/fill_sweep/predictions/tabnet_interp_seed*.csv
+
+=== Prediction Distribution ===
+crop_name
+Lucerne/Medics         1535
+Wheat                   282
+Small grain grazing     234
+Barley                  224
+Canola                  140
+Name: count, dtype: int64
+[done] tabnet interp
+=== 13:20:02 experiments/holdout_fill_check/in_region_f1.py
+                         model  in_region_f1m
+               LightGBM, pixel         0.6248
+    Logistic Regression, pixel         0.6095
+          Random Forest, pixel         0.6453
+                XGBoost, pixel         0.6369
+                 3D CNN, patch         0.6997
+             CNN-BiLSTM, pixel         0.7227
+             CNN-BiLSTM, field         0.6429
+               LightGBM, field         0.6794
+                  L-TAE, pixel         0.7755
+                  L-TAE, field         0.6657
+                L-TAE-S, pixel         0.7722
+                L-TAE-S, field         0.6431
+   Multi-Channel 2D CNN, patch         0.6260
+             MiniRocket, pixel         0.7224
+             MiniRocket, field         0.6698
+          SMOTE Stacked, field         0.6945
+               Stacking, field         0.6428
+           TabNet (raw), pixel         0.7487
+      TabNet (xr_fresh), field         0.5148
+TabNet (raw, field-avg), field         0.6241
+                TempCNN, pixel         0.7749
+                TempCNN, field         0.6749
+               TimesNet, pixel         0.7628
+               TimesNet, field         0.7003
+            Transformer, pixel         0.7810
+                 Voting, pixel         0.6854
+                XGBoost, field         0.6957
+-> /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/holdout_fill_check/results/in_region_f1.csv
+=== 13:20:02 experiments/holdout_fill_check/score.py
+
+Ground truth loaded: 2417 fields
+                         model  rerun  orig_fields_differ_from_pub  pub_f1m  orig_f1m  med_f1m  delta_f1m  delta_f1m_lo  delta_f1m_hi  fields_changed  rank_published  rank_trainmed
+             CNN-BiLSTM, pixel   True                            0    0.513     0.513    0.656      0.143         0.123         0.163             564              19              1
+                TempCNN, pixel   True                            0    0.574     0.574    0.655      0.081         0.063         0.100             256               6              2
+                  L-TAE, pixel   True                            0    0.539     0.539    0.652      0.113         0.093         0.133             478              15              3
+                L-TAE-S, pixel   True                            0    0.599     0.599    0.643      0.044         0.030         0.059             161               3              4
+            Transformer, pixel   True                            0    0.577     0.577    0.641      0.063         0.044         0.084             251               5              5
+               TimesNet, pixel   True                            0    0.565     0.565    0.633      0.068         0.050         0.086             312               7              6
+                TempCNN, field   True                            0    0.535     0.535    0.614      0.079         0.060         0.098             494              16              7
+           TabNet (raw), pixel   True                          232    0.603     0.629    0.613     -0.016        -0.027        -0.005             171               1              8
+                XGBoost, field   True                          118    0.565     0.582    0.612      0.030         0.014         0.046             265               8              9
+               LightGBM, field   True                            0    0.559     0.559    0.606      0.047         0.032         0.063             229              11             10
+             MiniRocket, pixel   True                            0    0.500     0.500    0.605      0.105         0.087         0.124             510              22             11
+    Logistic Regression, pixel   True                          408    0.563     0.584    0.605      0.022         0.007         0.037             318              10             12
+                  L-TAE, field   True                            0    0.594     0.594    0.600      0.006        -0.007         0.020             214               4             13
+                L-TAE-S, field   True                            0    0.601     0.601    0.599     -0.002        -0.010         0.005              34               2             14
+          Random Forest, pixel   True                          280    0.548     0.555    0.597      0.042         0.026         0.058             229              13             15
+               LightGBM, pixel   True                          181    0.563     0.563    0.594      0.031         0.015         0.046             279               9             16
+                 3D CNN, patch   True                            1    0.503     0.504    0.592      0.089         0.070         0.108             618              21             17
+             CNN-BiLSTM, field   True                            0    0.506     0.506    0.591      0.085         0.071         0.100             524              20             18
+   Multi-Channel 2D CNN, patch   True                            0    0.446     0.446    0.589      0.143         0.125         0.160             631              25             19
+             MiniRocket, field   True                            0    0.482     0.482    0.585      0.103         0.085         0.122             687              24             20
+               TimesNet, field   True                            0    0.516     0.516    0.585      0.069         0.050         0.089             579              18             21
+                 Voting, pixel   True                            0    0.557     0.557    0.571      0.014         0.001         0.026             181              12             22
+                XGBoost, pixel   True                          495    0.544     0.520    0.558      0.038         0.020         0.056             399              14             23
+               Stacking, field   True                            0    0.533     0.533    0.555      0.022         0.006         0.037             275              17             24
+          SMOTE Stacked, field   True                          121    0.489     0.493    0.543      0.051         0.032         0.070             287              23             25
+TabNet (raw, field-avg), field   True                            0    0.433     0.433    0.489      0.056         0.038         0.074             492              26             26
+      TabNet (xr_fresh), field   True                          878    0.370     0.428    0.405     -0.023        -0.042        -0.005             629              27             27
+-> /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/holdout_fill_check/results/fill_comparison.csv
+=== 13:20:14 experiments/holdout_fill_check/make_table1.py
+
+Ground truth loaded: 2417 fields
+                         model  in_region_f1m  oor_pub_f1m  oor_filled_f1m  oor_filled_ci_lo  oor_filled_ci_hi  oor_filled_kappa  oor_filled_wf1  gap_filled  rank_published  rank_filled
+             CNN-BiLSTM, pixel          0.723        0.513           0.656             0.634             0.678             0.576           0.733      -0.066              19            1
+                TempCNN, pixel          0.775        0.574           0.655             0.631             0.677             0.571           0.732      -0.120               6            2
+                  L-TAE, pixel          0.776        0.540           0.652             0.629             0.675             0.571           0.731      -0.123              15            3
+                L-TAE-S, pixel          0.772        0.599           0.643             0.619             0.665             0.561           0.724      -0.130               3            4
+            Transformer, pixel          0.781        0.577           0.641             0.617             0.663             0.564           0.725      -0.140               5            5
+               TimesNet, pixel          0.763        0.565           0.633             0.609             0.656             0.547           0.717      -0.130               7            6
+                TempCNN, field          0.675        0.536           0.614             0.590             0.637             0.520           0.700      -0.061              16            7
+           TabNet (raw), pixel          0.749        0.603           0.613             0.590             0.636             0.516           0.696      -0.136               1            8
+                XGBoost, field          0.696        0.565           0.612             0.588             0.635             0.503           0.695      -0.083               8            9
+               LightGBM, field          0.679        0.559           0.606             0.581             0.630             0.504           0.692      -0.073              11           10
+             MiniRocket, pixel          0.722        0.500           0.605             0.582             0.628             0.466           0.665      -0.117              22           11
+    Logistic Regression, pixel          0.610        0.563           0.605             0.582             0.628             0.481           0.678      -0.004              10           12
+                  L-TAE, field          0.666        0.594           0.600             0.576             0.622             0.500           0.682      -0.066               4           13
+                L-TAE-S, field          0.643        0.601           0.599             0.575             0.622             0.514           0.692      -0.044               2           14
+          Random Forest, pixel          0.645        0.548           0.597             0.573             0.619             0.520           0.691      -0.048              13           15
+               LightGBM, pixel          0.625        0.563           0.594             0.569             0.616             0.512           0.690      -0.031               9           16
+                 3D CNN, patch          0.700        0.503           0.592             0.569             0.615             0.454           0.662      -0.107              21           17
+             CNN-BiLSTM, field          0.643        0.506           0.591             0.568             0.614             0.449           0.650      -0.052              20           18
+   Multi-Channel 2D CNN, patch          0.626        0.446           0.589             0.565             0.612             0.507           0.683      -0.037              25           19
+             MiniRocket, field          0.670        0.482           0.586             0.562             0.609             0.476           0.674      -0.084              24           20
+               TimesNet, field          0.700        0.516           0.586             0.560             0.610             0.517           0.692      -0.115              18           21
+                 Voting, pixel          0.685        0.557           0.571             0.547             0.594             0.504           0.672      -0.114              12           22
+                XGBoost, pixel          0.637        0.544           0.558             0.535             0.580             0.425           0.642      -0.079              14           23
+               Stacking, field          0.643        0.533           0.555             0.530             0.579             0.491           0.675      -0.088              17           24
+          SMOTE Stacked, field          0.694        0.489           0.544             0.518             0.568             0.465           0.657      -0.151              23           25
+TabNet (raw, field-avg), field          0.624        0.433           0.489             0.464             0.513             0.367           0.603      -0.135              26           26
+      TabNet (xr_fresh), field          0.515        0.370           0.405             0.381             0.428             0.275           0.530      -0.110              27           27
+
+                 models  n             x              y  spearman      p
+                 all 27 27 in_region_f1m    oor_pub_f1m    0.3834 0.0484
+                 all 27 27 in_region_f1m oor_filled_f1m    0.7063 0.0000
+                 all 27 27   oor_pub_f1m oor_filled_f1m    0.5979 0.0010
+25 excluding patch CNNs 25 in_region_f1m    oor_pub_f1m    0.3631 0.0744
+25 excluding patch CNNs 25 in_region_f1m oor_filled_f1m    0.7418 0.0000
+25 excluding patch CNNs 25   oor_pub_f1m oor_filled_f1m    0.5548 0.0040
+=== 13:20:21 experiments/missingness/score_fill_sweep.py
+
+Ground truth loaded: 2417 fields
+fill                            published   zero  self_median  train_mean  train_median  interp
+model                                                                                          
+CNN-BiLSTM, pixel                     NaN  0.513        0.655       0.652         0.656   0.660
+TempCNN, pixel                        NaN  0.574        0.647       0.653         0.655   0.646
+L-TAE, pixel                          NaN  0.539        0.647       0.649         0.652   0.653
+L-TAE-S, pixel                        NaN  0.599        0.637       0.639         0.643   0.638
+Transformer, pixel                    NaN  0.577        0.644       0.645         0.641   0.649
+TimesNet, pixel                       NaN  0.565        0.617       0.626         0.633   0.628
+TempCNN, field                        NaN  0.535        0.609       0.612         0.614   0.620
+TabNet (raw), pixel                   NaN  0.519        0.629       0.627         0.613   0.626
+XGBoost, field                      0.582  0.495        0.621       0.619         0.612   0.627
+LightGBM, field                     0.559  0.496        0.605       0.613         0.606   0.605
+MiniRocket, pixel                     NaN  0.500        0.619       0.612         0.605   0.638
+Logistic Regression, pixel          0.584  0.494        0.616       0.613         0.605   0.631
+L-TAE, field                          NaN  0.594        0.617       0.611         0.600   0.631
+L-TAE-S, field                        NaN  0.601        0.603       0.602         0.599   0.609
+Random Forest, pixel                0.555  0.502        0.588       0.592         0.597   0.585
+LightGBM, pixel                     0.563  0.478        0.580       0.589         0.594   0.593
+CNN-BiLSTM, field                     NaN  0.506        0.602       0.599         0.591   0.616
+MiniRocket, field                     NaN  0.482        0.586       0.586         0.585   0.602
+TimesNet, field                       NaN  0.516        0.579       0.580         0.585   0.594
+Voting, pixel                       0.557  0.488        0.569       0.569         0.571   0.570
+XGBoost, pixel                      0.520  0.441        0.576       0.567         0.558   0.594
+Stacking, field                     0.533  0.449        0.566       0.568         0.555   0.573
+SMOTE Stacked, field                0.493  0.481        0.539       0.541         0.543   0.553
+TabNet (raw, field-avg), field        NaN  0.433        0.515       0.506         0.489   0.517
+TabNet (xr_fresh), field            0.428  0.362        0.412       0.409         0.405   0.437
+
+                                delta  ci_lo  ci_hi  fields_changed
+model                                                              
+CNN-BiLSTM, pixel              -0.143 -0.163 -0.123             564
+TempCNN, pixel                 -0.081 -0.100 -0.063             256
+L-TAE, pixel                   -0.113 -0.134 -0.093             478
+L-TAE-S, pixel                 -0.044 -0.059 -0.030             161
+Transformer, pixel             -0.063 -0.084 -0.044             251
+TimesNet, pixel                -0.068 -0.086 -0.050             312
+TabNet (raw), pixel            -0.095 -0.114 -0.075             482
+MiniRocket, pixel              -0.105 -0.124 -0.087             510
+TempCNN, field                 -0.079 -0.098 -0.060             494
+L-TAE, field                   -0.006 -0.020  0.007             214
+L-TAE-S, field                  0.002 -0.005  0.010              34
+CNN-BiLSTM, field              -0.085 -0.100 -0.071             524
+TimesNet, field                -0.069 -0.089 -0.050             579
+MiniRocket, field              -0.103 -0.123 -0.084             687
+TabNet (raw, field-avg), field -0.056 -0.074 -0.038             492
+XGBoost, field                 -0.117 -0.136 -0.099             674
+LightGBM, field                -0.110 -0.130 -0.092             726
+LightGBM, pixel                -0.115 -0.135 -0.096             751
+Logistic Regression, pixel     -0.112 -0.131 -0.094             560
+Random Forest, pixel           -0.095 -0.116 -0.075             397
+XGBoost, pixel                 -0.117 -0.136 -0.098             636
+Voting, pixel                  -0.083 -0.104 -0.061             745
+Stacking, field                -0.106 -0.125 -0.087             682
+SMOTE Stacked, field           -0.062 -0.081 -0.043             590
+TabNet (xr_fresh), field       -0.043 -0.061 -0.025             752
+
+fill                      interp  published  self_median  train_mean  train_median   zero
+model                                                                                    
+Spearman vs train_median   0.905      0.879        0.962        0.98           1.0  0.745
+=== 13:20:33 experiments/missingness/filled_rescoring.py
+
+Ground truth loaded: 2417 fields
+=== paired bootstrap, filled predictions (macro-F1) ===
+                       Model A                    Model B     A     B  Delta  Delta_lo  Delta_hi  p_two_sided  significant_95  A_only_correct  B_only_correct  mcnemar_p
+             CNN-BiLSTM, pixel        TabNet (raw), pixel 0.656 0.613  0.043     0.023     0.063        0.000            True             200              97      0.000
+                TempCNN, pixel        TabNet (raw), pixel 0.655 0.613  0.042     0.020     0.063        0.000            True             209             112      0.000
+                  L-TAE, pixel        TabNet (raw), pixel 0.652 0.613  0.039     0.017     0.061        0.001            True             226             128      0.000
+                L-TAE-S, pixel        TabNet (raw), pixel 0.643 0.613  0.030     0.006     0.053        0.012            True             243             145      0.000
+             CNN-BiLSTM, pixel             XGBoost, field 0.656 0.612  0.044     0.019     0.069        0.000            True             266             161      0.000
+                TempCNN, pixel             XGBoost, field 0.655 0.612  0.042     0.018     0.067        0.000            True             247             148      0.000
+                  L-TAE, pixel             XGBoost, field 0.652 0.612  0.040     0.015     0.065        0.002            True             255             155      0.000
+             CNN-BiLSTM, pixel Logistic Regression, pixel 0.656 0.605  0.051     0.026     0.075        0.000            True             350             169      0.000
+                TempCNN, pixel Logistic Regression, pixel 0.655 0.605  0.049     0.027     0.072        0.000            True             319             144      0.000
+                  L-TAE, pixel Logistic Regression, pixel 0.652 0.605  0.047     0.024     0.070        0.000            True             327             151      0.000
+            Transformer, pixel Logistic Regression, pixel 0.641 0.605  0.035     0.010     0.060        0.004            True             351             179      0.000
+           TabNet (raw), pixel Logistic Regression, pixel 0.613 0.605  0.008    -0.018     0.033        0.539           False             295             217      0.001
+                XGBoost, field Logistic Regression, pixel 0.612 0.605  0.007    -0.015     0.029        0.532           False             232             156      0.000
+             MiniRocket, pixel Logistic Regression, pixel 0.605 0.605  0.000    -0.024     0.024        0.990           False             203             248      0.038
+               TimesNet, pixel        TabNet (raw), pixel 0.633 0.613  0.020    -0.002     0.041        0.070           False             203             143      0.001
+               TimesNet, pixel Logistic Regression, pixel 0.633 0.605  0.027     0.003     0.052        0.025            True             327             189      0.000
+            Transformer, pixel        TabNet (raw), pixel 0.641 0.613  0.028     0.007     0.048        0.010            True             215             121      0.000
+           TabNet (raw), pixel          CNN-BiLSTM, pixel 0.613 0.656 -0.043    -0.063    -0.024        0.000            True              97             200      0.000
+                L-TAE-S, pixel               L-TAE, pixel 0.643 0.652 -0.010    -0.025     0.006        0.228           False              92              92      1.000
+                L-TAE-S, field               L-TAE, field 0.599 0.600 -0.001    -0.021     0.018        0.888           False             180             125      0.002
+            Transformer, pixel               L-TAE, pixel 0.641 0.652 -0.012    -0.028     0.004        0.154           False              86              90      0.821
+                L-TAE-S, pixel         Transformer, pixel 0.643 0.641  0.002    -0.016     0.020        0.835           False             105             101      0.834
+                TempCNN, field             TempCNN, pixel 0.614 0.655 -0.040    -0.063    -0.017        0.000            True             145             250      0.000
+                  L-TAE, field               L-TAE, pixel 0.600 0.652 -0.052    -0.074    -0.030        0.000            True             127             267      0.000
+                L-TAE-S, field             L-TAE-S, pixel 0.599 0.643 -0.044    -0.068    -0.021        0.000            True             128             213      0.000
+             CNN-BiLSTM, field          CNN-BiLSTM, pixel 0.591 0.656 -0.065    -0.091    -0.039        0.000            True             206             479      0.000
+               TimesNet, field            TimesNet, pixel 0.585 0.633 -0.047    -0.071    -0.024        0.000            True             151             187      0.057
+             MiniRocket, field          MiniRocket, pixel 0.585 0.605 -0.020    -0.040     0.000        0.052           False             204             157      0.015
+TabNet (raw, field-avg), field        TabNet (raw), pixel 0.489 0.613 -0.124    -0.153    -0.095        0.000            True             203             470      0.000
+                XGBoost, field             XGBoost, pixel 0.612 0.558  0.054     0.032     0.077        0.000            True             295             123      0.000
+               LightGBM, field            LightGBM, pixel 0.606 0.594  0.013    -0.008     0.034        0.244           False             124             120      0.848
+
+=== per-class F1, filled (figure models) ===
+class                Lucerne/Medics  Canola  Barley  Wheat  Small grain grazing
+model                                                                          
+CNN-BiLSTM, pixel             0.879   0.869   0.572  0.502                0.459
+L-TAE, pixel                  0.883   0.860   0.593  0.481                0.444
+TabNet (raw), pixel           0.852   0.807   0.557  0.450                0.400
+XGBoost, field                0.846   0.816   0.519  0.470                0.410
+
+=== cereal merge, filled (macro-F1) ===
+scheme                          5-class  wheat+barley  all cereals  gain_all_cereals
+model                                                                               
+CNN-BiLSTM, pixel                 0.656         0.740        0.850             0.194
+TempCNN, pixel                    0.655         0.733        0.849             0.194
+L-TAE, pixel                      0.652         0.725        0.848             0.196
+L-TAE-S, pixel                    0.643         0.719        0.840             0.198
+Transformer, pixel                0.641         0.719        0.842             0.201
+TimesNet, pixel                   0.633         0.698        0.806             0.173
+TempCNN, field                    0.614         0.701        0.801             0.187
+TabNet (raw), pixel               0.613         0.697        0.807             0.194
+XGBoost, field                    0.612         0.690        0.804             0.191
+LightGBM, field                   0.606         0.684        0.797             0.191
+MiniRocket, pixel                 0.605         0.687        0.781             0.176
+Logistic Regression, pixel        0.605         0.684        0.786             0.180
+L-TAE, field                      0.600         0.658        0.780             0.180
+L-TAE-S, field                    0.599         0.681        0.820             0.221
+Random Forest, pixel              0.597         0.692        0.836             0.239
+LightGBM, pixel                   0.594         0.691        0.816             0.223
+3D CNN, patch                     0.592         0.676        0.786             0.194
+CNN-BiLSTM, field                 0.591         0.691        0.777             0.186
+Multi-Channel 2D CNN, patch       0.589         0.669        0.792             0.203
+MiniRocket, field                 0.585         0.674        0.800             0.214
+TimesNet, field                   0.585         0.650        0.767             0.181
+Voting, pixel                     0.571         0.675        0.819             0.248
+XGBoost, pixel                    0.558         0.658        0.791             0.233
+Stacking, field                   0.555         0.631        0.726             0.172
+SMOTE Stacked, field              0.543         0.635        0.759             0.216
+TabNet (raw, field-avg), field    0.489         0.573        0.693             0.203
+TabNet (xr_fresh), field          0.405         0.495        0.625             0.220
+
+=== per-seed SD ===
+              model            fill  n_seeds  seed_mean_f1m  seed_sd_f1m  seed_min_f1m  seed_max_f1m  ensemble_f1m
+  CNN-BiLSTM, pixel       published        5          0.498        0.023         0.468         0.532         0.513
+  CNN-BiLSTM, pixel training median        5          0.628        0.011         0.613         0.640         0.656
+     TempCNN, pixel       published        5          0.564        0.015         0.543         0.584         0.574
+     TempCNN, pixel training median        5          0.644        0.010         0.632         0.658         0.655
+       L-TAE, pixel       published        5          0.560        0.037         0.508         0.593         0.539
+       L-TAE, pixel training median        5          0.643        0.007         0.631         0.649         0.652
+       L-TAE, field       published        5          0.567        0.027         0.535         0.606         0.594
+       L-TAE, field training median        5          0.566        0.018         0.548         0.587         0.600
+TabNet (raw), pixel       published        5          0.590        0.008         0.579         0.601         0.629
+TabNet (raw), pixel training median        5          0.579        0.012         0.558         0.589         0.613
+=== 13:20:51 experiments/missingness/fill_sheet.py
+                         model                                                                      operator                                                 statistic           reproduces_published
+           TabNet (raw), pixel                                                 holdout column median, then 0                                     holdout (target) data no: 232 of 2,415 fields differ
+                L-TAE-S, pixel                                                           0 (raw reflectance)                                           none (constant)           yes, field for field
+                L-TAE-S, field                                                           0 (raw reflectance)                                           none (constant)           yes, field for field
+                  L-TAE, pixel                                                           0 (raw reflectance)                                           none (constant)           yes, field for field
+                  L-TAE, field                                                           0 (raw reflectance)                                           none (constant)           yes, field for field
+            Transformer, pixel                                                           0 (raw reflectance)                                           none (constant)           yes, field for field
+                TempCNN, pixel                                                           0 (raw reflectance)                                           none (constant)           yes, field for field
+                TempCNN, field                                                           0 (raw reflectance)                                           none (constant)           yes, field for field
+             CNN-BiLSTM, pixel                                                           0 (raw reflectance)                                           none (constant)           yes, field for field
+             CNN-BiLSTM, field                                                           0 (raw reflectance)                                           none (constant)           yes, field for field
+               TimesNet, pixel                                                           0 (raw reflectance)                                           none (constant)           yes, field for field
+               TimesNet, field                                                           0 (raw reflectance)                                           none (constant)           yes, field for field
+             MiniRocket, pixel                                                           0 (raw reflectance)                                           none (constant)           yes, field for field
+             MiniRocket, field                                                           0 (raw reflectance)                                           none (constant)           yes, field for field
+TabNet (raw, field-avg), field                                                           0 (raw reflectance)                                           none (constant)           yes, field for field
+                XGBoost, field none: statistics computed on the series without the missing month (NaN-aware) none; remaining feature NaNs by a training-fitted imputer no: 118 of 2,415 fields differ
+               LightGBM, field none: statistics computed on the series without the missing month (NaN-aware) none; remaining feature NaNs by a training-fitted imputer           yes, field for field
+               Stacking, field none: statistics computed on the series without the missing month (NaN-aware) none; remaining feature NaNs by a training-fitted imputer           yes, field for field
+          SMOTE Stacked, field none: statistics computed on the series without the missing month (NaN-aware) none; remaining feature NaNs by a training-fitted imputer no: 121 of 2,415 fields differ
+      TabNet (xr_fresh), field none: statistics computed on the series without the missing month (NaN-aware) none; remaining feature NaNs by a training-fitted imputer no: 878 of 2,415 fields differ
+    Logistic Regression, pixel none: statistics computed on the series without the missing month (NaN-aware)                     none; remaining feature NaNs set to 0 no: 408 of 2,415 fields differ
+          Random Forest, pixel none: statistics computed on the series without the missing month (NaN-aware)                     none; remaining feature NaNs set to 0 no: 280 of 2,415 fields differ
+               LightGBM, pixel none: statistics computed on the series without the missing month (NaN-aware)                     none; remaining feature NaNs set to 0 no: 181 of 2,415 fields differ
+                XGBoost, pixel none: statistics computed on the series without the missing month (NaN-aware)                     none; remaining feature NaNs set to 0 no: 495 of 2,415 fields differ
+                 Voting, pixel none: statistics computed on the series without the missing month (NaN-aware) none; remaining feature NaNs by a training-fitted imputer           yes, field for field
+                 3D CNN, patch                                                     0 (raw patch pixel value)                                           none (constant)   no: 1 of 2,415 fields differ
+   Multi-Channel 2D CNN, patch                                                     0 (raw patch pixel value)                                           none (constant)           yes, field for field
+=== 13:20:52 experiments/missingness/sept_gap_map.py
+September-missing share of fields, outside/inside the 8-16 km zone:
+  zone_8_16km  n_fields  sept_missing_any_share
+       False      1529                  0.2564
+        True       888                  0.7556
+zone_8_16km                          False       True       
+sept_missing_any                     False True  False True 
+model           inputs                                      
+CNN-BiLSTM      published inputs      72.0  51.0  71.0  36.0
+                training-median fill  72.0  80.0  71.0  75.0
+L-TAE           published inputs      71.0  50.0  71.0  45.0
+                training-median fill  71.0  82.0  71.0  76.0
+L-TAE-S         published inputs      70.0  77.0  69.0  71.0
+                training-median fill  70.0  83.0  69.0  77.0
+TabNet (pixel)  published inputs      71.0  82.0  69.0  73.0
+                training-median fill  71.0  74.0  69.0  65.0
+TempCNN         published inputs      71.0  66.0  71.0  67.0
+                training-median fill  71.0  82.0  71.0  74.0
+XGBoost (field) published inputs      70.0  74.0  68.0  70.0
+                training-median fill  70.0  76.0  68.0  66.0
+          model               inputs                 spec            term    coef   ci_lo   ci_hi      p
+          L-TAE     published inputs        distance only I(dist_km / 10) -0.3245 -0.4527 -0.1963 0.0000
+          L-TAE     published inputs distance + September I(dist_km / 10) -0.0089 -0.1554  0.1376 0.9053
+          L-TAE     published inputs distance + September    sept_missing -1.4964 -1.7015 -1.2914 0.0000
+          L-TAE training-median fill        distance only I(dist_km / 10) -0.1202 -0.2772  0.0369 0.1336
+          L-TAE training-median fill distance + September I(dist_km / 10) -0.1253 -0.2904  0.0398 0.1368
+          L-TAE training-median fill distance + September    sept_missing  0.0235 -0.2123  0.2594 0.8449
+     CNN-BiLSTM     published inputs        distance only I(dist_km / 10) -0.3137 -0.4418 -0.1857 0.0000
+     CNN-BiLSTM     published inputs distance + September I(dist_km / 10)  0.1020 -0.0509  0.2550 0.1910
+     CNN-BiLSTM     published inputs distance + September    sept_missing -1.9356 -2.1561 -1.7151 0.0000
+     CNN-BiLSTM training-median fill        distance only I(dist_km / 10) -0.0919 -0.2477  0.0638 0.2474
+     CNN-BiLSTM training-median fill distance + September I(dist_km / 10) -0.0600 -0.2252  0.1052 0.4763
+     CNN-BiLSTM training-median fill distance + September    sept_missing -0.1445 -0.3792  0.0902 0.2276
+        TempCNN     published inputs        distance only I(dist_km / 10) -0.3074 -0.4597 -0.1551 0.0001
+        TempCNN     published inputs distance + September I(dist_km / 10) -0.1129 -0.2782  0.0524 0.1807
+        TempCNN     published inputs distance + September    sept_missing -0.9613 -1.2041 -0.7185 0.0000
+        TempCNN training-median fill        distance only I(dist_km / 10) -0.0688 -0.2240  0.0864 0.3848
+        TempCNN training-median fill distance + September I(dist_km / 10) -0.0425 -0.2071  0.1220 0.6123
+        TempCNN training-median fill distance + September    sept_missing -0.1179 -0.3520  0.1161 0.3233
+ TabNet (pixel)     published inputs        distance only I(dist_km / 10) -0.0207 -0.1828  0.1415 0.8029
+ TabNet (pixel)     published inputs distance + September I(dist_km / 10)  0.0060 -0.1661  0.1780 0.9460
+ TabNet (pixel)     published inputs distance + September    sept_missing -0.1196 -0.3676  0.1284 0.3446
+ TabNet (pixel) training-median fill        distance only I(dist_km / 10) -0.0825 -0.2281  0.0631 0.2670
+ TabNet (pixel) training-median fill distance + September I(dist_km / 10)  0.0442 -0.1145  0.2030 0.5848
+ TabNet (pixel) training-median fill distance + September    sept_missing -0.5560 -0.7778 -0.3342 0.0000
+XGBoost (field)     published inputs        distance only I(dist_km / 10) -0.2653 -0.4299 -0.1007 0.0016
+XGBoost (field)     published inputs distance + September I(dist_km / 10) -0.1258 -0.3010  0.0494 0.1592
+XGBoost (field)     published inputs distance + September    sept_missing -0.6604 -0.9174 -0.4033 0.0000
+XGBoost (field) training-median fill        distance only I(dist_km / 10) -0.0727 -0.2184  0.0731 0.3284
+XGBoost (field) training-median fill distance + September I(dist_km / 10)  0.0483 -0.1099  0.2065 0.5497
+XGBoost (field) training-median fill distance + September    sept_missing -0.5352 -0.7578 -0.3125 0.0000
+        L-TAE-S     published inputs        distance only I(dist_km / 10) -0.1860 -0.3402 -0.0319 0.0180
+        L-TAE-S     published inputs distance + September I(dist_km / 10) -0.1202 -0.2838  0.0435 0.1500
+        L-TAE-S     published inputs distance + September    sept_missing -0.3118 -0.5463 -0.0773 0.0091
+        L-TAE-S training-median fill        distance only I(dist_km / 10) -0.1244 -0.2878  0.0390 0.1357
+        L-TAE-S training-median fill distance + September I(dist_km / 10) -0.1532 -0.3246  0.0182 0.0799
+        L-TAE-S training-median fill distance + September    sept_missing  0.1336 -0.1149  0.3821 0.2921
+=== 13:24:30 experiments/missingness/ensemble.py
+
+Ground truth loaded: 2417 fields
+        fill                     ensemble    f1m   ci_lo  ci_hi  best_member  mean_member
+train_median                       deep-5 0.6601  0.6373 0.6822       0.6562       0.6473
+train_median                       tree-5 0.6109  0.5870 0.6338       0.6124       0.5934
+train_median                     mixed-10 0.6613  0.6381 0.6834       0.6562       0.6204
+train_median        mixed-10 minus deep-5 0.0013 -0.0117 0.0144          NaN          NaN
+train_median        mixed-10 minus tree-5 0.0504  0.0320 0.0686          NaN          NaN
+train_median          deep-5 minus tree-5 0.0492  0.0274 0.0716          NaN          NaN
+train_median    single: CNN-BiLSTM, pixel 0.6562     NaN    NaN          NaN          NaN
+train_median       single: TempCNN, pixel 0.6546     NaN    NaN          NaN          NaN
+train_median         single: L-TAE, pixel 0.6523     NaN    NaN          NaN          NaN
+train_median   single: Transformer, pixel 0.6406     NaN    NaN          NaN          NaN
+train_median      single: TimesNet, pixel 0.6328     NaN    NaN          NaN          NaN
+train_median       single: XGBoost, field 0.6124     NaN    NaN          NaN          NaN
+train_median      single: LightGBM, field 0.6061     NaN    NaN          NaN          NaN
+train_median single: Random Forest, pixel 0.5969     NaN    NaN          NaN          NaN
+train_median      single: LightGBM, pixel 0.5935     NaN    NaN          NaN          NaN
+train_median       single: XGBoost, pixel 0.5581     NaN    NaN          NaN          NaN
+        zero                       deep-5 0.5715  0.5444 0.5961       0.5772       0.5538
+        zero                       tree-5 0.5701  0.5442 0.5945       0.5824       0.5559
+        zero                     mixed-10 0.6031  0.5766 0.6276       0.5824       0.5548
+        zero        mixed-10 minus deep-5 0.0317  0.0149 0.0491          NaN          NaN
+        zero        mixed-10 minus tree-5 0.0331  0.0127 0.0527          NaN          NaN
+        zero          deep-5 minus tree-5 0.0014 -0.0251 0.0269          NaN          NaN
+        zero    single: CNN-BiLSTM, pixel 0.5134     NaN    NaN          NaN          NaN
+        zero       single: TempCNN, pixel 0.5737     NaN    NaN          NaN          NaN
+        zero         single: L-TAE, pixel 0.5395     NaN    NaN          NaN          NaN
+        zero   single: Transformer, pixel 0.5772     NaN    NaN          NaN          NaN
+        zero      single: TimesNet, pixel 0.5651     NaN    NaN          NaN          NaN
+        zero       single: XGBoost, field 0.5824     NaN    NaN          NaN          NaN
+        zero      single: LightGBM, field 0.5588     NaN    NaN          NaN          NaN
+        zero single: Random Forest, pixel 0.5550     NaN    NaN          NaN          NaN
+        zero      single: LightGBM, pixel 0.5630     NaN    NaN          NaN          NaN
+        zero       single: XGBoost, pixel 0.5204     NaN    NaN          NaN          NaN
+                                      f1m               gain_vs_mean               gain_vs_best              
+                                     mean    min    max         mean    min    max         mean    min    max
+fill         kind                                                                                            
+train_median deep-only              0.659  0.654  0.668        0.012  0.006  0.020        0.004 -0.002  0.012
+             mixed 1 deep + 2 tree  0.632  0.615  0.648        0.021  0.002  0.039       -0.015 -0.038 -0.003
+             mixed 2 deep + 1 tree  0.656  0.644  0.665        0.027  0.013  0.046        0.003 -0.012  0.016
+             tree-only              0.605  0.596  0.617        0.012  0.002  0.020       -0.003 -0.011  0.006
+zero         deep-only              0.572  0.553  0.587        0.018  0.009  0.032       -0.003 -0.021  0.010
+             mixed 1 deep + 2 tree  0.572  0.551  0.586        0.017 -0.005  0.034       -0.001 -0.020  0.015
+             mixed 2 deep + 1 tree  0.578  0.550  0.595        0.023  0.008  0.044        0.004 -0.027  0.018
+             tree-only              0.568  0.554  0.578        0.012  0.002  0.024       -0.006 -0.014  0.002
+fill          kind                 
+train_median  deep-only                0.90
+              mixed 1 deep + 2 tree    0.00
+              mixed 2 deep + 1 tree    0.66
+              tree-only                0.30
+zero          deep-only                0.50
+              mixed 1 deep + 2 tree    0.42
+              mixed 2 deep + 1 tree    0.68
+              tree-only                0.20
+                          disagreement  double_fault
+fill         pair                                   
+train_median deep x tree         0.224         0.197
+             within deep         0.123         0.216
+             within tree         0.179         0.238
+zero         deep x tree         0.316         0.211
+             within deep         0.254         0.259
+             within tree         0.141         0.258
+=== 13:24:32 experiments/missingness/learning_curves/single_seed_100.py
+
+Ground truth loaded: 2417 fields
+TempCNN [np.float64(0.631), np.float64(0.631), np.float64(0.626), np.float64(0.653), np.float64(0.646)] ensemble 0.653
+TempCNN, gated [np.float64(0.637), np.float64(0.65), np.float64(0.637), np.float64(0.654), np.float64(0.648)] ensemble 0.654
+CNN-BiLSTM [np.float64(0.606), np.float64(0.627), np.float64(0.603), np.float64(0.617), np.float64(0.623)] ensemble 0.642
+CNN-BiLSTM, gated [np.float64(0.627), np.float64(0.619), np.float64(0.632), np.float64(0.598), np.float64(0.621)] ensemble 0.638
+L-TAE-S [np.float64(0.636), np.float64(0.654), np.float64(0.64), np.float64(0.64), np.float64(0.645)] ensemble 0.643
+L-TAE [np.float64(0.641), np.float64(0.648), np.float64(0.645), np.float64(0.649), np.float64(0.631)] ensemble 0.652
+TabNet (pixel) [np.float64(0.585), np.float64(0.579), np.float64(0.586), np.float64(0.558), np.float64(0.589)] ensemble 0.613
+=== 13:32:32 done
+RUN-20261203-131114-94ad84: exit 0, 1278.5 s, 0 output file(s), env 215a17bc8b28 -> labcoat/runs/RUN-20261203-131114-94ad84.json
+warning: no outputs recorded; pass --out with the files or folders this command writes

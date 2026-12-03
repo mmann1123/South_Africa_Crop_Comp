@@ -4,7 +4,7 @@ Note on reproduction: for the xr_fresh models the re-analysis baseline uses feat
 
 | model | inputs | operator | statistic | order | may | reanalysis | reproduces_published |
 |---|---|---|---|---|---|---|---|
-| TabNet (raw), pixel | raw band x month values as tabular features | holdout column median, then 0 | holdout (target) data | fill, then standardize with the training scaler | included as a feature; filled with 0 (median undefined) | re-scored with the saved checkpoints; no retraining | no: 221 of 2,415 fields differ |
+| TabNet (raw), pixel | raw band x month values as tabular features | holdout column median, then 0 | holdout (target) data | fill, then standardize with the training scaler | included as a feature; filled with 0 (median undefined) | re-scored with the saved checkpoints; no retraining | no: 232 of 2,415 fields differ |
 | L-TAE-S, pixel | raw band x month sequence | 0 (raw reflectance) | none (constant) | fill, then standardize with the training scaler | column dropped | re-scored with the saved checkpoints; no retraining | yes, field for field |
 | L-TAE-S, field | raw band x month sequence | 0 (raw reflectance) | none (constant) | fill, average pixels per field, then standardize | column dropped | re-scored with the saved checkpoints; no retraining | yes, field for field |
 | L-TAE, pixel | raw band x month sequence | 0 (raw reflectance) | none (constant) | fill, then standardize with the training scaler | column dropped | re-scored with the saved checkpoints; no retraining | yes, field for field |

@@ -1,0 +1,35 @@
+{
+ "id": "RUN-20261203-170305-b33579",
+ "experiment": "E-001",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/holdout_fill_check/run_sweep.py",
+  "--script",
+  "seed_sweep_tabnet",
+  "--variant",
+  "trainmed",
+  "--",
+  "--fractions",
+  "1.0",
+  "--subsample-seeds",
+  "42",
+  "--out",
+  "results/sweep_tabnet_trainmed.hi.csv"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "dfac8c6f8227681d6db774d28d427cf266a3af44",
+  "dirty": true,
+  "diff_sha": "bad2dd6f15a7"
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-03T17:03:05",
+ "seconds": 654.6,
+ "exit": 0,
+ "end": "2026-12-03T17:13:59",
+ "outputs": {
+  "experiments/holdout_fill_check/results/sweep_tabnet_trainmed.hi.csv": "f7e67c637bf207c5cda95700641cb15584c22646b3415cbbc652991526f4aef5"
+ }
+}

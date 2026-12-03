@@ -1,7 +1,7 @@
 model,scheme,macro_f1,kappa,accuracy,f1_merged_class
-"TabNet (raw), pixel",5-class,0.6161,0.5326,0.7147,
-"TabNet (raw), pixel",wheat+barley,0.7078,0.6024,0.7652,0.7386
-"TabNet (raw), pixel",all cereals,0.8245,0.6808,0.8319,0.775
+"TabNet (raw), pixel",5-class,0.6131,0.5159,0.6981,
+"TabNet (raw), pixel",wheat+barley,0.697,0.5781,0.7453,0.7297
+"TabNet (raw), pixel",all cereals,0.807,0.6535,0.8153,0.762
 "L-TAE-S, field",5-class,0.5988,0.5142,0.7035,
 "L-TAE-S, field",wheat+barley,0.6815,0.5722,0.7474,0.6706
 "L-TAE-S, field",all cereals,0.8195,0.6729,0.8273,0.7669

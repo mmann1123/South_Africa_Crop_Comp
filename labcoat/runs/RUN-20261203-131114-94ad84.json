@@ -1,0 +1,22 @@
+{
+ "id": "RUN-20261203-131114-94ad84",
+ "experiment": "E-001",
+ "command": [
+  "bash",
+  "experiments/e001/rerun_tabnet_v2.sh"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "dfac8c6f8227681d6db774d28d427cf266a3af44",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "215a17bc8b28",
+ "inputs": {},
+ "start": "2026-12-03T13:11:14",
+ "seconds": 1278.5,
+ "exit": 0,
+ "end": "2026-12-03T13:32:32",
+ "outputs": {}
+}

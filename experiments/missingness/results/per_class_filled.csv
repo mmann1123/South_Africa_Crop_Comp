@@ -1,9 +1,9 @@
 model,class,f1,f1_lo,f1_hi,support
-"TabNet (raw), pixel",Barley,0.5,0.4367,0.5607,192
-"TabNet (raw), pixel",Canola,0.8315,0.7798,0.8786,138
-"TabNet (raw), pixel",Lucerne/Medics,0.8671,0.8535,0.8801,1358
-"TabNet (raw), pixel",Small grain grazing,0.3941,0.3485,0.4378,427
-"TabNet (raw), pixel",Wheat,0.4876,0.4383,0.5344,300
+"TabNet (raw), pixel",Barley,0.5569,0.4975,0.6133,192
+"TabNet (raw), pixel",Canola,0.8074,0.7528,0.8561,138
+"TabNet (raw), pixel",Lucerne/Medics,0.8515,0.8369,0.8655,1358
+"TabNet (raw), pixel",Small grain grazing,0.3995,0.3561,0.4404,427
+"TabNet (raw), pixel",Wheat,0.45,0.3985,0.5,300
 "L-TAE-S, field",Barley,0.4925,0.425,0.5573,192
 "L-TAE-S, field",Canola,0.8273,0.7754,0.873,138
 "L-TAE-S, field",Lucerne/Medics,0.8643,0.8507,0.8774,1358

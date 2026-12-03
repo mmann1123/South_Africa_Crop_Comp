@@ -5,8 +5,8 @@ model,key,short,level,features,family,n_fields,in_region_f1m,oor_pub_f1m,oor_pub
 "L-TAE-S, pixel",ltae_s,L-TAE-S,pixel,raw,deep temporal,2415,0.7722,0.5987,0.5274,0.7126,0.6427,0.6192,0.6653,0.5612,0.7239,0.7387,-0.1735,-0.1295,0.044,0.0298,0.0589,0,3,4
 "Transformer, pixel",transformer,Transformer,pixel,raw,deep temporal,2415,0.781,0.5772,0.5029,0.6936,0.6406,0.6174,0.6633,0.564,0.7247,0.7371,-0.2038,-0.1404,0.0634,0.0444,0.0836,0,5,5
 "TimesNet, pixel",timesnet,TimesNet,pixel,raw,deep temporal,2415,0.7628,0.5651,0.4718,0.6679,0.6328,0.6088,0.6563,0.5471,0.7171,0.723,-0.1977,-0.13,0.0677,0.0499,0.0862,0,7,6
-"TabNet (raw), pixel",tabnet,TabNet (raw),pixel,raw,attentive tabular,2415,0.7329,0.603,0.5363,0.7259,0.6161,0.5922,0.6385,0.5326,0.7051,0.7147,-0.1299,-0.1168,0.0068,-0.0036,0.0173,221,1,7
-"TempCNN, field",tempcnn_field,TempCNN,field,raw,deep temporal,2415,0.6749,0.5355,0.426,0.6232,0.6142,0.5899,0.6372,0.5201,0.7004,0.6948,-0.1394,-0.0607,0.0787,0.0603,0.0976,0,16,8
+"TempCNN, field",tempcnn_field,TempCNN,field,raw,deep temporal,2415,0.6749,0.5355,0.426,0.6232,0.6142,0.5899,0.6372,0.5201,0.7004,0.6948,-0.1394,-0.0607,0.0787,0.0603,0.0976,0,16,7
+"TabNet (raw), pixel",tabnet,TabNet (raw),pixel,raw,attentive tabular,2415,0.7487,0.603,0.5363,0.7259,0.6131,0.5899,0.6356,0.5159,0.6958,0.6981,-0.1457,-0.1356,-0.0158,-0.0265,-0.0051,232,1,8
 "XGBoost, field",xgboost,XGBoost,field,xr_fresh,tree ensemble,2415,0.6957,0.5648,0.4743,0.6969,0.6124,0.5877,0.6354,0.5034,0.6946,0.6973,-0.1309,-0.0833,0.03,0.0144,0.0464,118,8,9
 "LightGBM, field",lgbm,LightGBM,field,xr_fresh,tree ensemble,2415,0.6794,0.5588,0.4526,0.6903,0.6061,0.581,0.6296,0.5036,0.6924,0.7081,-0.1206,-0.0733,0.0473,0.0321,0.0629,0,11,10
 "MiniRocket, pixel",minirocket,MiniRocket,pixel,raw,time-series kernels,2415,0.7224,0.5003,0.3273,0.5226,0.6054,0.5821,0.6276,0.4659,0.6648,0.6472,-0.2221,-0.117,0.1051,0.0869,0.1243,0,22,11

@@ -10,6 +10,7 @@ writeup/TGRS_submission_1/dataport_upload.tar.gz
 deep_learn/src/models/
 deep_learn/src/xgb_tuner/
 deep_learn/src/saved_models_tabnet/
+deep_learn/src/saved_models_tabnet_v2/
 deep_learn/src/Data/
 
 # Python

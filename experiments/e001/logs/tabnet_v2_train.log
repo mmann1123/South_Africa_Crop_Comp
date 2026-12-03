@@ -1,0 +1,239 @@
+[TIMER] Loading data...
+[TIMER] Data loaded: 7540362 rows, 0.8s
+[TIMER] Preprocessing...
+[TIMER] Preprocessing done: 68 features, 12.9s
+[TIMER] Split done: train=4802658, val=1205790, test=1531914, 13.8s
+Class weights (alpha): [0.7302608864423188, 0.9655604937517579, 1.0919249090218288, 0.5310647723202039, 1.6811889384638907]
+
+[TIMER] === Model 1/5 (seed=42) ===
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/tab_models/tab_class.py:25: UserWarning: Device used : cuda
+  super(TabNetClassifier, self).__post_init__()
+🚀 Training new model for seed 42...
+epoch 0  | loss: 0.4552  | val_0_f1_macro: 0.64271 |  0:01:27s
+epoch 1  | loss: 0.22059 | val_0_f1_macro: 0.66568 |  0:02:55s
+epoch 2  | loss: 0.12951 | val_0_f1_macro: 0.67429 |  0:04:19s
+epoch 3  | loss: 0.08658 | val_0_f1_macro: 0.67922 |  0:05:51s
+epoch 4  | loss: 0.0623  | val_0_f1_macro: 0.68702 |  0:07:32s
+epoch 5  | loss: 0.04743 | val_0_f1_macro: 0.67092 |  0:09:09s
+epoch 6  | loss: 0.03757 | val_0_f1_macro: 0.6829  |  0:10:46s
+epoch 7  | loss: 0.03123 | val_0_f1_macro: 0.67831 |  0:12:19s
+epoch 8  | loss: 0.02624 | val_0_f1_macro: 0.67759 |  0:13:45s
+epoch 9  | loss: 0.02337 | val_0_f1_macro: 0.67897 |  0:15:14s
+epoch 10 | loss: 0.02041 | val_0_f1_macro: 0.67122 |  0:16:47s
+epoch 11 | loss: 0.01833 | val_0_f1_macro: 0.66876 |  0:18:24s
+epoch 12 | loss: 0.01668 | val_0_f1_macro: 0.66821 |  0:20:05s
+epoch 13 | loss: 0.01558 | val_0_f1_macro: 0.67262 |  0:21:30s
+epoch 14 | loss: 0.0141  | val_0_f1_macro: 0.67362 |  0:22:58s
+
+Early stopping occurred at epoch 14 with best_epoch = 4 and best_val_0_f1_macro = 0.68702
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+[TIMER] Training done in 1380.1s
+Successfully saved model at /home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/saved_models_tabnet_v2/tabnet_seed_42.zip
+Saved model to /home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/saved_models_tabnet_v2/tabnet_seed_42
+[TIMER] Predicting on val (1205790 samples)...
+[TIMER] Val prediction: 7.6s
+[TIMER] Predicting on test (1531914 samples)...
+[TIMER] Test prediction: 8.9s
+[TIMER] Model 1 total: 1396.8s
+
+[TIMER] === Model 2/5 (seed=101) ===
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/tab_models/tab_class.py:25: UserWarning: Device used : cuda
+  super(TabNetClassifier, self).__post_init__()
+🚀 Training new model for seed 101...
+epoch 0  | loss: 0.45772 | val_0_f1_macro: 0.61939 |  0:01:23s
+epoch 1  | loss: 0.26284 | val_0_f1_macro: 0.6492  |  0:02:50s
+epoch 2  | loss: 0.17527 | val_0_f1_macro: 0.67215 |  0:04:15s
+epoch 3  | loss: 0.12615 | val_0_f1_macro: 0.66768 |  0:05:43s
+epoch 4  | loss: 0.0958  | val_0_f1_macro: 0.67198 |  0:07:08s
+epoch 5  | loss: 0.07387 | val_0_f1_macro: 0.66717 |  0:08:45s
+epoch 6  | loss: 0.06015 | val_0_f1_macro: 0.67588 |  0:10:17s
+epoch 7  | loss: 0.0502  | val_0_f1_macro: 0.66784 |  0:11:47s
+epoch 8  | loss: 0.04176 | val_0_f1_macro: 0.67436 |  0:13:16s
+epoch 9  | loss: 0.03539 | val_0_f1_macro: 0.67691 |  0:14:51s
+epoch 10 | loss: 0.0304  | val_0_f1_macro: 0.67678 |  0:16:23s
+epoch 11 | loss: 0.02725 | val_0_f1_macro: 0.67082 |  0:17:54s
+epoch 12 | loss: 0.02466 | val_0_f1_macro: 0.68144 |  0:19:24s
+epoch 13 | loss: 0.02232 | val_0_f1_macro: 0.68505 |  0:21:03s
+epoch 14 | loss: 0.02073 | val_0_f1_macro: 0.68108 |  0:22:42s
+epoch 15 | loss: 0.01937 | val_0_f1_macro: 0.67697 |  0:24:14s
+epoch 16 | loss: 0.01788 | val_0_f1_macro: 0.68025 |  0:25:44s
+epoch 17 | loss: 0.01635 | val_0_f1_macro: 0.67432 |  0:27:14s
+epoch 18 | loss: 0.01508 | val_0_f1_macro: 0.68353 |  0:28:48s
+epoch 19 | loss: 0.0141  | val_0_f1_macro: 0.67678 |  0:30:26s
+epoch 20 | loss: 0.01262 | val_0_f1_macro: 0.68154 |  0:32:00s
+epoch 21 | loss: 0.01209 | val_0_f1_macro: 0.68072 |  0:33:37s
+epoch 22 | loss: 0.01124 | val_0_f1_macro: 0.67728 |  0:35:11s
+epoch 23 | loss: 0.01074 | val_0_f1_macro: 0.67897 |  0:36:42s
+
+Early stopping occurred at epoch 23 with best_epoch = 13 and best_val_0_f1_macro = 0.68505
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+[TIMER] Training done in 2203.1s
+Successfully saved model at /home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/saved_models_tabnet_v2/tabnet_seed_101.zip
+Saved model to /home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/saved_models_tabnet_v2/tabnet_seed_101
+[TIMER] Predicting on val (1205790 samples)...
+[TIMER] Val prediction: 8.0s
+[TIMER] Predicting on test (1531914 samples)...
+[TIMER] Test prediction: 8.9s
+[TIMER] Model 2 total: 2220.0s
+
+[TIMER] === Model 3/5 (seed=202) ===
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/tab_models/tab_class.py:25: UserWarning: Device used : cuda
+  super(TabNetClassifier, self).__post_init__()
+🚀 Training new model for seed 202...
+epoch 0  | loss: 0.47041 | val_0_f1_macro: 0.63159 |  0:01:31s
+epoch 1  | loss: 0.25774 | val_0_f1_macro: 0.66913 |  0:03:04s
+epoch 2  | loss: 0.16975 | val_0_f1_macro: 0.67124 |  0:04:35s
+epoch 3  | loss: 0.11636 | val_0_f1_macro: 0.67438 |  0:06:07s
+epoch 4  | loss: 0.08248 | val_0_f1_macro: 0.67659 |  0:07:39s
+epoch 5  | loss: 0.06138 | val_0_f1_macro: 0.68014 |  0:09:07s
+epoch 6  | loss: 0.04836 | val_0_f1_macro: 0.68344 |  0:10:38s
+epoch 7  | loss: 0.04    | val_0_f1_macro: 0.68558 |  0:12:09s
+epoch 8  | loss: 0.03348 | val_0_f1_macro: 0.68057 |  0:13:41s
+epoch 9  | loss: 0.02928 | val_0_f1_macro: 0.67803 |  0:15:09s
+epoch 10 | loss: 0.02446 | val_0_f1_macro: 0.6784  |  0:16:41s
+epoch 11 | loss: 0.02204 | val_0_f1_macro: 0.66796 |  0:18:29s
+epoch 12 | loss: 0.01958 | val_0_f1_macro: 0.6798  |  0:20:17s
+epoch 13 | loss: 0.01746 | val_0_f1_macro: 0.67863 |  0:23:15s
+epoch 14 | loss: 0.01574 | val_0_f1_macro: 0.6609  |  0:25:34s
+epoch 15 | loss: 0.01496 | val_0_f1_macro: 0.67227 |  0:28:20s
+epoch 16 | loss: 0.01406 | val_0_f1_macro: 0.67846 |  0:31:04s
+epoch 17 | loss: 0.01315 | val_0_f1_macro: 0.6795  |  0:32:49s
+
+Early stopping occurred at epoch 17 with best_epoch = 7 and best_val_0_f1_macro = 0.68558
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+[TIMER] Training done in 1970.5s
+Successfully saved model at /home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/saved_models_tabnet_v2/tabnet_seed_202.zip
+Saved model to /home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/saved_models_tabnet_v2/tabnet_seed_202
+[TIMER] Predicting on val (1205790 samples)...
+[TIMER] Val prediction: 7.1s
+[TIMER] Predicting on test (1531914 samples)...
+[TIMER] Test prediction: 8.8s
+[TIMER] Model 3 total: 1986.5s
+
+[TIMER] === Model 4/5 (seed=303) ===
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/tab_models/tab_class.py:25: UserWarning: Device used : cuda
+  super(TabNetClassifier, self).__post_init__()
+🚀 Training new model for seed 303...
+epoch 0  | loss: 0.45833 | val_0_f1_macro: 0.635   |  0:02:07s
+epoch 1  | loss: 0.23749 | val_0_f1_macro: 0.65638 |  0:05:15s
+epoch 2  | loss: 0.1523  | val_0_f1_macro: 0.67673 |  0:08:02s
+epoch 3  | loss: 0.10539 | val_0_f1_macro: 0.67507 |  0:11:04s
+epoch 4  | loss: 0.07856 | val_0_f1_macro: 0.66805 |  0:13:14s
+epoch 5  | loss: 0.05883 | val_0_f1_macro: 0.66667 |  0:15:55s
+epoch 6  | loss: 0.04688 | val_0_f1_macro: 0.67055 |  0:17:54s
+epoch 7  | loss: 0.03837 | val_0_f1_macro: 0.65946 |  0:19:25s
+epoch 8  | loss: 0.03286 | val_0_f1_macro: 0.65975 |  0:20:55s
+epoch 9  | loss: 0.02817 | val_0_f1_macro: 0.65126 |  0:22:24s
+epoch 10 | loss: 0.02416 | val_0_f1_macro: 0.65639 |  0:23:58s
+epoch 11 | loss: 0.02191 | val_0_f1_macro: 0.6601  |  0:25:28s
+epoch 12 | loss: 0.01956 | val_0_f1_macro: 0.6612  |  0:27:05s
+
+Early stopping occurred at epoch 12 with best_epoch = 2 and best_val_0_f1_macro = 0.67673
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+[TIMER] Training done in 1626.7s
+Successfully saved model at /home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/saved_models_tabnet_v2/tabnet_seed_303.zip
+Saved model to /home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/saved_models_tabnet_v2/tabnet_seed_303
+[TIMER] Predicting on val (1205790 samples)...
+[TIMER] Val prediction: 9.3s
+[TIMER] Predicting on test (1531914 samples)...
+[TIMER] Test prediction: 9.7s
+[TIMER] Model 4 total: 1645.8s
+
+[TIMER] === Model 5/5 (seed=404) ===
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/tab_models/tab_class.py:25: UserWarning: Device used : cuda
+  super(TabNetClassifier, self).__post_init__()
+🚀 Training new model for seed 404...
+epoch 0  | loss: 0.44416 | val_0_f1_macro: 0.63482 |  0:01:32s
+epoch 1  | loss: 0.23252 | val_0_f1_macro: 0.67307 |  0:03:08s
+epoch 2  | loss: 0.14666 | val_0_f1_macro: 0.66964 |  0:04:39s
+epoch 3  | loss: 0.09748 | val_0_f1_macro: 0.67235 |  0:06:12s
+epoch 4  | loss: 0.06964 | val_0_f1_macro: 0.68519 |  0:07:43s
+epoch 5  | loss: 0.05079 | val_0_f1_macro: 0.67301 |  0:09:13s
+epoch 6  | loss: 0.03926 | val_0_f1_macro: 0.6695  |  0:10:39s
+epoch 7  | loss: 0.03269 | val_0_f1_macro: 0.64978 |  0:12:00s
+epoch 8  | loss: 0.028   | val_0_f1_macro: 0.66738 |  0:13:18s
+epoch 9  | loss: 0.02379 | val_0_f1_macro: 0.66974 |  0:14:43s
+epoch 10 | loss: 0.02025 | val_0_f1_macro: 0.66171 |  0:16:12s
+epoch 11 | loss: 0.01827 | val_0_f1_macro: 0.66466 |  0:17:41s
+epoch 12 | loss: 0.01663 | val_0_f1_macro: 0.66614 |  0:19:11s
+epoch 13 | loss: 0.01533 | val_0_f1_macro: 0.66353 |  0:20:35s
+epoch 14 | loss: 0.01405 | val_0_f1_macro: 0.66802 |  0:22:00s
+
+Early stopping occurred at epoch 14 with best_epoch = 4 and best_val_0_f1_macro = 0.68519
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+[TIMER] Training done in 1321.0s
+Successfully saved model at /home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/saved_models_tabnet_v2/tabnet_seed_404.zip
+Saved model to /home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/saved_models_tabnet_v2/tabnet_seed_404
+[TIMER] Predicting on val (1205790 samples)...
+[TIMER] Val prediction: 6.6s
+[TIMER] Predicting on test (1531914 samples)...
+[TIMER] Test prediction: 10.3s
+[TIMER] Model 5 total: 1338.0s
+Saved preprocessing artifacts to /home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/saved_models_tabnet_v2
+
+[TIMER] Aggregating ensemble predictions...
+[TIMER] Ensemble aggregation done: 0.1s
+[TIMER] Field-level aggregation...
+[TIMER] Field-level aggregation done: 2.7s
+========= [Train Field-Level Evaluation] =========
+Accuracy: 1.0
+F1 Score: 1.0
+Cohen Kappa: 1.0
+Classification Report:
+              precision    recall  f1-score   support
+
+           1       1.00      1.00      1.00       505
+           2       1.00      1.00      1.00       405
+           3       1.00      1.00      1.00       321
+           4       1.00      1.00      1.00      1129
+           5       1.00      1.00      1.00       293
+
+    accuracy                           1.00      2653
+   macro avg       1.00      1.00      1.00      2653
+weighted avg       1.00      1.00      1.00      2653
+
+========= [Validation Field-Level Evaluation] =========
+Accuracy: 0.8072289156626506
+F1 Score: 0.8059371163106416
+Cohen Kappa: 0.7334545967729289
+Classification Report:
+              precision    recall  f1-score   support
+
+           1       0.70      0.68      0.69       127
+           2       0.70      0.70      0.70       114
+           3       0.96      0.86      0.91        84
+           4       0.88      0.93      0.91       282
+           5       0.65      0.61      0.63        57
+
+    accuracy                           0.81       664
+   macro avg       0.78      0.76      0.77       664
+weighted avg       0.81      0.81      0.81       664
+
+========= [Test Field-Level Evaluation] =========
+Accuracy: 0.810843373493976
+F1 Score: 0.810231659433338
+Cohen Kappa: 0.7335190172657426
+Classification Report:
+              precision    recall  f1-score   support
+
+           1       0.58      0.67      0.62       120
+           2       0.74      0.71      0.73       140
+           3       0.92      0.85      0.88       107
+           4       0.92      0.94      0.93       380
+           5       0.65      0.53      0.58        83
+
+    accuracy                           0.81       830
+   macro avg       0.76      0.74      0.75       830
+weighted avg       0.81      0.81      0.81       830
+
+[Registry] Registered: tabtransformer_ensemble_(field-level)_20261203_131017
+  Metrics: {'level': 'test', 'accuracy': 0.810843373493976, 'cohen_kappa': 0.7335190172657426, 'f1_weighted': 0.810231659433338, 'f1_macro': 0.7487148996974515, 'macro_avg': {'precision': 0.7609300692676652, 'recall': 0.7407290831515225, 'f1-score': 0.7487148996974515, 'support': 830.0}, 'weighted_avg': {'precision': 0.8122275320746957, 'recall': 0.810843373493976, 'f1-score': 0.810231659433338, 'support': 830.0}}
+[Report] Saved to /home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/reports/TabTransformer_Ensemble__Field-Level_20261203_131017/
+
+[TIMER] Total script time: 8605.3s (143.4 min)
+RUN-20261203-104648-664a62: exit 0, 8608.2 s, 8 output file(s), env ec8dd25376f5 -> labcoat/runs/RUN-20261203-104648-664a62.json

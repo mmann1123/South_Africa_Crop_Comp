@@ -1,0 +1,9 @@
+Thu Dec  3 10:53:51 AM EST 2026 waiting for TabTransformer_Final_Field.py
+Thu Dec  3 01:10:54 PM EST 2026 training done; propagating v2
+Thu Dec  3 01:10:54 PM EST 2026 rerun_tabnet_v2.sh failed, see experiments/e001/logs/rerun_tabnet_v2.log
+Thu Dec  3 01:11:11 PM EST 2026 waiting for TabTransformer_Final_Field.py
+Thu Dec  3 01:11:11 PM EST 2026 training done; propagating v2
+Thu Dec  3 01:32:32 PM EST 2026 sweeps: moving v1 sweep results aside
+Thu Dec  3 05:13:59 PM EST 2026 sweeps finished
+merged {0.05: 10, 0.1: 10, 0.15: 10, 0.25: 5, 0.5: 5, 0.75: 5, 1.0: 1}
+Thu Dec  3 05:14:02 PM EST 2026 ALL DONE
