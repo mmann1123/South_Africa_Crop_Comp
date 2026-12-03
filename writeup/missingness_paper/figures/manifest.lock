@@ -45,22 +45,22 @@
   "why": "flip rate zero vs median fill (flip_rate_figure.py)"
  },
  "graphical_abstract.pdf": {
-  "sha256": "11807908921dbc5b8b7fc8dfc6b4a3ebfc390f7c2603f7056e487ca3863bba46",
+  "sha256": "f6abd67ba153ebc1f8edf5471bf453d71b94318984307c07a528903e01bf7f25",
   "source": "writeup/missingness_paper/figures/graphical_abstract.pdf",
   "why": "generated from table1_filled.csv and rank_correlations.csv (make_graphical_abstract.py)"
  },
  "graphical_abstract.png": {
-  "sha256": "6241444a413ca718d496d4507157269242ca195751dc428ee9e1647be255af74",
+  "sha256": "e4343f34a39972883f795a2644002c3d5fef16890597ecd56e7c301ed3517222",
   "source": "writeup/missingness_paper/figures/graphical_abstract.png",
   "why": "PNG of the same (make_graphical_abstract.py)"
  },
  "holdout_error_maps_filled.pdf": {
-  "sha256": "84999e8d5423bed7f5b08d2e9940d255259290d775532054a17c437fe288ac76",
+  "sha256": "f05375690dd68179d4b478b5362da5e6b1f2c934312cbbac81ebb5d48a30ed72",
   "source": "experiments/missingness/figures/holdout_error_maps_filled.pdf",
   "why": "every model on the training-median fill (sept_gap_map.py)"
  },
  "learning_curves.pdf": {
-  "sha256": "938c7e80f29a78c128e475cd1c2c1ee1030bb74e8a05b4a188a6d58c53b5ed03",
+  "sha256": "e9bcc156ec7df1cb8d2a8f70f3720a324c2c657be09c7a86198ed3be31659aa8",
   "source": "experiments/missingness/figures/learning_curves.pdf",
   "why": "learning curves on the filled holdout (learning_curves/summarize.py)"
  },
@@ -80,12 +80,12 @@
   "why": "architecture diagram"
  },
  "per_class_f1_filled.pdf": {
-  "sha256": "599d8317202a4e94716dfdbc276969263ba51afe3d23eb43fddb023048b6b510",
+  "sha256": "bddd8fff43030e778dbcd6ec1ea0f4890c4df31adba301e183a50448b60aa60a",
   "source": "experiments/missingness/figures/per_class_f1_filled.pdf",
   "why": "filled predictions (filled_rescoring.py)"
  },
  "sept_gap_error_map.pdf": {
-  "sha256": "f92f3b2754e46b10ad8b2866254784ee4c6ec8f0ce5f6fd6ea8fd2bc74f9f4e1",
+  "sha256": "8876ef666bb15797630a14f980786f200318ec44859d51dca22a205749500d6c",
   "source": "experiments/missingness/figures/sept_gap_error_map.pdf",
   "why": "published vs filled, mechanism figure (sept_gap_map.py)"
  },

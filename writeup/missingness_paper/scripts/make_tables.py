@@ -123,6 +123,9 @@ def tab_gap():
     r27 = rc[rc["n"] == 27].set_index(["x", "y"])["spearman"]
     r25 = rc[rc["n"] == 25].set_index(["x", "y"])["spearman"]
     best = t["oor_filled_f1m"].max()
+    tn = t[(t["short"] == "TabNet (raw)") & (t["level"] == "pixel")]
+    assert len(tn) == 1
+    num("TabNetRerunDiffer", f"{int(tn['orig_fields_differ_from_pub'].iloc[0]):,}".replace(",", "{,}"))
     rows = []
     for _, r in t.iterrows():
         mark = r"$^{\dagger}$" if r["orig_fields_differ_from_pub"] > 0 else ""

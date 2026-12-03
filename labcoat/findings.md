@@ -39,3 +39,5 @@ and a headline finding also needs a review (R-###).
 - audit: labcoat/audits/E-001.json (D1, K5)
 - headline: no
 - date: 2026-12-03
+
+- 2026-12-03 F-003 update: the TabNet v2 retrain (training-only preprocessing, pytorch_tabnet 4.6) gives filled OOR F1m 0.613 (was 0.616), rank 8 (was 7), and paired 5-15% F1m 0.434/0.485/0.507 (v1 0.431/0.483/0.501). The paper's TabNet conclusions are unchanged: it trails the dense networks on the holdout, it is not separable from logistic regression, and it trails logistic regression at low data. The fill delta flipped sign (+0.007 -> -0.016), which no prose cites. Source: experiments/holdout_fill_check/results/fill_comparison.csv, experiments/missingness/learning_curves/paired/results/tabnet.csv
