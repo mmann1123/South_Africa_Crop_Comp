@@ -31,6 +31,19 @@ def main():
         rows.append({"model": MODELS[k].display, "key": k, "level": MODELS[k].level,
                      "in_region_f1m": round(float(r[COL]), 4), "source_file": SRC, "source_column": COL,
                      "source_row": r["Model"], "note": "fill-independent (training tiles miss only May)"})
+    # Pixel TabNet was retrained on 2026-12-03 with its fill and scaler fitted on training fields only
+    # (labcoat E-001); its in-region score comes from that run's report, not the scoring file above.
+    import glob
+    reps = sorted(glob.glob(os.path.join(REPO, "deep_learn", "src", "reports", "TabTransformer_Ensemble__Field-Level_*")))
+    rep = reps[-1] if reps else ""
+    assert os.path.basename(rep)[-15:-7] >= "20261203", f"no v2 pixel TabNet report yet (latest: {rep})"
+    v2 = pd.read_csv(os.path.join(rep, "metrics.csv"))
+    for r in rows:
+        if r["key"] == "tabnet":
+            r.update(in_region_f1m=round(float(v2["f1_macro"].iloc[0]), 4),
+                     source_file=os.path.relpath(os.path.join(rep, "metrics.csv"), REPO), source_column="f1_macro",
+                     source_row=v2["model_name"].iloc[0],
+                     note="v2 retrain (fill and scaler fitted on training fields); fill-independent")
     out = pd.DataFrame(rows).sort_values("key").reset_index(drop=True)
     assert len(out) == 27 and out["in_region_f1m"].notna().all()
     out.to_csv(OUT, index=False)
