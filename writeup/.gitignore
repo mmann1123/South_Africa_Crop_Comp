@@ -1,0 +1,9 @@
+# LaTeX build files (the frozen *_submission folders keep the ones already tracked)
+*.aux
+*.log
+*.blg
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.spl
