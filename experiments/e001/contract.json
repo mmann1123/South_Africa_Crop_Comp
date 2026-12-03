@@ -1,0 +1,107 @@
+{
+  "name": "E-001 holdout audit: the paper's training-median pipeline (L-TAE pixel as the dense raw-sequence pattern, pixel TabNet)",
+  "train_splits": [
+    "train"
+  ],
+  "test_splits": [
+    "holdout"
+  ],
+  "profiles": {
+    "train": "profile_train.csv",
+    "holdout": "profile_holdout.csv"
+  },
+  "pipelines": [
+    {
+      "name": "L-TAE pixel, train_median fill",
+      "source": [
+        "deep_learn/src/Deep Learning/Pixel_Field_Level/ltae_model.py:256-283",
+        "out_of_sample/inference_ltae.py:122-139",
+        "deep_learn/src/missing.py"
+      ],
+      "steps": [
+        {
+          "op": "impute",
+          "path": "train",
+          "operator": "const",
+          "value": 0,
+          "fit_on": "none",
+          "order": 1,
+          "columns": "*"
+        },
+        {
+          "op": "impute",
+          "path": "inference",
+          "operator": "median",
+          "fit_on": "train",
+          "order": 1,
+          "columns": "*"
+        },
+        {
+          "op": "scale",
+          "path": "train",
+          "operator": "standard",
+          "fit_on": "train",
+          "order": 2
+        },
+        {
+          "op": "scale",
+          "path": "inference",
+          "operator": "standard",
+          "fit_on": "train",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "name": "TabNet pixel, train_median fill",
+      "source": [
+        "deep_learn/src/Deep Learning/Pixel_Field_Level/TabTransformer_Final_Field.py:64-88",
+        "out_of_sample/inference_tabnet.py:47-72"
+      ],
+      "note": "fit_on 'all' = every training-region pixel before the FID split, so it includes the in-region validation and test fields; it excludes the holdout tile",
+      "steps": [
+        {
+          "op": "impute",
+          "path": "train",
+          "operator": "median",
+          "fit_on": "all",
+          "order": 1,
+          "columns": "*"
+        },
+        {
+          "op": "impute",
+          "path": "inference",
+          "operator": "median",
+          "fit_on": "train",
+          "order": 1,
+          "columns": "*"
+        },
+        {
+          "op": "scale",
+          "path": "train",
+          "operator": "standard",
+          "fit_on": "all",
+          "order": 2
+        },
+        {
+          "op": "scale",
+          "path": "inference",
+          "operator": "standard",
+          "fit_on": "all",
+          "order": 2
+        }
+      ]
+    }
+  ],
+  "splits": "splits.csv",
+  "holdout": {
+    "type": "spatial",
+    "buffer": 1000
+  },
+  "ack": {
+    "D2:L-TAE pixel, train_median fill": "D-001",
+    "D4:*": "D-002",
+    "K1": "D-003",
+    "K3": "D-003"
+  }
+}
