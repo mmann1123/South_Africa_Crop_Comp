@@ -54,27 +54,25 @@ def main():
     args = ap.parse_args()
     print(f"TabNet sweep: batch={args.batch_size}, vbs={args.virtual_batch_size}, train_seed={TRAIN_SEED}")
 
-    # ---- load + preprocess train pixels once (mirrors train_tabnet_pixel.py) ----
+    # ---- load train pixels once; the fill and scaler are fitted per draw (below) ----
+    # Until 2026-12-03 the median fill and scaler were fitted here on every training-region pixel,
+    # so a 5% draw saw statistics of the other 95% of training fields and of the in-region test
+    # fields (labcoat audit E-001). They are now fitted on each draw's training fields only.
     print("Loading train pixels...")
     df = pd.read_parquet(MERGED_DL_PATH).drop(columns=["May"], errors="ignore")
     exclude = {"id", "point", "fid", "crop_id", "crop_name"}
     numeric_cols = [c for c in df.select_dtypes(include=[np.number]).columns if c not in exclude]
-    df[numeric_cols] = df[numeric_cols].fillna(df[numeric_cols].median()).fillna(0)
     if "Type" in df.columns:
         df = pd.get_dummies(df, columns=["Type"])
     one_hot = [c for c in df.columns if c.startswith("Type_")]
     feature_columns = numeric_cols + one_hot
-    scaler = StandardScaler()
-    df[numeric_cols] = scaler.fit_transform(df[numeric_cols])
-    df[numeric_cols] = df[numeric_cols].replace([np.inf, -np.inf], 0).fillna(0)
-    features = df[feature_columns].astype(np.float32)
     le = LabelEncoder(); df["crop_label"] = le.fit_transform(df["crop_id"])
     targets = df["crop_label"].values
     train_fids, val_fids, test_fids = get_fid_split_dl(df)
-    val_mask = df["fid"].isin(val_fids)
-    X_val, y_val = features[val_mask].values, targets[val_mask]
+    val_mask = df["fid"].isin(val_fids).values
+    y_val = targets[val_mask]
 
-    # ---- holdout, preprocessed once (mirrors predict_oos.predict_tabnet) ----
+    # ---- holdout, loaded once (mirrors predict_oos.predict_tabnet); scaled per draw ----
     print("Loading holdout pixels...")
     dt = pd.read_parquet(MERGED_DL_TEST_PATH)
     if "Type" in dt.columns:
@@ -83,13 +81,23 @@ def main():
         if c not in dt.columns:
             dt[c] = 0
     present_numeric = [c for c in numeric_cols if c in dt.columns]
+    # the published rule; a no-op on the training-median-filled holdout (--variant trainmed)
     dt[present_numeric] = dt[present_numeric].fillna(dt[present_numeric].median()).fillna(0)
-    dt[numeric_cols] = scaler.transform(dt[numeric_cols])
-    dt[numeric_cols] = dt[numeric_cols].replace([np.inf, -np.inf], 0).fillna(0)
-    Xtest = dt[feature_columns].astype(np.float32).values
     test_fids_arr = dt["fid"].values
     gt = {f["properties"]["fid"]: f["properties"]["crop_name"]
           for f in json.load(open(TEST_LABELS_GEOJSON))["features"]}
+
+    def preprocess(tmask):
+        """Fill and scale train, val and holdout with statistics of the draw's training fields."""
+        med = df.loc[tmask, numeric_cols].median()
+        scaler = StandardScaler().fit(df.loc[tmask, numeric_cols].fillna(med).fillna(0))
+        def tr(frame, rows=None):
+            x = frame.loc[rows, numeric_cols] if rows is not None else frame[numeric_cols]
+            x = pd.DataFrame(scaler.transform(x.fillna(med).fillna(0)), columns=numeric_cols, index=x.index)
+            x = x.replace([np.inf, -np.inf], 0).fillna(0)
+            oh = (frame.loc[rows, one_hot] if rows is not None else frame[one_hot]).astype(np.float32)
+            return pd.concat([x, oh], axis=1)[feature_columns].astype(np.float32).values
+        return tr(df, tmask), tr(df, val_mask), tr(dt)
 
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
     if not os.path.exists(args.out):
@@ -100,8 +108,9 @@ def main():
         for sseed in args.subsample_seeds:
             t0 = time.time()
             sub = subsample_train_fids(df, train_fids, frac, seed=sseed)
-            tmask = df["fid"].isin(sub)
-            X_train, y_train = features[tmask].values, targets[tmask]
+            tmask = df["fid"].isin(sub).values
+            X_train, X_val, Xtest = preprocess(tmask)
+            y_train = targets[tmask]
             cc = np.maximum(np.bincount(y_train, minlength=len(le.classes_)).astype(np.float64), 1.0)
             alpha = torch.tensor((1.0 / cc) / (1.0 / cc).sum() * len(le.classes_), dtype=torch.float32)
             print(f"\n=== tabnet_pixel frac={frac} sseed={sseed} | train {tmask.sum()} px ===")
