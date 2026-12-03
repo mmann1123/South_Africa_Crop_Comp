@@ -47,7 +47,10 @@ TEST_PATCHES_GEOJSON_PATH = os.path.join(DATA_OUTPUT_DIR, "test_patches.geojson"
 MODEL_DIR = os.path.join(WORKING_DIR, "models")
 XGB_TUNER_DIR = os.path.join(WORKING_DIR, "xgb_tuner")
 LGBM_TUNER_DIR = os.path.join(WORKING_DIR, "lgbm_tuner")
-TABNET_DIR = os.path.join(WORKING_DIR, "saved_models_tabnet")
+# Pixel TabNet. v2 (2026-12-03): fill medians and scaler fitted on training fields only (labcoat E-001).
+# The February checkpoints that produced the published predictions stay in TABNET_DIR_PUBLISHED.
+TABNET_DIR = os.path.join(WORKING_DIR, "saved_models_tabnet_v2")
+TABNET_DIR_PUBLISHED = os.path.join(WORKING_DIR, "saved_models_tabnet")
 TABNET_FIELD_DIR = os.path.join(WORKING_DIR, "saved_models_tabnet_field")
 TABNET_TEMPORAL_FIELD_DIR = os.path.join(WORKING_DIR, "saved_models_tabnet_temporal_field")
 REPORTS_DIR = os.path.join(WORKING_DIR, "reports")

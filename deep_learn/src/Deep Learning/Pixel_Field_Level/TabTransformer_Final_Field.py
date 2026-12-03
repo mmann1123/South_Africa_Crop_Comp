@@ -17,7 +17,7 @@ from sklearn.preprocessing import LabelEncoder, StandardScaler
 from sklearn.metrics import accuracy_score, f1_score, cohen_kappa_score, classification_report, confusion_matrix
 import torch.nn as nn
 import torch.nn.functional as F
-from pytorch_tabnet.tab_model import TabNetClassifier
+from pytorch_tabnet import TabNetClassifier  # 4.6 path; tab_model is gone
 from pytorch_tabnet.metrics import Metric
 import matplotlib.pyplot as plt
 import seaborn as sns
@@ -30,7 +30,8 @@ class WeightedFocalLoss(nn.Module):
         self.alpha = alpha
         self.gamma = gamma
 
-    def forward(self, input, target):
+    def forward(self, input, target, weight=None):
+        # pytorch_tabnet 4.6 passes weight=; ignored, the class weights are our own alpha
         alpha = self.alpha.to(input.device)
         ce = F.cross_entropy(input, target, reduction='none')
         pt = torch.exp(-ce)
@@ -45,7 +46,12 @@ class F1MacroMetric(Metric):
         self._name = "f1_macro"
         self._maximize = True
 
-    def __call__(self, y_true, y_score):
+    def __call__(self, y_true, y_score, *args, **kwargs):
+        # pytorch_tabnet 4.6 passes torch tensors
+        if hasattr(y_score, "detach"):
+            y_score = y_score.detach().cpu().numpy()
+        if hasattr(y_true, "detach"):
+            y_true = y_true.detach().cpu().numpy()
         preds = np.argmax(y_score, axis=1)
         return f1_score(y_true, preds, average='macro')
 
@@ -56,13 +62,27 @@ df = pd.read_parquet(MERGED_DL_PATH)
 df = df.drop(columns=['May'], errors='ignore')
 print(f"[TIMER] Data loaded: {len(df)} rows, {time.time()-t0:.1f}s")
 
-# =================== Step 2: Preprocess ===================
+# =================== Step 2: Fid-Wise Split ===================
+# The split comes first so that the fill medians and the scaler below are fitted on training
+# fields only (labcoat audit E-001, F-003). Until 2026-12-03 both were fitted on every pixel of
+# the training region, in-region validation and test fields included; the split itself is
+# unchanged (it depends only on the fid order).
+t2 = time.time()
+unique_fids = df['fid'].unique()
+trainval_fids, test_fids = train_test_split(unique_fids, test_size=0.2, random_state=42)
+train_fids, val_fids = train_test_split(trainval_fids, test_size=0.2, random_state=42)
+
+train_mask = df['fid'].isin(train_fids)
+val_mask = df['fid'].isin(val_fids)
+test_mask = df['fid'].isin(test_fids)
+
+# =================== Step 3: Preprocess (fitted on training fields) ===================
 t1 = time.time()
 print("[TIMER] Preprocessing...")
 exclude_cols = {'id', 'point', 'fid', 'crop_id', 'crop_name'}
 numeric_cols = [col for col in df.select_dtypes(include=[np.number]).columns if col not in exclude_cols]
-# Fill NaN with median, then fill remaining NaN (all-NaN columns) with 0
-df[numeric_cols] = df[numeric_cols].fillna(df[numeric_cols].median())
+# Fill NaN with training-field medians, then fill remaining NaN (all-NaN columns) with 0
+df[numeric_cols] = df[numeric_cols].fillna(df.loc[train_mask, numeric_cols].median())
 df[numeric_cols] = df[numeric_cols].fillna(0)
 
 if 'Type' in df.columns:
@@ -72,7 +92,8 @@ one_hot_cols = [col for col in df.columns if col.startswith('Type_')]
 feature_columns = numeric_cols + one_hot_cols
 
 scaler = StandardScaler()
-df[numeric_cols] = scaler.fit_transform(df[numeric_cols])
+scaler.fit(df.loc[train_mask, numeric_cols])
+df[numeric_cols] = scaler.transform(df[numeric_cols])
 # Handle any NaN/inf from zero-variance columns after scaling
 df[numeric_cols] = df[numeric_cols].replace([np.inf, -np.inf], 0).fillna(0)
 
@@ -81,16 +102,6 @@ label_encoder = LabelEncoder()
 df['crop_label'] = label_encoder.fit_transform(df['crop_id'])
 targets = df['crop_label'].values
 print(f"[TIMER] Preprocessing done: {len(feature_columns)} features, {time.time()-t1:.1f}s")
-
-# =================== Step 3: Fid-Wise Split ===================
-t2 = time.time()
-unique_fids = df['fid'].unique()
-trainval_fids, test_fids = train_test_split(unique_fids, test_size=0.2, random_state=42)
-train_fids, val_fids = train_test_split(trainval_fids, test_size=0.2, random_state=42)
-
-train_mask = df['fid'].isin(train_fids)
-val_mask = df['fid'].isin(val_fids)
-test_mask = df['fid'].isin(test_fids)
 
 X_train, y_train = features[train_mask].values, targets[train_mask]
 X_val, y_val = features[val_mask].values, targets[val_mask]
