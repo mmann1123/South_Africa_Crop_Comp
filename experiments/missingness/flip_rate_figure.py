@@ -35,10 +35,10 @@ if __name__ == "__main__":
         axes[1].bar(x + (k - 0.5) * w, [r.f1m for r in f], w, color=col[bb], label=BB[bb],
                     yerr=[[r.f1m - r.ci_lo for r in f], [r.ci_hi - r.f1m for r in f]], capsize=2)
     axes[0].set_ylabel("Pixel predictions changed by the fill (%)", fontsize=9)
-    axes[0].set_title("(a) Sensitivity to a zero-filled September", fontsize=10)
+    axes[0].set_title("(a) Sensitivity to a zero-filled cloudy month", fontsize=10)
     axes[1].set_ylabel("Holdout macro-F1, zero fill", fontsize=9)
     axes[1].set_ylim(0.45, 0.70)
-    axes[1].set_title("(b) Accuracy with the zero-filled September", fontsize=10)
+    axes[1].set_title("(b) Accuracy with the zero-filled cloudy month", fontsize=10)
     for ax in axes:
         ax.set_xticks(x, [s.replace(" + ", "\n+ ") for s in ARMS], fontsize=8.5)
     axes[0].legend(fontsize=8, frameon=False)

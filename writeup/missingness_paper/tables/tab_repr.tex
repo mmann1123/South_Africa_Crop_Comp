@@ -18,6 +18,6 @@ Raw reflectance (band $\times$ month) & Out-of-region & 0.591 & 0.686 & 0.502 & 
 \end{tabular}
 \par\vspace{3pt}
 \begin{minipage}{\linewidth}\footnotesize
-Field-level XGBoost with the same tuning on the two input representations, both scored with native missing-value handling and no fill: the raw-reflectance model reads the holdout's missing September through XGBoost's missing-value branch, the \texttt{xr\_fresh} statistics are computed on the nine observed months. The field XGBoost of Table~\ref{tab:gap} is a separately tuned configuration on the same statistics; its filled column uses features rebuilt from the training-median-filled series. The raw model was not re-run under a fill.
+Field-level XGBoost with the same tuning on the two input representations, both scored with native missing-value handling and no fill: the raw-reflectance model reads the holdout's missing cloudy month through XGBoost's missing-value branch, the \texttt{xr\_fresh} statistics are computed on the nine observed months. The field XGBoost of Table~\ref{tab:gap} is a separately tuned configuration on the same statistics; its filled column uses features rebuilt from the training-median-filled series. The raw model was not re-run under a fill.
 \end{minipage}
 \end{table}

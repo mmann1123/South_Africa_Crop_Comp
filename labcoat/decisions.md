@@ -25,3 +25,9 @@
 - alternatives: drop 187813 (moves any model's macro-F1 by at most 0.0005); drop the 123 fields within 1 km (all models down 0.0006 to 0.013, Spearman 0.995 with the full ranking)
 - evidence: experiments/e001/field_overlap.csv, experiments/e001/overlap_sensitivity.csv, F-001, F-002
 - revisit-if: a reviewer raises spatial leakage, or a claim rests on a macro-F1 difference under 0.015
+
+## D-004 2026-12-03 Call the missing month "the cloudy month" in the paper
+- decision: name the gap generically ("the cloudy month"; observed and gap fields) and state once that it is September here, early spring in the Southern Hemisphere; macro and file names keep "Sept"
+- alternatives: keep "September" throughout (reads as a regional peculiarity)
+- evidence: user request 2026-12-03; article.tex, supplement.tex, make_tables.py, figure scripts
+- revisit-if: a reviewer finds the generic term ambiguous next to the month-injection results, which name calendar months

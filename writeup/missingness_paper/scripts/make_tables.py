@@ -144,9 +144,9 @@ def tab_gap():
             r"\textbf{Model} & \textbf{Level} & \textbf{Features} & \textbf{F1$_m$} & \textbf{F1$_m$, native fill} & "
             r"\textbf{F1$_m$, filled} & \textbf{95\% CI} & \textbf{Gap} & \textbf{$\kappa$} & \textbf{wF1} & \textbf{Rank, native}"]
     note = (r"Rows sorted by filled OOR F1$_m$. \emph{Native fill}: each pipeline's own handling of the holdout's missing "
-            r"September (zero for the raw-sequence and patch models, the holdout's own medians for pixel TabNet, "
+            r"cloudy month (zero for the raw-sequence and patch models, the holdout's own medians for pixel TabNet, "
             r"NaN-aware statistics for the \texttt{xr\_fresh} models; Supplementary Table~\Sref{stab:fill}); these are the values of the withdrawn earlier "
-            r"version of this study. \emph{Filled}: September filled from training-tile medians in every pipeline, no retraining. "
+            r"version of this study. \emph{Filled}: cloudy month filled from training-tile medians in every pipeline, no retraining. "
             r"CI: percentile field bootstrap, $B = 10{,}000$. Gap: filled OOR minus in-region F1$_m$. $\kappa$ and wF1 on the filled "
             r"inputs. Spearman rank correlation across the 27 models: in-region vs native "
             + f(r27[("in_region_f1m", "oor_pub_f1m")], 2) + ", in-region vs filled " + f(r27[("in_region_f1m", "oor_filled_f1m")], 2)
@@ -237,7 +237,7 @@ def tab_repr():
             rows.append(" & ".join([lab[rep], split[sp], f(r["f1m"]), f(r["wf1"]), f(r["kappa"]), f(r["acc"]), f"{int(r['n']):,}"]))
             num(("Raw" if rep == "raw_reflectance" else "Xr") + ("Inreg" if sp == "in_region" else "Oor") + "Xgb", f(r["f1m"]))
     note = (r"Field-level XGBoost with the same tuning on the two input representations, both scored with native missing-value "
-            r"handling and no fill: the raw-reflectance model reads the holdout's missing September through XGBoost's missing-value "
+            r"handling and no fill: the raw-reflectance model reads the holdout's missing cloudy month through XGBoost's missing-value "
             r"branch, the \texttt{xr\_fresh} statistics are computed on the nine observed months. The field XGBoost of Table~\ref{tab:gap} "
             r"is a separately tuned configuration on the same statistics; its filled column uses features rebuilt from the "
             r"training-median-filled series. The raw model was not re-run under a fill.")
@@ -382,7 +382,7 @@ def stab_fill_sheet():
     s = header("stab_fill_sheet", ["fill_sheet", "table1"])
     s += (r"\begin{landscape}" "\n" r"\scriptsize" "\n" r"\setlength{\tabcolsep}{4pt}" "\n"
           r"\begin{longtable}{p{3.0cm}p{4.2cm}p{2.6cm}p{4.0cm}p{3.2cm}p{3.2cm}}" "\n"
-          r"\caption{Fill sheet: how each pipeline handled the holdout's missing September in the earlier version, and whether the re-run reproduces the published predictions}\label{stab:fill}\\" "\n"
+          r"\caption{Fill sheet: how each pipeline handled the holdout's missing cloudy month in the earlier version, and whether the re-run reproduces the published predictions}\label{stab:fill}\\" "\n"
           r"\toprule" "\n"
           r"\textbf{Model} & \textbf{Fill operator (native)} & \textbf{Statistic source} & \textbf{Order relative to scaling} & \textbf{May (missing everywhere)} & \textbf{Re-run reproduces published} \\" "\n"
           r"\midrule" "\n" r"\endfirsthead" "\n"
@@ -392,7 +392,7 @@ def stab_fill_sheet():
     s += " \\\\\n".join(rows) + " \\\\\n"
     s += (r"\end{longtable}" "\n"
           r"\par\vspace{3pt}" "\n" r"\begin{minipage}{\linewidth}\footnotesize" "\n"
-          r"Every model was re-scored on the holdout with September filled from training-tile medians (training-patch column medians "
+          r"Every model was re-scored on the holdout with the cloudy month filled from training-tile medians (training-patch column medians "
           r"for the patch CNNs; features rebuilt from the filled series for the \texttt{xr\_fresh} models) with no retraining and no "
           r"holdout statistic. The last column reports whether re-running the native rule reproduces the published prediction file "
           r"field for field; differences for the classical models come from library versions and the pixel TabNet checkpoints "
@@ -429,7 +429,7 @@ def stab_fill_sweep():
     cost = z.groupby("family")["delta"].mean()
     xr_key = next((k for k in cost.index if "xr" in str(k).lower()), None)
     raw_key = next((k for k in cost.index if "raw" in str(k).lower()), None)
-    note = (r"(a) Out-of-region F1$_m$ of every model under five fills of the holdout's missing September, no retraining; "
+    note = (r"(a) Out-of-region F1$_m$ of every model under five fills of the holdout's missing cloudy month, no retraining; "
             r"\emph{native} is each pipeline's own rule (blank where the native rule is one of the other columns). The last row is the Spearman "
             r"correlation of each column's ranking with the training-median ranking. The median per-model range across the four "
             r"in-range fills is " + f(spread.median(), 3) + r". (b) Zero fill against training-median fill applied to the same model: "
@@ -459,7 +459,7 @@ def stab_step_deletion():
     head = [r" & \multicolumn{3}{c}{\textbf{F1$_m$}} & \multicolumn{2}{c}{\textbf{Deletion minus zero}} & \multicolumn{2}{c}{\textbf{Deletion minus training median}} \\ \cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}",
             r"\textbf{Model} & deletion & zero fill & training median & $\Delta$ & 95\% CI & $\Delta$ & 95\% CI"]
     pct = d["pixels_with_a_deleted_step_pct"].iloc[0]
-    note = (r"Attention models scored with the missing September removed from the input sequence (the step masked out of attention, "
+    note = (r"Attention models scored with the missing cloudy month removed from the input sequence (the step masked out of attention, "
             r"no value substituted), inference only, against the two fills; " + f(pct, 1) + r"\% of holdout pixels lose one step. "
             r"Paired field bootstrap CIs, $B = 10{,}000$.")
     table("stab_step_deletion", ["step_deletion"], "stab:stepdel", "Inference-time step deletion versus fills", "lccccccc", head, rows, note, resize=True)
@@ -497,7 +497,7 @@ def tab_dropout():
             krows.append(" & ".join([bl, fll] + cells))
     note = (r"Three backbones retrained in a $2 \times 2$ design: month dropout at training time (random months of the input blanked) "
             r"on or off, and a sparse channel gate (sparsemax) or none; five-seed ensembles; out-of-region F1$_m$ with the holdout's "
-            r"September zero-filled or training-median-filled. (b) Paired field-bootstrap contrasts ($B = 10{,}000$), bold where the CI "
+            r"cloudy month zero-filled or training-median-filled. (b) Paired field-bootstrap contrasts ($B = 10{,}000$), bold where the CI "
             r"excludes zero: the dropout effect within each gate arm, the gate effect within each dropout arm, and the interaction.")
     panel_table("tab_dropout", ["dropout_cells", "dropout_contrasts"], "tab:dropout", "Month dropout and the sparse gate",
                 [("F1$_m$ [95\\% CI] per cell", "llcccc",
@@ -638,18 +638,18 @@ def stab_sept_zone():
                                      f"{sg(c['coef'], 2)} {ci(c['ci_lo'], c['ci_hi'], 2)}"]))
     sh = zs.set_index("zone_8_16km")["sept_missing_any_share"]
     note = (r"(a) Percent of holdout fields classified correctly, split by whether the field lies 8 to 16 km from the training tiles "
-            r"(the earlier version's error zone) and whether any of its pixels lack September; $n$ = "
+            r"(the earlier version's error zone) and whether any of its pixels lack the cloudy month; $n$ = "
             + ", ".join(f"{int(zn[(zz, ss)]):,}" for zz in (False, True) for ss in (False, True)) +
-            r" fields in column order. September is missing for " + f(100 * sh[True], 0) + r"\% of fields inside the zone and "
+            r" fields in column order. The cloudy month is missing for " + f(100 * sh[True], 0) + r"\% of fields inside the zone and "
             + f(100 * sh[False], 0) + r"\% outside. (b) Logistic regression of field correctness on distance (per 10 km) with crop fixed "
-            r"effects, without and with the field's September-missing pixel share; coefficients in log-odds with 95\% CIs.")
+            r"effects, without and with the field's share of pixels missing the cloudy month; coefficients in log-odds with 95\% CIs.")
     panel_table("stab_sept_zone", ["sept_gap_zone", "sept_gap_logit", "sept_gap_zone_share"], "stab:zone",
-                "The 8 to 16 km error zone is the September gap",
+                "The 8 to 16 km error zone is the cloudy-month gap",
                 [("Percent correct", "llcccc",
                   [r" & & \multicolumn{2}{c}{\textbf{Outside zone}} & \multicolumn{2}{c}{\textbf{Inside zone}} \\ \cmidrule(lr){3-4}\cmidrule(lr){5-6}",
-                   r"\textbf{Model} & \textbf{Inputs} & Sept.\ observed & Sept.\ missing & Sept.\ observed & Sept.\ missing"], rows),
+                   r"\textbf{Model} & \textbf{Inputs} & observed & gap & observed & gap"], rows),
                  ("Logit coefficients", "llccc",
-                  r"\textbf{Model} & \textbf{Inputs} & distance, alone & distance, with Sept.\ share & Sept.\ share", lrows)],
+                  r"\textbf{Model} & \textbf{Inputs} & distance, alone & distance, with gap share & gap share", lrows)],
                 note, size=r"\scriptsize", resize=True)
     num("ZoneSeptShareIn", f(100 * sh[True], 0)); num("ZoneSeptShareOut", f(100 * sh[False], 0))
     dense = ["L-TAE", "CNN-BiLSTM", "TempCNN"]
@@ -670,13 +670,13 @@ def stab_sept_subset():
     rho_mis = spearmanr(d["all_f1m"], d["sept_missing_f1m"])[0]
     rho_om = spearmanr(d["sept_observed_f1m"], d["sept_missing_f1m"])[0]
     note = (r"The native-fill (published) predictions scored on all " + f"{int(r0['all_n']):,}" + r" holdout fields, on the "
-            + f"{int(r0['sept_observed_n']):,}" + r" fields with September observed in every pixel and on the "
-            + f"{int(r0['sept_missing_n']):,}" + r" with September missing in at least one pixel; no imputation enters this check. "
-            r"Field-bootstrap CIs, $B = 10{,}000$. Spearman correlation of the all-field ranking with the September-observed ranking "
-            + f(rho_obs, 2) + ", with the September-missing ranking " + f(rho_mis, 2) + "; observed vs missing " + f(rho_om, 2) + ".")
+            + f"{int(r0['sept_observed_n']):,}" + r" observed fields (cloudy month observed in every pixel) and on the "
+            + f"{int(r0['sept_missing_n']):,}" + r" gap fields (cloudy month missing in at least one pixel); no imputation enters this check. "
+            r"Field-bootstrap CIs, $B = 10{,}000$. Spearman correlation of the all-field ranking with the observed-field ranking "
+            + f(rho_obs, 2) + ", with the gap-field ranking " + f(rho_mis, 2) + "; observed vs missing " + f(rho_om, 2) + ".")
     head = [r" & \multicolumn{3}{c}{\textbf{F1$_m$ [95\% CI]}} & \multicolumn{3}{c}{\textbf{Rank}} \\ \cmidrule(lr){2-4}\cmidrule(lr){5-7}",
-            r"\textbf{Model} & all fields & Sept.\ observed & Sept.\ missing & all & obs. & miss."]
-    table("stab_sept_subset", ["subset_bootstrap"], "stab:subset", "Native-fill predictions on September-observed and September-missing fields",
+            r"\textbf{Model} & all fields & observed & gap & all & obs. & gap"]
+    table("stab_sept_subset", ["subset_bootstrap"], "stab:subset", "Native-fill predictions on observed and gap fields",
           "lccc ccc", head, rows, note, size=r"\scriptsize")
     num("SeptObsFields", f"{int(r0['sept_observed_n']):,}"); num("SeptMissFields", f"{int(r0['sept_missing_n']):,}")
     num("SpearmanAllObs", f(rho_obs, 2)); num("SpearmanAllMiss", f(rho_mis, 2)); num("SpearmanObsMiss", f(rho_om, 2))
@@ -811,7 +811,7 @@ def stab_injection():
     num("InjNonDropoutModels", str(dz["model"].nunique()))
     note = (r"One month at a time is made missing for every pixel of the training-region test split (in-region) and of the holdout, and "
             r"the saved models are re-scored without retraining. Zero: the month set to zero reflectance before scaling, as the native "
-            r"rule did for September; training median: filled from training-tile medians; deletion: the step removed from the "
+            r"rule did for the cloudy month; training median: filled from training-tile medians; deletion: the step removed from the "
             r"sequence (attention models only). Entries are F1$_m$ minus the no-injection baseline, averaged over the ten injected "
             r"months, with the worst month for the zero treatment and October for the in-range treatments. For models trained without "
             r"month dropout the zero treatment costs " + f(-nd["zero_mean"].max(), 2) + " to " + f(-nd["zero_mean"].min(), 2) + r" macro-F1 on average and "

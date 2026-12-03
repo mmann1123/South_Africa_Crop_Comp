@@ -133,7 +133,7 @@ def per_class_figure(pc):
                error_kw=dict(elinewidth=0.9, capsize=1.8, ecolor="0.3"))
     ax.set_xticks(x)
     ax.set_xticklabels(CLASSES, rotation=15, ha="right")
-    ax.set_ylabel("Out-of-region F1 (September filled)")
+    ax.set_ylabel("Out-of-region F1 (cloudy month filled)")
     ax.set_ylim(0, 1)
     ax.grid(axis="y")
     ax.set_axisbelow(True)

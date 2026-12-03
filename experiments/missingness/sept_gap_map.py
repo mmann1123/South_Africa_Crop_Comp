@@ -107,7 +107,7 @@ def main():
                           orientation="horizontal", ticks=[0, 0.5, 1])
         cb.ax.tick_params(labelsize=7)
         cb.set_label("Share of field's pixels missing", fontsize=7)
-        ax.set_title(f"(a) September missing ({100 * te.sept_any.mean():.0f}% of fields)", fontsize=10)
+        ax.set_title(f"(a) Cloudy month (September) missing ({100 * te.sept_any.mean():.0f}% of fields)", fontsize=10)
 
     def draw_model(ax, lab, tag, letter):
         g = te.set_index("fid").join(ok[(lab, tag)])

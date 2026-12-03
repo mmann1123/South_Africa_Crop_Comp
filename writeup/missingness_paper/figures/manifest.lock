@@ -40,17 +40,17 @@
   "why": "fill-independent: label counts"
  },
  "flip_rate.pdf": {
-  "sha256": "10518b38074a6172e7f871946a0c5091a94eee690cf1d6b0d344f647182fa2be",
+  "sha256": "f76e9b15b05a289857b3216450ed0b2ade6944f621add543d1132764d254e8e6",
   "source": "experiments/missingness/figures/flip_rate.pdf",
   "why": "flip rate zero vs median fill (flip_rate_figure.py)"
  },
  "graphical_abstract.pdf": {
-  "sha256": "e02ee29bc87dc772fc3468c11d6cba79a2dd4965a60b3b22948e6ac205d69ed1",
+  "sha256": "11807908921dbc5b8b7fc8dfc6b4a3ebfc390f7c2603f7056e487ca3863bba46",
   "source": "writeup/missingness_paper/figures/graphical_abstract.pdf",
   "why": "generated from table1_filled.csv and rank_correlations.csv (make_graphical_abstract.py)"
  },
  "graphical_abstract.png": {
-  "sha256": "7f4d09ff3feb4084cef27f4e640702bcf4bce6bba5dce138673b17fac3c206ca",
+  "sha256": "6241444a413ca718d496d4507157269242ca195751dc428ee9e1647be255af74",
   "source": "writeup/missingness_paper/figures/graphical_abstract.png",
   "why": "PNG of the same (make_graphical_abstract.py)"
  },

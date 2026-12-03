@@ -4,14 +4,14 @@
 \centering
 \scriptsize
 \setlength{\tabcolsep}{4pt}
-\caption{The 8 to 16 km error zone is the September gap}
+\caption{The 8 to 16 km error zone is the cloudy-month gap}
 \label{stab:zone}
 \par\smallskip\noindent(a) Percent correct\par\smallskip
 \resizebox{\linewidth}{!}{%
 \begin{tabular}{llcccc}
 \toprule
  & & \multicolumn{2}{c}{\textbf{Outside zone}} & \multicolumn{2}{c}{\textbf{Inside zone}} \\ \cmidrule(lr){3-4}\cmidrule(lr){5-6} \\
-\textbf{Model} & \textbf{Inputs} & Sept.\ observed & Sept.\ missing & Sept.\ observed & Sept.\ missing \\
+\textbf{Model} & \textbf{Inputs} & observed & gap & observed & gap \\
 \midrule
 L-TAE & native fill & 71 & 50 & 71 & 45 \\
 L-TAE & training median & 71 & 82 & 71 & 76 \\
@@ -31,7 +31,7 @@ XGBoost (field) & training median & 70 & 76 & 68 & 66 \\
 \resizebox{\linewidth}{!}{%
 \begin{tabular}{llccc}
 \toprule
-\textbf{Model} & \textbf{Inputs} & distance, alone & distance, with Sept.\ share & Sept.\ share \\
+\textbf{Model} & \textbf{Inputs} & distance, alone & distance, with gap share & gap share \\
 \midrule
 L-TAE & native fill & $-0.32$ $[-0.45, -0.20]$ & $-0.01$ $[-0.16, 0.14]$ & $-1.50$ $[-1.70, -1.29]$ \\
 L-TAE & training median & $-0.12$ $[-0.28, 0.04]$ & $-0.13$ $[-0.29, 0.04]$ & $+0.02$ $[-0.21, 0.26]$ \\
@@ -49,6 +49,6 @@ XGBoost (field) & training median & $-0.07$ $[-0.22, 0.07]$ & $+0.05$ $[-0.11, 0
 \end{tabular}}
 \par\vspace{3pt}
 \begin{minipage}{\linewidth}\footnotesize
-(a) Percent of holdout fields classified correctly, split by whether the field lies 8 to 16 km from the training tiles (the earlier version's error zone) and whether any of its pixels lack September; $n$ = 1,136, 392, 216, 671 fields in column order. September is missing for 76\% of fields inside the zone and 26\% outside. (b) Logistic regression of field correctness on distance (per 10 km) with crop fixed effects, without and with the field's September-missing pixel share; coefficients in log-odds with 95\% CIs.
+(a) Percent of holdout fields classified correctly, split by whether the field lies 8 to 16 km from the training tiles (the earlier version's error zone) and whether any of its pixels lack the cloudy month; $n$ = 1,136, 392, 216, 671 fields in column order. The cloudy month is missing for 76\% of fields inside the zone and 26\% outside. (b) Logistic regression of field correctness on distance (per 10 km) with crop fixed effects, without and with the field's share of pixels missing the cloudy month; coefficients in log-odds with 95\% CIs.
 \end{minipage}
 \end{table}

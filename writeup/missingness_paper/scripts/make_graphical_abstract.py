@@ -1,5 +1,5 @@
 """Graphical abstract: a three-column bump chart of the eight pixel-level models, in-region,
-out-of-region under each pipeline's native handling of the missing September, and out-of-region
+out-of-region under each pipeline's native handling of the missing cloudy month, and out-of-region
 under the consistent training-median fill.
 
 Every number is read through sources.load() (table1_filled.csv and rank_correlations.csv), so the
@@ -34,8 +34,8 @@ SHOW = [("ltae", "L-TAE", "dense"), ("transformer", "Transformer", "dense"), ("l
 COLOR = {"dense": OKABE["vermillion"], "gate": OKABE["skyblue"], "tabnet": OKABE["blue"], "linear": OKABE["orange"]}
 COLS = ["in_region_f1m", "oor_pub_f1m", "oor_filled_f1m"]
 HEAD = [("IN-REGION", "field-wise validation"),
-        ("OUT-OF-REGION", "native handling of the\nmissing September"),
-        ("OUT-OF-REGION", "consistent fill of the\nmissing September")]
+        ("OUT-OF-REGION", "native handling of the\nmissing cloudy month"),
+        ("OUT-OF-REGION", "consistent fill of the\nmissing cloudy month")]
 
 
 def ranks(vals):
@@ -98,8 +98,8 @@ def main():
     ax.text(1.0, n + 1.95, "A missing month can masquerade as transfer failure", ha="center", va="center",
             fontsize=14.5, fontweight="bold", color="#1a1a1a")
     ax.text(1.0, n + 2.52,
-            f"September is unobserved for {sept_pct:.0f}% of holdout pixels. Handled pipeline by pipeline (a zero for the networks),\n"
-            "the gap reorders the ranking; filled consistently, the dense temporal networks lead as they do in-region.",
+            f"Cloud removed one month for {sept_pct:.0f}% of holdout pixels (here September, spring in the Southern Hemisphere).\n"
+            "Handled per pipeline, the gap reorders the ranking; filled consistently, dense networks lead as in-region.",
             ha="center", va="center", fontsize=10.5, color="#555", linespacing=1.3)
     handles = [Line2D([0], [0], color=COLOR["dense"], lw=3.2, label="Dense temporal network"),
                Line2D([0], [0], color=COLOR["gate"], lw=3.2, label="Sparse-gated L-TAE"),

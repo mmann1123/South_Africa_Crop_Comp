@@ -4,7 +4,7 @@
 \scriptsize
 \setlength{\tabcolsep}{4pt}
 \begin{longtable}{p{3.0cm}p{4.2cm}p{2.6cm}p{4.0cm}p{3.2cm}p{3.2cm}}
-\caption{Fill sheet: how each pipeline handled the holdout's missing September in the earlier version, and whether the re-run reproduces the published predictions}\label{stab:fill}\\
+\caption{Fill sheet: how each pipeline handled the holdout's missing cloudy month in the earlier version, and whether the re-run reproduces the published predictions}\label{stab:fill}\\
 \toprule
 \textbf{Model} & \textbf{Fill operator (native)} & \textbf{Statistic source} & \textbf{Order relative to scaling} & \textbf{May (missing everywhere)} & \textbf{Re-run reproduces published} \\
 \midrule
@@ -45,6 +45,6 @@ TabNet (\texttt{xr\_fresh}), field & none: statistics computed on the series wit
 \end{longtable}
 \par\vspace{3pt}
 \begin{minipage}{\linewidth}\footnotesize
-Every model was re-scored on the holdout with September filled from training-tile medians (training-patch column medians for the patch CNNs; features rebuilt from the filled series for the \texttt{xr\_fresh} models) with no retraining and no holdout statistic. The last column reports whether re-running the native rule reproduces the published prediction file field for field; differences for the classical models come from library versions and the pixel TabNet checkpoints postdate its published file. Code paths are listed in \texttt{experiments/missingness/results/fill\_sheet.csv}.
+Every model was re-scored on the holdout with the cloudy month filled from training-tile medians (training-patch column medians for the patch CNNs; features rebuilt from the filled series for the \texttt{xr\_fresh} models) with no retraining and no holdout statistic. The last column reports whether re-running the native rule reproduces the published prediction file field for field; differences for the classical models come from library versions and the pixel TabNet checkpoints postdate its published file. Code paths are listed in \texttt{experiments/missingness/results/fill\_sheet.csv}.
 \end{minipage}
 \end{landscape}
