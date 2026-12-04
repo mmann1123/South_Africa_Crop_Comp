@@ -586,8 +586,8 @@ def stab_learning_curve():
     cb = pcs.loc[("CNN-BiLSTM", ref)]["mean_diff"]
     num("PairedCnnBilstmMaxAbs", f(cb.abs().max(), 3))
     xg = pcs.loc[("XGBoost (field)", ref)]["mean_diff"]; tb = pcs.loc[("TabNet (pixel)", ref)]["mean_diff"]
-    num("PairedXgbDeficitMin", f(xg.abs().min(), 2)); num("PairedXgbDeficitMax", f(xg.abs().max(), 2))
-    num("PairedTabNetDeficitMin", f(tb.abs().min(), 2)); num("PairedTabNetDeficitMax", f(tb.abs().max(), 2))
+    num("PairedXgbDeficitMin", f(xg.abs().min(), 3)); num("PairedXgbDeficitMax", f(xg.abs().max(), 3))
+    num("PairedTabNetDeficitMin", f(tb.abs().min(), 3)); num("PairedTabNetDeficitMax", f(tb.abs().max(), 3))
     gates = pd.concat([pcs.loc[(a, b)]["mean_diff"] for a, b in [("TempCNN, gated", "TempCNN"), ("CNN-BiLSTM, gated", "CNN-BiLSTM"), ("L-TAE-S", "L-TAE")]])
     num("PairedGateMaxAbs", f(gates.abs().max(), 3))
     full = p.loc["TempCNN", 1.0] - p.loc[ref, 1.0]
