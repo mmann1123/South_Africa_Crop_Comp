@@ -13,3 +13,7 @@ Sat Dec  5 01:51:14 PM EST 2026 resume queue started
 Sat Dec  5 08:02:37 PM EST 2026 done tempcnn
 Mon Dec  7 08:33:07 AM EST 2026 resume queue started
 Mon Dec  7 08:33:19 AM EST 2026 done tempcnn
+Mon Dec  7 03:41:44 PM EST 2026 done cnn_bilstm
+Mon Dec  7 03:41:49 PM EST 2026 summarize 0
+Mon Dec  7 04:00:47 PM EST 2026 month_injection rerun exit 0 (check the log: lc run may report 0 on failure)
+Mon Dec  7 04:00:47 PM EST 2026 ALL DONE

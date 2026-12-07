@@ -83,3 +83,565 @@ model,data,month,treatment,f1m,fields_changed
 "TempCNN, dense + dropout",holdout,November,train_median,0.6452,263
 "TempCNN, dense + dropout",holdout,December,zero,0.658,122
 "TempCNN, dense + dropout",holdout,December,train_median,0.646,247
+"TempCNN, gated",in-region,none,none,0.7718,0
+"TempCNN, gated",in-region,January,zero,0.4615,246
+"TempCNN, gated",in-region,January,train_median,0.7632,47
+"TempCNN, gated",in-region,February,zero,0.5143,225
+"TempCNN, gated",in-region,February,train_median,0.7252,80
+"TempCNN, gated",in-region,March,zero,0.4638,258
+"TempCNN, gated",in-region,March,train_median,0.7358,57
+"TempCNN, gated",in-region,April,zero,0.4747,245
+"TempCNN, gated",in-region,April,train_median,0.7588,48
+"TempCNN, gated",in-region,July,zero,0.5404,217
+"TempCNN, gated",in-region,July,train_median,0.745,55
+"TempCNN, gated",in-region,August,zero,0.3197,330
+"TempCNN, gated",in-region,August,train_median,0.758,45
+"TempCNN, gated",in-region,September,zero,0.2505,359
+"TempCNN, gated",in-region,September,train_median,0.7096,92
+"TempCNN, gated",in-region,October,zero,0.2713,341
+"TempCNN, gated",in-region,October,train_median,0.6796,109
+"TempCNN, gated",in-region,November,zero,0.3337,328
+"TempCNN, gated",in-region,November,train_median,0.7751,57
+"TempCNN, gated",in-region,December,zero,0.559,228
+"TempCNN, gated",in-region,December,train_median,0.7544,60
+"TempCNN, gated",holdout,none,none,0.6465,0
+"TempCNN, gated",holdout,January,zero,0.3984,718
+"TempCNN, gated",holdout,January,train_median,0.6444,172
+"TempCNN, gated",holdout,February,zero,0.5034,569
+"TempCNN, gated",holdout,February,train_median,0.6321,324
+"TempCNN, gated",holdout,March,zero,0.391,740
+"TempCNN, gated",holdout,March,train_median,0.6322,234
+"TempCNN, gated",holdout,April,zero,0.4366,708
+"TempCNN, gated",holdout,April,train_median,0.6457,231
+"TempCNN, gated",holdout,July,zero,0.4959,584
+"TempCNN, gated",holdout,July,train_median,0.6267,262
+"TempCNN, gated",holdout,August,zero,0.3297,780
+"TempCNN, gated",holdout,August,train_median,0.6176,249
+"TempCNN, gated",holdout,September,zero,0.2443,861
+"TempCNN, gated",holdout,September,train_median,0.6202,167
+"TempCNN, gated",holdout,October,zero,0.2504,865
+"TempCNN, gated",holdout,October,train_median,0.5612,492
+"TempCNN, gated",holdout,November,zero,0.2892,845
+"TempCNN, gated",holdout,November,train_median,0.6322,189
+"TempCNN, gated",holdout,December,zero,0.3947,731
+"TempCNN, gated",holdout,December,train_median,0.6358,282
+"TempCNN, gated + dropout",in-region,none,none,0.7763,0
+"TempCNN, gated + dropout",in-region,January,zero,0.7624,19
+"TempCNN, gated + dropout",in-region,January,train_median,0.7622,28
+"TempCNN, gated + dropout",in-region,February,zero,0.7619,16
+"TempCNN, gated + dropout",in-region,February,train_median,0.7503,48
+"TempCNN, gated + dropout",in-region,March,zero,0.7677,23
+"TempCNN, gated + dropout",in-region,March,train_median,0.7554,34
+"TempCNN, gated + dropout",in-region,April,zero,0.7704,20
+"TempCNN, gated + dropout",in-region,April,train_median,0.7606,28
+"TempCNN, gated + dropout",in-region,July,zero,0.7755,25
+"TempCNN, gated + dropout",in-region,July,train_median,0.753,29
+"TempCNN, gated + dropout",in-region,August,zero,0.7757,29
+"TempCNN, gated + dropout",in-region,August,train_median,0.7559,33
+"TempCNN, gated + dropout",in-region,September,zero,0.7499,33
+"TempCNN, gated + dropout",in-region,September,train_median,0.73,70
+"TempCNN, gated + dropout",in-region,October,zero,0.7571,35
+"TempCNN, gated + dropout",in-region,October,train_median,0.7184,69
+"TempCNN, gated + dropout",in-region,November,zero,0.7681,27
+"TempCNN, gated + dropout",in-region,November,train_median,0.7637,45
+"TempCNN, gated + dropout",in-region,December,zero,0.776,25
+"TempCNN, gated + dropout",in-region,December,train_median,0.7592,50
+"TempCNN, gated + dropout",holdout,none,none,0.6408,0
+"TempCNN, gated + dropout",holdout,January,zero,0.6392,90
+"TempCNN, gated + dropout",holdout,January,train_median,0.6541,128
+"TempCNN, gated + dropout",holdout,February,zero,0.6454,82
+"TempCNN, gated + dropout",holdout,February,train_median,0.6465,146
+"TempCNN, gated + dropout",holdout,March,zero,0.6382,113
+"TempCNN, gated + dropout",holdout,March,train_median,0.6406,129
+"TempCNN, gated + dropout",holdout,April,zero,0.6523,78
+"TempCNN, gated + dropout",holdout,April,train_median,0.6548,101
+"TempCNN, gated + dropout",holdout,July,zero,0.6435,112
+"TempCNN, gated + dropout",holdout,July,train_median,0.6385,150
+"TempCNN, gated + dropout",holdout,August,zero,0.634,104
+"TempCNN, gated + dropout",holdout,August,train_median,0.627,163
+"TempCNN, gated + dropout",holdout,September,zero,0.6454,132
+"TempCNN, gated + dropout",holdout,September,train_median,0.6235,132
+"TempCNN, gated + dropout",holdout,October,zero,0.5912,279
+"TempCNN, gated + dropout",holdout,October,train_median,0.5918,353
+"TempCNN, gated + dropout",holdout,November,zero,0.636,110
+"TempCNN, gated + dropout",holdout,November,train_median,0.6406,178
+"TempCNN, gated + dropout",holdout,December,zero,0.6655,119
+"TempCNN, gated + dropout",holdout,December,train_median,0.6484,241
+"CNN-BiLSTM, dense",in-region,none,none,0.7874,0
+"CNN-BiLSTM, dense",in-region,January,zero,0.5766,193
+"CNN-BiLSTM, dense",in-region,January,train_median,0.7424,58
+"CNN-BiLSTM, dense",in-region,February,zero,0.6137,169
+"CNN-BiLSTM, dense",in-region,February,train_median,0.6895,117
+"CNN-BiLSTM, dense",in-region,March,zero,0.5949,224
+"CNN-BiLSTM, dense",in-region,March,train_median,0.7119,102
+"CNN-BiLSTM, dense",in-region,April,zero,0.556,235
+"CNN-BiLSTM, dense",in-region,April,train_median,0.7416,65
+"CNN-BiLSTM, dense",in-region,July,zero,0.5627,276
+"CNN-BiLSTM, dense",in-region,July,train_median,0.7189,85
+"CNN-BiLSTM, dense",in-region,August,zero,0.4308,291
+"CNN-BiLSTM, dense",in-region,August,train_median,0.739,62
+"CNN-BiLSTM, dense",in-region,September,zero,0.2736,496
+"CNN-BiLSTM, dense",in-region,September,train_median,0.7038,104
+"CNN-BiLSTM, dense",in-region,October,zero,0.1853,572
+"CNN-BiLSTM, dense",in-region,October,train_median,0.6262,164
+"CNN-BiLSTM, dense",in-region,November,zero,0.4143,424
+"CNN-BiLSTM, dense",in-region,November,train_median,0.7524,41
+"CNN-BiLSTM, dense",in-region,December,zero,0.4228,320
+"CNN-BiLSTM, dense",in-region,December,train_median,0.7281,67
+"CNN-BiLSTM, dense",holdout,none,none,0.6298,0
+"CNN-BiLSTM, dense",holdout,January,zero,0.467,531
+"CNN-BiLSTM, dense",holdout,January,train_median,0.6417,252
+"CNN-BiLSTM, dense",holdout,February,zero,0.5045,559
+"CNN-BiLSTM, dense",holdout,February,train_median,0.6018,315
+"CNN-BiLSTM, dense",holdout,March,zero,0.5662,686
+"CNN-BiLSTM, dense",holdout,March,train_median,0.6102,328
+"CNN-BiLSTM, dense",holdout,April,zero,0.4737,775
+"CNN-BiLSTM, dense",holdout,April,train_median,0.6292,286
+"CNN-BiLSTM, dense",holdout,July,zero,0.5295,668
+"CNN-BiLSTM, dense",holdout,July,train_median,0.6091,338
+"CNN-BiLSTM, dense",holdout,August,zero,0.3494,670
+"CNN-BiLSTM, dense",holdout,August,train_median,0.6072,293
+"CNN-BiLSTM, dense",holdout,September,zero,0.2362,1559
+"CNN-BiLSTM, dense",holdout,September,train_median,0.5977,197
+"CNN-BiLSTM, dense",holdout,October,zero,0.1627,1798
+"CNN-BiLSTM, dense",holdout,October,train_median,0.5023,602
+"CNN-BiLSTM, dense",holdout,November,zero,0.2747,1346
+"CNN-BiLSTM, dense",holdout,November,train_median,0.6084,253
+"CNN-BiLSTM, dense",holdout,December,zero,0.4107,738
+"CNN-BiLSTM, dense",holdout,December,train_median,0.618,355
+"CNN-BiLSTM, dense + dropout",in-region,none,none,0.7604,0
+"CNN-BiLSTM, dense + dropout",in-region,January,zero,0.7539,20
+"CNN-BiLSTM, dense + dropout",in-region,January,train_median,0.7489,34
+"CNN-BiLSTM, dense + dropout",in-region,February,zero,0.7561,21
+"CNN-BiLSTM, dense + dropout",in-region,February,train_median,0.7182,75
+"CNN-BiLSTM, dense + dropout",in-region,March,zero,0.7581,27
+"CNN-BiLSTM, dense + dropout",in-region,March,train_median,0.7159,81
+"CNN-BiLSTM, dense + dropout",in-region,April,zero,0.7576,20
+"CNN-BiLSTM, dense + dropout",in-region,April,train_median,0.7421,50
+"CNN-BiLSTM, dense + dropout",in-region,July,zero,0.7628,25
+"CNN-BiLSTM, dense + dropout",in-region,July,train_median,0.7317,41
+"CNN-BiLSTM, dense + dropout",in-region,August,zero,0.7685,38
+"CNN-BiLSTM, dense + dropout",in-region,August,train_median,0.7405,59
+"CNN-BiLSTM, dense + dropout",in-region,September,zero,0.7524,28
+"CNN-BiLSTM, dense + dropout",in-region,September,train_median,0.7017,93
+"CNN-BiLSTM, dense + dropout",in-region,October,zero,0.7397,42
+"CNN-BiLSTM, dense + dropout",in-region,October,train_median,0.6745,107
+"CNN-BiLSTM, dense + dropout",in-region,November,zero,0.7657,22
+"CNN-BiLSTM, dense + dropout",in-region,November,train_median,0.7193,64
+"CNN-BiLSTM, dense + dropout",in-region,December,zero,0.7728,29
+"CNN-BiLSTM, dense + dropout",in-region,December,train_median,0.7342,69
+"CNN-BiLSTM, dense + dropout",holdout,none,none,0.6419,0
+"CNN-BiLSTM, dense + dropout",holdout,January,zero,0.6521,126
+"CNN-BiLSTM, dense + dropout",holdout,January,train_median,0.647,193
+"CNN-BiLSTM, dense + dropout",holdout,February,zero,0.6497,127
+"CNN-BiLSTM, dense + dropout",holdout,February,train_median,0.6167,343
+"CNN-BiLSTM, dense + dropout",holdout,March,zero,0.6474,158
+"CNN-BiLSTM, dense + dropout",holdout,March,train_median,0.6233,356
+"CNN-BiLSTM, dense + dropout",holdout,April,zero,0.6381,103
+"CNN-BiLSTM, dense + dropout",holdout,April,train_median,0.6583,285
+"CNN-BiLSTM, dense + dropout",holdout,July,zero,0.6428,159
+"CNN-BiLSTM, dense + dropout",holdout,July,train_median,0.6353,283
+"CNN-BiLSTM, dense + dropout",holdout,August,zero,0.6341,135
+"CNN-BiLSTM, dense + dropout",holdout,August,train_median,0.6101,275
+"CNN-BiLSTM, dense + dropout",holdout,September,zero,0.6515,196
+"CNN-BiLSTM, dense + dropout",holdout,September,train_median,0.6161,209
+"CNN-BiLSTM, dense + dropout",holdout,October,zero,0.5827,446
+"CNN-BiLSTM, dense + dropout",holdout,October,train_median,0.5321,624
+"CNN-BiLSTM, dense + dropout",holdout,November,zero,0.6413,139
+"CNN-BiLSTM, dense + dropout",holdout,November,train_median,0.6191,364
+"CNN-BiLSTM, dense + dropout",holdout,December,zero,0.6483,176
+"CNN-BiLSTM, dense + dropout",holdout,December,train_median,0.6147,410
+"CNN-BiLSTM, gated",in-region,none,none,0.7713,0
+"CNN-BiLSTM, gated",in-region,January,zero,0.6813,96
+"CNN-BiLSTM, gated",in-region,January,train_median,0.7479,53
+"CNN-BiLSTM, gated",in-region,February,zero,0.6567,104
+"CNN-BiLSTM, gated",in-region,February,train_median,0.7222,70
+"CNN-BiLSTM, gated",in-region,March,zero,0.5996,175
+"CNN-BiLSTM, gated",in-region,March,train_median,0.7487,66
+"CNN-BiLSTM, gated",in-region,April,zero,0.6614,150
+"CNN-BiLSTM, gated",in-region,April,train_median,0.7474,58
+"CNN-BiLSTM, gated",in-region,July,zero,0.6143,166
+"CNN-BiLSTM, gated",in-region,July,train_median,0.7371,58
+"CNN-BiLSTM, gated",in-region,August,zero,0.5709,206
+"CNN-BiLSTM, gated",in-region,August,train_median,0.7642,56
+"CNN-BiLSTM, gated",in-region,September,zero,0.5119,238
+"CNN-BiLSTM, gated",in-region,September,train_median,0.7213,71
+"CNN-BiLSTM, gated",in-region,October,zero,0.5313,236
+"CNN-BiLSTM, gated",in-region,October,train_median,0.6598,106
+"CNN-BiLSTM, gated",in-region,November,zero,0.6426,135
+"CNN-BiLSTM, gated",in-region,November,train_median,0.7408,52
+"CNN-BiLSTM, gated",in-region,December,zero,0.5911,192
+"CNN-BiLSTM, gated",in-region,December,train_median,0.7132,85
+"CNN-BiLSTM, gated",holdout,none,none,0.626,0
+"CNN-BiLSTM, gated",holdout,January,zero,0.5805,282
+"CNN-BiLSTM, gated",holdout,January,train_median,0.6285,192
+"CNN-BiLSTM, gated",holdout,February,zero,0.5856,325
+"CNN-BiLSTM, gated",holdout,February,train_median,0.6286,296
+"CNN-BiLSTM, gated",holdout,March,zero,0.525,414
+"CNN-BiLSTM, gated",holdout,March,train_median,0.622,302
+"CNN-BiLSTM, gated",holdout,April,zero,0.5998,301
+"CNN-BiLSTM, gated",holdout,April,train_median,0.6428,250
+"CNN-BiLSTM, gated",holdout,July,zero,0.5789,325
+"CNN-BiLSTM, gated",holdout,July,train_median,0.59,253
+"CNN-BiLSTM, gated",holdout,August,zero,0.4306,547
+"CNN-BiLSTM, gated",holdout,August,train_median,0.6003,227
+"CNN-BiLSTM, gated",holdout,September,zero,0.4255,487
+"CNN-BiLSTM, gated",holdout,September,train_median,0.6204,144
+"CNN-BiLSTM, gated",holdout,October,zero,0.3563,807
+"CNN-BiLSTM, gated",holdout,October,train_median,0.5098,456
+"CNN-BiLSTM, gated",holdout,November,zero,0.5617,498
+"CNN-BiLSTM, gated",holdout,November,train_median,0.5923,279
+"CNN-BiLSTM, gated",holdout,December,zero,0.4932,561
+"CNN-BiLSTM, gated",holdout,December,train_median,0.5804,542
+"CNN-BiLSTM, gated + dropout",in-region,none,none,0.7825,0
+"CNN-BiLSTM, gated + dropout",in-region,January,zero,0.7825,22
+"CNN-BiLSTM, gated + dropout",in-region,January,train_median,0.7756,27
+"CNN-BiLSTM, gated + dropout",in-region,February,zero,0.7709,22
+"CNN-BiLSTM, gated + dropout",in-region,February,train_median,0.7461,53
+"CNN-BiLSTM, gated + dropout",in-region,March,zero,0.7808,17
+"CNN-BiLSTM, gated + dropout",in-region,March,train_median,0.7487,42
+"CNN-BiLSTM, gated + dropout",in-region,April,zero,0.7726,14
+"CNN-BiLSTM, gated + dropout",in-region,April,train_median,0.7771,34
+"CNN-BiLSTM, gated + dropout",in-region,July,zero,0.7809,22
+"CNN-BiLSTM, gated + dropout",in-region,July,train_median,0.7712,26
+"CNN-BiLSTM, gated + dropout",in-region,August,zero,0.7856,22
+"CNN-BiLSTM, gated + dropout",in-region,August,train_median,0.7706,37
+"CNN-BiLSTM, gated + dropout",in-region,September,zero,0.7681,22
+"CNN-BiLSTM, gated + dropout",in-region,September,train_median,0.7449,56
+"CNN-BiLSTM, gated + dropout",in-region,October,zero,0.7748,31
+"CNN-BiLSTM, gated + dropout",in-region,October,train_median,0.7277,76
+"CNN-BiLSTM, gated + dropout",in-region,November,zero,0.7768,26
+"CNN-BiLSTM, gated + dropout",in-region,November,train_median,0.7709,49
+"CNN-BiLSTM, gated + dropout",in-region,December,zero,0.7795,30
+"CNN-BiLSTM, gated + dropout",in-region,December,train_median,0.7471,58
+"CNN-BiLSTM, gated + dropout",holdout,none,none,0.6363,0
+"CNN-BiLSTM, gated + dropout",holdout,January,zero,0.6467,124
+"CNN-BiLSTM, gated + dropout",holdout,January,train_median,0.6517,173
+"CNN-BiLSTM, gated + dropout",holdout,February,zero,0.636,117
+"CNN-BiLSTM, gated + dropout",holdout,February,train_median,0.6375,235
+"CNN-BiLSTM, gated + dropout",holdout,March,zero,0.6329,126
+"CNN-BiLSTM, gated + dropout",holdout,March,train_median,0.633,225
+"CNN-BiLSTM, gated + dropout",holdout,April,zero,0.6377,107
+"CNN-BiLSTM, gated + dropout",holdout,April,train_median,0.6521,167
+"CNN-BiLSTM, gated + dropout",holdout,July,zero,0.6314,138
+"CNN-BiLSTM, gated + dropout",holdout,July,train_median,0.6312,197
+"CNN-BiLSTM, gated + dropout",holdout,August,zero,0.627,124
+"CNN-BiLSTM, gated + dropout",holdout,August,train_median,0.6124,205
+"CNN-BiLSTM, gated + dropout",holdout,September,zero,0.6328,130
+"CNN-BiLSTM, gated + dropout",holdout,September,train_median,0.6189,139
+"CNN-BiLSTM, gated + dropout",holdout,October,zero,0.5891,278
+"CNN-BiLSTM, gated + dropout",holdout,October,train_median,0.5461,458
+"CNN-BiLSTM, gated + dropout",holdout,November,zero,0.6303,136
+"CNN-BiLSTM, gated + dropout",holdout,November,train_median,0.6053,242
+"CNN-BiLSTM, gated + dropout",holdout,December,zero,0.642,159
+"CNN-BiLSTM, gated + dropout",holdout,December,train_median,0.6195,376
+L-TAE,in-region,none,none,0.7806,0
+L-TAE,in-region,January,zero,0.6681,106
+L-TAE,in-region,January,train_median,0.7673,25
+L-TAE,in-region,January,deletion,0.7739,21
+L-TAE,in-region,February,zero,0.6609,111
+L-TAE,in-region,February,train_median,0.7508,45
+L-TAE,in-region,February,deletion,0.7577,21
+L-TAE,in-region,March,zero,0.6353,132
+L-TAE,in-region,March,train_median,0.7471,56
+L-TAE,in-region,March,deletion,0.7605,30
+L-TAE,in-region,April,zero,0.6768,111
+L-TAE,in-region,April,train_median,0.7598,46
+L-TAE,in-region,April,deletion,0.785,20
+L-TAE,in-region,July,zero,0.638,154
+L-TAE,in-region,July,train_median,0.7521,30
+L-TAE,in-region,July,deletion,0.7586,27
+L-TAE,in-region,August,zero,0.5174,283
+L-TAE,in-region,August,train_median,0.7574,37
+L-TAE,in-region,August,deletion,0.7707,33
+L-TAE,in-region,September,zero,0.3787,391
+L-TAE,in-region,September,train_median,0.7334,63
+L-TAE,in-region,September,deletion,0.7484,36
+L-TAE,in-region,October,zero,0.3169,436
+L-TAE,in-region,October,train_median,0.6798,90
+L-TAE,in-region,October,deletion,0.7085,73
+L-TAE,in-region,November,zero,0.5532,265
+L-TAE,in-region,November,train_median,0.7581,43
+L-TAE,in-region,November,deletion,0.7593,25
+L-TAE,in-region,December,zero,0.5729,242
+L-TAE,in-region,December,train_median,0.75,62
+L-TAE,in-region,December,deletion,0.7647,30
+L-TAE,holdout,none,none,0.6516,0
+L-TAE,holdout,January,zero,0.5831,404
+L-TAE,holdout,January,train_median,0.6447,162
+L-TAE,holdout,January,deletion,0.641,97
+L-TAE,holdout,February,zero,0.5533,497
+L-TAE,holdout,February,train_median,0.6376,240
+L-TAE,holdout,February,deletion,0.6453,93
+L-TAE,holdout,March,zero,0.5679,442
+L-TAE,holdout,March,train_median,0.6372,347
+L-TAE,holdout,March,deletion,0.6479,99
+L-TAE,holdout,April,zero,0.5952,312
+L-TAE,holdout,April,train_median,0.6424,251
+L-TAE,holdout,April,deletion,0.6455,77
+L-TAE,holdout,July,zero,0.544,409
+L-TAE,holdout,July,train_median,0.6266,223
+L-TAE,holdout,July,deletion,0.6329,198
+L-TAE,holdout,August,zero,0.4164,883
+L-TAE,holdout,August,train_median,0.6179,181
+L-TAE,holdout,August,deletion,0.6225,149
+L-TAE,holdout,September,zero,0.2905,1295
+L-TAE,holdout,September,train_median,0.6258,167
+L-TAE,holdout,September,deletion,0.6464,197
+L-TAE,holdout,October,zero,0.2434,1373
+L-TAE,holdout,October,train_median,0.5488,571
+L-TAE,holdout,October,deletion,0.5762,432
+L-TAE,holdout,November,zero,0.445,913
+L-TAE,holdout,November,train_median,0.6342,216
+L-TAE,holdout,November,deletion,0.63,137
+L-TAE,holdout,December,zero,0.4722,820
+L-TAE,holdout,December,train_median,0.6292,436
+L-TAE,holdout,December,deletion,0.6482,154
+L-TAE-S,in-region,none,none,0.7723,0
+L-TAE-S,in-region,January,zero,0.6729,93
+L-TAE-S,in-region,January,train_median,0.7657,18
+L-TAE-S,in-region,January,deletion,0.7631,18
+L-TAE-S,in-region,February,zero,0.6739,92
+L-TAE-S,in-region,February,train_median,0.7426,40
+L-TAE-S,in-region,February,deletion,0.7565,30
+L-TAE-S,in-region,March,zero,0.7109,74
+L-TAE-S,in-region,March,train_median,0.7431,41
+L-TAE-S,in-region,March,deletion,0.7521,29
+L-TAE-S,in-region,April,zero,0.7381,49
+L-TAE-S,in-region,April,train_median,0.7648,40
+L-TAE-S,in-region,April,deletion,0.7652,23
+L-TAE-S,in-region,July,zero,0.7157,87
+L-TAE-S,in-region,July,train_median,0.7509,44
+L-TAE-S,in-region,July,deletion,0.758,39
+L-TAE-S,in-region,August,zero,0.7375,64
+L-TAE-S,in-region,August,train_median,0.759,37
+L-TAE-S,in-region,August,deletion,0.7695,31
+L-TAE-S,in-region,September,zero,0.6484,155
+L-TAE-S,in-region,September,train_median,0.7525,40
+L-TAE-S,in-region,September,deletion,0.7561,31
+L-TAE-S,in-region,October,zero,0.6615,117
+L-TAE-S,in-region,October,train_median,0.6846,79
+L-TAE-S,in-region,October,deletion,0.7331,64
+L-TAE-S,in-region,November,zero,0.6546,166
+L-TAE-S,in-region,November,train_median,0.7566,37
+L-TAE-S,in-region,November,deletion,0.7671,26
+L-TAE-S,in-region,December,zero,0.5805,240
+L-TAE-S,in-region,December,train_median,0.7561,52
+L-TAE-S,in-region,December,deletion,0.7802,36
+L-TAE-S,holdout,none,none,0.634,0
+L-TAE-S,holdout,January,zero,0.5852,354
+L-TAE-S,holdout,January,train_median,0.6452,110
+L-TAE-S,holdout,January,deletion,0.6417,109
+L-TAE-S,holdout,February,zero,0.5569,399
+L-TAE-S,holdout,February,train_median,0.6395,169
+L-TAE-S,holdout,February,deletion,0.6387,144
+L-TAE-S,holdout,March,zero,0.617,222
+L-TAE-S,holdout,March,train_median,0.6448,174
+L-TAE-S,holdout,March,deletion,0.639,161
+L-TAE-S,holdout,April,zero,0.6141,177
+L-TAE-S,holdout,April,train_median,0.6495,157
+L-TAE-S,holdout,April,deletion,0.6382,119
+L-TAE-S,holdout,July,zero,0.5716,291
+L-TAE-S,holdout,July,train_median,0.6307,187
+L-TAE-S,holdout,July,deletion,0.6274,174
+L-TAE-S,holdout,August,zero,0.5846,229
+L-TAE-S,holdout,August,train_median,0.6257,124
+L-TAE-S,holdout,August,deletion,0.6182,106
+L-TAE-S,holdout,September,zero,0.5521,526
+L-TAE-S,holdout,September,train_median,0.6124,130
+L-TAE-S,holdout,September,deletion,0.6224,110
+L-TAE-S,holdout,October,zero,0.5164,567
+L-TAE-S,holdout,October,train_median,0.5742,337
+L-TAE-S,holdout,October,deletion,0.5912,280
+L-TAE-S,holdout,November,zero,0.4994,591
+L-TAE-S,holdout,November,train_median,0.6298,144
+L-TAE-S,holdout,November,deletion,0.6279,134
+L-TAE-S,holdout,December,zero,0.4537,754
+L-TAE-S,holdout,December,train_median,0.6272,252
+L-TAE-S,holdout,December,deletion,0.6469,201
+Transformer,in-region,none,none,0.7735,0
+Transformer,in-region,January,zero,0.6323,138
+Transformer,in-region,January,train_median,0.7676,44
+Transformer,in-region,January,deletion,0.7772,31
+Transformer,in-region,February,zero,0.6663,116
+Transformer,in-region,February,train_median,0.7499,53
+Transformer,in-region,February,deletion,0.7497,33
+Transformer,in-region,March,zero,0.6931,110
+Transformer,in-region,March,train_median,0.7492,55
+Transformer,in-region,March,deletion,0.7611,28
+Transformer,in-region,April,zero,0.6984,119
+Transformer,in-region,April,train_median,0.7569,59
+Transformer,in-region,April,deletion,0.7642,22
+Transformer,in-region,July,zero,0.6164,159
+Transformer,in-region,July,train_median,0.7677,43
+Transformer,in-region,July,deletion,0.7724,35
+Transformer,in-region,August,zero,0.6934,127
+Transformer,in-region,August,train_median,0.7592,45
+Transformer,in-region,August,deletion,0.767,39
+Transformer,in-region,September,zero,0.4984,228
+Transformer,in-region,September,train_median,0.7365,72
+Transformer,in-region,September,deletion,0.7379,55
+Transformer,in-region,October,zero,0.6345,162
+Transformer,in-region,October,train_median,0.6931,107
+Transformer,in-region,October,deletion,0.7209,67
+Transformer,in-region,November,zero,0.6425,149
+Transformer,in-region,November,train_median,0.7522,51
+Transformer,in-region,November,deletion,0.7716,28
+Transformer,in-region,December,zero,0.6101,187
+Transformer,in-region,December,train_median,0.7234,100
+Transformer,in-region,December,deletion,0.7619,49
+Transformer,holdout,none,none,0.6324,0
+Transformer,holdout,January,zero,0.542,471
+Transformer,holdout,January,train_median,0.6271,220
+Transformer,holdout,January,deletion,0.6177,138
+Transformer,holdout,February,zero,0.5545,473
+Transformer,holdout,February,train_median,0.6242,259
+Transformer,holdout,February,deletion,0.6252,165
+Transformer,holdout,March,zero,0.609,332
+Transformer,holdout,March,train_median,0.6258,288
+Transformer,holdout,March,deletion,0.629,85
+Transformer,holdout,April,zero,0.5798,409
+Transformer,holdout,April,train_median,0.6184,359
+Transformer,holdout,April,deletion,0.6359,106
+Transformer,holdout,July,zero,0.5796,385
+Transformer,holdout,July,train_median,0.6076,273
+Transformer,holdout,July,deletion,0.617,218
+Transformer,holdout,August,zero,0.5196,392
+Transformer,holdout,August,train_median,0.594,213
+Transformer,holdout,August,deletion,0.5984,174
+Transformer,holdout,September,zero,0.4056,734
+Transformer,holdout,September,train_median,0.6231,169
+Transformer,holdout,September,deletion,0.6406,216
+Transformer,holdout,October,zero,0.4075,666
+Transformer,holdout,October,train_median,0.5174,553
+Transformer,holdout,October,deletion,0.5278,474
+Transformer,holdout,November,zero,0.529,500
+Transformer,holdout,November,train_median,0.619,194
+Transformer,holdout,November,deletion,0.611,137
+Transformer,holdout,December,zero,0.5277,561
+Transformer,holdout,December,train_median,0.6026,527
+Transformer,holdout,December,deletion,0.6347,187
+L-TAE + dropout,in-region,none,none,0.7653,0
+L-TAE + dropout,in-region,January,zero,0.7551,10
+L-TAE + dropout,in-region,January,train_median,0.7539,27
+L-TAE + dropout,in-region,January,deletion,0.7551,10
+L-TAE + dropout,in-region,February,zero,0.7674,19
+L-TAE + dropout,in-region,February,train_median,0.7538,34
+L-TAE + dropout,in-region,February,deletion,0.7646,17
+L-TAE + dropout,in-region,March,zero,0.7747,19
+L-TAE + dropout,in-region,March,train_median,0.7513,41
+L-TAE + dropout,in-region,March,deletion,0.7695,19
+L-TAE + dropout,in-region,April,zero,0.7617,16
+L-TAE + dropout,in-region,April,train_median,0.7706,33
+L-TAE + dropout,in-region,April,deletion,0.7613,19
+L-TAE + dropout,in-region,July,zero,0.7675,17
+L-TAE + dropout,in-region,July,train_median,0.7544,23
+L-TAE + dropout,in-region,July,deletion,0.7658,17
+L-TAE + dropout,in-region,August,zero,0.7677,29
+L-TAE + dropout,in-region,August,train_median,0.7445,52
+L-TAE + dropout,in-region,August,deletion,0.7672,30
+L-TAE + dropout,in-region,September,zero,0.7529,18
+L-TAE + dropout,in-region,September,train_median,0.7377,51
+L-TAE + dropout,in-region,September,deletion,0.7558,21
+L-TAE + dropout,in-region,October,zero,0.7402,41
+L-TAE + dropout,in-region,October,train_median,0.7049,83
+L-TAE + dropout,in-region,October,deletion,0.7342,53
+L-TAE + dropout,in-region,November,zero,0.7668,18
+L-TAE + dropout,in-region,November,train_median,0.7581,56
+L-TAE + dropout,in-region,November,deletion,0.7597,18
+L-TAE + dropout,in-region,December,zero,0.775,23
+L-TAE + dropout,in-region,December,train_median,0.7426,77
+L-TAE + dropout,in-region,December,deletion,0.7699,24
+L-TAE + dropout,holdout,none,none,0.6507,0
+L-TAE + dropout,holdout,January,zero,0.648,69
+L-TAE + dropout,holdout,January,train_median,0.652,177
+L-TAE + dropout,holdout,January,deletion,0.6498,69
+L-TAE + dropout,holdout,February,zero,0.6503,70
+L-TAE + dropout,holdout,February,train_median,0.6494,255
+L-TAE + dropout,holdout,February,deletion,0.6489,70
+L-TAE + dropout,holdout,March,zero,0.6591,59
+L-TAE + dropout,holdout,March,train_median,0.6373,293
+L-TAE + dropout,holdout,March,deletion,0.6595,64
+L-TAE + dropout,holdout,April,zero,0.6502,70
+L-TAE + dropout,holdout,April,train_median,0.6485,210
+L-TAE + dropout,holdout,April,deletion,0.6514,71
+L-TAE + dropout,holdout,July,zero,0.6474,101
+L-TAE + dropout,holdout,July,train_median,0.6334,136
+L-TAE + dropout,holdout,July,deletion,0.6482,102
+L-TAE + dropout,holdout,August,zero,0.6248,120
+L-TAE + dropout,holdout,August,train_median,0.6227,181
+L-TAE + dropout,holdout,August,deletion,0.6236,122
+L-TAE + dropout,holdout,September,zero,0.6418,116
+L-TAE + dropout,holdout,September,train_median,0.6338,138
+L-TAE + dropout,holdout,September,deletion,0.641,134
+L-TAE + dropout,holdout,October,zero,0.6078,232
+L-TAE + dropout,holdout,October,train_median,0.5725,434
+L-TAE + dropout,holdout,October,deletion,0.6011,267
+L-TAE + dropout,holdout,November,zero,0.6369,85
+L-TAE + dropout,holdout,November,train_median,0.6321,272
+L-TAE + dropout,holdout,November,deletion,0.637,88
+L-TAE + dropout,holdout,December,zero,0.6666,121
+L-TAE + dropout,holdout,December,train_median,0.6391,427
+L-TAE + dropout,holdout,December,deletion,0.6654,117
+L-TAE-S + dropout,in-region,none,none,0.7643,0
+L-TAE-S + dropout,in-region,January,zero,0.7561,15
+L-TAE-S + dropout,in-region,January,train_median,0.7643,22
+L-TAE-S + dropout,in-region,January,deletion,0.7572,14
+L-TAE-S + dropout,in-region,February,zero,0.7537,27
+L-TAE-S + dropout,in-region,February,train_median,0.7476,40
+L-TAE-S + dropout,in-region,February,deletion,0.7504,25
+L-TAE-S + dropout,in-region,March,zero,0.7649,29
+L-TAE-S + dropout,in-region,March,train_median,0.7504,39
+L-TAE-S + dropout,in-region,March,deletion,0.7642,29
+L-TAE-S + dropout,in-region,April,zero,0.7662,22
+L-TAE-S + dropout,in-region,April,train_median,0.7686,29
+L-TAE-S + dropout,in-region,April,deletion,0.7687,26
+L-TAE-S + dropout,in-region,July,zero,0.763,22
+L-TAE-S + dropout,in-region,July,train_median,0.7563,20
+L-TAE-S + dropout,in-region,July,deletion,0.7606,21
+L-TAE-S + dropout,in-region,August,zero,0.7626,33
+L-TAE-S + dropout,in-region,August,train_median,0.7562,41
+L-TAE-S + dropout,in-region,August,deletion,0.76,33
+L-TAE-S + dropout,in-region,September,zero,0.752,27
+L-TAE-S + dropout,in-region,September,train_median,0.7331,46
+L-TAE-S + dropout,in-region,September,deletion,0.758,27
+L-TAE-S + dropout,in-region,October,zero,0.7322,37
+L-TAE-S + dropout,in-region,October,train_median,0.7027,69
+L-TAE-S + dropout,in-region,October,deletion,0.7289,46
+L-TAE-S + dropout,in-region,November,zero,0.7485,29
+L-TAE-S + dropout,in-region,November,train_median,0.7377,60
+L-TAE-S + dropout,in-region,November,deletion,0.7526,27
+L-TAE-S + dropout,in-region,December,zero,0.7629,34
+L-TAE-S + dropout,in-region,December,train_median,0.749,71
+L-TAE-S + dropout,in-region,December,deletion,0.7636,32
+L-TAE-S + dropout,holdout,none,none,0.642,0
+L-TAE-S + dropout,holdout,January,zero,0.6475,82
+L-TAE-S + dropout,holdout,January,train_median,0.6365,97
+L-TAE-S + dropout,holdout,January,deletion,0.6427,82
+L-TAE-S + dropout,holdout,February,zero,0.6549,72
+L-TAE-S + dropout,holdout,February,train_median,0.6523,105
+L-TAE-S + dropout,holdout,February,deletion,0.6542,68
+L-TAE-S + dropout,holdout,March,zero,0.6549,102
+L-TAE-S + dropout,holdout,March,train_median,0.6505,136
+L-TAE-S + dropout,holdout,March,deletion,0.6559,111
+L-TAE-S + dropout,holdout,April,zero,0.6524,68
+L-TAE-S + dropout,holdout,April,train_median,0.6489,111
+L-TAE-S + dropout,holdout,April,deletion,0.6532,73
+L-TAE-S + dropout,holdout,July,zero,0.6427,95
+L-TAE-S + dropout,holdout,July,train_median,0.6467,117
+L-TAE-S + dropout,holdout,July,deletion,0.6409,98
+L-TAE-S + dropout,holdout,August,zero,0.6299,120
+L-TAE-S + dropout,holdout,August,train_median,0.6334,135
+L-TAE-S + dropout,holdout,August,deletion,0.6294,119
+L-TAE-S + dropout,holdout,September,zero,0.6286,93
+L-TAE-S + dropout,holdout,September,train_median,0.624,103
+L-TAE-S + dropout,holdout,September,deletion,0.6266,102
+L-TAE-S + dropout,holdout,October,zero,0.5947,211
+L-TAE-S + dropout,holdout,October,train_median,0.6081,289
+L-TAE-S + dropout,holdout,October,deletion,0.6058,208
+L-TAE-S + dropout,holdout,November,zero,0.6448,107
+L-TAE-S + dropout,holdout,November,train_median,0.6472,164
+L-TAE-S + dropout,holdout,November,deletion,0.6429,111
+L-TAE-S + dropout,holdout,December,zero,0.6659,140
+L-TAE-S + dropout,holdout,December,train_median,0.652,263
+L-TAE-S + dropout,holdout,December,deletion,0.6623,150

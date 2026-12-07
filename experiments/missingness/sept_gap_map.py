@@ -90,6 +90,9 @@ def main():
     zf = te.groupby("zone")["sept_any"].agg(n_fields="size", sept_missing_any_share="mean").reset_index()
     zf = zf.rename(columns={"zone": "zone_8_16km"}).round(4)
     zf.to_csv(os.path.join(HERE, "results", "sept_gap_zone_share.csv"), index=False)
+    dk = te["dist_km"]
+    pd.DataFrame([{"n_fields": len(te), "dist_km_min": dk.min(), "dist_km_median": dk.median(), "dist_km_max": dk.max()}]).round(3).to_csv(
+        os.path.join(HERE, "results", "holdout_distance.csv"), index=False)  # scored fields' distance to the nearest training field
 
     # figures
     sr.apply_style()

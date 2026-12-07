@@ -1,0 +1,130 @@
+
+Ground truth loaded: 2294 fields
+TempCNN, dense: cached
+TempCNN, dense + dropout: cached
+TempCNN, gated {('holdout', 'train_median'): 0.625, ('holdout', 'zero'): 0.373, ('in-region', 'train_median'): 0.74, ('in-region', 'zero'): 0.419} base {'in-region': 0.772, 'holdout': 0.647}
+TempCNN, gated + dropout {('holdout', 'train_median'): 0.637, ('holdout', 'zero'): 0.639, ('in-region', 'train_median'): 0.751, ('in-region', 'zero'): 0.766} base {'in-region': 0.776, 'holdout': 0.641}
+CNN-BiLSTM, dense {('holdout', 'train_median'): 0.603, ('holdout', 'zero'): 0.397, ('in-region', 'train_median'): 0.715, ('in-region', 'zero'): 0.463} base {'in-region': 0.787, 'holdout': 0.63}
+CNN-BiLSTM, dense + dropout {('holdout', 'train_median'): 0.617, ('holdout', 'zero'): 0.639, ('in-region', 'train_median'): 0.723, ('in-region', 'zero'): 0.759} base {'in-region': 0.76, 'holdout': 0.642}
+CNN-BiLSTM, gated {('holdout', 'train_median'): 0.601, ('holdout', 'zero'): 0.514, ('in-region', 'train_median'): 0.73, ('in-region', 'zero'): 0.606} base {'in-region': 0.771, 'holdout': 0.626}
+CNN-BiLSTM, gated + dropout {('holdout', 'train_median'): 0.621, ('holdout', 'zero'): 0.631, ('in-region', 'train_median'): 0.758, ('in-region', 'zero'): 0.777} base {'in-region': 0.782, 'holdout': 0.636}
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator StandardScaler from version 1.5.2 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.5.2 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+L-TAE {('holdout', 'deletion'): 0.634, ('holdout', 'train_median'): 0.624, ('holdout', 'zero'): 0.471, ('in-region', 'deletion'): 0.759, ('in-region', 'train_median'): 0.746, ('in-region', 'zero'): 0.562} base {'in-region': 0.781, 'holdout': 0.652}
+L-TAE-S {('holdout', 'deletion'): 0.629, ('holdout', 'train_median'): 0.628, ('holdout', 'zero'): 0.555, ('in-region', 'deletion'): 0.76, ('in-region', 'train_median'): 0.748, ('in-region', 'zero'): 0.679} base {'in-region': 0.772, 'holdout': 0.634}
+Transformer {('holdout', 'deletion'): 0.614, ('holdout', 'train_median'): 0.606, ('holdout', 'zero'): 0.525, ('in-region', 'deletion'): 0.758, ('in-region', 'train_median'): 0.746, ('in-region', 'zero'): 0.639} base {'in-region': 0.773, 'holdout': 0.632}
+L-TAE + dropout {('holdout', 'deletion'): 0.643, ('holdout', 'train_median'): 0.632, ('holdout', 'zero'): 0.643, ('in-region', 'deletion'): 0.76, ('in-region', 'train_median'): 0.747, ('in-region', 'zero'): 0.763} base {'in-region': 0.765, 'holdout': 0.651}
+L-TAE-S + dropout {('holdout', 'deletion'): 0.641, ('holdout', 'train_median'): 0.64, ('holdout', 'zero'): 0.642, ('in-region', 'deletion'): 0.756, ('in-region', 'train_median'): 0.747, ('in-region', 'zero'): 0.756} base {'in-region': 0.764, 'holdout': 0.642}
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:193: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ax.plot(x, piv.mean(1), color=c, marker="o", ms=3.5, lw=1.5, label=t.replace("_", " "))
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py:194: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ax.fill_between(x, piv.min(1), piv.max(1), color=c, alpha=0.12, lw=0)
+RUN-20261207-154153-94e22e: exit 0, 1134.1 s, 1 output file(s), env ec8dd25376f5 -> labcoat/runs/RUN-20261207-154153-94e22e.json

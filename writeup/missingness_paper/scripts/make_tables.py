@@ -520,80 +520,85 @@ def tab_dropout():
     num("DropoutMedianDenseCnnBilstmF", f(ci_.loc[("cnn_bilstm", "train_median", 1, "dense"), "f1m"]))
     r = ki.loc[("ltae", "train_median", "dropout | dense")]
     num("DropoutGainMedianLtaeCI", ci(r["ci_lo"], r["ci_hi"]))
+    num("DropoutGainMedianLtaeP", f(r["mcnemar_p"], 3))
     num("DropoutMedianDenseLtaeZero", f(ci_.loc[("ltae", "zero", 1, "dense"), "f1m"]))
 
 
 def stab_learning_curve():
-    lc = S.load("learning_curves")
+    """Paired 5/10/15% sweep (identical field draws for every model) plus the 100% points: the five single seeds and
+    the five-seed ensemble of each neural model (lc_100) and the deterministic full-data XGBoost and logistic regression
+    of Table 1. The unpaired 5 to 100% sweep is no longer used (D-009)."""
     l100 = S.load("lc_100")
     ps = S.load("paired_summary")
     pc = S.load("paired_contrasts")
-    fr = [0.05, 0.1, 0.15, 0.25, 0.5, 0.75, 1.0]
-    order = ["TempCNN", "TempCNN, gated", "CNN-BiLSTM", "CNN-BiLSTM, gated", "L-TAE", "L-TAE-S", "TabNet (pixel)", "XGBoost (field)", "Logistic regression (pixel)"]
-    p = lc.pivot(index="model", columns="fraction", values="mean_f1m")
-    sd = lc.pivot(index="model", columns="fraction", values="sd")
-    rows = [" & ".join([m] + [(f"{f(p.loc[m, x])} ({f(sd.loc[m, x], 3)})" if x in p.columns and not pd.isna(p.loc[m, x]) else "--") for x in fr])
-            for m in order if m in p.index]
-    e = l100.groupby("model").agg(single=("f1m_single", "mean"), sd=("f1m_single", "std"), ens=("f1m_ensemble", "first"))
-    erows = [" & ".join([m, f"{f(e.loc[m, 'single'])} ({f(e.loc[m, 'sd'], 3)})", f(e.loc[m, "ens"])]) for m in order if m in e.index]
-    ref = "Logistic regression (pixel)"
+    t1 = S.load("table1").set_index("model")["oor_filled_f1m"]
     pfr = [0.05, 0.1, 0.15]
+    order = ["TempCNN", "TempCNN, gated", "CNN-BiLSTM", "CNN-BiLSTM, gated", "L-TAE", "L-TAE-S", "TabNet (pixel)", "XGBoost (field)", "Logistic regression (pixel)"]
+    t1map = {"XGBoost (field)": "XGBoost, field", "Logistic regression (pixel)": "Logistic Regression, pixel"}
+    ref = "Logistic regression (pixel)"
+    psi = ps.set_index(["model", "fraction"])
+    e = l100.groupby("model").agg(single=("f1m_single", "mean"), sd=("f1m_single", "std"), ens=("f1m_ensemble", "first"))
+    rows = []
+    for m in order:
+        if (m, 0.05) not in psi.index:
+            continue
+        cells = [f"{f(psi.loc[(m, x), 'mean_f1m'])} {ci(psi.loc[(m, x), 'ci_lo'], psi.loc[(m, x), 'ci_hi'])}" for x in pfr]
+        if m in e.index:
+            cells += [f"{f(e.loc[m, 'single'])} ({f(e.loc[m, 'sd'], 3)})", f(e.loc[m, "ens"])]
+        elif m in t1map:
+            cells += [f(t1[t1map[m]]), "--"]
+        else:
+            cells += ["--", "--"]
+        rows.append(" & ".join([m] + cells))
     pcs = pc.set_index(["model", "reference", "fraction"]).sort_index()
+
+    def cell(r):
+        s = f"{sg(r['mean_diff'])} {ci(r['ci_lo'], r['ci_hi'], 3)} {int(r['draws_favouring_model'])}/10"
+        return bold(s) if (r["ci_lo"] > 0 or r["ci_hi"] < 0) else s
     crow = []
     for m in order:
-        if m == ref:
-            continue
-        cells = []
-        for x in pfr:
-            if (m, ref, x) in pcs.index:
-                r = pcs.loc[(m, ref, x)]
-                s = f"{sg(r['mean_diff'])} {ci(r['ci_lo'], r['ci_hi'], 3)} {int(r['draws_favouring_model'])}/10"
-                cells.append(bold(s) if (r["ci_lo"] > 0 or r["ci_hi"] < 0) else s)
-            else:
-                cells.append("--")
-        crow.append(" & ".join([m] + cells))
-    for a, b in [("TempCNN, gated", "TempCNN"), ("CNN-BiLSTM, gated", "CNN-BiLSTM"), ("L-TAE-S", "L-TAE")]:
-        cells = []
-        for x in pfr:
-            r = pcs.loc[(a, b, x)]
-            s = f"{sg(r['mean_diff'])} {ci(r['ci_lo'], r['ci_hi'], 3)} {int(r['draws_favouring_model'])}/10"
-            cells.append(bold(s) if (r["ci_lo"] > 0 or r["ci_hi"] < 0) else s)
-        crow.append(" & ".join([f"{a} minus {b}"] + cells))
-    psm = ps.set_index(["model", "fraction"])["mean_f1m"]
-    prow = [" & ".join([m] + [f(psm.loc[(m, x)]) for x in pfr]) for m in order if (m, 0.05) in psm.index]
-    note = (r"Out-of-region F1$_m$ on the training-median-filled holdout as a function of the share of training fields. (a) Unpaired "
-            r"sweep: mean (SD) over random field draws, ten per fraction at 5 to 15\% and five at 25 to 75\%, one training seed per draw; "
-            r"at 100\% the five seeds of the full-data models trained in the same harness (b: mean (SD) of the five single seeds against "
-            r"their five-seed ensemble; the TempCNN and CNN-BiLSTM harness ensembles differ slightly from the published pipelines of Table~1). (c) Paired sweep at 5, 10 and 15\%: "
-            r"every model trained on the identical ten field draws; mean of the ten paired differences against pixel logistic "
-            r"regression with a $t$ interval and the number of draws favouring the model (bold: interval excludes zero); the last three "
-            r"rows are the gated-minus-dense contrasts. (d) Paired-sweep means.")
-    panel_table("stab_learning_curve", ["learning_curves", "lc_100", "paired_summary", "paired_contrasts"], "stab:lc", "Data efficiency",
-                [("Unpaired sweep, mean (SD) F1$_m$", "l" + "c" * len(fr), r"\textbf{Model} & " + " & ".join(f"{int(x * 100)}\\%" for x in fr), rows),
-                 ("Single seeds versus ensemble at 100\\%", "lcc", r"\textbf{Model} & single seed, mean (SD) & five-seed ensemble", erows),
-                 ("Paired contrasts against pixel logistic regression", "lccc", r"\textbf{Model} & 5\% & 10\% & 15\%", crow),
-                 ("Paired sweep, mean F1$_m$", "lccc", r"\textbf{Model} & 5\% & 10\% & 15\%", prow)],
+        if m != ref:
+            crow.append(" & ".join([m] + [cell(pcs.loc[(m, ref, x)]) if (m, ref, x) in pcs.index else "--" for x in pfr]))
+    gp = [("TempCNN, gated", "TempCNN"), ("CNN-BiLSTM, gated", "CNN-BiLSTM"), ("L-TAE-S", "L-TAE")]
+    for a, b in gp:
+        crow.append(" & ".join([f"{a} minus {b}"] + [cell(pcs.loc[(a, b, x)]) for x in pfr]))
+    nd = int(ps["n_draws"].min())
+    note = (r"Out-of-region F1$_m$ on the training-median-filled holdout against the share of training fields. (a) At 5, 10 and 15\% "
+            r"every model is trained on the same " + str(nd) + r" random field draws (one training seed per draw): mean and 95\% $t$ "
+            r"interval over draws. At 100\%: for the neural models the mean (SD) of five single training seeds and their five-seed "
+            r"ensemble, trained in the same harness (the TempCNN and CNN-BiLSTM harness ensembles differ slightly from the pipelines of "
+            r"Table~1); for XGBoost and logistic regression the deterministic full-data model of Table~1. (b) Mean of the paired "
+            r"per-draw differences against pixel logistic regression, $t$ interval and the number of draws favouring the model (bold: "
+            r"interval excludes zero); the last three rows are gated-minus-dense contrasts. TempCNN and CNN-BiLSTM cells do not "
+            r"reproduce exactly on retraining (cell means moved by up to 0.02 between two runs of the same draws); TabNet, L-TAE, "
+            r"XGBoost and logistic regression reproduce exactly.")
+    panel_table("stab_learning_curve", ["lc_100", "paired_summary", "paired_contrasts", "table1"], "stab:lc", "Data efficiency",
+                [("Mean F1$_m$ [95\\% CI] by share of training fields", "lccccc",
+                  r"\textbf{Model} & 5\% & 10\% & 15\% & 100\%, single seed & 100\%, ensemble", rows),
+                 ("Paired contrasts", "lccc", r"\textbf{Model} & 5\% & 10\% & 15\%", crow)],
                 note, size=r"\scriptsize", resize=True)
-    ens = l100.groupby("model")["f1m_ensemble"].first()
-    num("LcFullLeadTempCnnEns", f(ens["TempCNN"] - p.loc[ref, 1.0], 2))
-    nd_ = lc.groupby("fraction")["n_draws"].max()
-    num("LcDrawsLow", str(int(nd_.loc[0.05]))); num("LcDrawsMid", str(int(nd_.loc[0.25])))
+    lr100 = t1[t1map[ref]]
+    num("LcDrawsLow", str(nd))
+    num("LcFullLeadTempCnn", f(e.loc["TempCNN", "single"] - lr100, 3))
+    num("LcFullLeadTempCnnEns", f(e.loc["TempCNN", "ens"] - lr100, 3))
+    low = ps[ps["model"].isin(order)]
+    num("LcLowMin", f(low["mean_f1m"].min(), 2)); num("LcLowMax", f(low["mean_f1m"].max(), 2))
     tc = pcs.loc[("TempCNN", ref)]
     num("PairedTempCnnMin", f(tc["mean_diff"].min(), 3)); num("PairedTempCnnMax", f(tc["mean_diff"].max(), 3))
     num("PairedTempCnnDrawsMin", str(int(tc["draws_favouring_model"].min()))); num("PairedTempCnnDrawsMax", str(int(tc["draws_favouring_model"].max())))
+    tg = pcs.loc[("TempCNN, gated", ref)]
+    num("PairedTempCnnGatedMin", f(tg["mean_diff"].min(), 3)); num("PairedTempCnnGatedMax", f(tg["mean_diff"].max(), 3))
     lt = pcs.loc[("L-TAE", ref)]["mean_diff"]; ls_ = pcs.loc[("L-TAE-S", ref)]["mean_diff"]
-    num("PairedLtaeMin", f(min(lt.min(), ls_.min()), 2)); num("PairedLtaeMax", f(max(lt.max(), ls_.max()), 2))
-    cb = pcs.loc[("CNN-BiLSTM", ref)]["mean_diff"]
+    num("PairedLtaeMin", f(min(lt.min(), ls_.min()), 3)); num("PairedLtaeMax", f(max(lt.max(), ls_.max()), 3))
+    cb = pd.concat([pcs.loc[(m, ref)]["mean_diff"] for m in ("CNN-BiLSTM", "CNN-BiLSTM, gated")])
     num("PairedCnnBilstmMaxAbs", f(cb.abs().max(), 3))
     xg = pcs.loc[("XGBoost (field)", ref)]["mean_diff"]; tb = pcs.loc[("TabNet (pixel)", ref)]["mean_diff"]
     num("PairedXgbDeficitMin", f(xg.abs().min(), 3)); num("PairedXgbDeficitMax", f(xg.abs().max(), 3))
     num("PairedTabNetDeficitMin", f(tb.abs().min(), 3)); num("PairedTabNetDeficitMax", f(tb.abs().max(), 3))
-    gates = pd.concat([pcs.loc[(a, b)]["mean_diff"] for a, b in [("TempCNN, gated", "TempCNN"), ("CNN-BiLSTM, gated", "CNN-BiLSTM"), ("L-TAE-S", "L-TAE")]])
+    gates = pd.concat([pcs.loc[(a, b)]["mean_diff"] for a, b in gp])
     num("PairedGateMaxAbs", f(gates.abs().max(), 3))
-    full = p.loc["TempCNN", 1.0] - p.loc[ref, 1.0]
-    num("LcFullLeadTempCnn", f(full, 2))
-    num("LcLowMin", f(p.loc[[m for m in order if m in p.index], [0.05, 0.1, 0.15]].min().min(), 2))
-    num("LcLowMax", f(p.loc[[m for m in order if m in p.index], [0.05, 0.1, 0.15]].max().max(), 2))
+    gc = pd.concat([pcs.loc[(a, b)] for a, b in gp])
+    num("PairedGateSigCount", str(int(((gc["ci_lo"] > 0) | (gc["ci_hi"] < 0)).sum()))); num("PairedGateCount", str(len(gc)))
 
 
 def stab_ensemble_vote():
@@ -855,6 +860,10 @@ def macros_descriptive():
     cc = S.load("class_counts")
     tr_col, ho_col = cc.columns[1], cc.columns[2]
     num("TrainFieldsLabelled", f"{int(cc[tr_col].sum()):,}"); num("HoldoutFieldsLabelled", f"{int(cc[ho_col].sum()):,}")
+    ex = S.load("holdout_exclude")
+    num("HoldoutExcluded", f"{len(ex):,}"); num("HoldoutFieldsScored", f"{int(cc[ho_col].sum()) - len(ex):,}")
+    hd = S.load("holdout_distance").iloc[0]
+    num("HoldoutDistMinKm", f(hd["dist_km_min"], 1)); num("HoldoutDistMedianKm", f(hd["dist_km_median"], 0)); num("HoldoutDistMaxKm", f(hd["dist_km_max"], 0))
     luc = cc[cc["Crop"].str.startswith("Lucerne")].iloc[0]
     num("LucerneTrainPct", f(100 * luc[tr_col] / cc[tr_col].sum(), 0)); num("LucerneHoldoutPct", f(100 * luc[ho_col] / cc[ho_col].sum(), 0))
     mm = S.load("missing_month")
@@ -876,7 +885,7 @@ def macros_descriptive():
     num("PhenoDCerealMax", f(sep[both]["max_abs_d"].max(), 2))
     num("PhenoDWheatBarley", f(sep[sep["pair"].isin(["Wheat vs Barley", "Barley vs Wheat"])]["max_abs_d"].iloc[0], 2))
     num("PhenoDOtherMin", f(sep[~both]["max_abs_d"].min(), 1)); num("PhenoDOtherMax", f(sep[~both]["max_abs_d"].max(), 1))
-    USED["macros_descriptive"] = ["class_counts", "missing_month", "phenology_medians", "separability"]
+    USED["macros_descriptive"] = ["class_counts", "holdout_exclude", "holdout_distance", "missing_month", "phenology_medians", "separability"]
 
 
 def write_numbers():

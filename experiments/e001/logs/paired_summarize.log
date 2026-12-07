@@ -1,0 +1,64 @@
+                      model                  key  fraction  n_draws  mean_f1m  ci_lo  ci_hi
+                    L-TAE-S    ltae_sparse_pixel      0.05       10     0.504  0.475  0.533
+             TempCNN, gated    tempcnn_sparsemax      0.05       10     0.501  0.467  0.535
+                    TempCNN        tempcnn_dense      0.05       10     0.501  0.474  0.527
+                      L-TAE           ltae_pixel      0.05       10     0.500  0.471  0.528
+                 CNN-BiLSTM     cnn_bilstm_dense      0.05       10     0.491  0.467  0.515
+Logistic regression (pixel)        base_lr_pixel      0.05       10     0.485  0.458  0.512
+          CNN-BiLSTM, gated cnn_bilstm_sparsemax      0.05       10     0.484  0.466  0.501
+            XGBoost (field)        xgboost_field      0.05       10     0.461  0.437  0.485
+             TabNet (pixel)         tabnet_pixel      0.05       10     0.431  0.409  0.452
+             TempCNN, gated    tempcnn_sparsemax      0.10       10     0.562  0.548  0.576
+                    L-TAE-S    ltae_sparse_pixel      0.10       10     0.553  0.535  0.570
+                      L-TAE           ltae_pixel      0.10       10     0.550  0.529  0.570
+                    TempCNN        tempcnn_dense      0.10       10     0.546  0.532  0.560
+          CNN-BiLSTM, gated cnn_bilstm_sparsemax      0.10       10     0.535  0.517  0.552
+                 CNN-BiLSTM     cnn_bilstm_dense      0.10       10     0.531  0.504  0.558
+Logistic regression (pixel)        base_lr_pixel      0.10       10     0.526  0.505  0.547
+            XGBoost (field)        xgboost_field      0.10       10     0.505  0.488  0.522
+             TabNet (pixel)         tabnet_pixel      0.10       10     0.480  0.465  0.496
+             TempCNN, gated    tempcnn_sparsemax      0.15       10     0.584  0.568  0.600
+                    TempCNN        tempcnn_dense      0.15       10     0.581  0.568  0.594
+                      L-TAE           ltae_pixel      0.15       10     0.564  0.546  0.581
+                    L-TAE-S    ltae_sparse_pixel      0.15       10     0.560  0.546  0.574
+          CNN-BiLSTM, gated cnn_bilstm_sparsemax      0.15       10     0.553  0.534  0.573
+Logistic regression (pixel)        base_lr_pixel      0.15       10     0.548  0.530  0.566
+                 CNN-BiLSTM     cnn_bilstm_dense      0.15       10     0.532  0.510  0.554
+            XGBoost (field)        xgboost_field      0.15       10     0.522  0.509  0.535
+             TabNet (pixel)         tabnet_pixel      0.15       10     0.500  0.485  0.515
+
+ fraction             model                   reference  draws  mean_diff   ci_lo   ci_hi  wilcoxon_p  draws_favouring_model
+     0.05   XGBoost (field) Logistic regression (pixel)     10    -0.0241 -0.0493  0.0010      0.0195                      2
+     0.05        CNN-BiLSTM Logistic regression (pixel)     10     0.0060 -0.0093  0.0213      0.4922                      6
+     0.05 CNN-BiLSTM, gated Logistic regression (pixel)     10    -0.0014 -0.0178  0.0149      0.4922                      4
+     0.05             L-TAE Logistic regression (pixel)     10     0.0147 -0.0068  0.0363      0.1602                      6
+     0.05           L-TAE-S Logistic regression (pixel)     10     0.0189  0.0035  0.0342      0.0273                      8
+     0.05    TabNet (pixel) Logistic regression (pixel)     10    -0.0544 -0.0799 -0.0288      0.0039                      1
+     0.05           TempCNN Logistic regression (pixel)     10     0.0155 -0.0020  0.0330      0.1055                      7
+     0.05    TempCNN, gated Logistic regression (pixel)     10     0.0158 -0.0066  0.0382      0.1523                      7
+     0.05    TempCNN, gated                     TempCNN     10     0.0003 -0.0209  0.0215      0.9219                      4
+     0.05 CNN-BiLSTM, gated                  CNN-BiLSTM     10    -0.0075 -0.0242  0.0093      0.3750                      4
+     0.05           L-TAE-S                       L-TAE     10     0.0041 -0.0126  0.0208      0.7695                      6
+     0.10   XGBoost (field) Logistic regression (pixel)     10    -0.0207 -0.0515  0.0100      0.2324                      3
+     0.10        CNN-BiLSTM Logistic regression (pixel)     10     0.0053 -0.0186  0.0292      0.3750                      7
+     0.10 CNN-BiLSTM, gated Logistic regression (pixel)     10     0.0087 -0.0238  0.0413      0.7695                      6
+     0.10             L-TAE Logistic regression (pixel)     10     0.0237 -0.0058  0.0532      0.1602                      6
+     0.10           L-TAE-S Logistic regression (pixel)     10     0.0268  0.0053  0.0484      0.0273                      8
+     0.10    TabNet (pixel) Logistic regression (pixel)     10    -0.0458 -0.0674 -0.0241      0.0039                      1
+     0.10           TempCNN Logistic regression (pixel)     10     0.0201  0.0001  0.0400      0.0488                      7
+     0.10    TempCNN, gated Logistic regression (pixel)     10     0.0359  0.0129  0.0588      0.0020                     10
+     0.10    TempCNN, gated                     TempCNN     10     0.0158  0.0034  0.0282      0.0371                      7
+     0.10 CNN-BiLSTM, gated                  CNN-BiLSTM     10     0.0034 -0.0292  0.0361      0.8457                      6
+     0.10           L-TAE-S                       L-TAE     10     0.0032 -0.0098  0.0161      0.9219                      4
+     0.15   XGBoost (field) Logistic regression (pixel)     10    -0.0259 -0.0455 -0.0063      0.0195                      2
+     0.15        CNN-BiLSTM Logistic regression (pixel)     10    -0.0162 -0.0348  0.0024      0.0488                      2
+     0.15 CNN-BiLSTM, gated Logistic regression (pixel)     10     0.0051 -0.0216  0.0317      0.8457                      5
+     0.15             L-TAE Logistic regression (pixel)     10     0.0154 -0.0048  0.0356      0.1602                      6
+     0.15           L-TAE-S Logistic regression (pixel)     10     0.0122 -0.0074  0.0318      0.2324                      6
+     0.15    TabNet (pixel) Logistic regression (pixel)     10    -0.0482 -0.0693 -0.0271      0.0020                      0
+     0.15           TempCNN Logistic regression (pixel)     10     0.0325  0.0186  0.0465      0.0039                      9
+     0.15    TempCNN, gated Logistic regression (pixel)     10     0.0358  0.0203  0.0513      0.0039                      9
+     0.15    TempCNN, gated                     TempCNN     10     0.0032 -0.0061  0.0126      0.4316                      6
+     0.15 CNN-BiLSTM, gated                  CNN-BiLSTM     10     0.0213 -0.0070  0.0496      0.1602                      8
+     0.15           L-TAE-S                       L-TAE     10    -0.0032 -0.0225  0.0160      0.7695                      5
+RUN-20261207-154147-21760c: exit 0, 1.6 s, 2 output file(s), env ec8dd25376f5 -> labcoat/runs/RUN-20261207-154147-21760c.json

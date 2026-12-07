@@ -1,0 +1,43 @@
+{
+ "id": "RUN-20261207-083322-b28ba3",
+ "experiment": "E-001",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "sparse_gate_backbones/sweep_backbones.py",
+  "--backbone",
+  "cnn_bilstm",
+  "--fractions",
+  "0.05",
+  "0.10",
+  "0.15",
+  "--draws",
+  "42",
+  "101",
+  "202",
+  "303",
+  "404",
+  "505",
+  "606",
+  "707",
+  "808",
+  "909",
+  "--out",
+  "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/results/cnn_bilstm.csv"
+ ],
+ "cwd": "experiments",
+ "seed": null,
+ "git": {
+  "head": "e6a02080e3a31b41d491f9e4c7d8cd9aafbe7aaa",
+  "dirty": true,
+  "diff_sha": "0e9c708d6003"
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-07T08:33:22",
+ "seconds": 25701.5,
+ "exit": 0,
+ "end": "2026-12-07T15:41:44",
+ "outputs": {
+  "experiments/missingness/learning_curves/paired/results/cnn_bilstm.csv": "4896355a15d3b4360e69b80c3b0b0d67e17bcce3eec7652c7f0404703e1a9271"
+ }
+}

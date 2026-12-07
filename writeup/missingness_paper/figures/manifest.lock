@@ -45,22 +45,22 @@
   "why": "flip rate zero vs median fill (flip_rate_figure.py)"
  },
  "graphical_abstract.pdf": {
-  "sha256": "f6abd67ba153ebc1f8edf5471bf453d71b94318984307c07a528903e01bf7f25",
+  "sha256": "5bae144b5be88472f9f1fcec8c5284737f9725b8fd30459e5d95fc6db3ac49ca",
   "source": "writeup/missingness_paper/figures/graphical_abstract.pdf",
   "why": "generated from table1_filled.csv and rank_correlations.csv (make_graphical_abstract.py)"
  },
  "graphical_abstract.png": {
-  "sha256": "e4343f34a39972883f795a2644002c3d5fef16890597ecd56e7c301ed3517222",
+  "sha256": "5c386598c31b149e343177408b86488e9f4c0c477426317b96437bf940c89190",
   "source": "writeup/missingness_paper/figures/graphical_abstract.png",
   "why": "PNG of the same (make_graphical_abstract.py)"
  },
  "holdout_error_maps_filled.pdf": {
-  "sha256": "f05375690dd68179d4b478b5362da5e6b1f2c934312cbbac81ebb5d48a30ed72",
+  "sha256": "409ea00ac8bcd8572d4f448c176bc3a741bf195c9528b9c3c1c187ad803faf2d",
   "source": "experiments/missingness/figures/holdout_error_maps_filled.pdf",
   "why": "every model on the training-median fill (sept_gap_map.py)"
  },
  "learning_curves.pdf": {
-  "sha256": "e9bcc156ec7df1cb8d2a8f70f3720a324c2c657be09c7a86198ed3be31659aa8",
+  "sha256": "93a73ab721b2d96f345c7ea5c52ab694e78e7ffda2868148831cb7fc3b264deb",
   "source": "experiments/missingness/figures/learning_curves.pdf",
   "why": "learning curves on the filled holdout (learning_curves/summarize.py)"
  },
@@ -70,7 +70,7 @@
   "why": "architecture diagram"
  },
  "month_injection.pdf": {
-  "sha256": "1490d99ccf59c3b49c0379cb1ebbd1a34b0f0725378d8a710ae53414ecc63bf6",
+  "sha256": "194e4829b99b3d80918b29a67025d77becab709e026e086cda8b632a70dc7a93",
   "source": "experiments/missingness/figures/month_injection.pdf",
   "why": "month-by-month injection (month_injection.py)"
  },
@@ -80,12 +80,12 @@
   "why": "architecture diagram"
  },
  "per_class_f1_filled.pdf": {
-  "sha256": "bddd8fff43030e778dbcd6ec1ea0f4890c4df31adba301e183a50448b60aa60a",
+  "sha256": "a1422630be577536fe8edba9812a7c65daaf912f8703821ee41bef9ec6af3428",
   "source": "experiments/missingness/figures/per_class_f1_filled.pdf",
   "why": "filled predictions (filled_rescoring.py)"
  },
  "sept_gap_error_map.pdf": {
-  "sha256": "8876ef666bb15797630a14f980786f200318ec44859d51dca22a205749500d6c",
+  "sha256": "a2c7af89c3deaeb4598bb80cbbb2c234f31cd773369a75393a9700ecb5fa06d6",
   "source": "experiments/missingness/figures/sept_gap_error_map.pdf",
   "why": "published vs filled, mechanism figure (sept_gap_map.py)"
  },

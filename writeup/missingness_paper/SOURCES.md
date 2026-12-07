@@ -41,8 +41,9 @@ by hand in prose.
 | `ensemble_triples` | `experiments/missingness/results/ensemble_triples.csv` | three-member votes | `experiments/missingness/ensemble.py` | no |
 | `phenology_medians` | `experiments/phenology/results/phenology_medians.csv` | per-crop monthly medians, training and holdout (supplement S-G) | `experiments/phenology/phenology_curves.py` | no |
 | `separability` | `experiments/phenology/results/separability_best_band.csv` | max |Cohen's d| per crop pair, training region (S-G) | `experiments/phenology/phenology_curves.py` | no |
+| `holdout_exclude` | `experiments/e001/holdout_exclude_1km.csv` | holdout fields within 1 km of a training field, excluded from scoring (D-008) | `experiments/e001/make_buffered_labels.py` | no |
+| `holdout_distance` | `experiments/missingness/results/holdout_distance.csv` | min, median and max distance of the scored holdout fields to the nearest training field | `experiments/missingness/sept_gap_map.py` | no |
 | `class_counts` | `writeup/study_area_class_counts.csv` | labelled fields per crop and region | `writeup/figures/study_area_stats.py` | no |
-| `learning_curves` | `experiments/missingness/results/learning_curves.csv` | unpaired learning curves 5 to 100 percent | `experiments/missingness/learning_curves/summarize.py` | yes |
 | `lc_100` | `experiments/missingness/results/learning_curve_100pct.csv` | single-seed vs ensemble at 100 percent | `experiments/missingness/learning_curves/single_seed_100.py` | yes |
 | `paired_summary` | `experiments/missingness/learning_curves/paired/results/paired_summary.csv` | paired 5 to 15 percent means | `experiments/missingness/learning_curves/paired/summarize.py` | yes |
 | `paired_contrasts` | `experiments/missingness/learning_curves/paired/results/paired_contrasts.csv` | paired contrasts vs logistic regression and gate contrasts | `experiments/missingness/learning_curves/paired/summarize.py` | yes |
@@ -68,6 +69,8 @@ and pinned by the lock. Every other file was regenerated and found byte-identica
 | `minirocket_sparsity/results/(summary|paired_bootstrap|per_class)` | MiniRocket gate published scores: zero fill (use filled_rescoring.csv) |
 | `experiments/paired_bootstrap/` | published paired bootstraps: zero fill |
 | `experiments/missingness/learning_curves/backup_before_5pct` | superseded sweep |
+| `experiments/missingness/results/learning_curves\.csv` | unpaired 5 to 100% sweep, dropped (D-009); use the paired sweep |
+| `experiments/e001/full_holdout_backup` | scores on the full 2417-field holdout, superseded by the 1 km exclusion (D-008) |
 | `holdout_error_maps\.pdf` | CEA S-E figure: zero fill (use holdout_error_maps_filled.pdf) |
 | `inductive_bias_gap` | CEA Fig. 5: zero fill, withdrawn |
 | `per_class_f1\.pdf` | CEA per-class figure: zero fill (use per_class_f1_filled.pdf) |
