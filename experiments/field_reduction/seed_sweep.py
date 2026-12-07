@@ -26,6 +26,7 @@ from sklearn.metrics import f1_score, cohen_kappa_score
 from sklearn.preprocessing import LabelEncoder, StandardScaler
 
 from experiment_config import MERGED_DL_PATH, MERGED_DL_TEST_PATH, SEEDS_ENSEMBLE, TEST_LABELS_GEOJSON
+from sweep_preds import save_field_preds
 from models_arch import (
     LTAESparse, LTAE, WeightedFocalLoss, compute_focal_loss_weights,
     get_chrono_feature_cols, train_epoch_sparse, evaluate_sparse,
@@ -198,6 +199,7 @@ def main():
                 pred_df = pd.DataFrame({"fid": test_fids_arr, "pred": px_pred})
                 field_pred = pred_df.groupby("fid")["pred"].agg(lambda x: Counter(x).most_common(1)[0][0])
                 fl = pd.DataFrame({"pred": le.inverse_transform(field_pred.values)}, index=field_pred.index)
+                save_field_preds(model_key, frac, sseed, fl.index, fl["pred"])
                 fl["true"] = [gt.get(i) for i in fl.index]
                 fl = fl.dropna()
                 f1m = f1_score(fl["true"], fl["pred"], average="macro")

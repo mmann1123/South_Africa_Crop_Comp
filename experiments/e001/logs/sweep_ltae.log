@@ -1,0 +1,784 @@
+[sweep] seed_sweep variant=trainmed args=['--models', 'ltae_pixel', 'ltae_sparse_pixel', '--fractions', '0.05', '0.10', '0.15', '--subsample-seeds', '42', '101', '202', '303', '404', '505', '606', '707', '808', '909', '--n-seeds', '1', '--out', '/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/results/ltae.csv']
+batch_size=2048, n_seeds=1, compile=False
+Device: cuda
+Loading train pixels...
+[paired] splits and draws from /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/splits.json: 2653 train, 664 val, 830 test FIDs; fractions ['0.05', '0.10', '0.15']
+  7540362 pixels, 60 feats, 5 classes
+Loading holdout pixels...
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/field_reduction/seed_sweep.py:53: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  self.y = torch.as_tensor(np.asarray(y), dtype=torch.long, device=device)
+
+=== ltae_pixel frac=0.05 sseed=42 | train fids 249630 px ===
+    seed 42: 0.91s/epoch x 35 epochs
+    -> OOS macro-F1=0.4732, kappa=0.3876  (0.6 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=101 | train fids 227769 px ===
+    seed 42: 0.87s/epoch x 16 epochs
+    -> OOS macro-F1=0.4352, kappa=0.3856  (0.3 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=202 | train fids 235765 px ===
+    seed 42: 0.88s/epoch x 26 epochs
+    -> OOS macro-F1=0.4708, kappa=0.4308  (0.4 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=303 | train fids 192266 px ===
+    seed 42: 0.84s/epoch x 31 epochs
+    -> OOS macro-F1=0.5712, kappa=0.4826  (0.5 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=404 | train fids 234970 px ===
+    seed 42: 0.88s/epoch x 60 epochs
+    -> OOS macro-F1=0.5213, kappa=0.4522  (0.9 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=505 | train fids 239849 px ===
+    seed 42: 0.89s/epoch x 20 epochs
+    -> OOS macro-F1=0.4759, kappa=0.3699  (0.3 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=606 | train fids 249537 px ===
+    seed 42: 0.89s/epoch x 23 epochs
+    -> OOS macro-F1=0.5297, kappa=0.4683  (0.4 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=707 | train fids 220527 px ===
+    seed 42: 0.86s/epoch x 28 epochs
+    -> OOS macro-F1=0.4787, kappa=0.3533  (0.4 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=808 | train fids 266104 px ===
+    seed 42: 0.91s/epoch x 46 epochs
+    -> OOS macro-F1=0.5307, kappa=0.4589  (0.7 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=909 | train fids 246517 px ===
+    seed 42: 0.90s/epoch x 19 epochs
+    -> OOS macro-F1=0.5123, kappa=0.4518  (0.3 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=42 | train fids 465835 px ===
+    seed 42: 1.12s/epoch x 18 epochs
+    -> OOS macro-F1=0.5682, kappa=0.5046  (0.4 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=101 | train fids 451018 px ===
+    seed 42: 1.09s/epoch x 18 epochs
+    -> OOS macro-F1=0.5170, kappa=0.4699  (0.4 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=202 | train fids 483986 px ===
+    seed 42: 1.12s/epoch x 41 epochs
+    -> OOS macro-F1=0.5471, kappa=0.4946  (0.8 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=303 | train fids 435108 px ===
+    seed 42: 1.08s/epoch x 30 epochs
+    -> OOS macro-F1=0.5625, kappa=0.4935  (0.6 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=404 | train fids 456864 px ===
+    seed 42: 1.10s/epoch x 34 epochs
+    -> OOS macro-F1=0.5017, kappa=0.4641  (0.7 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=505 | train fids 466691 px ===
+    seed 42: 1.11s/epoch x 18 epochs
+    -> OOS macro-F1=0.5807, kappa=0.4967  (0.4 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=606 | train fids 477222 px ===
+    seed 42: 1.12s/epoch x 23 epochs
+    -> OOS macro-F1=0.5259, kappa=0.4715  (0.5 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=707 | train fids 449038 px ===
+    seed 42: 1.09s/epoch x 38 epochs
+    -> OOS macro-F1=0.5698, kappa=0.4989  (0.7 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=808 | train fids 525745 px ===
+    seed 42: 1.16s/epoch x 31 epochs
+    -> OOS macro-F1=0.5875, kappa=0.5171  (0.7 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=909 | train fids 490637 px ===
+    seed 42: 1.14s/epoch x 37 epochs
+    -> OOS macro-F1=0.5355, kappa=0.4620  (0.8 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=42 | train fids 728059 px ===
+    seed 42: 1.36s/epoch x 41 epochs
+    -> OOS macro-F1=0.6050, kappa=0.5388  (1.0 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=101 | train fids 686864 px ===
+    seed 42: 1.32s/epoch x 42 epochs
+    -> OOS macro-F1=0.5576, kappa=0.4876  (1.0 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=202 | train fids 712478 px ===
+    seed 42: 1.35s/epoch x 25 epochs
+    -> OOS macro-F1=0.5778, kappa=0.5197  (0.6 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=303 | train fids 686361 px ===
+    seed 42: 1.33s/epoch x 24 epochs
+    -> OOS macro-F1=0.5554, kappa=0.4639  (0.6 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=404 | train fids 699246 px ===
+    seed 42: 1.34s/epoch x 40 epochs
+    -> OOS macro-F1=0.5579, kappa=0.5045  (0.9 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=505 | train fids 711410 px ===
+    seed 42: 1.35s/epoch x 26 epochs
+    -> OOS macro-F1=0.5807, kappa=0.4981  (0.6 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=606 | train fids 751376 px ===
+    seed 42: 1.40s/epoch x 36 epochs
+    -> OOS macro-F1=0.5639, kappa=0.5059  (0.9 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=707 | train fids 677865 px ===
+    seed 42: 1.33s/epoch x 40 epochs
+    -> OOS macro-F1=0.5543, kappa=0.4918  (0.9 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=808 | train fids 778143 px ===
+    seed 42: 1.41s/epoch x 30 epochs
+    -> OOS macro-F1=0.5720, kappa=0.5092  (0.8 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=909 | train fids 742885 px ===
+    seed 42: 1.38s/epoch x 20 epochs
+    -> OOS macro-F1=0.5119, kappa=0.4338  (0.5 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=42 | train fids 249630 px ===
+    seed 42: 14.36s/epoch x 35 epochs
+    -> OOS macro-F1=0.4788, kappa=0.4446  (8.9 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=101 | train fids 227769 px ===
+    seed 42: 13.92s/epoch x 17 epochs
+    -> OOS macro-F1=0.4801, kappa=0.4084  (4.5 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=202 | train fids 235765 px ===
+    seed 42: 14.10s/epoch x 38 epochs
+    -> OOS macro-F1=0.4426, kappa=0.4031  (9.5 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=303 | train fids 192266 px ===
+    seed 42: 13.33s/epoch x 30 epochs
+    -> OOS macro-F1=0.5856, kappa=0.4834  (7.2 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=404 | train fids 234970 px ===
+    seed 42: 14.07s/epoch x 27 epochs
+    -> OOS macro-F1=0.5339, kappa=0.4690  (6.9 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=505 | train fids 239849 px ===
+    seed 42: 14.16s/epoch x 22 epochs
+    -> OOS macro-F1=0.4653, kappa=0.3427  (5.7 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=606 | train fids 249537 px ===
+    seed 42: 14.35s/epoch x 34 epochs
+    -> OOS macro-F1=0.5151, kappa=0.4209  (8.7 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=707 | train fids 220527 px ===
+    seed 42: 13.80s/epoch x 50 epochs
+    -> OOS macro-F1=0.5129, kappa=0.4188  (12.0 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=808 | train fids 266104 px ===
+    seed 42: 14.72s/epoch x 24 epochs
+    -> OOS macro-F1=0.5328, kappa=0.4735  (6.4 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=909 | train fids 246517 px ===
+    seed 42: 14.35s/epoch x 27 epochs
+    -> OOS macro-F1=0.4932, kappa=0.4210  (7.0 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=42 | train fids 465835 px ===
+    seed 42: 18.49s/epoch x 58 epochs
+    -> OOS macro-F1=0.5619, kappa=0.4820  (18.4 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=101 | train fids 451018 px ===
+    seed 42: 18.20s/epoch x 31 epochs
+    -> OOS macro-F1=0.5448, kappa=0.4804  (9.9 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=202 | train fids 483986 px ===
+    seed 42: 18.88s/epoch x 33 epochs
+    -> OOS macro-F1=0.5371, kappa=0.4584  (10.9 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=303 | train fids 435108 px ===
+    seed 42: 17.92s/epoch x 21 epochs
+    -> OOS macro-F1=0.5915, kappa=0.5079  (6.8 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=404 | train fids 456864 px ===
+    seed 42: 18.31s/epoch x 27 epochs
+    -> OOS macro-F1=0.5069, kappa=0.4585  (8.8 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=505 | train fids 466691 px ===
+    seed 42: 18.59s/epoch x 25 epochs
+    -> OOS macro-F1=0.5758, kappa=0.5031  (8.3 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=606 | train fids 477222 px ===
+    seed 42: 18.66s/epoch x 20 epochs
+    -> OOS macro-F1=0.5527, kappa=0.4555  (6.8 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=707 | train fids 449038 px ===
+    seed 42: 18.19s/epoch x 38 epochs
+    -> OOS macro-F1=0.5610, kappa=0.4828  (12.1 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=808 | train fids 525745 px ===
+    seed 42: 19.63s/epoch x 74 epochs
+    -> OOS macro-F1=0.5683, kappa=0.5223  (24.8 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=909 | train fids 490637 px ===
+    seed 42: 19.00s/epoch x 27 epochs
+    -> OOS macro-F1=0.5275, kappa=0.4683  (9.1 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=42 | train fids 728059 px ===
+    seed 42: 23.56s/epoch x 49 epochs
+    -> OOS macro-F1=0.5668, kappa=0.4854  (19.8 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=101 | train fids 686864 px ===
+    seed 42: 22.67s/epoch x 39 epochs
+    -> OOS macro-F1=0.5435, kappa=0.4842  (15.3 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=202 | train fids 712478 px ===
+    seed 42: 23.16s/epoch x 29 epochs
+    -> OOS macro-F1=0.5872, kappa=0.5253  (11.7 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=303 | train fids 686361 px ===
+    seed 42: 22.76s/epoch x 35 epochs
+    -> OOS macro-F1=0.5948, kappa=0.5024  (13.8 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=404 | train fids 699246 px ===
+    seed 42: 22.97s/epoch x 21 epochs
+    -> OOS macro-F1=0.5449, kappa=0.5137  (8.6 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=505 | train fids 711410 px ===
+    seed 42: 23.31s/epoch x 61 epochs
+    -> OOS macro-F1=0.5478, kappa=0.4819  (24.3 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=606 | train fids 751376 px ===
+    seed 42: 23.97s/epoch x 46 epochs
+    -> OOS macro-F1=0.5386, kappa=0.4863  (18.9 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=707 | train fids 677865 px ===
+    seed 42: 22.66s/epoch x 71 epochs
+    -> OOS macro-F1=0.5551, kappa=0.4880  (27.4 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=808 | train fids 778143 px ===
+    seed 42: 24.43s/epoch x 56 epochs
+    -> OOS macro-F1=0.5758, kappa=0.5169  (23.3 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=909 | train fids 742885 px ===
+Traceback (most recent call last):
+  File "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/holdout_fill_check/run_sweep.py", line 46, in <module>
+    mod.main()
+  File "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/field_reduction/seed_sweep.py", line 191, in main
+    model, mean_ep, n_ep = train_one_seed(model_key, seed, train_loader, val_loader,
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/field_reduction/seed_sweep.py", line 93, in train_one_seed
+    train_epoch_sparse(model, opt, criterion, train_loader, amp, device, lambda_sparse=LAMBDA_SPARSE)
+  File "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/field_reduction/models_arch.py", line 518, in train_epoch_sparse
+    scaler_amp.scale(loss).backward()
+  File "/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/torch/_tensor.py", line 630, in backward
+    torch.autograd.backward(
+  File "/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/torch/autograd/__init__.py", line 364, in backward
+    _engine_run_backward(
+  File "/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/torch/autograd/graph.py", line 865, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: unspecified launch failure
+Search for `cudaErrorLaunchFailure' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+RUN-20261204-190244-0f3b26: exit 1, 23029.9 s, 1 output file(s), env ec8dd25376f5 -> labcoat/runs/RUN-20261204-190244-0f3b26.json
+RETRY 1: run --out /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/results/ltae.csv -- /home/mmann1123/miniconda3/envs/deep_field/bin/python3 holdout_fill_check/run_sweep.py --script seed_sweep --variant trainmed -- --models ltae_pixel ltae_sparse_pixel --fractions 0.05 0.10 0.15 --subsample-seeds 42 101 202 303 404 505 606 707 808 909 --n-seeds 1 --out /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/results/ltae.csv
+[sweep] seed_sweep variant=trainmed args=['--models', 'ltae_pixel', 'ltae_sparse_pixel', '--fractions', '0.05', '0.10', '0.15', '--subsample-seeds', '42', '101', '202', '303', '404', '505', '606', '707', '808', '909', '--n-seeds', '1', '--out', '/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/results/ltae.csv']
+batch_size=2048, n_seeds=1, compile=False
+Device: cuda
+Loading train pixels...
+[paired] splits and draws from /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/splits.json: 2653 train, 664 val, 830 test FIDs; fractions ['0.05', '0.10', '0.15']
+  7540362 pixels, 60 feats, 5 classes
+Loading holdout pixels...
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/field_reduction/seed_sweep.py:53: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  self.y = torch.as_tensor(np.asarray(y), dtype=torch.long, device=device)
+
+=== ltae_pixel frac=0.05 sseed=42 | train fids 249630 px ===
+    seed 42: 0.92s/epoch x 35 epochs
+    -> OOS macro-F1=0.4732, kappa=0.3876  (0.6 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=101 | train fids 227769 px ===
+    seed 42: 0.88s/epoch x 16 epochs
+    -> OOS macro-F1=0.4352, kappa=0.3856  (0.3 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=202 | train fids 235765 px ===
+    seed 42: 0.91s/epoch x 26 epochs
+    -> OOS macro-F1=0.4708, kappa=0.4308  (0.4 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=303 | train fids 192266 px ===
+    seed 42: 0.84s/epoch x 31 epochs
+    -> OOS macro-F1=0.5712, kappa=0.4826  (0.5 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=404 | train fids 234970 px ===
+    seed 42: 0.90s/epoch x 60 epochs
+    -> OOS macro-F1=0.5213, kappa=0.4522  (0.9 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=505 | train fids 239849 px ===
+    seed 42: 0.91s/epoch x 20 epochs
+    -> OOS macro-F1=0.4759, kappa=0.3699  (0.3 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=606 | train fids 249537 px ===
+    seed 42: 0.90s/epoch x 23 epochs
+    -> OOS macro-F1=0.5297, kappa=0.4683  (0.4 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=707 | train fids 220527 px ===
+    seed 42: 0.87s/epoch x 28 epochs
+    -> OOS macro-F1=0.4787, kappa=0.3533  (0.5 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=808 | train fids 266104 px ===
+    seed 42: 0.93s/epoch x 46 epochs
+    -> OOS macro-F1=0.5307, kappa=0.4589  (0.8 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=909 | train fids 246517 px ===
+    seed 42: 0.93s/epoch x 19 epochs
+    -> OOS macro-F1=0.5123, kappa=0.4518  (0.3 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=42 | train fids 465835 px ===
+    seed 42: 1.12s/epoch x 18 epochs
+    -> OOS macro-F1=0.5682, kappa=0.5046  (0.4 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=101 | train fids 451018 px ===
+    seed 42: 1.10s/epoch x 18 epochs
+    -> OOS macro-F1=0.5170, kappa=0.4699  (0.4 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=202 | train fids 483986 px ===
+    seed 42: 1.14s/epoch x 41 epochs
+    -> OOS macro-F1=0.5471, kappa=0.4946  (0.8 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=303 | train fids 435108 px ===
+    seed 42: 1.08s/epoch x 30 epochs
+    -> OOS macro-F1=0.5625, kappa=0.4935  (0.6 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=404 | train fids 456864 px ===
+    seed 42: 1.11s/epoch x 34 epochs
+    -> OOS macro-F1=0.5017, kappa=0.4641  (0.7 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=505 | train fids 466691 px ===
+    seed 42: 1.11s/epoch x 18 epochs
+    -> OOS macro-F1=0.5807, kappa=0.4967  (0.4 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=606 | train fids 477222 px ===
+    seed 42: 1.13s/epoch x 23 epochs
+    -> OOS macro-F1=0.5259, kappa=0.4715  (0.5 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=707 | train fids 449038 px ===
+    seed 42: 1.10s/epoch x 38 epochs
+    -> OOS macro-F1=0.5698, kappa=0.4989  (0.7 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=808 | train fids 525745 px ===
+    seed 42: 1.17s/epoch x 31 epochs
+    -> OOS macro-F1=0.5875, kappa=0.5171  (0.7 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=909 | train fids 490637 px ===
+    seed 42: 1.14s/epoch x 37 epochs
+    -> OOS macro-F1=0.5355, kappa=0.4620  (0.8 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=42 | train fids 728059 px ===
+    seed 42: 1.37s/epoch x 41 epochs
+    -> OOS macro-F1=0.6050, kappa=0.5388  (1.0 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=101 | train fids 686864 px ===
+    seed 42: 1.33s/epoch x 42 epochs
+    -> OOS macro-F1=0.5576, kappa=0.4876  (1.0 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=202 | train fids 712478 px ===
+    seed 42: 1.35s/epoch x 25 epochs
+    -> OOS macro-F1=0.5778, kappa=0.5197  (0.6 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=303 | train fids 686361 px ===
+    seed 42: 1.33s/epoch x 24 epochs
+    -> OOS macro-F1=0.5554, kappa=0.4639  (0.6 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=404 | train fids 699246 px ===
+    seed 42: 1.37s/epoch x 40 epochs
+    -> OOS macro-F1=0.5579, kappa=0.5045  (1.0 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=505 | train fids 711410 px ===
+    seed 42: 1.35s/epoch x 26 epochs
+    -> OOS macro-F1=0.5807, kappa=0.4981  (0.6 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=606 | train fids 751376 px ===
+    seed 42: 1.39s/epoch x 36 epochs
+    -> OOS macro-F1=0.5639, kappa=0.5059  (0.9 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=707 | train fids 677865 px ===
+    seed 42: 1.32s/epoch x 40 epochs
+    -> OOS macro-F1=0.5543, kappa=0.4918  (0.9 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=808 | train fids 778143 px ===
+    seed 42: 1.41s/epoch x 30 epochs
+    -> OOS macro-F1=0.5720, kappa=0.5092  (0.8 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=909 | train fids 742885 px ===
+    seed 42: 1.38s/epoch x 20 epochs
+    -> OOS macro-F1=0.5119, kappa=0.4338  (0.5 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=42 | train fids 249630 px ===
+    seed 42: 14.41s/epoch x 35 epochs
+    -> OOS macro-F1=0.4788, kappa=0.4446  (8.9 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=101 | train fids 227769 px ===
+    seed 42: 14.08s/epoch x 17 epochs
+    -> OOS macro-F1=0.4801, kappa=0.4084  (4.5 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=202 | train fids 235765 px ===
+    seed 42: 14.12s/epoch x 38 epochs
+    -> OOS macro-F1=0.4426, kappa=0.4031  (9.5 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=303 | train fids 192266 px ===
+    seed 42: 13.35s/epoch x 30 epochs
+    -> OOS macro-F1=0.5856, kappa=0.4834  (7.2 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=404 | train fids 234970 px ===
+    seed 42: 14.15s/epoch x 27 epochs
+    -> OOS macro-F1=0.5339, kappa=0.4690  (6.9 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=505 | train fids 239849 px ===
+    seed 42: 14.25s/epoch x 22 epochs
+    -> OOS macro-F1=0.4653, kappa=0.3427  (5.8 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=606 | train fids 249537 px ===
+    seed 42: 14.42s/epoch x 34 epochs
+    -> OOS macro-F1=0.5151, kappa=0.4209  (8.7 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=707 | train fids 220527 px ===
+    seed 42: 13.86s/epoch x 50 epochs
+    -> OOS macro-F1=0.5129, kappa=0.4188  (12.1 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=808 | train fids 266104 px ===
+    seed 42: 14.74s/epoch x 24 epochs
+    -> OOS macro-F1=0.5328, kappa=0.4735  (6.4 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=909 | train fids 246517 px ===
+    seed 42: 14.50s/epoch x 27 epochs
+    -> OOS macro-F1=0.4932, kappa=0.4210  (7.1 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=42 | train fids 465835 px ===
+    seed 42: 18.53s/epoch x 58 epochs
+    -> OOS macro-F1=0.5619, kappa=0.4820  (18.5 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=101 | train fids 451018 px ===
+    seed 42: 18.30s/epoch x 31 epochs
+    -> OOS macro-F1=0.5448, kappa=0.4804  (10.0 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=202 | train fids 483986 px ===
+    seed 42: 18.96s/epoch x 33 epochs
+    -> OOS macro-F1=0.5371, kappa=0.4584  (11.0 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=303 | train fids 435108 px ===
+    seed 42: 18.03s/epoch x 21 epochs
+    -> OOS macro-F1=0.5915, kappa=0.5079  (6.9 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=404 | train fids 456864 px ===
+    seed 42: 18.45s/epoch x 27 epochs
+    -> OOS macro-F1=0.5069, kappa=0.4585  (8.8 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=505 | train fids 466691 px ===
+    seed 42: 18.79s/epoch x 25 epochs
+    -> OOS macro-F1=0.5758, kappa=0.5031  (8.4 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=606 | train fids 477222 px ===
+    seed 42: 18.76s/epoch x 20 epochs
+    -> OOS macro-F1=0.5527, kappa=0.4555  (6.8 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=707 | train fids 449038 px ===
+    seed 42: 18.26s/epoch x 38 epochs
+    -> OOS macro-F1=0.5610, kappa=0.4828  (12.1 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=808 | train fids 525745 px ===
+    seed 42: 19.69s/epoch x 74 epochs
+    -> OOS macro-F1=0.5683, kappa=0.5223  (24.8 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=909 | train fids 490637 px ===
+    seed 42: 19.01s/epoch x 27 epochs
+    -> OOS macro-F1=0.5275, kappa=0.4683  (9.1 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=42 | train fids 728059 px ===
+    seed 42: 23.62s/epoch x 49 epochs
+    -> OOS macro-F1=0.5668, kappa=0.4854  (19.8 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=101 | train fids 686864 px ===
+    seed 42: 22.74s/epoch x 39 epochs
+    -> OOS macro-F1=0.5435, kappa=0.4842  (15.3 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=202 | train fids 712478 px ===
+    seed 42: 23.24s/epoch x 29 epochs
+    -> OOS macro-F1=0.5872, kappa=0.5253  (11.8 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=303 | train fids 686361 px ===
+    seed 42: 22.77s/epoch x 35 epochs
+    -> OOS macro-F1=0.5948, kappa=0.5024  (13.8 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=404 | train fids 699246 px ===
+    seed 42: 22.87s/epoch x 21 epochs
+    -> OOS macro-F1=0.5449, kappa=0.5137  (8.5 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=505 | train fids 711410 px ===
+    seed 42: 23.31s/epoch x 61 epochs
+    -> OOS macro-F1=0.5478, kappa=0.4819  (24.2 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=606 | train fids 751376 px ===
+    seed 42: 23.94s/epoch x 46 epochs
+    -> OOS macro-F1=0.5386, kappa=0.4863  (18.9 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=707 | train fids 677865 px ===
+Traceback (most recent call last):
+  File "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/holdout_fill_check/run_sweep.py", line 46, in <module>
+    mod.main()
+  File "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/field_reduction/seed_sweep.py", line 191, in main
+    model, mean_ep, n_ep = train_one_seed(model_key, seed, train_loader, val_loader,
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/field_reduction/seed_sweep.py", line 94, in train_one_seed
+    vl, vy = evaluate_sparse(model, val_loader, device)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/field_reduction/models_arch.py", line 539, in evaluate_sparse
+    logits_all.append(logits.float().cpu())
+                      ^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: unspecified launch failure
+Search for `cudaErrorLaunchFailure' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+RUN-20261205-012738-0f3b26: exit 1, 20118.5 s, 1 output file(s), env ec8dd25376f5 -> labcoat/runs/RUN-20261205-012738-0f3b26.json
+RETRY 2: run --out /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/results/ltae.csv -- /home/mmann1123/miniconda3/envs/deep_field/bin/python3 holdout_fill_check/run_sweep.py --script seed_sweep --variant trainmed -- --models ltae_pixel ltae_sparse_pixel --fractions 0.05 0.10 0.15 --subsample-seeds 42 101 202 303 404 505 606 707 808 909 --n-seeds 1 --out /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/results/ltae.csv
+[sweep] seed_sweep variant=trainmed args=['--models', 'ltae_pixel', 'ltae_sparse_pixel', '--fractions', '0.05', '0.10', '0.15', '--subsample-seeds', '42', '101', '202', '303', '404', '505', '606', '707', '808', '909', '--n-seeds', '1', '--out', '/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/results/ltae.csv']
+batch_size=2048, n_seeds=1, compile=False
+Device: cuda
+Loading train pixels...
+[paired] splits and draws from /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/splits.json: 2653 train, 664 val, 830 test FIDs; fractions ['0.05', '0.10', '0.15']
+  7540362 pixels, 60 feats, 5 classes
+Loading holdout pixels...
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/field_reduction/seed_sweep.py:53: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  self.y = torch.as_tensor(np.asarray(y), dtype=torch.long, device=device)
+
+=== ltae_pixel frac=0.05 sseed=42 | train fids 249630 px ===
+    seed 42: 0.91s/epoch x 35 epochs
+    -> OOS macro-F1=0.4732, kappa=0.3876  (0.6 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=101 | train fids 227769 px ===
+    seed 42: 0.87s/epoch x 16 epochs
+    -> OOS macro-F1=0.4352, kappa=0.3856  (0.3 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=202 | train fids 235765 px ===
+    seed 42: 0.90s/epoch x 26 epochs
+    -> OOS macro-F1=0.4708, kappa=0.4308  (0.4 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=303 | train fids 192266 px ===
+    seed 42: 0.85s/epoch x 31 epochs
+    -> OOS macro-F1=0.5712, kappa=0.4826  (0.5 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=404 | train fids 234970 px ===
+    seed 42: 0.88s/epoch x 60 epochs
+    -> OOS macro-F1=0.5213, kappa=0.4522  (0.9 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=505 | train fids 239849 px ===
+    seed 42: 0.88s/epoch x 20 epochs
+    -> OOS macro-F1=0.4759, kappa=0.3699  (0.3 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=606 | train fids 249537 px ===
+    seed 42: 0.91s/epoch x 23 epochs
+    -> OOS macro-F1=0.5297, kappa=0.4683  (0.4 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=707 | train fids 220527 px ===
+    seed 42: 0.86s/epoch x 28 epochs
+    -> OOS macro-F1=0.4787, kappa=0.3533  (0.4 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=808 | train fids 266104 px ===
+    seed 42: 0.92s/epoch x 46 epochs
+    -> OOS macro-F1=0.5307, kappa=0.4589  (0.7 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.05 sseed=909 | train fids 246517 px ===
+    seed 42: 0.89s/epoch x 19 epochs
+    -> OOS macro-F1=0.5123, kappa=0.4518  (0.3 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=42 | train fids 465835 px ===
+    seed 42: 1.13s/epoch x 18 epochs
+    -> OOS macro-F1=0.5682, kappa=0.5046  (0.4 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=101 | train fids 451018 px ===
+    seed 42: 1.08s/epoch x 18 epochs
+    -> OOS macro-F1=0.5170, kappa=0.4699  (0.4 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=202 | train fids 483986 px ===
+    seed 42: 1.11s/epoch x 41 epochs
+    -> OOS macro-F1=0.5471, kappa=0.4946  (0.8 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=303 | train fids 435108 px ===
+    seed 42: 1.07s/epoch x 30 epochs
+    -> OOS macro-F1=0.5625, kappa=0.4935  (0.6 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=404 | train fids 456864 px ===
+    seed 42: 1.10s/epoch x 34 epochs
+    -> OOS macro-F1=0.5017, kappa=0.4641  (0.7 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=505 | train fids 466691 px ===
+    seed 42: 1.10s/epoch x 18 epochs
+    -> OOS macro-F1=0.5807, kappa=0.4967  (0.4 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=606 | train fids 477222 px ===
+    seed 42: 1.10s/epoch x 23 epochs
+    -> OOS macro-F1=0.5259, kappa=0.4715  (0.5 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=707 | train fids 449038 px ===
+    seed 42: 1.08s/epoch x 38 epochs
+    -> OOS macro-F1=0.5698, kappa=0.4989  (0.7 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=808 | train fids 525745 px ===
+    seed 42: 1.15s/epoch x 31 epochs
+    -> OOS macro-F1=0.5875, kappa=0.5171  (0.6 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.1 sseed=909 | train fids 490637 px ===
+    seed 42: 1.14s/epoch x 37 epochs
+    -> OOS macro-F1=0.5355, kappa=0.4620  (0.8 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=42 | train fids 728059 px ===
+    seed 42: 1.34s/epoch x 41 epochs
+    -> OOS macro-F1=0.6050, kappa=0.5388  (1.0 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=101 | train fids 686864 px ===
+    seed 42: 1.29s/epoch x 42 epochs
+    -> OOS macro-F1=0.5576, kappa=0.4876  (1.0 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=202 | train fids 712478 px ===
+    seed 42: 1.35s/epoch x 25 epochs
+    -> OOS macro-F1=0.5778, kappa=0.5197  (0.6 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=303 | train fids 686361 px ===
+    seed 42: 1.34s/epoch x 24 epochs
+    -> OOS macro-F1=0.5554, kappa=0.4639  (0.6 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=404 | train fids 699246 px ===
+    seed 42: 1.34s/epoch x 40 epochs
+    -> OOS macro-F1=0.5579, kappa=0.5045  (0.9 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=505 | train fids 711410 px ===
+    seed 42: 1.38s/epoch x 26 epochs
+    -> OOS macro-F1=0.5807, kappa=0.4981  (0.6 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=606 | train fids 751376 px ===
+    seed 42: 1.40s/epoch x 36 epochs
+    -> OOS macro-F1=0.5639, kappa=0.5059  (0.9 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=707 | train fids 677865 px ===
+    seed 42: 1.31s/epoch x 40 epochs
+    -> OOS macro-F1=0.5543, kappa=0.4918  (0.9 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=808 | train fids 778143 px ===
+    seed 42: 1.39s/epoch x 30 epochs
+    -> OOS macro-F1=0.5720, kappa=0.5092  (0.7 min for the 5-seed cell)
+
+=== ltae_pixel frac=0.15 sseed=909 | train fids 742885 px ===
+    seed 42: 1.35s/epoch x 20 epochs
+    -> OOS macro-F1=0.5119, kappa=0.4338  (0.5 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=42 | train fids 249630 px ===
+    seed 42: 14.43s/epoch x 35 epochs
+    -> OOS macro-F1=0.4788, kappa=0.4446  (9.0 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=101 | train fids 227769 px ===
+    seed 42: 14.10s/epoch x 17 epochs
+    -> OOS macro-F1=0.4801, kappa=0.4084  (4.5 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=202 | train fids 235765 px ===
+    seed 42: 14.23s/epoch x 38 epochs
+    -> OOS macro-F1=0.4426, kappa=0.4031  (9.6 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=303 | train fids 192266 px ===
+    seed 42: 13.39s/epoch x 30 epochs
+    -> OOS macro-F1=0.5856, kappa=0.4834  (7.2 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=404 | train fids 234970 px ===
+    seed 42: 14.19s/epoch x 27 epochs
+    -> OOS macro-F1=0.5339, kappa=0.4690  (6.9 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=505 | train fids 239849 px ===
+    seed 42: 14.31s/epoch x 22 epochs
+    -> OOS macro-F1=0.4653, kappa=0.3427  (5.8 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=606 | train fids 249537 px ===
+    seed 42: 14.47s/epoch x 34 epochs
+    -> OOS macro-F1=0.5151, kappa=0.4209  (8.7 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=707 | train fids 220527 px ===
+    seed 42: 14.02s/epoch x 50 epochs
+    -> OOS macro-F1=0.5129, kappa=0.4188  (12.2 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=808 | train fids 266104 px ===
+    seed 42: 14.81s/epoch x 24 epochs
+    -> OOS macro-F1=0.5328, kappa=0.4735  (6.5 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.05 sseed=909 | train fids 246517 px ===
+    seed 42: 14.40s/epoch x 27 epochs
+    -> OOS macro-F1=0.4932, kappa=0.4210  (7.0 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=42 | train fids 465835 px ===
+    seed 42: 18.60s/epoch x 58 epochs
+    -> OOS macro-F1=0.5619, kappa=0.4820  (18.5 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=101 | train fids 451018 px ===
+    seed 42: 18.36s/epoch x 31 epochs
+    -> OOS macro-F1=0.5448, kappa=0.4804  (10.0 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=202 | train fids 483986 px ===
+    seed 42: 18.99s/epoch x 33 epochs
+    -> OOS macro-F1=0.5371, kappa=0.4584  (11.0 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=303 | train fids 435108 px ===
+    seed 42: 17.98s/epoch x 21 epochs
+    -> OOS macro-F1=0.5915, kappa=0.5079  (6.8 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=404 | train fids 456864 px ===
+    seed 42: 18.56s/epoch x 27 epochs
+    -> OOS macro-F1=0.5069, kappa=0.4585  (8.9 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=505 | train fids 466691 px ===
+    seed 42: 18.54s/epoch x 25 epochs
+    -> OOS macro-F1=0.5758, kappa=0.5031  (8.3 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=606 | train fids 477222 px ===
+    seed 42: 18.67s/epoch x 20 epochs
+    -> OOS macro-F1=0.5527, kappa=0.4555  (6.8 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=707 | train fids 449038 px ===
+    seed 42: 18.15s/epoch x 38 epochs
+    -> OOS macro-F1=0.5610, kappa=0.4828  (12.0 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=808 | train fids 525745 px ===
+    seed 42: 19.57s/epoch x 74 epochs
+    -> OOS macro-F1=0.5683, kappa=0.5223  (24.7 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.1 sseed=909 | train fids 490637 px ===
+    seed 42: 19.00s/epoch x 27 epochs
+    -> OOS macro-F1=0.5275, kappa=0.4683  (9.1 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=42 | train fids 728059 px ===
+    seed 42: 23.37s/epoch x 49 epochs
+    -> OOS macro-F1=0.5668, kappa=0.4854  (19.6 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=101 | train fids 686864 px ===
+    seed 42: 22.65s/epoch x 39 epochs
+    -> OOS macro-F1=0.5435, kappa=0.4842  (15.3 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=202 | train fids 712478 px ===
+    seed 42: 23.03s/epoch x 29 epochs
+    -> OOS macro-F1=0.5872, kappa=0.5253  (11.7 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=303 | train fids 686361 px ===
+    seed 42: 22.59s/epoch x 35 epochs
+    -> OOS macro-F1=0.5948, kappa=0.5024  (13.7 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=404 | train fids 699246 px ===
+    seed 42: 23.01s/epoch x 21 epochs
+    -> OOS macro-F1=0.5449, kappa=0.5137  (8.6 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=505 | train fids 711410 px ===
+    seed 42: 23.03s/epoch x 61 epochs
+    -> OOS macro-F1=0.5478, kappa=0.4819  (24.0 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=606 | train fids 751376 px ===
+    seed 42: 23.77s/epoch x 46 epochs
+    -> OOS macro-F1=0.5386, kappa=0.4863  (18.8 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=707 | train fids 677865 px ===
+    seed 42: 22.45s/epoch x 71 epochs
+    -> OOS macro-F1=0.5551, kappa=0.4880  (27.1 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=808 | train fids 778143 px ===
+    seed 42: 24.33s/epoch x 56 epochs
+    -> OOS macro-F1=0.5758, kappa=0.5169  (23.3 min for the 5-seed cell)
+
+=== ltae_sparse_pixel frac=0.15 sseed=909 | train fids 742885 px ===
+    seed 42: 23.67s/epoch x 32 epochs
+    -> OOS macro-F1=0.5496, kappa=0.4855  (13.2 min for the 5-seed cell)
+RUN-20261205-070400-0f3b26: exit 0, 23248.9 s, 1 output file(s), env ec8dd25376f5 -> labcoat/runs/RUN-20261205-070400-0f3b26.json

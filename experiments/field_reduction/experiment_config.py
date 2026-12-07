@@ -17,6 +17,7 @@ from config import (
     MODEL_DIR,
     TABNET_DIR,
     TEST_LABELS_DIR,
+    HOLDOUT_LABELS_GEOJSON,
     TEST_REGION,
     DEEP_FIELD_PYTHON,
     ML_FIELD_PYTHON,
@@ -33,11 +34,7 @@ SUBSAMPLE_SEED = 42
 SEEDS_ENSEMBLE = [42, 101, 202, 303, 404]
 
 # Ground truth path for OOS scoring
-TEST_LABELS_GEOJSON = os.path.join(
-    TEST_LABELS_DIR,
-    f"ref_fusion_competition_south_africa_test_labels_{TEST_REGION}",
-    "labels.geojson",
-)
+TEST_LABELS_GEOJSON = HOLDOUT_LABELS_GEOJSON  # scored holdout (config.py, D-008); HOLDOUT_LABELS=full for all fields
 
 # Map experiment model names -> model_comparison.csv names (for 1.00 baseline)
 BASELINE_NAME_MAP = {

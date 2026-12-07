@@ -1,0 +1,79 @@
+[paired] splits and draws from /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/splits.json: 2653 train, 664 val, 830 test FIDs; fractions ['0.05', '0.10', '0.15']
+
+Ground truth loaded: 2294 fields
+=== tempcnn: 7540362 train-tile pixels, holdout 3409489 pixels
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/sparse_gate_backbones/train.py:192: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return DataLoader(TensorDataset(torch.from_numpy(X), torch.from_numpy(np.asarray(y, dtype=np.int64))),
+  tempcnn_dense frac=0.05 draw=42: OOS F1m 0.4795 (28 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.05 draw=42: OOS F1m 0.4770 (45 epochs, 15s/epoch)
+  tempcnn_dense frac=0.05 draw=101: OOS F1m 0.4636 (30 epochs, 3s/epoch)
+[paired] splits and draws from /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/splits.json: 2653 train, 664 val, 830 test FIDs; fractions ['0.05', '0.10', '0.15']
+
+Ground truth loaded: 2294 fields
+=== tempcnn: 7540362 train-tile pixels, holdout 3409489 pixels
+/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/sparse_gate_backbones/train.py:192: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return DataLoader(TensorDataset(torch.from_numpy(X), torch.from_numpy(np.asarray(y, dtype=np.int64))),
+  tempcnn_sparsemax frac=0.05 draw=101: OOS F1m 0.4894 (43 epochs, 14s/epoch)
+  tempcnn_dense frac=0.05 draw=202: OOS F1m 0.4336 (24 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.05 draw=202: OOS F1m 0.4248 (29 epochs, 14s/epoch)
+  tempcnn_dense frac=0.05 draw=303: OOS F1m 0.5541 (51 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.05 draw=303: OOS F1m 0.5827 (33 epochs, 13s/epoch)
+  tempcnn_dense frac=0.05 draw=404: OOS F1m 0.4907 (24 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.05 draw=404: OOS F1m 0.5412 (43 epochs, 14s/epoch)
+  tempcnn_dense frac=0.05 draw=505: OOS F1m 0.4928 (31 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.05 draw=505: OOS F1m 0.4666 (47 epochs, 14s/epoch)
+  tempcnn_dense frac=0.05 draw=606: OOS F1m 0.5103 (18 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.05 draw=606: OOS F1m 0.5258 (56 epochs, 14s/epoch)
+  tempcnn_dense frac=0.05 draw=707: OOS F1m 0.5068 (21 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.05 draw=707: OOS F1m 0.4690 (47 epochs, 14s/epoch)
+  tempcnn_dense frac=0.05 draw=808: OOS F1m 0.5498 (23 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.05 draw=808: OOS F1m 0.5454 (39 epochs, 15s/epoch)
+  tempcnn_dense frac=0.05 draw=909: OOS F1m 0.5254 (36 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.05 draw=909: OOS F1m 0.4879 (47 epochs, 14s/epoch)
+  tempcnn_dense frac=0.1 draw=42: OOS F1m 0.5561 (41 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.1 draw=42: OOS F1m 0.5691 (40 epochs, 18s/epoch)
+  tempcnn_dense frac=0.1 draw=101: OOS F1m 0.5435 (44 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.1 draw=101: OOS F1m 0.5429 (35 epochs, 18s/epoch)
+  tempcnn_dense frac=0.1 draw=202: OOS F1m 0.5227 (24 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.1 draw=202: OOS F1m 0.5603 (27 epochs, 18s/epoch)
+  tempcnn_dense frac=0.1 draw=303: OOS F1m 0.5543 (32 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.1 draw=303: OOS F1m 0.5844 (30 epochs, 18s/epoch)
+  tempcnn_dense frac=0.1 draw=404: OOS F1m 0.5255 (24 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.1 draw=404: OOS F1m 0.5457 (26 epochs, 18s/epoch)
+  tempcnn_dense frac=0.1 draw=505: OOS F1m 0.5612 (19 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.1 draw=505: OOS F1m 0.5587 (48 epochs, 18s/epoch)
+  tempcnn_dense frac=0.1 draw=606: OOS F1m 0.5304 (17 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.1 draw=606: OOS F1m 0.5601 (19 epochs, 18s/epoch)
+  tempcnn_dense frac=0.1 draw=707: OOS F1m 0.5271 (32 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.1 draw=707: OOS F1m 0.5502 (28 epochs, 18s/epoch)
+  tempcnn_dense frac=0.1 draw=808: OOS F1m 0.5793 (26 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.1 draw=808: OOS F1m 0.6038 (37 epochs, 19s/epoch)
+  tempcnn_dense frac=0.1 draw=909: OOS F1m 0.5595 (21 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.1 draw=909: OOS F1m 0.5426 (45 epochs, 19s/epoch)
+  tempcnn_dense frac=0.15 draw=42: OOS F1m 0.6012 (19 epochs, 4s/epoch)
+  tempcnn_sparsemax frac=0.15 draw=42: OOS F1m 0.5968 (20 epochs, 23s/epoch)
+  tempcnn_dense frac=0.15 draw=101: OOS F1m 0.5778 (26 epochs, 4s/epoch)
+  tempcnn_sparsemax frac=0.15 draw=101: OOS F1m 0.5606 (36 epochs, 22s/epoch)
+  tempcnn_dense frac=0.15 draw=202: OOS F1m 0.5813 (23 epochs, 4s/epoch)
+  tempcnn_sparsemax frac=0.15 draw=202: OOS F1m 0.6119 (43 epochs, 22s/epoch)
+  tempcnn_dense frac=0.15 draw=303: OOS F1m 0.6198 (23 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.15 draw=303: OOS F1m 0.6287 (19 epochs, 22s/epoch)
+  tempcnn_dense frac=0.15 draw=404: OOS F1m 0.5749 (23 epochs, 3s/epoch)
+  tempcnn_sparsemax frac=0.15 draw=404: OOS F1m 0.5685 (30 epochs, 22s/epoch)
+  tempcnn_dense frac=0.15 draw=505: OOS F1m 0.5752 (22 epochs, 4s/epoch)
+  tempcnn_sparsemax frac=0.15 draw=505: OOS F1m 0.5877 (25 epochs, 22s/epoch)
+  tempcnn_dense frac=0.15 draw=606: OOS F1m 0.5641 (33 epochs, 4s/epoch)
+  tempcnn_sparsemax frac=0.15 draw=606: OOS F1m 0.5714 (36 epochs, 23s/epoch)
+  tempcnn_dense frac=0.15 draw=707: OOS F1m 0.5623 (24 epochs, 4s/epoch)
+  tempcnn_sparsemax frac=0.15 draw=707: OOS F1m 0.5679 (63 epochs, 22s/epoch)
+  tempcnn_dense frac=0.15 draw=808: OOS F1m 0.5884 (28 epochs, 4s/epoch)
+  tempcnn_sparsemax frac=0.15 draw=808: OOS F1m 0.5832 (20 epochs, 24s/epoch)
+  tempcnn_dense frac=0.15 draw=909: OOS F1m 0.5625 (22 epochs, 4s/epoch)
+  tempcnn_sparsemax frac=0.15 draw=909: OOS F1m 0.5630 (35 epochs, 23s/epoch)
+RUN-20261205-135117-94a641: exit 0, 22279.1 s, 1 output file(s), env ec8dd25376f5 -> labcoat/runs/RUN-20261205-135117-94a641.json
+[paired] splits and draws from /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/splits.json: 2653 train, 664 val, 830 test FIDs; fractions ['0.05', '0.10', '0.15']
+
+Ground truth loaded: 2294 fields
+=== tempcnn: 7540362 train-tile pixels, holdout 3409489 pixels
+RUN-20261207-083311-94a641: exit 0, 8.0 s, 0 output file(s), env ec8dd25376f5 -> labcoat/runs/RUN-20261207-083311-94a641.json
+warning: no outputs recorded; pass --out with the files or folders this command writes

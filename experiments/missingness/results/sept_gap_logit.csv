@@ -1,37 +1,37 @@
 model,inputs,spec,term,coef,ci_lo,ci_hi,p
-L-TAE,published inputs,distance only,I(dist_km / 10),-0.3245,-0.4527,-0.1963,0.0
-L-TAE,published inputs,distance + September,I(dist_km / 10),-0.0089,-0.1554,0.1376,0.9053
-L-TAE,published inputs,distance + September,sept_missing,-1.4964,-1.7015,-1.2914,0.0
-L-TAE,training-median fill,distance only,I(dist_km / 10),-0.1202,-0.2772,0.0369,0.1336
-L-TAE,training-median fill,distance + September,I(dist_km / 10),-0.1253,-0.2904,0.0398,0.1368
-L-TAE,training-median fill,distance + September,sept_missing,0.0235,-0.2123,0.2594,0.8449
-CNN-BiLSTM,published inputs,distance only,I(dist_km / 10),-0.3137,-0.4418,-0.1857,0.0
-CNN-BiLSTM,published inputs,distance + September,I(dist_km / 10),0.102,-0.0509,0.255,0.191
-CNN-BiLSTM,published inputs,distance + September,sept_missing,-1.9356,-2.1561,-1.7151,0.0
-CNN-BiLSTM,training-median fill,distance only,I(dist_km / 10),-0.0919,-0.2477,0.0638,0.2474
-CNN-BiLSTM,training-median fill,distance + September,I(dist_km / 10),-0.06,-0.2252,0.1052,0.4763
-CNN-BiLSTM,training-median fill,distance + September,sept_missing,-0.1445,-0.3792,0.0902,0.2276
-TempCNN,published inputs,distance only,I(dist_km / 10),-0.3074,-0.4597,-0.1551,0.0001
-TempCNN,published inputs,distance + September,I(dist_km / 10),-0.1129,-0.2782,0.0524,0.1807
-TempCNN,published inputs,distance + September,sept_missing,-0.9613,-1.2041,-0.7185,0.0
-TempCNN,training-median fill,distance only,I(dist_km / 10),-0.0688,-0.224,0.0864,0.3848
-TempCNN,training-median fill,distance + September,I(dist_km / 10),-0.0425,-0.2071,0.122,0.6123
-TempCNN,training-median fill,distance + September,sept_missing,-0.1179,-0.352,0.1161,0.3233
-TabNet (pixel),published inputs,distance only,I(dist_km / 10),-0.0207,-0.1828,0.1415,0.8029
-TabNet (pixel),published inputs,distance + September,I(dist_km / 10),0.006,-0.1661,0.178,0.946
-TabNet (pixel),published inputs,distance + September,sept_missing,-0.1196,-0.3676,0.1284,0.3446
-TabNet (pixel),training-median fill,distance only,I(dist_km / 10),-0.0825,-0.2281,0.0631,0.267
-TabNet (pixel),training-median fill,distance + September,I(dist_km / 10),0.0442,-0.1145,0.203,0.5848
-TabNet (pixel),training-median fill,distance + September,sept_missing,-0.556,-0.7778,-0.3342,0.0
-XGBoost (field),published inputs,distance only,I(dist_km / 10),-0.2653,-0.4299,-0.1007,0.0016
-XGBoost (field),published inputs,distance + September,I(dist_km / 10),-0.1258,-0.301,0.0494,0.1592
-XGBoost (field),published inputs,distance + September,sept_missing,-0.6604,-0.9174,-0.4033,0.0
-XGBoost (field),training-median fill,distance only,I(dist_km / 10),-0.0727,-0.2184,0.0731,0.3284
-XGBoost (field),training-median fill,distance + September,I(dist_km / 10),0.0483,-0.1099,0.2065,0.5497
-XGBoost (field),training-median fill,distance + September,sept_missing,-0.5352,-0.7578,-0.3125,0.0
-L-TAE-S,published inputs,distance only,I(dist_km / 10),-0.186,-0.3402,-0.0319,0.018
-L-TAE-S,published inputs,distance + September,I(dist_km / 10),-0.1202,-0.2838,0.0435,0.15
-L-TAE-S,published inputs,distance + September,sept_missing,-0.3118,-0.5463,-0.0773,0.0091
-L-TAE-S,training-median fill,distance only,I(dist_km / 10),-0.1244,-0.2878,0.039,0.1357
-L-TAE-S,training-median fill,distance + September,I(dist_km / 10),-0.1532,-0.3246,0.0182,0.0799
-L-TAE-S,training-median fill,distance + September,sept_missing,0.1336,-0.1149,0.3821,0.2921
+L-TAE,published inputs,distance only,I(dist_km / 10),-0.247,-0.3842,-0.1099,0.0004
+L-TAE,published inputs,distance + September,I(dist_km / 10),0.0438,-0.1121,0.1996,0.5821
+L-TAE,published inputs,distance + September,sept_missing,-1.4866,-1.6928,-1.2804,0.0
+L-TAE,training-median fill,distance only,I(dist_km / 10),-0.0627,-0.2331,0.1077,0.4709
+L-TAE,training-median fill,distance + September,I(dist_km / 10),-0.0694,-0.2462,0.1074,0.4419
+L-TAE,training-median fill,distance + September,sept_missing,0.0331,-0.2042,0.2705,0.7845
+CNN-BiLSTM,published inputs,distance only,I(dist_km / 10),-0.2497,-0.3866,-0.1129,0.0003
+CNN-BiLSTM,published inputs,distance + September,I(dist_km / 10),0.1299,-0.0323,0.2922,0.1166
+CNN-BiLSTM,published inputs,distance + September,sept_missing,-1.9097,-2.1302,-1.6892,0.0
+CNN-BiLSTM,training-median fill,distance only,I(dist_km / 10),-0.0585,-0.2272,0.1102,0.4968
+CNN-BiLSTM,training-median fill,distance + September,I(dist_km / 10),-0.0314,-0.2079,0.1451,0.7271
+CNN-BiLSTM,training-median fill,distance + September,sept_missing,-0.133,-0.3684,0.1024,0.268
+TempCNN,published inputs,distance only,I(dist_km / 10),-0.2708,-0.4354,-0.1062,0.0013
+TempCNN,published inputs,distance + September,I(dist_km / 10),-0.0931,-0.2702,0.084,0.3027
+TempCNN,published inputs,distance + September,sept_missing,-0.9691,-1.2143,-0.724,0.0
+TempCNN,training-median fill,distance only,I(dist_km / 10),-0.0431,-0.2115,0.1253,0.6158
+TempCNN,training-median fill,distance + September,I(dist_km / 10),-0.0194,-0.1955,0.1567,0.829
+TempCNN,training-median fill,distance + September,sept_missing,-0.1156,-0.3507,0.1196,0.3354
+TabNet (pixel),published inputs,distance only,I(dist_km / 10),0.044,-0.132,0.2201,0.624
+TabNet (pixel),published inputs,distance + September,I(dist_km / 10),0.0647,-0.1195,0.2489,0.4911
+TabNet (pixel),published inputs,distance + September,sept_missing,-0.0998,-0.3494,0.1497,0.4329
+TabNet (pixel),training-median fill,distance only,I(dist_km / 10),-0.0219,-0.1786,0.1348,0.7838
+TabNet (pixel),training-median fill,distance + September,I(dist_km / 10),0.0924,-0.0765,0.2613,0.2835
+TabNet (pixel),training-median fill,distance + September,sept_missing,-0.537,-0.7591,-0.3149,0.0
+XGBoost (field),published inputs,distance only,I(dist_km / 10),-0.2244,-0.4034,-0.0455,0.014
+XGBoost (field),published inputs,distance + September,I(dist_km / 10),-0.0957,-0.2841,0.0926,0.319
+XGBoost (field),published inputs,distance + September,sept_missing,-0.6667,-0.9257,-0.4078,0.0
+XGBoost (field),training-median fill,distance only,I(dist_km / 10),-0.0257,-0.1832,0.1318,0.7492
+XGBoost (field),training-median fill,distance + September,I(dist_km / 10),0.0851,-0.0839,0.2542,0.3237
+XGBoost (field),training-median fill,distance + September,sept_missing,-0.5274,-0.7508,-0.3041,0.0
+L-TAE-S,published inputs,distance only,I(dist_km / 10),-0.1509,-0.3177,0.0159,0.0761
+L-TAE-S,published inputs,distance + September,I(dist_km / 10),-0.0923,-0.2672,0.0825,0.3007
+L-TAE-S,published inputs,distance + September,sept_missing,-0.3041,-0.5398,-0.0685,0.0114
+L-TAE-S,training-median fill,distance only,I(dist_km / 10),-0.093,-0.2708,0.0848,0.3051
+L-TAE-S,training-median fill,distance + September,I(dist_km / 10),-0.1211,-0.3049,0.0627,0.1967
+L-TAE-S,training-median fill,distance + September,sept_missing,0.142,-0.1081,0.392,0.2658

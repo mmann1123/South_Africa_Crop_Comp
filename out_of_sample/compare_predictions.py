@@ -27,14 +27,10 @@ from sklearn.preprocessing import label_binarize
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(SCRIPT_DIR)
 sys.path.insert(0, os.path.join(REPO_ROOT, "deep_learn", "src"))
-from config import TEST_LABELS_DIR, TEST_REGION, REPORTS_DIR
+from config import TEST_LABELS_DIR, TEST_REGION, REPORTS_DIR, HOLDOUT_LABELS_GEOJSON
 
 # Ground truth labels
-TEST_LABELS_GEOJSON = os.path.join(
-    TEST_LABELS_DIR,
-    f"ref_fusion_competition_south_africa_test_labels_{TEST_REGION}",
-    "labels.geojson",
-)
+TEST_LABELS_GEOJSON = HOLDOUT_LABELS_GEOJSON  # scored holdout (config.py, D-008); HOLDOUT_LABELS=full for all fields
 
 # Map comparison display name -> feature type used for training
 FEATURE_TYPE_MAP = {

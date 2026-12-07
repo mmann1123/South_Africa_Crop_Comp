@@ -1,0 +1,218 @@
+[sweep] seed_sweep_tabnet variant=trainmed args=['--fractions', '0.05', '0.10', '0.15', '--subsample-seeds', '42', '101', '202', '303', '404', '505', '606', '707', '808', '909', '--out', '/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/results/tabnet.csv']
+TabNet sweep: batch=4096, vbs=256, train_seed=42
+Loading train pixels...
+[paired] splits and draws from /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/splits.json: 2653 train, 664 val, 830 test FIDs; fractions ['0.05', '0.10', '0.15']
+Loading holdout pixels...
+
+=== tabnet_pixel frac=0.05 sseed=42 | train 249630 px ===
+
+Early stopping occurred at epoch 33 with best_epoch = 23 and best_val_0_f1_macro = 0.50667
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/data_handlers/unified_dataset.py:33: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  self.x = torch.from_numpy(x)
+    -> OOS macro-F1=0.3951, kappa=0.3086  (34 epochs, 2.5 min)
+
+=== tabnet_pixel frac=0.05 sseed=101 | train 227769 px ===
+
+Early stopping occurred at epoch 40 with best_epoch = 30 and best_val_0_f1_macro = 0.50263
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4130, kappa=0.2849  (41 epochs, 2.9 min)
+
+=== tabnet_pixel frac=0.05 sseed=202 | train 235765 px ===
+
+Early stopping occurred at epoch 29 with best_epoch = 19 and best_val_0_f1_macro = 0.52626
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.3898, kappa=0.2793  (30 epochs, 2.2 min)
+
+=== tabnet_pixel frac=0.05 sseed=303 | train 192266 px ===
+
+Early stopping occurred at epoch 27 with best_epoch = 17 and best_val_0_f1_macro = 0.5064
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4435, kappa=0.3440  (28 epochs, 1.9 min)
+
+=== tabnet_pixel frac=0.05 sseed=404 | train 234970 px ===
+
+Early stopping occurred at epoch 15 with best_epoch = 5 and best_val_0_f1_macro = 0.44698
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4164, kappa=0.3647  (16 epochs, 1.2 min)
+
+=== tabnet_pixel frac=0.05 sseed=505 | train 239849 px ===
+
+Early stopping occurred at epoch 20 with best_epoch = 10 and best_val_0_f1_macro = 0.48468
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4119, kappa=0.3415  (21 epochs, 1.6 min)
+
+=== tabnet_pixel frac=0.05 sseed=606 | train 249537 px ===
+
+Early stopping occurred at epoch 26 with best_epoch = 16 and best_val_0_f1_macro = 0.51664
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4540, kappa=0.3876  (27 epochs, 2.0 min)
+
+=== tabnet_pixel frac=0.05 sseed=707 | train 220527 px ===
+
+Early stopping occurred at epoch 36 with best_epoch = 26 and best_val_0_f1_macro = 0.48819
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4627, kappa=0.3903  (37 epochs, 2.5 min)
+
+=== tabnet_pixel frac=0.05 sseed=808 | train 266104 px ===
+
+Early stopping occurred at epoch 44 with best_epoch = 34 and best_val_0_f1_macro = 0.51783
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4401, kappa=0.3514  (45 epochs, 3.3 min)
+
+=== tabnet_pixel frac=0.05 sseed=909 | train 246517 px ===
+
+Early stopping occurred at epoch 26 with best_epoch = 16 and best_val_0_f1_macro = 0.51741
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4814, kappa=0.3844  (27 epochs, 2.0 min)
+
+=== tabnet_pixel frac=0.1 sseed=42 | train 465835 px ===
+
+Early stopping occurred at epoch 36 with best_epoch = 26 and best_val_0_f1_macro = 0.5862
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.5050, kappa=0.4313  (37 epochs, 3.5 min)
+
+=== tabnet_pixel frac=0.1 sseed=101 | train 451018 px ===
+
+Early stopping occurred at epoch 38 with best_epoch = 28 and best_val_0_f1_macro = 0.56708
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4882, kappa=0.4032  (39 epochs, 3.7 min)
+
+=== tabnet_pixel frac=0.1 sseed=202 | train 483986 px ===
+
+Early stopping occurred at epoch 80 with best_epoch = 70 and best_val_0_f1_macro = 0.57881
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4791, kappa=0.4045  (81 epochs, 7.5 min)
+
+=== tabnet_pixel frac=0.1 sseed=303 | train 435108 px ===
+
+Early stopping occurred at epoch 17 with best_epoch = 7 and best_val_0_f1_macro = 0.55636
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4761, kappa=0.4197  (18 epochs, 1.8 min)
+
+=== tabnet_pixel frac=0.1 sseed=404 | train 456864 px ===
+
+Early stopping occurred at epoch 38 with best_epoch = 28 and best_val_0_f1_macro = 0.5005
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4418, kappa=0.3787  (39 epochs, 3.6 min)
+
+=== tabnet_pixel frac=0.1 sseed=505 | train 466691 px ===
+
+Early stopping occurred at epoch 36 with best_epoch = 26 and best_val_0_f1_macro = 0.52312
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4941, kappa=0.4065  (37 epochs, 3.5 min)
+
+=== tabnet_pixel frac=0.1 sseed=606 | train 477222 px ===
+
+Early stopping occurred at epoch 22 with best_epoch = 12 and best_val_0_f1_macro = 0.55196
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.5083, kappa=0.4486  (23 epochs, 2.3 min)
+
+=== tabnet_pixel frac=0.1 sseed=707 | train 449038 px ===
+
+Early stopping occurred at epoch 15 with best_epoch = 5 and best_val_0_f1_macro = 0.53662
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4479, kappa=0.3483  (16 epochs, 1.6 min)
+
+=== tabnet_pixel frac=0.1 sseed=808 | train 525745 px ===
+
+Early stopping occurred at epoch 46 with best_epoch = 36 and best_val_0_f1_macro = 0.54647
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4835, kappa=0.3903  (47 epochs, 4.9 min)
+
+=== tabnet_pixel frac=0.1 sseed=909 | train 490637 px ===
+
+Early stopping occurred at epoch 25 with best_epoch = 15 and best_val_0_f1_macro = 0.57562
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4774, kappa=0.3571  (26 epochs, 2.6 min)
+
+=== tabnet_pixel frac=0.15 sseed=42 | train 728059 px ===
+
+Early stopping occurred at epoch 20 with best_epoch = 10 and best_val_0_f1_macro = 0.58315
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.5086, kappa=0.4571  (21 epochs, 2.6 min)
+
+=== tabnet_pixel frac=0.15 sseed=101 | train 686864 px ===
+
+Early stopping occurred at epoch 55 with best_epoch = 45 and best_val_0_f1_macro = 0.57404
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.5347, kappa=0.4694  (56 epochs, 6.4 min)
+
+=== tabnet_pixel frac=0.15 sseed=202 | train 712478 px ===
+
+Early stopping occurred at epoch 15 with best_epoch = 5 and best_val_0_f1_macro = 0.57815
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.5103, kappa=0.4189  (16 epochs, 2.0 min)
+
+=== tabnet_pixel frac=0.15 sseed=303 | train 686361 px ===
+
+Early stopping occurred at epoch 44 with best_epoch = 34 and best_val_0_f1_macro = 0.61701
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.5179, kappa=0.4554  (45 epochs, 5.3 min)
+
+=== tabnet_pixel frac=0.15 sseed=404 | train 699246 px ===
+
+Early stopping occurred at epoch 18 with best_epoch = 8 and best_val_0_f1_macro = 0.56361
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4707, kappa=0.3897  (19 epochs, 2.3 min)
+
+=== tabnet_pixel frac=0.15 sseed=505 | train 711410 px ===
+
+Early stopping occurred at epoch 62 with best_epoch = 52 and best_val_0_f1_macro = 0.57188
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4827, kappa=0.4107  (63 epochs, 7.3 min)
+
+=== tabnet_pixel frac=0.15 sseed=606 | train 751376 px ===
+
+Early stopping occurred at epoch 23 with best_epoch = 13 and best_val_0_f1_macro = 0.56635
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4754, kappa=0.3821  (24 epochs, 3.1 min)
+
+=== tabnet_pixel frac=0.15 sseed=707 | train 677865 px ===
+
+Early stopping occurred at epoch 29 with best_epoch = 19 and best_val_0_f1_macro = 0.5653
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4928, kappa=0.4269  (30 epochs, 3.5 min)
+
+=== tabnet_pixel frac=0.15 sseed=808 | train 778143 px ===
+
+Early stopping occurred at epoch 29 with best_epoch = 19 and best_val_0_f1_macro = 0.57447
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.4936, kappa=0.4088  (30 epochs, 3.8 min)
+
+=== tabnet_pixel frac=0.15 sseed=909 | train 742885 px ===
+
+Early stopping occurred at epoch 18 with best_epoch = 8 and best_val_0_f1_macro = 0.57209
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/pytorch_tabnet/callbacks/container.py:113: UserWarning: Best weights from best epoch are automatically used!
+  callback.on_train_end(logs)
+    -> OOS macro-F1=0.5135, kappa=0.4113  (19 epochs, 2.4 min)
+RUN-20261204-172655-121774: exit 0, 5745.7 s, 1 output file(s), env ec8dd25376f5 -> labcoat/runs/RUN-20261204-172655-121774.json

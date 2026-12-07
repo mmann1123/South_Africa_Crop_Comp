@@ -35,7 +35,7 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(SCRIPT_DIR, "..", "deep_learn", "src"))
 from config import (
     FINAL_DATA_PATH, MERGED_DL_PATH, MERGED_DL_TEST_PATH,
-    TEST_LABELS_DIR, TEST_REGION, REPO_ROOT,
+    TEST_LABELS_DIR, TEST_REGION, REPO_ROOT, HOLDOUT_LABELS_GEOJSON,
 )
 
 import numpy as np
@@ -53,11 +53,7 @@ BANDS = ["B2", "B6", "B11", "B12", "EVI", "hue"]
 KEYS = ["id", "point", "fid"]
 META = {"id", "point", "fid", "crop_id", "crop_name", "SHAPE_AREA", "SHAPE_LEN"}
 SEED = 42
-TEST_LABELS_GEOJSON = os.path.join(
-    TEST_LABELS_DIR,
-    f"ref_fusion_competition_south_africa_test_labels_{TEST_REGION}",
-    "labels.geojson",
-)
+TEST_LABELS_GEOJSON = HOLDOUT_LABELS_GEOJSON  # scored holdout (config.py, D-008); HOLDOUT_LABELS=full for all fields
 OUT_CSV = os.path.join(SCRIPT_DIR, "results", "xrfresh_vs_raw_xgb.csv")
 
 

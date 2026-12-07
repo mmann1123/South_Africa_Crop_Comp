@@ -24,6 +24,7 @@ from sklearn.utils.class_weight import compute_sample_weight
 from experiment_config import (FINAL_DATA_PATH, COMBINED_TEST_FEATURES_PATH, XGB_TUNER_DIR,
                                TEST_LABELS_GEOJSON)
 from subsample import get_fid_split_dl, get_fid_split_base_ml, subsample_train_fids
+from sweep_preds import save_field_preds
 
 sys.stdout.reconfigure(line_buffering=True)
 
@@ -33,8 +34,12 @@ def load_gt():
             for f in json.load(open(TEST_LABELS_GEOJSON))["features"]}
 
 
+CELL = {}  # model, fraction, draw of the cell being scored (set in main) for save_field_preds
+
+
 def score(field_fids, field_labels, gt):
     fl = pd.DataFrame({"pred": field_labels}, index=field_fids)
+    save_field_preds(CELL["model"], CELL["fraction"], CELL["draw"], fl.index, fl["pred"])
     fl["true"] = [gt.get(i) for i in fl.index]
     fl = fl.dropna()
     return (f1_score(fl["true"], fl["pred"], average="macro"),
@@ -131,6 +136,7 @@ def main():
         for frac in args.fractions:
             for sseed in args.subsample_seeds:
                 t0 = time.time()
+                CELL.update(model=model_key, fraction=frac, draw=sseed)
                 if model_key == "xgboost_field":
                     f1m, kap = run_xgboost(data, frac, sseed, le_xgb, best_params, test_df, gt)
                 elif model_key == "base_lr_pixel":

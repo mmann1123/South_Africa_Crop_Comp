@@ -7,6 +7,8 @@ Output: experiments/e001/overlap_sensitivity.csv"""
 import os
 import sys
 
+os.environ["HOLDOUT_LABELS"] = "full"  # this analysis compares the full holdout with its subsets (D-008)
+
 import numpy as np
 import pandas as pd
 from scipy.stats import spearmanr

@@ -1,0 +1,102 @@
+/home/mmann1123/miniconda3/envs/ts_baselines/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_field_trainmed.csv
+Fields: 2292
+  ST F1 macro:    0.5726
+  ST F1 weighted: 0.6700
+  ST Cohen kappa: 0.4625
+  ST Accuracy:    0.6623
+  ST Cross-Ent:   5.4430
+/home/mmann1123/miniconda3/envs/ts_baselines/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_l1_field_trainmed.csv
+Fields: 2292
+  ST F1 macro:    0.5629
+  ST F1 weighted: 0.6616
+  ST Cohen kappa: 0.4535
+  ST Accuracy:    0.6523
+  ST Cross-Ent:   5.6048
+/home/mmann1123/miniconda3/envs/ts_baselines/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_ridge_field_trainmed.csv
+Fields: 2292
+  ST F1 macro:    0.5650
+  ST F1 weighted: 0.6667
+  ST Cohen kappa: 0.4634
+  ST Accuracy:    0.6658
+  ST Cross-Ent:   5.3868
+/home/mmann1123/miniconda3/envs/ts_baselines/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_s_field_trainmed.csv
+Fields: 2292
+  ST F1 macro:    0.5612
+  ST F1 weighted: 0.6624
+  ST Cohen kappa: 0.4559
+  ST Accuracy:    0.6793
+  ST Cross-Ent:   5.1688
+/home/mmann1123/miniconda3/envs/ts_baselines/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_softmax_field_trainmed.csv
+Fields: 2292
+  ST F1 macro:    0.5822
+  ST F1 weighted: 0.6852
+  ST Cohen kappa: 0.4937
+  ST Accuracy:    0.6972
+  ST Cross-Ent:   4.8804
+/home/mmann1123/miniconda3/envs/ts_baselines/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_pixel_trainmed.csv
+Fields: 2292
+  ST F1 macro:    0.5982
+  ST F1 weighted: 0.6627
+  ST Cohen kappa: 0.4555
+  ST Accuracy:    0.6435
+  ST Cross-Ent:   5.7454
+/home/mmann1123/miniconda3/envs/ts_baselines/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_l1_pixel_trainmed.csv
+Fields: 2292
+  ST F1 macro:    0.6004
+  ST F1 weighted: 0.6617
+  ST Cohen kappa: 0.4536
+  ST Accuracy:    0.6414
+  ST Cross-Ent:   5.7806
+/home/mmann1123/miniconda3/envs/ts_baselines/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_ridge_pixel_trainmed.csv
+Fields: 2292
+  ST F1 macro:    0.6109
+  ST F1 weighted: 0.6828
+  ST Cohen kappa: 0.4841
+  ST Accuracy:    0.6710
+  ST Cross-Ent:   5.3024
+/home/mmann1123/miniconda3/envs/ts_baselines/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_s_pixel_trainmed.csv
+Fields: 2292
+  ST F1 macro:    0.6106
+  ST F1 weighted: 0.7073
+  ST Cohen kappa: 0.5328
+  ST Accuracy:    0.7225
+  ST Cross-Ent:   4.4726
+/home/mmann1123/miniconda3/envs/ts_baselines/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_softmax_pixel_trainmed.csv
+Fields: 2292
+  ST F1 macro:    0.6140
+  ST F1 weighted: 0.7136
+  ST Cohen kappa: 0.5436
+  ST Accuracy:    0.7325
+  ST Cross-Ent:   4.3108
+                     model                key level  f1_macro  kappa   xent                                                                                                predictions  f1_macro_published  delta
+        MiniRocket (field)         minirocket field    0.5726 0.4625 5.4430         experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_field_trainmed.csv              0.4822 0.0904
+     MiniRocket-L1 (field)      minirocket_l1 field    0.5629 0.4535 5.6048      experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_l1_field_trainmed.csv              0.4864 0.0765
+  MiniRocket-ridge (field)   minirocket_ridge field    0.5650 0.4634 5.3868   experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_ridge_field_trainmed.csv              0.4547 0.1103
+      MiniRocket-S (field)       minirocket_s field    0.5612 0.4559 5.1688       experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_s_field_trainmed.csv              0.4964 0.0648
+MiniRocket-softmax (field) minirocket_softmax field    0.5822 0.4937 4.8804 experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_softmax_field_trainmed.csv              0.5019 0.0803
+        MiniRocket (pixel)         minirocket pixel    0.5982 0.4555 5.7454         experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_pixel_trainmed.csv              0.5003 0.0979
+     MiniRocket-L1 (pixel)      minirocket_l1 pixel    0.6004 0.4536 5.7806      experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_l1_pixel_trainmed.csv              0.5083 0.0921
+  MiniRocket-ridge (pixel)   minirocket_ridge pixel    0.6109 0.4841 5.3024   experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_ridge_pixel_trainmed.csv              0.4913 0.1196
+      MiniRocket-S (pixel)       minirocket_s pixel    0.6106 0.5328 4.4726       experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_s_pixel_trainmed.csv              0.5450 0.0656
+MiniRocket-softmax (pixel) minirocket_softmax pixel    0.6140 0.5436 4.3108 experiments/recent_baselines/minirocket_sparsity/results/predictions/minirocket_softmax_pixel_trainmed.csv              0.4870 0.1270
+RUN-20261204-103002-84abfd: exit 0, 4.8 s, 1 output file(s), env 89e6acd143bf -> labcoat/runs/RUN-20261204-103002-84abfd.json

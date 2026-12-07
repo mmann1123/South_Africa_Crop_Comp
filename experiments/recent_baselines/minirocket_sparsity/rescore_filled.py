@@ -97,7 +97,20 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--levels", nargs="+", default=["field", "pixel"])
     ap.add_argument("--seeds", type=int, nargs="+", default=common.SEEDS_ENSEMBLE)
+    ap.add_argument("--from-saved", action="store_true",
+                    help="re-score the prediction files listed in filled_rescoring.csv; no inference (D-008)")
     a = ap.parse_args()
+    if a.from_saved:
+        out = os.path.join(fx.RESULTS_DIR, "filled_rescoring.csv")
+        df = pd.read_csv(out)
+        for i, r in df.iterrows():
+            s = score(os.path.join(common.REPO, r["predictions"]))
+            for k in ("f1_macro", "kappa", "xent"):
+                df.at[i, k] = s[k]
+        df["delta"] = df["f1_macro"] - df["f1_macro_published"]
+        df.to_csv(out, index=False)
+        print(df.round(4).to_string(index=False))
+        return
     torch.set_num_threads(tm.TORCH_THREADS)
     device = get_device()
     pub = pd.read_csv(os.path.join(fx.RESULTS_DIR, "summary.csv")).set_index("model")["oor_f1m"]

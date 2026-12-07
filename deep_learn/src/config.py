@@ -60,6 +60,18 @@ BANDS = ["B2", "B6", "B11", "B12", "EVI", "hue"]
 TRAIN_REGIONS = ["34S_19E_258N", "34S_19E_259N"]
 TEST_REGION = "34S_20E_259N"
 
+# Holdout labels used for scoring (D-008, 2026-12-04). The scored holdout excludes the 123 holdout
+# fields that touch or lie within 1 km (polygon distance) of a training field, including field 187813,
+# which is in both splits (F-001; list in experiments/e001/holdout_exclude_1km.csv, built by
+# experiments/e001/make_buffered_labels.py). Set HOLDOUT_LABELS=full to score on all 2417 fields,
+# as the results published before D-008 were.
+TEST_LABELS_GEOJSON_FULL = os.path.join(
+    TEST_LABELS_DIR, f"ref_fusion_competition_south_africa_test_labels_{TEST_REGION}", "labels.geojson")
+HOLDOUT_EXCLUDE_CSV = os.path.join(REPO_ROOT, "experiments", "e001", "holdout_exclude_1km.csv")
+HOLDOUT_LABELS_BUFFERED = os.path.join(DATA_OUTPUT_DIR, "holdout_labels_buffer1km.geojson")
+HOLDOUT_LABELS_GEOJSON = (TEST_LABELS_GEOJSON_FULL if os.environ.get("HOLDOUT_LABELS", "buffered") == "full"
+                          else HOLDOUT_LABELS_BUFFERED)
+
 # Month number to name mapping (no June due to cloud cover, no May due to missing data)
 MONTH_MAP = {
     "01": "January", "02": "February", "03": "March", "04": "April",

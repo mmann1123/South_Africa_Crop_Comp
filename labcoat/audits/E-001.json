@@ -1,61 +1,10 @@
 {
  "experiment": "E-001",
  "contract": "experiments/e001/contract.json",
- "date": "2026-12-03",
- "head": "f735feb53d09",
+ "date": "2026-12-04",
+ "head": "e6a02080e3a3",
  "level": "full",
- "errors": 10,
+ "errors": 0,
  "warnings": 0,
- "items": [
-  {
-   "severity": "ERROR",
-   "code": "D1",
-   "message": "experiments/e001/contract.json [TabNet pixel, train_median fill] impute step on the train path is fitted on all; fit on training data only"
-  },
-  {
-   "severity": "ERROR",
-   "code": "D1",
-   "message": "experiments/e001/contract.json [TabNet pixel, train_median fill] scale step on the train path is fitted on all; fit on training data only"
-  },
-  {
-   "severity": "ERROR",
-   "code": "D1",
-   "message": "experiments/e001/contract.json [TabNet pixel, train_median fill] scale step on the inference path is fitted on all; fit on training data only"
-  },
-  {
-   "severity": "ERROR",
-   "code": "D2",
-   "message": "experiments/e001/contract.json [TabNet pixel, train_median fill] impute on *: fit_on differs between training ('all') and inference ('train')"
-  },
-  {
-   "severity": "ERROR",
-   "code": "K5",
-   "message": "experiments/e001/contract.json [TabNet pixel, train_median fill] impute fitted on all: holdout statistics leak into the model"
-  },
-  {
-   "severity": "ERROR",
-   "code": "K5",
-   "message": "experiments/e001/contract.json [TabNet pixel, train_median fill] scale fitted on all: holdout statistics leak into the model"
-  },
-  {
-   "severity": "ERROR",
-   "code": "K5",
-   "message": "experiments/e001/contract.json [TabNet pixel, train_median fill] scale fitted on all: holdout statistics leak into the model"
-  },
-  {
-   "severity": "ERROR",
-   "code": "K1",
-   "message": "experiments/e001/contract.json: 1 group(s) appear in training and holdout, e.g. ['187813']"
-  },
-  {
-   "severity": "ERROR",
-   "code": "K1",
-   "message": "experiments/e001/contract.json: 1 id(s) appear in training and holdout, e.g. ['187813']"
-  },
-  {
-   "severity": "ERROR",
-   "code": "K3",
-   "message": "experiments/e001/contract.json: 74 holdout point(s) lie within 1000 of a training point (closest 0); spatial autocorrelation leaks across the split"
-  }
- ]
+ "items": []
 }

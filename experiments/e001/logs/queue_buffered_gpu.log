@@ -1,0 +1,15 @@
+holdout labels: 2417 -> 2294 (excluded 123 within 1000 m)
+{'train': 4150, 'holdout': 2294, 'excluded_1km': 123}
+Fri Dec  4 03:13:30 PM EST 2026 waiting for a free GPU
+Fri Dec  4 03:13:30 PM EST 2026 GPU free
+Fri Dec  4 03:15:51 PM EST 2026 xrfresh 0
+Fri Dec  4 03:29:15 PM EST 2026 step_deletion 0
+Fri Dec  4 03:31:01 PM EST 2026 month_injection 0
+Fri Dec  4 03:43:09 PM EST 2026 lc_100 0
+Fri Dec  4 05:26:52 PM EST 2026 done classical
+Fri Dec  4 07:02:41 PM EST 2026 done tabnet
+Sat Dec  5 01:31:29 PM EST 2026 done ltae
+Sat Dec  5 01:51:14 PM EST 2026 resume queue started
+Sat Dec  5 08:02:37 PM EST 2026 done tempcnn
+Mon Dec  7 08:33:07 AM EST 2026 resume queue started
+Mon Dec  7 08:33:19 AM EST 2026 done tempcnn

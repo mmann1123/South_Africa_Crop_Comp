@@ -34,9 +34,15 @@ PRED = os.path.join(HERE, "results", "predictions_filled")
 os.makedirs(PRED, exist_ok=True)
 
 
+FROM_SAVED = "--from-saved" in sys.argv  # re-score the saved predictions only, no inference (D-008)
+
+
 def run(fn, model_dir, tag, seeds=None):
     csv = os.path.join(PRED, f"{tag}.csv")
-    fn(model_dir, csv, seeds=seeds) if seeds is not None else fn(model_dir, csv)
+    if FROM_SAVED:
+        assert os.path.exists(csv), csv
+    else:
+        fn(model_dir, csv, seeds=seeds) if seeds is not None else fn(model_dir, csv)
     return score(csv)
 
 

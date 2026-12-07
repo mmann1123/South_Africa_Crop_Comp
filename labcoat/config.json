@@ -1,13 +1,14 @@
 {
- "lit_dir": "literature",
- "bib": "literature/references.bib",
+ "lit_dir": "writeup/literature",
+ "bib": "writeup/missingness_paper/missingness.bib",
  "manuscript": [
-  "paper/article.tex"
+  "writeup/missingness_paper/article.tex",
+  "writeup/missingness_paper/supplement.tex"
  ],
- "numbers_file": "paper/numbers.tex",
+ "numbers_file": "writeup/missingness_paper/numbers.tex",
  "numbers_prefix": "n",
- "figures_dir": "paper/figures",
- "tables_dir": "paper/tables",
+ "figures_dir": "writeup/missingness_paper/figures",
+ "tables_dir": "writeup/missingness_paper/tables",
  "experiments_dir": "experiments",
  "literal_regex": "(?<![\\w.,])[-\\u2212]?\\d+(?:\\.\\d+)?\\s?(?:\\\\%|%|percent\\b|per\\s?cent\\b)|(?<![\\w.,])[-\\u2212]?\\d{1,3}(?:(?:,|\\{,\\}|\\\\,)\\d{3})+(?:\\.\\d+)?(?!\\d)|(?<![\\w.,])[-\\u2212]?\\d*\\.\\d+(?!\\d|\\.\\d)",
  "literal_whitelist": [

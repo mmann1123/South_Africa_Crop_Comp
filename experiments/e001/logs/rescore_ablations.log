@@ -1,0 +1,355 @@
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/TabNet_field_5seed.csv
+Fields: 2292
+  ST F1 macro:    0.4423
+  ST F1 weighted: 0.5573
+  ST Cohen kappa: 0.3052
+  ST Accuracy:    0.5262
+  ST Cross-Ent:   7.6371
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/TabNet_field_3seed.csv
+Fields: 2292
+  ST F1 macro:    0.3845
+  ST F1 weighted: 0.5116
+  ST Cohen kappa: 0.2511
+  ST Accuracy:    0.4729
+  ST Cross-Ent:   8.4951
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/TabNet_field_1seed_42.csv
+Fields: 2292
+  ST F1 macro:    0.3045
+  ST F1 weighted: 0.4196
+  ST Cohen kappa: 0.1635
+  ST Accuracy:    0.3765
+  ST Cross-Ent:   10.0492
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/TabNet_field_1seed_101.csv
+Fields: 2292
+  ST F1 macro:    0.2833
+  ST F1 weighted: 0.4029
+  ST Cohen kappa: 0.1491
+  ST Accuracy:    0.3565
+  ST Cross-Ent:   10.3727
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/TabNet_field_1seed_202.csv
+Fields: 2292
+  ST F1 macro:    0.3370
+  ST F1 weighted: 0.4577
+  ST Cohen kappa: 0.1891
+  ST Accuracy:    0.4127
+  ST Cross-Ent:   9.4655
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/TabNet_field_1seed_303.csv
+Fields: 2292
+  ST F1 macro:    0.2932
+  ST F1 weighted: 0.4044
+  ST Cohen kappa: 0.1333
+  ST Accuracy:    0.3639
+  ST Cross-Ent:   10.2531
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/TabNet_field_1seed_404.csv
+Fields: 2292
+  ST F1 macro:    0.3317
+  ST F1 weighted: 0.4652
+  ST Cohen kappa: 0.2068
+  ST Accuracy:    0.4250
+  ST Cross-Ent:   9.2686
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/L-TAE-S_field_5seed.csv
+Fields: 2292
+  ST F1 macro:    0.5954
+  ST F1 weighted: 0.6940
+  ST Cohen kappa: 0.5098
+  ST Accuracy:    0.7055
+  ST Cross-Ent:   4.7468
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/L-TAE-S_field_3seed.csv
+Fields: 2292
+  ST F1 macro:    0.5692
+  ST F1 weighted: 0.6807
+  ST Cohen kappa: 0.4922
+  ST Accuracy:    0.6946
+  ST Cross-Ent:   4.9226
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/L-TAE-S_field_1seed_42.csv
+Fields: 2292
+  ST F1 macro:    0.5190
+  ST F1 weighted: 0.6483
+  ST Cohen kappa: 0.4389
+  ST Accuracy:    0.6654
+  ST Cross-Ent:   5.3938
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/L-TAE-S_field_1seed_101.csv
+Fields: 2292
+  ST F1 macro:    0.5475
+  ST F1 weighted: 0.6618
+  ST Cohen kappa: 0.4714
+  ST Accuracy:    0.6693
+  ST Cross-Ent:   5.3305
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/L-TAE-S_field_1seed_202.csv
+Fields: 2292
+  ST F1 macro:    0.5678
+  ST F1 weighted: 0.6801
+  ST Cohen kappa: 0.4882
+  ST Accuracy:    0.6942
+  ST Cross-Ent:   4.9297
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/L-TAE-S_field_1seed_303.csv
+Fields: 2292
+  ST F1 macro:    0.5504
+  ST F1 weighted: 0.6469
+  ST Cohen kappa: 0.4358
+  ST Accuracy:    0.6431
+  ST Cross-Ent:   5.7524
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/L-TAE-S_field_1seed_404.csv
+Fields: 2292
+  ST F1 macro:    0.5826
+  ST F1 weighted: 0.6850
+  ST Cohen kappa: 0.4950
+  ST Accuracy:    0.6963
+  ST Cross-Ent:   4.8945
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/CNN-BiLSTM_field_5seed.csv
+Fields: 2292
+  ST F1 macro:    0.5861
+  ST F1 weighted: 0.6470
+  ST Cohen kappa: 0.4386
+  ST Accuracy:    0.6230
+  ST Cross-Ent:   6.0759
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/CNN-BiLSTM_field_3seed.csv
+Fields: 2292
+  ST F1 macro:    0.5805
+  ST F1 weighted: 0.6442
+  ST Cohen kappa: 0.4330
+  ST Accuracy:    0.6204
+  ST Cross-Ent:   6.1181
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/CNN-BiLSTM_field_1seed_42.csv
+Fields: 2292
+  ST F1 macro:    0.5797
+  ST F1 weighted: 0.6570
+  ST Cohen kappa: 0.4499
+  ST Accuracy:    0.6379
+  ST Cross-Ent:   5.8368
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/CNN-BiLSTM_field_1seed_101.csv
+Fields: 2292
+  ST F1 macro:    0.5592
+  ST F1 weighted: 0.6222
+  ST Cohen kappa: 0.4094
+  ST Accuracy:    0.5964
+  ST Cross-Ent:   6.5049
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/CNN-BiLSTM_field_1seed_202.csv
+Fields: 2292
+  ST F1 macro:    0.5662
+  ST F1 weighted: 0.6352
+  ST Cohen kappa: 0.4214
+  ST Accuracy:    0.6113
+  ST Cross-Ent:   6.2658
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/CNN-BiLSTM_field_1seed_303.csv
+Fields: 2292
+  ST F1 macro:    0.5553
+  ST F1 weighted: 0.6279
+  ST Cohen kappa: 0.4157
+  ST Accuracy:    0.6043
+  ST Cross-Ent:   6.3783
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/CNN-BiLSTM_field_1seed_404.csv
+Fields: 2292
+  ST F1 macro:    0.5944
+  ST F1 weighted: 0.6589
+  ST Cohen kappa: 0.4579
+  ST Accuracy:    0.6379
+  ST Cross-Ent:   5.8368
+
+=== ensemble size, filled holdout ===
+             model  n_seeds              seeds  f1_macro  kappa  f1_macro_mean  f1_macro_std  kappa_mean  kappa_std  f1_macro_published  kappa_published  f1_macro_mean_published  f1_macro_std_published
+    TabNet (field)        1                 42    0.3045 0.1635         0.3099        0.0211      0.1684     0.0266              0.3100           0.1768                   0.3130                  0.0241
+    TabNet (field)        3         42,101,202    0.3845 0.2511            NaN           NaN         NaN        NaN              0.3946           0.2927                      NaN                     NaN
+    TabNet (field)        5 42,101,202,303,404    0.4423 0.3052            NaN           NaN         NaN        NaN              0.4331           0.3409                      NaN                     NaN
+   L-TAE-S (field)        1                 42    0.5190 0.4389         0.5535        0.0214      0.4658     0.0245              0.5275           0.4428                   0.5621                  0.0217
+   L-TAE-S (field)        3         42,101,202    0.5692 0.4922            NaN           NaN         NaN        NaN              0.5806           0.4951                      NaN                     NaN
+   L-TAE-S (field)        5 42,101,202,303,404    0.5954 0.5098            NaN           NaN         NaN        NaN              0.6012           0.5155                      NaN                     NaN
+CNN-BiLSTM (field)        1                 42    0.5797 0.4499         0.5709        0.0144      0.4309     0.0194              0.4870           0.3108                   0.4807                  0.0183
+CNN-BiLSTM (field)        3         42,101,202    0.5805 0.4330            NaN           NaN         NaN        NaN              0.5201           0.3416                      NaN                     NaN
+CNN-BiLSTM (field)        5 42,101,202,303,404    0.5861 0.4386            NaN           NaN         NaN        NaN              0.5060           0.3256                      NaN                     NaN
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/tabnet_field_focal_off.csv
+Fields: 2292
+  ST F1 macro:    0.4423
+  ST F1 weighted: 0.5573
+  ST Cohen kappa: 0.3052
+  ST Accuracy:    0.5262
+  ST Cross-Ent:   7.6371
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/tabnet_field_weighted_ce_off.csv
+Fields: 2292
+  ST F1 macro:    0.4200
+  ST F1 weighted: 0.5673
+  ST Cohen kappa: 0.3079
+  ST Accuracy:    0.5467
+  ST Cross-Ent:   7.3066
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/tabnet_field_plain_ce_off.csv
+Fields: 2292
+  ST F1 macro:    0.3826
+  ST F1 weighted: 0.5609
+  ST Cohen kappa: 0.3144
+  ST Accuracy:    0.6305
+  ST Cross-Ent:   5.9564
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/tabnet_field_focal_on.csv
+Fields: 2292
+  ST F1 macro:    0.3936
+  ST F1 weighted: 0.3834
+  ST Cohen kappa: 0.1832
+  ST Accuracy:    0.3665
+  ST Cross-Ent:   10.2109
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/tabnet_field_plain_ce_on.csv
+Fields: 2292
+  ST F1 macro:    0.4529
+  ST F1 weighted: 0.5715
+  ST Cohen kappa: 0.3188
+  ST Accuracy:    0.5458
+  ST Cross-Ent:   7.3207
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/ltaes_field_focal_off.csv
+Fields: 2292
+  ST F1 macro:    0.5954
+  ST F1 weighted: 0.6940
+  ST Cohen kappa: 0.5098
+  ST Accuracy:    0.7055
+  ST Cross-Ent:   4.7468
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/ltaes_field_weighted_ce_off.csv
+Fields: 2292
+  ST F1 macro:    0.6023
+  ST F1 weighted: 0.6946
+  ST Cohen kappa: 0.5107
+  ST Accuracy:    0.7090
+  ST Cross-Ent:   4.6906
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/ltaes_field_plain_ce_off.csv
+Fields: 2292
+  ST F1 macro:    0.5950
+  ST F1 weighted: 0.6858
+  ST Cohen kappa: 0.5056
+  ST Accuracy:    0.7147
+  ST Cross-Ent:   4.5991
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/ltaes_field_focal_on.csv
+Fields: 2292
+  ST F1 macro:    0.5989
+  ST F1 weighted: 0.6822
+  ST Cohen kappa: 0.4902
+  ST Accuracy:    0.6872
+  ST Cross-Ent:   5.0422
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/ltaes_field_plain_ce_on.csv
+Fields: 2292
+  ST F1 macro:    0.6007
+  ST F1 weighted: 0.6881
+  ST Cohen kappa: 0.4994
+  ST Accuracy:    0.6981
+  ST Cross-Ent:   4.8664
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/cnn_bilstm_field_focal_off.csv
+Fields: 2292
+  ST F1 macro:    0.5843
+  ST F1 weighted: 0.6601
+  ST Cohen kappa: 0.4553
+  ST Accuracy:    0.6414
+  ST Cross-Ent:   5.7806
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/cnn_bilstm_field_weighted_ce_off.csv
+Fields: 2292
+  ST F1 macro:    0.5806
+  ST F1 weighted: 0.6660
+  ST Cohen kappa: 0.4663
+  ST Accuracy:    0.6531
+  ST Cross-Ent:   5.5907
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/cnn_bilstm_field_plain_ce_off.csv
+Fields: 2292
+  ST F1 macro:    0.5661
+  ST F1 weighted: 0.6883
+  ST Cohen kappa: 0.5160
+  ST Accuracy:    0.7112
+  ST Cross-Ent:   4.6554
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/cnn_bilstm_field_focal_on.csv
+Fields: 2292
+  ST F1 macro:    0.5442
+  ST F1 weighted: 0.5600
+  ST Cohen kappa: 0.3390
+  ST Accuracy:    0.5249
+  ST Cross-Ent:   7.6582
+/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/sklearn/metrics/_classification.py:310: UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+File:   /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/ablations/results/predictions_filled/cnn_bilstm_field_plain_ce_on.csv
+Fields: 2292
+  ST F1 macro:    0.5882
+  ST F1 weighted: 0.6686
+  ST Cohen kappa: 0.4683
+  ST Accuracy:    0.6540
+  ST Cross-Ent:   5.5766
+
+=== loss / sampler, filled holdout ===
+             model        loss sampler  f1_macro  kappa    xent  f1_macro_published  kappa_published  xent_published
+    TabNet (field)       focal     off    0.4423 0.3052  7.6371              0.4331           0.3409          6.7276
+    TabNet (field) weighted_ce     off    0.4200 0.3079  7.3066              0.4191           0.3327          6.5340
+    TabNet (field)    plain_ce     off    0.3826 0.3144  5.9564              0.3497           0.2475          6.2136
+    TabNet (field)       focal      on    0.3936 0.1832 10.2109              0.3952           0.2287          9.2637
+    TabNet (field)    plain_ce      on    0.4529 0.3188  7.3207              0.4631           0.3692          6.3338
+   L-TAE-S (field)       focal     off    0.5954 0.5098  4.7468              0.6012           0.5155          4.7720
+   L-TAE-S (field) weighted_ce     off    0.6023 0.5107  4.6906              0.5978           0.5036          4.8655
+   L-TAE-S (field)    plain_ce     off    0.5950 0.5056  4.5991              0.5881           0.4980          4.7787
+   L-TAE-S (field)       focal      on    0.5989 0.4902  5.0422              0.6002           0.4943          5.0724
+   L-TAE-S (field)    plain_ce      on    0.6007 0.4994  4.8664              0.6008           0.5001          4.9322
+CNN-BiLSTM (field)       focal     off    0.5843 0.4553  5.7806              0.5088           0.3357          7.6953
+CNN-BiLSTM (field) weighted_ce     off    0.5806 0.4663  5.5907              0.4874           0.3413          7.5418
+CNN-BiLSTM (field)    plain_ce     off    0.5661 0.5160  4.6554              0.4094           0.3041          8.0290
+CNN-BiLSTM (field)       focal      on    0.5442 0.3390  7.6582              0.5582           0.3891          6.9011
+CNN-BiLSTM (field)    plain_ce      on    0.5882 0.4683  5.5766              0.5027           0.3448          7.4550
+RUN-20261204-102955-8ebc93: exit 0, 3.4 s, 2 output file(s), env ec8dd25376f5 -> labcoat/runs/RUN-20261204-102955-8ebc93.json

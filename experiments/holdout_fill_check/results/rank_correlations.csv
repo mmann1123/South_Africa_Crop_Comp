@@ -1,7 +1,7 @@
 models,n,x,y,spearman,p
-all 27,27,in_region_f1m,oor_pub_f1m,0.3834,0.0484
-all 27,27,in_region_f1m,oor_filled_f1m,0.7063,0.0
-all 27,27,oor_pub_f1m,oor_filled_f1m,0.5979,0.001
-25 excluding patch CNNs,25,in_region_f1m,oor_pub_f1m,0.3631,0.0744
-25 excluding patch CNNs,25,in_region_f1m,oor_filled_f1m,0.7418,0.0
-25 excluding patch CNNs,25,oor_pub_f1m,oor_filled_f1m,0.5548,0.004
+all 27,27,in_region_f1m,oor_pub_f1m,0.3575,0.0671
+all 27,27,in_region_f1m,oor_filled_f1m,0.7192,0.0
+all 27,27,oor_pub_f1m,oor_filled_f1m,0.595,0.0011
+25 excluding patch CNNs,25,in_region_f1m,oor_pub_f1m,0.3331,0.1037
+25 excluding patch CNNs,25,in_region_f1m,oor_filled_f1m,0.7469,0.0
+25 excluding patch CNNs,25,oor_pub_f1m,oor_filled_f1m,0.5597,0.0036

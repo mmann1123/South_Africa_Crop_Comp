@@ -1,0 +1,36 @@
+
+===== raw_reflectance =====
+  train pixels=7,540,362  features=60  ST pixels=3,409,489
+  trained (best_iter=62) in 31s
+/home/mmann1123/miniconda3/envs/ml_field/lib/python3.11/site-packages/xgboost/core.py:158: UserWarning: [15:14:07] WARNING: /workspace/src/common/error_msg.cc:58: Falling back to prediction using DMatrix due to mismatched devices. This might lead to higher memory usage and slower performance. XGBoost is running on: cuda:0, while the input data is on: cpu.
+Potential solutions:
+- Use a data structure that matches the device ordinal in the booster.
+- Set the device for booster before call to inplace_predict.
+
+This warning will only be shown once.
+
+  warnings.warn(smsg, UserWarning)
+  [IN-REGION] F1m=0.7285 wF1=0.7953 kappa=0.7132 acc=0.7964 Xent=0.6519 n=830
+  [SPATIAL-XFER] F1m=0.5820 wF1=0.6846 kappa=0.4930 acc=0.6824 Xent=0.8540 n=2292
+
+===== xr_fresh =====
+  train pixels=7,543,106  features=168  ST pixels=3,409,489
+  trained (best_iter=37) in 86s
+  [IN-REGION] F1m=0.7188 wF1=0.7632 kappa=0.6761 acc=0.7651 Xent=0.7401 n=830
+  [SPATIAL-XFER] F1m=0.5432 wF1=0.6864 kappa=0.4905 acc=0.6990 Xent=0.8189 n=2292
+
+================================================================
+CONTROLLED COMPARISON  (XGBoost, field-level mean pooling)
+================================================================
+representation  split                 F1m    wF1  kappa    Xent
+raw_reflectance in_region           0.729  0.795  0.713   0.652
+raw_reflectance spatial_transfer    0.582  0.685  0.493   0.854
+xr_fresh        in_region           0.719  0.763  0.676   0.740
+xr_fresh        spatial_transfer    0.543  0.686  0.491   0.819
+
+F1m delta (xr_fresh - raw):
+  in_region         -0.010
+  spatial_transfer  -0.039
+
+Saved: /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/results/xrfresh_vs_raw_xgb.csv
+RUN-20261204-151334-64c52e: exit 0, 137.2 s, 1 output file(s), env 922e4cc681fe -> labcoat/runs/RUN-20261204-151334-64c52e.json

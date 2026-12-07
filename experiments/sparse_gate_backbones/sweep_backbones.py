@@ -31,6 +31,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import train as tr  # noqa: E402  (recipes, gate, backbones, helpers)
 from subsample import get_fid_split_dl, paired_fid_file, subsample_train_fids  # noqa: E402  (experiments/field_reduction, via train.py's sys.path)
+from sweep_preds import save_field_preds  # noqa: E402
 
 sys.path.insert(0, os.path.join(tr.REPO, "out_of_sample"))
 from compare_predictions import load_ground_truth  # noqa: E402
@@ -144,6 +145,7 @@ def main():
                 hl, _ = tr.logits_of(model, Xh, r["batch"])
                 fi, fp = tr.field_vote(hfids, hl.argmax(1).numpy())
                 pred = pd.Series(le.inverse_transform(fp), index=fi)
+                save_field_preds(f"{a.backbone}_{v}", frac, draw, pred.index, pred.values)
                 j = pd.concat([gt.rename("t"), pred.rename("p")], axis=1, join="inner")
                 f1m = f1_score(j["t"], j["p"], average="macro")
                 kap = cohen_kappa_score(j["t"], j["p"])

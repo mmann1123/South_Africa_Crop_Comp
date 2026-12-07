@@ -1,0 +1,22 @@
+{
+ "id": "RUN-20261204-102243-c83abe",
+ "experiment": "E-001",
+ "command": [
+  "bash",
+  "experiments/e001/rescore_buffered.sh"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "e6a02080e3a31b41d491f9e4c7d8cd9aafbe7aaa",
+  "dirty": true,
+  "diff_sha": "f397207d8930"
+ },
+ "env": "215a17bc8b28",
+ "inputs": {},
+ "start": "2026-12-04T10:22:43",
+ "seconds": 381.4,
+ "exit": 0,
+ "end": "2026-12-04T10:29:04",
+ "outputs": {}
+}

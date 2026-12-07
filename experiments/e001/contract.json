@@ -55,16 +55,17 @@
     {
       "name": "TabNet pixel, train_median fill",
       "source": [
-        "deep_learn/src/Deep Learning/Pixel_Field_Level/TabTransformer_Final_Field.py:64-88",
-        "out_of_sample/inference_tabnet.py:47-72"
+        "deep_learn/src/Deep Learning/Pixel_Field_Level/TabTransformer_Final_Field.py:65-98 (v2, commit 3435724)",
+        "out_of_sample/inference_tabnet.py:47-72",
+        "experiments/field_reduction/seed_sweep_tabnet.py:88-97 (per-draw fit)"
       ],
-      "note": "fit_on 'all' = every training-region pixel before the FID split, so it includes the in-region validation and test fields; it excludes the holdout tile",
+      "note": "v2 (2026-12-03): FID split first; median fill and scaler fitted on training fields only (F-003). Inference reads the training-median-filled holdout, so self_median is a no-op on the cloudy month, then applies the saved training scaler. v1 fitted both on every training-region pixel; v1 outputs kept in experiments/e001/tabnet_v1_*",
       "steps": [
         {
           "op": "impute",
           "path": "train",
           "operator": "median",
-          "fit_on": "all",
+          "fit_on": "train",
           "order": 1,
           "columns": "*"
         },
@@ -80,14 +81,14 @@
           "op": "scale",
           "path": "train",
           "operator": "standard",
-          "fit_on": "all",
+          "fit_on": "train",
           "order": 2
         },
         {
           "op": "scale",
           "path": "inference",
           "operator": "standard",
-          "fit_on": "all",
+          "fit_on": "train",
           "order": 2
         }
       ]
@@ -100,8 +101,6 @@
   },
   "ack": {
     "D2:L-TAE pixel, train_median fill": "D-001",
-    "D4:*": "D-002",
-    "K1": "D-003",
-    "K3": "D-003"
+    "D4:*": "D-002"
   }
 }

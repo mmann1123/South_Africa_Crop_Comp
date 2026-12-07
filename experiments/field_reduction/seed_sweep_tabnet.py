@@ -25,6 +25,7 @@ from sklearn.metrics import f1_score, cohen_kappa_score
 from pytorch_tabnet import TabNetClassifier  # 4.6.0 path (pytorch_tabnet.tab_model was removed)
 
 from experiment_config import MERGED_DL_PATH, MERGED_DL_TEST_PATH, TEST_LABELS_GEOJSON
+from sweep_preds import save_field_preds
 from models_arch import F1MacroMetric
 from subsample import get_fid_split_dl, subsample_train_fids
 
@@ -132,6 +133,7 @@ def main():
             pdf = pd.DataFrame({"fid": test_fids_arr, "pred": names})
             field = pdf.groupby("fid")["pred"].agg(lambda x: Counter(x).most_common(1)[0][0])
             fl = pd.DataFrame({"pred": field.values}, index=field.index)
+            save_field_preds("tabnet_pixel", frac, sseed, fl.index, fl["pred"])
             fl["true"] = [gt.get(i) for i in fl.index]; fl = fl.dropna()
             f1m = f1_score(fl["true"], fl["pred"], average="macro")
             kap = cohen_kappa_score(fl["true"], fl["pred"])

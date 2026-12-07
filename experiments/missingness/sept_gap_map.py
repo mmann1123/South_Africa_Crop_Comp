@@ -31,7 +31,7 @@ REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, os.path.join(REPO, "experiments", "distance_decay"))
 sys.path.insert(0, os.path.join(REPO, "deep_learn", "src"))
 import spatial_robustness as sr  # noqa: E402  (load_geometry, figstyle)
-from config import MERGED_DL_TEST_PATH  # noqa: E402
+from config import HOLDOUT_LABELS_GEOJSON, MERGED_DL_TEST_PATH  # noqa: E402
 
 PRED = os.path.join(REPO, "experiments", "holdout_fill_check", "predictions")
 ZONE = (8, 16)  # km, as described in the CEA supplement
@@ -57,6 +57,8 @@ def main():
     os.makedirs(os.path.join(HERE, "results"), exist_ok=True)
     os.makedirs(os.path.join(HERE, "figures"), exist_ok=True)
     tr, te, union = sr.load_geometry()
+    scored = {f["properties"]["fid"] for f in __import__("json").load(open(HOLDOUT_LABELS_GEOJSON))["features"]}
+    te = te[te["fid"].isin(scored)]  # scored holdout only (D-008)
     te = te.join(sept_share(), on="fid")
     assert te["sept_missing"].notna().mean() > 0.99, "fields without pixels"
     te["sept_any"] = te["sept_missing"] > 0

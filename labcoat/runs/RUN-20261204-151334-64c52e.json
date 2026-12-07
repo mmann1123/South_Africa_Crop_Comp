@@ -1,0 +1,24 @@
+{
+ "id": "RUN-20261204-151334-64c52e",
+ "experiment": "E-001",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/ml_field/bin/python",
+  "experiments/xrfresh_vs_raw_xgb.py"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "e6a02080e3a31b41d491f9e4c7d8cd9aafbe7aaa",
+  "dirty": true,
+  "diff_sha": "91eb0b80b18b"
+ },
+ "env": "922e4cc681fe",
+ "inputs": {},
+ "start": "2026-12-04T15:13:34",
+ "seconds": 137.2,
+ "exit": 0,
+ "end": "2026-12-04T15:15:51",
+ "outputs": {
+  "experiments/results/xrfresh_vs_raw_xgb.csv": "e0528cdd94b630fd6d3eed72b0d7c29cc9e20bfd47686154bb06c1c0483a3a97"
+ }
+}

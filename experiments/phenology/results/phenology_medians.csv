@@ -199,203 +199,203 @@ training,Small grain grazing,hue,9,433,0.2316,0.1774,0.2711
 training,Small grain grazing,hue,10,433,0.088,0.0748,0.1222
 training,Small grain grazing,hue,11,433,0.0788,0.0744,0.0874
 training,Small grain grazing,hue,12,433,0.0787,0.0738,0.0872
-holdout,Lucerne/Medics,EVI,1,1358,0.0788,0.0638,0.1297
-holdout,Lucerne/Medics,EVI,2,1358,0.1795,0.1188,0.2789
-holdout,Lucerne/Medics,EVI,3,1358,0.1238,0.0874,0.1756
-holdout,Lucerne/Medics,EVI,4,1358,0.093,0.0632,0.1431
-holdout,Lucerne/Medics,EVI,7,1358,0.1586,0.1176,0.2358
-holdout,Lucerne/Medics,EVI,8,1358,0.2569,0.1898,0.3568
-holdout,Lucerne/Medics,EVI,9,1358,0.2854,0.2204,0.361
-holdout,Lucerne/Medics,EVI,10,1358,0.1955,0.1484,0.2863
-holdout,Lucerne/Medics,EVI,11,1358,0.1634,0.1088,0.2439
-holdout,Lucerne/Medics,EVI,12,1358,0.1572,0.1133,0.2147
-holdout,Lucerne/Medics,B11,1,1358,0.3644,0.3234,0.3965
-holdout,Lucerne/Medics,B11,2,1358,0.317,0.2792,0.354
-holdout,Lucerne/Medics,B11,3,1358,0.3277,0.2914,0.3641
-holdout,Lucerne/Medics,B11,4,1358,0.3202,0.2812,0.359
-holdout,Lucerne/Medics,B11,7,1358,0.2551,0.2147,0.294
-holdout,Lucerne/Medics,B11,8,1358,0.2426,0.2076,0.2779
-holdout,Lucerne/Medics,B11,9,1358,0.2737,0.2416,0.3051
-holdout,Lucerne/Medics,B11,10,1358,0.303,0.2644,0.3439
-holdout,Lucerne/Medics,B11,11,1358,0.3402,0.3029,0.3806
-holdout,Lucerne/Medics,B11,12,1358,0.3326,0.2948,0.3673
-holdout,Lucerne/Medics,B12,1,1358,0.2855,0.2449,0.3131
-holdout,Lucerne/Medics,B12,2,1358,0.223,0.1788,0.2596
-holdout,Lucerne/Medics,B12,3,1358,0.2392,0.2053,0.2699
-holdout,Lucerne/Medics,B12,4,1358,0.2426,0.2026,0.2721
-holdout,Lucerne/Medics,B12,7,1358,0.1844,0.1419,0.2193
-holdout,Lucerne/Medics,B12,8,1358,0.1618,0.1241,0.1928
-holdout,Lucerne/Medics,B12,9,1358,0.187,0.155,0.2191
-holdout,Lucerne/Medics,B12,10,1358,0.2227,0.1752,0.2626
-holdout,Lucerne/Medics,B12,11,1358,0.2565,0.2088,0.2958
-holdout,Lucerne/Medics,B12,12,1358,0.2504,0.212,0.2837
-holdout,Lucerne/Medics,hue,1,1358,0.0777,0.0731,0.0891
-holdout,Lucerne/Medics,hue,2,1358,0.106,0.0888,0.1461
-holdout,Lucerne/Medics,hue,3,1358,0.0849,0.0775,0.1012
-holdout,Lucerne/Medics,hue,4,1358,0.0799,0.0745,0.0942
-holdout,Lucerne/Medics,hue,7,1358,0.092,0.0788,0.1218
-holdout,Lucerne/Medics,hue,8,1358,0.1278,0.1045,0.1793
-holdout,Lucerne/Medics,hue,9,1358,0.1351,0.1093,0.1718
-holdout,Lucerne/Medics,hue,10,1358,0.0945,0.0819,0.1326
-holdout,Lucerne/Medics,hue,11,1358,0.0965,0.0841,0.1239
-holdout,Lucerne/Medics,hue,12,1358,0.0918,0.082,0.1085
-holdout,Canola,EVI,1,138,0.0598,0.0566,0.0659
-holdout,Canola,EVI,2,138,0.0726,0.065,0.0873
-holdout,Canola,EVI,3,138,0.065,0.0593,0.0731
-holdout,Canola,EVI,4,138,0.0574,0.051,0.0661
-holdout,Canola,EVI,7,138,0.29,0.167,0.4074
-holdout,Canola,EVI,8,138,0.4707,0.4106,0.5296
-holdout,Canola,EVI,9,138,0.4667,0.3856,0.5258
-holdout,Canola,EVI,10,138,0.3246,0.2596,0.3957
-holdout,Canola,EVI,11,138,0.1199,0.1012,0.1565
-holdout,Canola,EVI,12,138,0.0952,0.0731,0.1479
-holdout,Canola,B11,1,138,0.401,0.3828,0.4177
-holdout,Canola,B11,2,138,0.3712,0.3501,0.3943
-holdout,Canola,B11,3,138,0.3711,0.3476,0.3929
-holdout,Canola,B11,4,138,0.353,0.335,0.3807
-holdout,Canola,B11,7,138,0.2135,0.1894,0.2474
-holdout,Canola,B11,8,138,0.1676,0.1532,0.1826
-holdout,Canola,B11,9,138,0.1763,0.1524,0.206
-holdout,Canola,B11,10,138,0.2169,0.1842,0.2426
-holdout,Canola,B11,11,138,0.35,0.3302,0.3709
-holdout,Canola,B11,12,138,0.3494,0.3284,0.3728
-holdout,Canola,B12,1,138,0.3088,0.2881,0.3205
-holdout,Canola,B12,2,138,0.2724,0.2521,0.2912
-holdout,Canola,B12,3,138,0.2728,0.2552,0.2917
-holdout,Canola,B12,4,138,0.2665,0.2474,0.2831
-holdout,Canola,B12,7,138,0.1434,0.1108,0.1785
-holdout,Canola,B12,8,138,0.0909,0.077,0.1034
-holdout,Canola,B12,9,138,0.095,0.0785,0.1295
-holdout,Canola,B12,10,138,0.1403,0.1166,0.1711
-holdout,Canola,B12,11,138,0.2636,0.2441,0.2817
-holdout,Canola,B12,12,138,0.2642,0.2386,0.2953
-holdout,Canola,hue,1,138,0.071,0.0696,0.0739
-holdout,Canola,hue,2,138,0.0796,0.0752,0.0842
-holdout,Canola,hue,3,138,0.0724,0.0703,0.0763
-holdout,Canola,hue,4,138,0.071,0.0689,0.0748
-holdout,Canola,hue,7,138,0.137,0.0959,0.1851
-holdout,Canola,hue,8,138,0.2104,0.1902,0.2282
-holdout,Canola,hue,9,138,0.2121,0.1872,0.226
-holdout,Canola,hue,10,138,0.1443,0.1148,0.1787
-holdout,Canola,hue,11,138,0.0897,0.0843,0.0979
-holdout,Canola,hue,12,138,0.0795,0.0751,0.089
-holdout,Wheat,EVI,1,300,0.0584,0.053,0.0666
-holdout,Wheat,EVI,2,300,0.0754,0.0608,0.1139
-holdout,Wheat,EVI,3,300,0.0624,0.0541,0.08
-holdout,Wheat,EVI,4,300,0.0522,0.045,0.0645
-holdout,Wheat,EVI,7,300,0.153,0.1028,0.1969
-holdout,Wheat,EVI,8,300,0.3756,0.3173,0.44
-holdout,Wheat,EVI,9,300,0.4366,0.3718,0.5121
-holdout,Wheat,EVI,10,300,0.2355,0.1857,0.3131
-holdout,Wheat,EVI,11,300,0.0688,0.0604,0.0847
-holdout,Wheat,EVI,12,300,0.0713,0.062,0.0933
-holdout,Wheat,B11,1,300,0.3884,0.3632,0.411
-holdout,Wheat,B11,2,300,0.3561,0.3299,0.3829
-holdout,Wheat,B11,3,300,0.3592,0.3323,0.384
-holdout,Wheat,B11,4,300,0.3457,0.3212,0.3709
-holdout,Wheat,B11,7,300,0.2368,0.2141,0.2647
-holdout,Wheat,B11,8,300,0.1921,0.1733,0.2172
-holdout,Wheat,B11,9,300,0.1966,0.175,0.218
-holdout,Wheat,B11,10,300,0.2532,0.2127,0.2767
-holdout,Wheat,B11,11,300,0.3794,0.3525,0.3993
-holdout,Wheat,B11,12,300,0.3726,0.3486,0.3949
-holdout,Wheat,B12,1,300,0.3067,0.2882,0.3213
-holdout,Wheat,B12,2,300,0.268,0.2435,0.291
-holdout,Wheat,B12,3,300,0.2694,0.2488,0.296
-holdout,Wheat,B12,4,300,0.2662,0.2452,0.2858
-holdout,Wheat,B12,7,300,0.1736,0.1476,0.1998
-holdout,Wheat,B12,8,300,0.1142,0.0962,0.1366
-holdout,Wheat,B12,9,300,0.1134,0.0922,0.1311
-holdout,Wheat,B12,10,300,0.1729,0.1349,0.1965
-holdout,Wheat,B12,11,300,0.2909,0.2619,0.3114
-holdout,Wheat,B12,12,300,0.2842,0.2564,0.3163
-holdout,Wheat,hue,1,300,0.0723,0.0699,0.0757
-holdout,Wheat,hue,2,300,0.0814,0.0759,0.0938
-holdout,Wheat,hue,3,300,0.074,0.071,0.0789
-holdout,Wheat,hue,4,300,0.0732,0.0699,0.0769
-holdout,Wheat,hue,7,300,0.0942,0.0797,0.1151
-holdout,Wheat,hue,8,300,0.1825,0.1513,0.2122
-holdout,Wheat,hue,9,300,0.2148,0.178,0.2423
-holdout,Wheat,hue,10,300,0.1048,0.0907,0.1359
-holdout,Wheat,hue,11,300,0.0779,0.0745,0.0819
-holdout,Wheat,hue,12,300,0.0765,0.073,0.0813
-holdout,Barley,EVI,1,192,0.0576,0.0531,0.0639
-holdout,Barley,EVI,2,192,0.0722,0.0612,0.0873
-holdout,Barley,EVI,3,192,0.0612,0.0536,0.0699
-holdout,Barley,EVI,4,192,0.0529,0.0458,0.0605
-holdout,Barley,EVI,7,192,0.2393,0.1587,0.3247
-holdout,Barley,EVI,8,192,0.425,0.3627,0.5171
-holdout,Barley,EVI,9,192,0.4441,0.3949,0.5206
-holdout,Barley,EVI,10,192,0.2043,0.1626,0.2498
-holdout,Barley,EVI,11,192,0.0699,0.0633,0.079
-holdout,Barley,EVI,12,192,0.0666,0.0603,0.0779
-holdout,Barley,B11,1,192,0.3938,0.3744,0.41
-holdout,Barley,B11,2,192,0.3635,0.3455,0.3817
-holdout,Barley,B11,3,192,0.3638,0.3461,0.3848
-holdout,Barley,B11,4,192,0.3501,0.329,0.3718
-holdout,Barley,B11,7,192,0.2213,0.1927,0.2445
-holdout,Barley,B11,8,192,0.1769,0.1573,0.1978
-holdout,Barley,B11,9,192,0.1792,0.1567,0.2071
-holdout,Barley,B11,10,192,0.2484,0.2182,0.2755
-holdout,Barley,B11,11,192,0.389,0.3589,0.4038
-holdout,Barley,B11,12,192,0.3813,0.3634,0.3976
-holdout,Barley,B12,1,192,0.3012,0.2863,0.3177
-holdout,Barley,B12,2,192,0.2668,0.249,0.2857
-holdout,Barley,B12,3,192,0.268,0.2498,0.2862
-holdout,Barley,B12,4,192,0.2603,0.243,0.2802
-holdout,Barley,B12,7,192,0.1422,0.1199,0.168
-holdout,Barley,B12,8,192,0.0977,0.0791,0.1184
-holdout,Barley,B12,9,192,0.0964,0.078,0.1244
-holdout,Barley,B12,10,192,0.1702,0.1414,0.1952
-holdout,Barley,B12,11,192,0.2935,0.2709,0.3101
-holdout,Barley,B12,12,192,0.2875,0.2677,0.3078
-holdout,Barley,hue,1,192,0.0722,0.0706,0.0743
-holdout,Barley,hue,2,192,0.0807,0.0773,0.0856
-holdout,Barley,hue,3,192,0.0736,0.0707,0.0762
-holdout,Barley,hue,4,192,0.0732,0.07,0.0754
-holdout,Barley,hue,7,192,0.1335,0.1016,0.1677
-holdout,Barley,hue,8,192,0.2113,0.1769,0.2447
-holdout,Barley,hue,9,192,0.2222,0.1908,0.2635
-holdout,Barley,hue,10,192,0.0963,0.0851,0.1101
-holdout,Barley,hue,11,192,0.0788,0.0764,0.0814
-holdout,Barley,hue,12,192,0.0751,0.0732,0.0774
-holdout,Small grain grazing,EVI,1,427,0.067,0.0551,0.0857
-holdout,Small grain grazing,EVI,2,427,0.0937,0.0678,0.1709
-holdout,Small grain grazing,EVI,3,427,0.0801,0.0597,0.1346
-holdout,Small grain grazing,EVI,4,427,0.0662,0.0515,0.1015
-holdout,Small grain grazing,EVI,7,427,0.1409,0.0959,0.2536
-holdout,Small grain grazing,EVI,8,427,0.345,0.2444,0.4547
-holdout,Small grain grazing,EVI,9,427,0.4081,0.3191,0.5004
-holdout,Small grain grazing,EVI,10,427,0.2252,0.1731,0.2903
-holdout,Small grain grazing,EVI,11,427,0.0848,0.066,0.133
-holdout,Small grain grazing,EVI,12,427,0.0908,0.0679,0.1377
-holdout,Small grain grazing,B11,1,427,0.3744,0.3445,0.4009
-holdout,Small grain grazing,B11,2,427,0.3373,0.3062,0.364
-holdout,Small grain grazing,B11,3,427,0.3368,0.3041,0.362
-holdout,Small grain grazing,B11,4,427,0.3267,0.2939,0.3538
-holdout,Small grain grazing,B11,7,427,0.2345,0.205,0.2633
-holdout,Small grain grazing,B11,8,427,0.2009,0.1737,0.2335
-holdout,Small grain grazing,B11,9,427,0.2153,0.1807,0.2413
-holdout,Small grain grazing,B11,10,427,0.272,0.2385,0.3062
-holdout,Small grain grazing,B11,11,427,0.3509,0.3201,0.3822
-holdout,Small grain grazing,B11,12,427,0.3461,0.3172,0.3736
-holdout,Small grain grazing,B12,1,427,0.2951,0.272,0.3165
-holdout,Small grain grazing,B12,2,427,0.2532,0.2155,0.2771
-holdout,Small grain grazing,B12,3,427,0.2505,0.2248,0.2774
-holdout,Small grain grazing,B12,4,427,0.2477,0.2217,0.2723
-holdout,Small grain grazing,B12,7,427,0.172,0.1382,0.2005
-holdout,Small grain grazing,B12,8,427,0.1247,0.0997,0.1561
-holdout,Small grain grazing,B12,9,427,0.1281,0.0984,0.1584
-holdout,Small grain grazing,B12,10,427,0.1911,0.1564,0.2241
-holdout,Small grain grazing,B12,11,427,0.2749,0.2415,0.304
-holdout,Small grain grazing,B12,12,427,0.2698,0.2368,0.3002
-holdout,Small grain grazing,hue,1,427,0.075,0.0717,0.0805
-holdout,Small grain grazing,hue,2,427,0.0862,0.079,0.1076
-holdout,Small grain grazing,hue,3,427,0.0789,0.074,0.0893
-holdout,Small grain grazing,hue,4,427,0.0766,0.0725,0.0829
-holdout,Small grain grazing,hue,7,427,0.0936,0.076,0.1298
-holdout,Small grain grazing,hue,8,427,0.1718,0.1277,0.2155
-holdout,Small grain grazing,hue,9,427,0.1984,0.1588,0.2368
-holdout,Small grain grazing,hue,10,427,0.1014,0.0873,0.1278
-holdout,Small grain grazing,hue,11,427,0.0803,0.0759,0.0898
-holdout,Small grain grazing,hue,12,427,0.0806,0.0753,0.0912
+holdout,Lucerne/Medics,EVI,1,1312,0.0791,0.0636,0.1323
+holdout,Lucerne/Medics,EVI,2,1312,0.1809,0.1188,0.2818
+holdout,Lucerne/Medics,EVI,3,1312,0.125,0.0874,0.1775
+holdout,Lucerne/Medics,EVI,4,1312,0.0932,0.0628,0.1458
+holdout,Lucerne/Medics,EVI,7,1312,0.1573,0.1159,0.2369
+holdout,Lucerne/Medics,EVI,8,1312,0.257,0.1897,0.3618
+holdout,Lucerne/Medics,EVI,9,1312,0.2813,0.2172,0.3587
+holdout,Lucerne/Medics,EVI,10,1312,0.1953,0.1479,0.2865
+holdout,Lucerne/Medics,EVI,11,1312,0.1648,0.1097,0.2461
+holdout,Lucerne/Medics,EVI,12,1312,0.1583,0.1139,0.2166
+holdout,Lucerne/Medics,B11,1,1312,0.3637,0.3219,0.3953
+holdout,Lucerne/Medics,B11,2,1312,0.3162,0.2774,0.3531
+holdout,Lucerne/Medics,B11,3,1312,0.3273,0.2907,0.3634
+holdout,Lucerne/Medics,B11,4,1312,0.3193,0.2801,0.3583
+holdout,Lucerne/Medics,B11,7,1312,0.2536,0.2131,0.2937
+holdout,Lucerne/Medics,B11,8,1312,0.2411,0.2069,0.2767
+holdout,Lucerne/Medics,B11,9,1312,0.2736,0.2416,0.3047
+holdout,Lucerne/Medics,B11,10,1312,0.3026,0.2642,0.3437
+holdout,Lucerne/Medics,B11,11,1312,0.3388,0.3025,0.3798
+holdout,Lucerne/Medics,B11,12,1312,0.3319,0.2944,0.3668
+holdout,Lucerne/Medics,B12,1,1312,0.2852,0.2445,0.3127
+holdout,Lucerne/Medics,B12,2,1312,0.2227,0.1765,0.2596
+holdout,Lucerne/Medics,B12,3,1312,0.2394,0.2047,0.2696
+holdout,Lucerne/Medics,B12,4,1312,0.2425,0.2017,0.272
+holdout,Lucerne/Medics,B12,7,1312,0.1839,0.1412,0.2194
+holdout,Lucerne/Medics,B12,8,1312,0.1605,0.1228,0.1921
+holdout,Lucerne/Medics,B12,9,1312,0.1884,0.1552,0.2195
+holdout,Lucerne/Medics,B12,10,1312,0.2226,0.1754,0.2626
+holdout,Lucerne/Medics,B12,11,1312,0.2561,0.2081,0.295
+holdout,Lucerne/Medics,B12,12,1312,0.2497,0.2112,0.2834
+holdout,Lucerne/Medics,hue,1,1312,0.0779,0.0732,0.0894
+holdout,Lucerne/Medics,hue,2,1312,0.1066,0.0886,0.148
+holdout,Lucerne/Medics,hue,3,1312,0.085,0.0776,0.1019
+holdout,Lucerne/Medics,hue,4,1312,0.0799,0.0746,0.0951
+holdout,Lucerne/Medics,hue,7,1312,0.0915,0.0787,0.1219
+holdout,Lucerne/Medics,hue,8,1312,0.1289,0.1045,0.1806
+holdout,Lucerne/Medics,hue,9,1312,0.1338,0.1086,0.1689
+holdout,Lucerne/Medics,hue,10,1312,0.0944,0.082,0.1328
+holdout,Lucerne/Medics,hue,11,1312,0.097,0.0842,0.1244
+holdout,Lucerne/Medics,hue,12,1312,0.0921,0.0821,0.1093
+holdout,Canola,EVI,1,133,0.0597,0.0561,0.0653
+holdout,Canola,EVI,2,133,0.0726,0.0649,0.0867
+holdout,Canola,EVI,3,133,0.065,0.0591,0.0725
+holdout,Canola,EVI,4,133,0.0573,0.0509,0.0661
+holdout,Canola,EVI,7,133,0.2882,0.1666,0.4069
+holdout,Canola,EVI,8,133,0.4709,0.4124,0.5303
+holdout,Canola,EVI,9,133,0.4667,0.3858,0.5226
+holdout,Canola,EVI,10,133,0.3274,0.2637,0.3964
+holdout,Canola,EVI,11,133,0.1197,0.101,0.1553
+holdout,Canola,EVI,12,133,0.0957,0.073,0.151
+holdout,Canola,B11,1,133,0.3996,0.3822,0.4171
+holdout,Canola,B11,2,133,0.3706,0.3497,0.3921
+holdout,Canola,B11,3,133,0.37,0.3469,0.3917
+holdout,Canola,B11,4,133,0.3518,0.3322,0.3794
+holdout,Canola,B11,7,133,0.2132,0.1894,0.2472
+holdout,Canola,B11,8,133,0.1668,0.1531,0.1805
+holdout,Canola,B11,9,133,0.1761,0.1523,0.2052
+holdout,Canola,B11,10,133,0.2133,0.1832,0.2398
+holdout,Canola,B11,11,133,0.3494,0.3295,0.3704
+holdout,Canola,B11,12,133,0.3485,0.3267,0.3713
+holdout,Canola,B12,1,133,0.3075,0.2879,0.3204
+holdout,Canola,B12,2,133,0.2725,0.252,0.2905
+holdout,Canola,B12,3,133,0.272,0.2547,0.2897
+holdout,Canola,B12,4,133,0.2652,0.2467,0.2829
+holdout,Canola,B12,7,133,0.1433,0.1111,0.1785
+holdout,Canola,B12,8,133,0.0896,0.0767,0.1023
+holdout,Canola,B12,9,133,0.0949,0.0785,0.1289
+holdout,Canola,B12,10,133,0.1398,0.116,0.1666
+holdout,Canola,B12,11,133,0.2635,0.2442,0.28
+holdout,Canola,B12,12,133,0.2633,0.2372,0.2935
+holdout,Canola,hue,1,133,0.0712,0.0697,0.0742
+holdout,Canola,hue,2,133,0.0796,0.0752,0.0842
+holdout,Canola,hue,3,133,0.0727,0.0705,0.0765
+holdout,Canola,hue,4,133,0.0713,0.069,0.0748
+holdout,Canola,hue,7,133,0.1367,0.0959,0.1843
+holdout,Canola,hue,8,133,0.2114,0.1911,0.2293
+holdout,Canola,hue,9,133,0.2121,0.1878,0.2246
+holdout,Canola,hue,10,133,0.1459,0.1169,0.1801
+holdout,Canola,hue,11,133,0.0896,0.0842,0.0972
+holdout,Canola,hue,12,133,0.0796,0.0753,0.0891
+holdout,Wheat,EVI,1,281,0.0583,0.0528,0.0668
+holdout,Wheat,EVI,2,281,0.0742,0.0608,0.1117
+holdout,Wheat,EVI,3,281,0.062,0.0539,0.0798
+holdout,Wheat,EVI,4,281,0.052,0.0447,0.0644
+holdout,Wheat,EVI,7,281,0.1455,0.0997,0.1913
+holdout,Wheat,EVI,8,281,0.3725,0.31,0.4392
+holdout,Wheat,EVI,9,281,0.4324,0.369,0.5121
+holdout,Wheat,EVI,10,281,0.2344,0.1861,0.312
+holdout,Wheat,EVI,11,281,0.069,0.06,0.0851
+holdout,Wheat,EVI,12,281,0.0709,0.0617,0.094
+holdout,Wheat,B11,1,281,0.3881,0.3625,0.411
+holdout,Wheat,B11,2,281,0.3562,0.3301,0.3849
+holdout,Wheat,B11,3,281,0.3592,0.3315,0.3846
+holdout,Wheat,B11,4,281,0.3476,0.3209,0.3712
+holdout,Wheat,B11,7,281,0.2368,0.2143,0.2652
+holdout,Wheat,B11,8,281,0.192,0.1734,0.2176
+holdout,Wheat,B11,9,281,0.1994,0.1768,0.2188
+holdout,Wheat,B11,10,281,0.2559,0.2162,0.2783
+holdout,Wheat,B11,11,281,0.3793,0.3524,0.3993
+holdout,Wheat,B11,12,281,0.3716,0.3479,0.3952
+holdout,Wheat,B12,1,281,0.3082,0.2883,0.3217
+holdout,Wheat,B12,2,281,0.2688,0.2451,0.2929
+holdout,Wheat,B12,3,281,0.2715,0.2508,0.2971
+holdout,Wheat,B12,4,281,0.2677,0.2456,0.2864
+holdout,Wheat,B12,7,281,0.1767,0.1502,0.2013
+holdout,Wheat,B12,8,281,0.1145,0.0964,0.1368
+holdout,Wheat,B12,9,281,0.1156,0.0944,0.1317
+holdout,Wheat,B12,10,281,0.1742,0.1378,0.1974
+holdout,Wheat,B12,11,281,0.2922,0.2632,0.3121
+holdout,Wheat,B12,12,281,0.2859,0.2572,0.318
+holdout,Wheat,hue,1,281,0.0723,0.0699,0.0757
+holdout,Wheat,hue,2,281,0.0811,0.0755,0.0928
+holdout,Wheat,hue,3,281,0.074,0.071,0.0787
+holdout,Wheat,hue,4,281,0.0731,0.0697,0.0768
+holdout,Wheat,hue,7,281,0.0919,0.0786,0.1127
+holdout,Wheat,hue,8,281,0.1821,0.1506,0.2112
+holdout,Wheat,hue,9,281,0.2106,0.1761,0.242
+holdout,Wheat,hue,10,281,0.1035,0.0908,0.1353
+holdout,Wheat,hue,11,281,0.0775,0.0742,0.0818
+holdout,Wheat,hue,12,281,0.0763,0.0729,0.0811
+holdout,Barley,EVI,1,165,0.0573,0.053,0.0638
+holdout,Barley,EVI,2,165,0.0723,0.0607,0.0875
+holdout,Barley,EVI,3,165,0.0605,0.0534,0.0686
+holdout,Barley,EVI,4,165,0.0516,0.0454,0.0596
+holdout,Barley,EVI,7,165,0.2294,0.1474,0.3071
+holdout,Barley,EVI,8,165,0.4232,0.3559,0.517
+holdout,Barley,EVI,9,165,0.4398,0.3885,0.5152
+holdout,Barley,EVI,10,165,0.1994,0.1619,0.2461
+holdout,Barley,EVI,11,165,0.07,0.0632,0.0778
+holdout,Barley,EVI,12,165,0.0666,0.0597,0.0768
+holdout,Barley,B11,1,165,0.3937,0.3737,0.4091
+holdout,Barley,B11,2,165,0.3632,0.3421,0.3815
+holdout,Barley,B11,3,165,0.3632,0.3443,0.3833
+holdout,Barley,B11,4,165,0.3475,0.3279,0.3709
+holdout,Barley,B11,7,165,0.2218,0.1943,0.2446
+holdout,Barley,B11,8,165,0.176,0.1576,0.1944
+holdout,Barley,B11,9,165,0.182,0.1591,0.2129
+holdout,Barley,B11,10,165,0.2507,0.2196,0.2766
+holdout,Barley,B11,11,165,0.3892,0.3582,0.4038
+holdout,Barley,B11,12,165,0.3819,0.3579,0.3976
+holdout,Barley,B12,1,165,0.3027,0.2865,0.3176
+holdout,Barley,B12,2,165,0.2678,0.2484,0.2855
+holdout,Barley,B12,3,165,0.2683,0.2492,0.2853
+holdout,Barley,B12,4,165,0.2602,0.2416,0.28
+holdout,Barley,B12,7,165,0.1432,0.1219,0.1713
+holdout,Barley,B12,8,165,0.0966,0.0781,0.1167
+holdout,Barley,B12,9,165,0.099,0.0797,0.1275
+holdout,Barley,B12,10,165,0.172,0.1444,0.1956
+holdout,Barley,B12,11,165,0.294,0.2693,0.3113
+holdout,Barley,B12,12,165,0.2898,0.2672,0.3121
+holdout,Barley,hue,1,165,0.0723,0.0706,0.0743
+holdout,Barley,hue,2,165,0.0808,0.0772,0.0856
+holdout,Barley,hue,3,165,0.074,0.0712,0.0761
+holdout,Barley,hue,4,165,0.0733,0.0699,0.0754
+holdout,Barley,hue,7,165,0.1281,0.0971,0.1619
+holdout,Barley,hue,8,165,0.2101,0.1783,0.2446
+holdout,Barley,hue,9,165,0.2192,0.1812,0.2596
+holdout,Barley,hue,10,165,0.0958,0.0848,0.1093
+holdout,Barley,hue,11,165,0.0785,0.0762,0.0814
+holdout,Barley,hue,12,165,0.0755,0.0733,0.0774
+holdout,Small grain grazing,EVI,1,401,0.067,0.0549,0.0863
+holdout,Small grain grazing,EVI,2,401,0.0929,0.0661,0.1691
+holdout,Small grain grazing,EVI,3,401,0.0788,0.0593,0.1291
+holdout,Small grain grazing,EVI,4,401,0.0652,0.051,0.0993
+holdout,Small grain grazing,EVI,7,401,0.1372,0.0949,0.2305
+holdout,Small grain grazing,EVI,8,401,0.3423,0.2416,0.4444
+holdout,Small grain grazing,EVI,9,401,0.4001,0.3167,0.4913
+holdout,Small grain grazing,EVI,10,401,0.2235,0.173,0.2872
+holdout,Small grain grazing,EVI,11,401,0.0848,0.0656,0.1335
+holdout,Small grain grazing,EVI,12,401,0.0906,0.0675,0.1424
+holdout,Small grain grazing,B11,1,401,0.3733,0.3436,0.4005
+holdout,Small grain grazing,B11,2,401,0.3369,0.3045,0.3629
+holdout,Small grain grazing,B11,3,401,0.3357,0.3027,0.3619
+holdout,Small grain grazing,B11,4,401,0.3261,0.2924,0.3521
+holdout,Small grain grazing,B11,7,401,0.2347,0.2053,0.2635
+holdout,Small grain grazing,B11,8,401,0.2004,0.1729,0.2335
+holdout,Small grain grazing,B11,9,401,0.2167,0.1818,0.2444
+holdout,Small grain grazing,B11,10,401,0.2707,0.2383,0.3079
+holdout,Small grain grazing,B11,11,401,0.3504,0.3183,0.3835
+holdout,Small grain grazing,B11,12,401,0.3451,0.3163,0.3732
+holdout,Small grain grazing,B12,1,401,0.2955,0.2724,0.3174
+holdout,Small grain grazing,B12,2,401,0.2543,0.2163,0.2774
+holdout,Small grain grazing,B12,3,401,0.252,0.2248,0.2777
+holdout,Small grain grazing,B12,4,401,0.2484,0.2216,0.2723
+holdout,Small grain grazing,B12,7,401,0.174,0.139,0.2023
+holdout,Small grain grazing,B12,8,401,0.1239,0.0995,0.1565
+holdout,Small grain grazing,B12,9,401,0.1308,0.1002,0.162
+holdout,Small grain grazing,B12,10,401,0.192,0.1559,0.2245
+holdout,Small grain grazing,B12,11,401,0.2757,0.2403,0.3043
+holdout,Small grain grazing,B12,12,401,0.2698,0.2366,0.3012
+holdout,Small grain grazing,hue,1,401,0.075,0.0717,0.0805
+holdout,Small grain grazing,hue,2,401,0.0858,0.0789,0.107
+holdout,Small grain grazing,hue,3,401,0.0786,0.0739,0.0891
+holdout,Small grain grazing,hue,4,401,0.0764,0.0724,0.0828
+holdout,Small grain grazing,hue,7,401,0.0922,0.0751,0.1265
+holdout,Small grain grazing,hue,8,401,0.1697,0.1276,0.2151
+holdout,Small grain grazing,hue,9,401,0.1896,0.1519,0.2339
+holdout,Small grain grazing,hue,10,401,0.1011,0.0867,0.1299
+holdout,Small grain grazing,hue,11,401,0.0803,0.0762,0.0899
+holdout,Small grain grazing,hue,12,401,0.0806,0.0754,0.0912

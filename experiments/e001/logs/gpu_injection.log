@@ -1,0 +1,36 @@
+
+Ground truth loaded: 2294 fields
+TempCNN, dense {('holdout', 'train_median'): 0.618, ('holdout', 'zero'): 0.404, ('in-region', 'train_median'): 0.729, ('in-region', 'zero'): 0.469} base {'in-region': 0.771, 'holdout': 0.643}
+TempCNN, dense + dropout {('holdout', 'train_median'): 0.627, ('holdout', 'zero'): 0.637, ('in-region', 'train_median'): 0.741, ('in-region', 'zero'): 0.751} base {'in-region': 0.765, 'holdout': 0.64}
+Traceback (most recent call last):
+  File "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py", line 207, in <module>
+    main()
+  File "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py", line 154, in main
+    base = predict(spec, df, None, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py", line 125, in predict
+    out.append((spec.fwd_masked(m, xb, obb) if treatment == "deletion" else spec.fwd(m, xb)).float().cpu())
+                                                                            ^^^^^^^^^^^^^^^
+  File "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/month_injection.py", line 87, in <lambda>
+    return Spec(art["cols"], art["scaler"], art["le"], lambda X: tr.to_seq(X, r["layout"]), models, lambda m, x: m(x))
+                                                                                                                 ^^^^
+  File "/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/sparse_gate_backbones/train.py", line 136, in forward
+    return self.net(self.gate(x))
+                    ^^^^^^^^^^^^
+  File "/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mmann1123/miniconda3/envs/deep_field/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/sparse_gate_backbones/train.py", line 95, in forward
+    self.last_masks = torch.stack(masks, 1).detach()  # (B, H, T, E) for sparsity stats
+                      ^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 640.00 MiB. GPU 0 has a total capacity of 11.63 GiB of which 474.44 MiB is free. Process 940284 has 8.54 GiB memory in use. Including non-PyTorch memory, this process has 2.60 GiB memory in use. Of the allocated memory 1.82 GiB is allocated by PyTorch, and 490.28 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+RUN-20261204-152918-94e22e: exit 1, 102.4 s, 1 output file(s), env ec8dd25376f5 -> labcoat/runs/RUN-20261204-152918-94e22e.json

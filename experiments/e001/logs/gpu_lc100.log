@@ -1,0 +1,10 @@
+
+Ground truth loaded: 2294 fields
+TempCNN [np.float64(0.622), np.float64(0.627), np.float64(0.62), np.float64(0.649), np.float64(0.642)] ensemble 0.647
+TempCNN, gated [np.float64(0.63), np.float64(0.645), np.float64(0.63), np.float64(0.649), np.float64(0.644)] ensemble 0.65
+CNN-BiLSTM [np.float64(0.603), np.float64(0.621), np.float64(0.595), np.float64(0.611), np.float64(0.614)] ensemble 0.639
+CNN-BiLSTM, gated [np.float64(0.622), np.float64(0.616), np.float64(0.624), np.float64(0.59), np.float64(0.612)] ensemble 0.631
+L-TAE-S [np.float64(0.632), np.float64(0.648), np.float64(0.633), np.float64(0.635), np.float64(0.639)] ensemble 0.639
+L-TAE [np.float64(0.635), np.float64(0.64), np.float64(0.641), np.float64(0.643), np.float64(0.623)] ensemble 0.645
+TabNet (pixel) [np.float64(0.58), np.float64(0.573), np.float64(0.581), np.float64(0.545), np.float64(0.581)] ensemble 0.608
+RUN-20261204-153105-55f52a: exit 0, 723.9 s, 1 output file(s), env ec8dd25376f5 -> labcoat/runs/RUN-20261204-153105-55f52a.json
