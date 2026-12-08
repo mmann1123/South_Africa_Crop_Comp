@@ -22,9 +22,10 @@
   "\\b0\\.05\\b"
  ],
  "block": [],
- "cite_exempt": {},
- "claim_sections": [
-  "Results",
-  "Discussion"
- ]
+ "cite_exempt": {
+  "mlhub": "dataset: Radiant MLHub crop type labels for the Western Cape (DOI 10.34911/rdnt.j0co8q)",
+  "ai4foodsecurity": "dataset: AI4FoodSecurity challenge (South Africa) data and benchmark definition",
+  "primary_repo": "software: this study's own source-code repository"
+ },
+ "claim_sections": []
 }

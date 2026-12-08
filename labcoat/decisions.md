@@ -62,3 +62,9 @@
 - alternatives: retrain the unpaired sweep (about 12 h GPU, unpaired contrasts only); extend the paired design to 25/50/75% (about twice the GPU time; no claim rests on those fractions)
 - evidence: user decision 2026-12-04; experiments/missingness/learning_curves/paired/make_splits.py; the paper's data-efficiency claims cite paired contrasts at 5-15%
 - revisit-if: a claim about the shape of the curve between 15% and 100% is needed
+
+## D-010 2026-12-08 Check every citation in every section against the cited PDF
+- decision: claim_sections in labcoat/config.json set to [] so every \cite in article.tex and supplement.tex needs a claim row; verdicts are taken from a blind read of the PDF, not the briefer; the 31 unsupported or overstated citations found on 2026-12-08 were reworded (writeup/missingness_paper/citation_fixes.md)
+- alternatives: keep the default (Results and Discussion only), which would have missed 29 of the 31 problems because they sit in the Introduction, related work and Methods
+- evidence: labcoat/claims.csv; a briefer-only pass and a PDF pass disagreed on 10 of 35 flagged rows
+- revisit-if: never for this paper; new text gets claim rows as it is written

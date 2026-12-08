@@ -43,6 +43,9 @@ by hand in prose.
 | `separability` | `experiments/phenology/results/separability_best_band.csv` | max |Cohen's d| per crop pair, training region (S-G) | `experiments/phenology/phenology_curves.py` | no |
 | `holdout_exclude` | `experiments/e001/holdout_exclude_1km.csv` | holdout fields within 1 km of a training field, excluded from scoring (D-008) | `experiments/e001/make_buffered_labels.py` | no |
 | `holdout_distance` | `experiments/missingness/results/holdout_distance.csv` | min, median and max distance of the scored holdout fields to the nearest training field | `experiments/missingness/sept_gap_map.py` | no |
+| `distance_sensitivity` | `experiments/e001/results/distance_sensitivity.csv` | filled F1 of the 27 models by distance band (1-3, 3-5, >5 km) | `experiments/e001/distance_sensitivity.py` | no |
+| `distance_rank` | `experiments/e001/results/distance_rank.csv` | Spearman of each distance band's ranking with all scored fields | `experiments/e001/distance_sensitivity.py` | no |
+| `dumb_baselines` | `experiments/e001/results/dumb_baselines.csv` | majority-class and random-guess macro-F1 on the scored holdout | `experiments/e001/dumb_baselines.py` | no |
 | `class_counts` | `writeup/study_area_class_counts.csv` | labelled fields per crop and region | `writeup/figures/study_area_stats.py` | no |
 | `lc_100` | `experiments/missingness/results/learning_curve_100pct.csv` | single-seed vs ensemble at 100 percent | `experiments/missingness/learning_curves/single_seed_100.py` | yes |
 | `paired_summary` | `experiments/missingness/learning_curves/paired/results/paired_summary.csv` | paired 5 to 15 percent means | `experiments/missingness/learning_curves/paired/summarize.py` | yes |

@@ -1,0 +1,4 @@
+baseline,detail,f1m,lo,hi,n_train_fields,n_holdout_fields
+majority class,Lucerne/Medics,0.1457,,,4150,2294
+stratified random,training class frequencies,0.1895,0.174,0.2055,4150,2294
+uniform random,equal,0.1662,0.1514,0.1817,4150,2294

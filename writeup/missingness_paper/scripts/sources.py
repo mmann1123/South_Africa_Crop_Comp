@@ -67,6 +67,12 @@ ALLOW = {
                          "experiments/e001/make_buffered_labels.py", False),
     "holdout_distance": S(f"{MIS}/results/holdout_distance.csv", "min, median and max distance of the scored holdout fields to the nearest training field",
                           f"{MIS}/sept_gap_map.py", False),
+    "distance_sensitivity": S("experiments/e001/results/distance_sensitivity.csv", "filled F1 of the 27 models by distance band (1-3, 3-5, >5 km)",
+                              "experiments/e001/distance_sensitivity.py", False),
+    "distance_rank": S("experiments/e001/results/distance_rank.csv", "Spearman of each distance band's ranking with all scored fields",
+                       "experiments/e001/distance_sensitivity.py", False),
+    "dumb_baselines": S("experiments/e001/results/dumb_baselines.csv", "majority-class and random-guess macro-F1 on the scored holdout",
+                        "experiments/e001/dumb_baselines.py", False),
     "class_counts": S("writeup/study_area_class_counts.csv", "labelled fields per crop and region", "writeup/figures/study_area_stats.py", False),
     # data efficiency
     "lc_100": S(f"{MIS}/results/learning_curve_100pct.csv", "single-seed vs ensemble at 100 percent", f"{MIS}/learning_curves/single_seed_100.py", True),
