@@ -11,5 +11,11 @@
 - [x] 2026-12-07 D-008/D-009: after queue_buffered_gpu.sh finishes: relock sources (check_provenance.py --lock), rewrite stab_learning_curve in make_tables.py for paired + 100% (drop "learning_curves" source, LcDrawsMid), rewrite article.tex data-efficiency paragraph and Fig. lc caption (no 25-75%), state the 2294-field scored holdout in Methods, rebuild
 - [ ] F-004: decide whether to rerun the TempCNN/CNN-BiLSTM paired cells with torch.backends.cudnn.benchmark=False (sweep_backbones.py:98) and confirm they then reproduce; until then the paper states the run-to-run spread (Sec. 4.4)
 - [ ] 2026-12-07 paper wording changed by the buffered rescore; re-read at gate 6: LightGBM field gain now has a bootstrap CI just excluding zero (McNemar p 0.47); L-TAE dropout gain on complete input has CI just including zero but McNemar p 0.001; TempCNN paired lead CI crosses zero at 5%
-- [ ] Brief kerner2024, antonio2024, wang2025climate, mann2023, tabnet2024, yang2024wheat once the user supplies PDFs (yang2024wheat and jin2019 local copies are ScienceDirect web pages); then check their claim rows against the PDFs
+- [x] 2026-12-08 Briefed kerner2024, antonio2024, wang2025climate, mann2023 from user-supplied PDFs and checked their claim rows against the PDFs; tabnet2024 and yang2024wheat were inaccessible and are no longer cited (jin2019 also uncited)
 - [x] 2026-12-08 Check every citation against its PDF (D-010): 31 unsupported or overstated citations reworded, re-verified blind (writeup/missingness_paper/citation_fixes.md, labcoat/claims.csv)
+- [ ] 34 older briefers lack a **PDF:** line (lc check cites C4) and 48 bib entries were never run through Crossref (C2): add PDF lines and verify bib fields
+
+## From gate 2 (2026-12-08)
+- [ ] Paper: cite ni2026evaluation where the intro says in-region vs holdout comparisons are uncommon (three-model ranking reversal on BreizhCrops), and beside pham2024temporal for training-time masking; consider melo2026secondcrop (preprint) and zhao2021fivedl. Each new citation needs a claims.csv row checked against the PDF (D-010).
+- [ ] Paper: decide whether to cite the SSRN preprint 10.2139/ssrn.7360015 ("Sparse Feature Selection, Not Deep Learning Capacity, Drives Spatial Transfer in Crop Classification"), which looks like the earlier zero-fill version of this study, and say what changed.
+- [ ] 118 screened-in records are not on the reading list (L4 warnings); fetch or record why not before gate 5's fresh search.
