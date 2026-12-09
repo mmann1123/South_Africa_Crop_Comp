@@ -1,0 +1,25 @@
+{
+ "id": "RUN-20261209-095458-6d2e23",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/holdout_fill_check/make_table1.py"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "1244632587b87a51f98e83223153775da3a26480",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-09T09:54:58",
+ "seconds": 8.0,
+ "exit": 0,
+ "end": "2026-12-09T09:55:06",
+ "outputs": {
+  "experiments/holdout_fill_check/results/table1_filled.csv": "6c0b232b0b1764d04187754a840a6f8d9400fd7b50a234d02b30abc78b7c55c9",
+  "experiments/holdout_fill_check/results/rank_correlations.csv": "f15ea75ffa456975a8082d1750e9777a7d322f648ce704093ba4187c6e5b262b"
+ }
+}

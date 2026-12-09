@@ -1,0 +1,22 @@
+{
+ "id": "RUN-20261209-095347-81f73e",
+ "experiment": "E-001",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/e001/capture_inputs.py"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "1244632587b87a51f98e83223153775da3a26480",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-09T09:53:47",
+ "seconds": 24.9,
+ "exit": 0,
+ "end": "2026-12-09T09:54:12",
+ "outputs": {}
+}

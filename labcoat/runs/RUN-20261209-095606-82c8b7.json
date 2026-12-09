@@ -1,0 +1,24 @@
+{
+ "id": "RUN-20261209-095606-82c8b7",
+ "experiment": "E-003",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/missingness/subset_bootstrap.py"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "1244632587b87a51f98e83223153775da3a26480",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-09T09:56:06",
+ "seconds": 17.7,
+ "exit": 0,
+ "end": "2026-12-09T09:56:24",
+ "outputs": {
+  "experiments/missingness/results/subset_bootstrap.csv": "b975b1619cf04ad0ade5455acd192be9fe09ed459899cab2801afb0614b122ab"
+ }
+}

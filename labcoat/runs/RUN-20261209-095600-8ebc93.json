@@ -1,0 +1,26 @@
+{
+ "id": "RUN-20261209-095600-8ebc93",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/ablations/rescore_filled.py",
+  "--from-saved"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "1244632587b87a51f98e83223153775da3a26480",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-09T09:56:00",
+ "seconds": 3.4,
+ "exit": 0,
+ "end": "2026-12-09T09:56:03",
+ "outputs": {
+  "experiments/ablations/results/ensemble_size_sweep_filled.csv": "95bda5d2157a06cc598272ce618bda08acd90ab223a413cd177e124100e9c182",
+  "experiments/ablations/results/loss_sampler_ablation_filled.csv": "4d969711b539800d6492308a2484c2668e7c1d63082f9737a7dc23f82bd48491"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "RUN-20261209-100136-7b7dc8",
+ "experiment": "E-006",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/sparse_gate_backbones/score.py"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "1244632587b87a51f98e83223153775da3a26480",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-09T10:01:36",
+ "seconds": 5.5,
+ "exit": 0,
+ "end": "2026-12-09T10:01:41",
+ "outputs": {
+  "experiments/sparse_gate_backbones/results.csv": "d1b182f70f88c8ea44b5f2e26a91140a6bd93277b981512fa67f86719cbce606"
+ }
+}

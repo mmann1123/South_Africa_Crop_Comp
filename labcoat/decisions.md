@@ -133,3 +133,9 @@
 - decision: the paper keeps the 27-model Spearman but adds the within-feature-set correlations (raw 0.82, n 17; xr_fresh 0.32, p 0.37, n 10) and the holdout ranks and regret of the in-region top three (ranks 2, 3, 5; 0.002 to 0.018 below the best), all as macros from make_tables.py tab_gap. Abstract, contributions, discussion and highlight now say the rankings agree across model families, not within the xr_fresh models.
 - reason: R-003 O-2. The 27-model correlation is driven by the raw vs xr_fresh split and its "interval excludes zero" test could not fail.
 - revisit-if: in-region scores are recomputed with a spatially blocked split or with field-bootstrap intervals
+
+## D-022 2026-12-09 E-002 declines calibration
+- decision: E-002 does not do: Calibration check
+- reason: infeasible: the saved holdout predictions (experiments/holdout_fill_check/predictions/*_trainmed.csv) hold hard labels only, so field-level cross-entropy needs re-inference of all 27 models with class probabilities. The registered plan wrongly said table1_filled.csv carries it; found while filling the evidence column on 2026-12-09. The paper reports no calibration or cross-entropy result.
+- checklist-decline: E-002/calibration
+- revisit-if: the predictions are re-exported with class probabilities, or the paper makes a claim about calibration or the challenge's cross-entropy metric

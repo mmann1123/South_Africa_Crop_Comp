@@ -102,5 +102,6 @@
   "ack": {
     "D2:L-TAE pixel, train_median fill": "D-001",
     "D4:*": "D-002"
-  }
+  },
+  "inputs": "ltae_pixel_trainmed"
 }

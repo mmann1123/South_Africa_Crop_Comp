@@ -1,0 +1,26 @@
+{
+ "id": "RUN-20261209-095634-f342de",
+ "experiment": "E-004",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/missingness/score_fill_sweep.py"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "1244632587b87a51f98e83223153775da3a26480",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-09T09:56:34",
+ "seconds": 11.0,
+ "exit": 0,
+ "end": "2026-12-09T09:56:45",
+ "outputs": {
+  "experiments/missingness/fill_sweep/results/f1_by_fill.csv": "d6fd0cc83b6f1f3015bafaef3227d4678384e0e22c4cc2268b126c4ae363cbe3",
+  "experiments/missingness/fill_sweep/results/ranking.csv": "8777428548a8e341042f7a28a7101cdbdf7c6d9c4d8c0da453629b8e60727674",
+  "experiments/missingness/fill_sweep/results/zero_vs_median.csv": "91e91c5ab1a97cb7e7bba365e1a528db851e676155ffa838647c36dc527dac6b"
+ }
+}

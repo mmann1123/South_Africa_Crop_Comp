@@ -1,0 +1,25 @@
+{
+ "id": "RUN-20261209-100126-9a0017",
+ "experiment": "E-006",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/missingness/month_dropout/score.py"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "1244632587b87a51f98e83223153775da3a26480",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-09T10:01:26",
+ "seconds": 6.2,
+ "exit": 0,
+ "end": "2026-12-09T10:01:32",
+ "outputs": {
+  "experiments/missingness/month_dropout/results/cells.csv": "aef59aa4acdfe1d3cf2dd8d7c4a94e861613c1b6895e06a6fd78b7c1bf499a87",
+  "experiments/missingness/month_dropout/results/contrasts.csv": "bf77e44a992badb271f7d2e33ad390307004e923c1b082a433b6e58c06b0e5fa"
+ }
+}

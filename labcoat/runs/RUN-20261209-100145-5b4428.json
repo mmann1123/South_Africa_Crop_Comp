@@ -1,0 +1,25 @@
+{
+ "id": "RUN-20261209-100145-5b4428",
+ "experiment": "E-006",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/missingness/ensemble.py"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "1244632587b87a51f98e83223153775da3a26480",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-09T10:01:45",
+ "seconds": 2.1,
+ "exit": 0,
+ "end": "2026-12-09T10:01:47",
+ "outputs": {
+  "experiments/missingness/results/ensemble_family.csv": "a2409e7777aa1a7eaa90330bef15fbbc46e3b7c2bad650a78e4a91ffc9fcdcbf",
+  "experiments/missingness/results/ensemble_triples.csv": "4a7e5814265d5688bc2af02d7ebbd758cbd7e125d5bbd90f6a1a86ae7a14299f"
+ }
+}

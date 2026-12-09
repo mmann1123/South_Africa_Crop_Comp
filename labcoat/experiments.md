@@ -20,7 +20,7 @@ set done when the experiment is finished, as gate 4 requires.
 ## E-001 Holdout audit of the benchmark pipeline (missingness paper)
 - spec_sha: c3edf5d7c53d
 - checklist: experiments/e001/checklist.csv
-- status: running
+- status: done
 - hypothesis: retro-audit; the holdout tile shares no field with training and every fill uses training statistics
 - type: prediction
 - spec: experiments/e001/README.md

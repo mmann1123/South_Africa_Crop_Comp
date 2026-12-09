@@ -8,6 +8,6 @@ published_baseline,,recommended,planned,"Published SITS architectures re-run on 
 ablation,,optional,planned,Ensemble size and loss/sampler ablations re-scored under the fill (experiments/ablations/rescore_filled.py).,,,
 unit_uncertainty,,recommended,planned,"Paired field bootstrap, 2000 resamples over the 2294 scored fields (experiments/missingness/filled_rescoring.py).",,,
 seeds,,recommended,planned,Five-seed ensembles for deep models; per-seed SD under both fills (per_seed_sd_filled.csv).,,,
-calibration,,optional,planned,Field-level cross-entropy (challenge metric) for every model in table1_filled.csv.,,,
+calibration,,optional,declined,Field-level cross-entropy (challenge metric) for every model in table1_filled.csv.,D-022,,
 missing_subsets,,recommended,planned,"Score September-observed and September-missing fields separately (sept_observed_subset.csv, subset_bootstrap.csv).",,,
 subgroups,,optional,planned,"Macro-F1 by distance band 1-3, 3-5, >5 km (experiments/e001/distance_sensitivity.py) and per-class F1 with CIs (per_class_filled.csv).",,,
