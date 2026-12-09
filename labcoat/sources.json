@@ -1,1 +1,14 @@
-{}
+{
+ "retrain_noise": {
+  "path": "experiments/e001/retrain_noise.csv",
+  "script": "experiments/e001/retrain_noise.py",
+  "feeds": "F-004: per-cell retraining shift of the paired low-data sweep (TempCNN, CNN-BiLSTM vs others)",
+  "experiment": "E-001"
+ },
+ "retrain_noise_contrasts": {
+  "path": "experiments/e001/retrain_noise_contrasts.csv",
+  "script": "experiments/e001/retrain_noise.py",
+  "feeds": "F-004: paired contrasts flagged within retraining noise",
+  "experiment": "E-001"
+ }
+}

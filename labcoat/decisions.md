@@ -167,3 +167,9 @@
 - reason: author asked to keep C1 and C2 as headlines; the checks could have demoted either and did not. They were designed after the review, not registered, so the paper presents them as robustness checks.
 - revisit-if: a reviewer requires the lead on unfilled input to be resolved (the September-observed interval includes zero), or a family-prior selection baseline beats in-region selection.
 - alternatives: demote C1 and C2 to supporting (the D-024 framing).
+
+## D-028 2026-12-09 Confirm F-004 without a deterministic rerun; report TempCNN and CNN-BiLSTM contrasts near p = 0.05 as within retraining noise
+- decision: F-004 is confirmed from the saved predictions of the two paired runs (experiments/e001/retrain_noise.py; retrain_noise, retrain_noise_contrasts). The TempCNN and CNN-BiLSTM sweep cells are not rerun with deterministic cuDNN. The paper reports the paired results as they stand, and states that every contrast involving these two backbones with p between about 0.01 and 0.1 is within retraining noise (unresolved), naming CNN-BiLSTM vs logistic regression at 15%, TempCNN vs logistic regression at 10% and gated vs dense TempCNN at 10%.
+- reason: author decision. A deterministic rerun costs an estimated 15 to 20 GPU hours (about 15 h for the original run, 120 trainings) on a workstation that crashes under multi-hour GPU load; the low-data band is exploratory in the scope (D-026), and no headline claim rests on these contrasts.
+- revisit-if: a deterministic rerun is done (cudnn.benchmark off, deterministic on), a headline or abstract claim comes to depend on a TempCNN or CNN-BiLSTM low-data contrast, or a reviewer asks for the cells to be stabilised.
+- alternatives: deterministic rerun of all 120 cells (15 to 20 h); dense-only rerun (60 cells, about 1.5 h), leaving the gated cells noisy.

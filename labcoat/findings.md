@@ -46,13 +46,15 @@ and a headline finding also needs a review (R-###).
 - 2026-12-04 F-003 resolution check: v2 fixes every path the paper reads. TabTransformer_Final_Field.py splits on FID first (line 72) and fits the median fill (line 85) and scaler (line 95) on training fields; seed_sweep_tabnet.py fits both per draw on the draw's training fields (lines 92-93); inference_tabnet.py applies the saved training scaler to the training-median-filled holdout. experiments/field_reduction/train_tabnet_pixel.py still fits both on every training-region pixel (lines 88-97, before the split at line 112), but its outputs (experiments/field_reduction/results/) are blocklisted from the paper (writeup/missingness_paper/scripts/sources.py:86). lc audit E-001 on the v2 contract: no D1/D2/K5 errors.
 - 2026-12-04 F-001/F-002: the scored holdout now excludes the 123 fields within 1 km (D-008); lc audit E-001 passes with 0 errors.
 
-## F-004 TempCNN and CNN-BiLSTM sweep cells do not reproduce on retraining
-- status: candidate
-- claim: retraining the same paired draw gives a different holdout macro-F1 for TempCNN and CNN-BiLSTM (dense and gated); over 10 draws the cell mean moved by up to 0.018 (CNN-BiLSTM dense at 15%: -0.018), while logistic regression, XGBoost, TabNet, L-TAE and L-TAE-S reproduce exactly. Dropping the 123 fields within 1 km moves every cell by -0.003 to -0.007; the rest of the full-to-buffered change in those two backbones is retraining noise. Likely cause: torch.backends.cudnn.benchmark = True in sparse_gate_backbones/sweep_backbones.py:98 (seeds are set at line 48). Contrasts against the reference for these backbones near p = 0.05 (CNN-BiLSTM dense vs LR at 15%, p 0.049) are within this noise.
-- evidence: saved per-field predictions in experiments/missingness/learning_curves/paired/predictions re-scored on the full and buffered labels against experiments/e001/full_holdout_backup/paired (2026-12-07, inline check)
+## F-004 TempCNN and CNN-BiLSTM sweep cells do not reproduce on retraining; contrasts near p = 0.05 that involve them are unresolved
+- status: confirmed
+- claim: retraining the same paired draw on the same fields changes the holdout macro-F1 of TempCNN and CNN-BiLSTM, dense and gated (retrain_noise, columns retrain_shift for the cell mean and max_abs_draw_retrain_shift for single draws), while logistic regression, XGBoost, TabNet, L-TAE and L-TAE-S reproduce (column reproduces). The 1 km exclusion moves every cell by a small, uniform amount (column buffer_shift); the rest of the full-to-buffered change in these two backbones is retraining noise. Likely cause: torch.backends.cudnn.benchmark = True in sparse_gate_backbones/sweep_backbones.py:98 (seeds are set at line 48); not rerun deterministically (D-028). Reporting rule: every paired contrast involving TempCNN or CNN-BiLSTM, dense or gated, with Wilcoxon p between about 0.01 and 0.1 is reported as unresolved, not as a difference or a null. That covers CNN-BiLSTM vs logistic regression at 15% (flagged within noise in retrain_noise_contrasts), TempCNN vs logistic regression at 10% and gated vs dense TempCNN at 10% (both larger than the cell-mean shift but within single-draw shifts that can move a 10-draw signed-rank p). The 0.01 to 0.1 band is a judgement, not a computed bound; the noise estimate comes from one retrain per cell.
+- evidence: retrain_noise@fa05210c192a, retrain_noise_contrasts@30daf0d662e1 (RUN-20261209-162211-c3c9e9, replicated)
 - experiment: E-001
+- audit: labcoat/audits/E-001.json
+- decision: D-028
 - headline: no
-- date: 2026-12-07
+- date: 2026-12-07 (confirmed 2026-12-09)
 
 ## F-005 Dense pixel temporal networks lead out-of-region on the consistently filled holdout (H1)
 - status: confirmed
