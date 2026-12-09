@@ -1,6 +1,7 @@
 # Phenological normalization can improve in-season classification of maize and soybean: A case study in the central US Corn Belt
 
 **Citation:** Kerner, H. R., Sahajpal, R., Pai, D. B., Skakun, S., Puricelli, E., Hosseini, M., Meyer, S., & Becker-Reshef, I. (2022). *Science of Remote Sensing*, 6, 100059. DOI: 10.1016/j.srs.2022.100059 (verified against Crossref: title and venue match).
+**Key:** `kerner2022phenological`
 
 ## Objectives
 

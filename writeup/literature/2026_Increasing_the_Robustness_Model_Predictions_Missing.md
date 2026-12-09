@@ -1,6 +1,6 @@
 # Increasing the Robustness of Model Predictions to Missing Sensors in Earth Observation
 **Citation:** Mena, F., Arenas, D., Dengel, A. (2026). Increasing the Robustness of Model Predictions to Missing Sensors in Earth Observation. Communications in Computer and Information Science (Machine Learning and Principles and Practice of Knowledge Discovery in Databases); PDF is the arXiv 2407.15512v2 (4 Sep 2024) version. DOI: 10.1007/978-3-032-25311-8_14
-**Key:** `lc bib to fill`
+**Key:** `lc`
 **DOI status:** verified (Crossref title and authors match; DOI is not printed in the PDF, supplied by caller)
 **PDF:** `2026_Increasing_the_Robustness_Model_Predictions_Missing.pdf`
 **PDF sha256:** `c63ebc753727e00d`
@@ -65,7 +65,8 @@ Not South Africa and not a field/parcel crop-mapping benchmark; CH is point-leve
 - Whole sensors are blanked at validation time only: > "The assessment consists of having fewer sensors at validation time than during training to make the prediction." (p. 6). Rules differ by method (mean fill for Input, exemplar lookup for Feature, ignore for Ensemble; see Methods above), so no single shared rule. Coverage per domain is not reported; severity is a swept 10 to 100% of samples (p. 6).
 - Bearing on SQ4: mixed (supports that fill rule and test-time missingness change rankings between methods; but missingness is synthetic, sensor-level)
 ### SQ5: Remedies for missing observations
-- Remedies named: > "Impute", "Exemplar", "Reconstruction", "Ignore" (p. 2-3 headings; the paper uses the words "Impute. As ML models operate with fixed-size matrices, if sensor features are missing, we need to fill in some numerical value to yield a prediction." p. 2). Compared: mean imputation (Input), TempD-masking (ITempD), exemplar (Feature), ignore (Ensemble), plus proposed sensor dropout (ISensD) and shared-head ensemble (ESensI). Costs on complete inputs are in Table 1 (p. 8) and quoted above: ISensD CH F1 0.598 vs 0.648 for Input; LFMC 0.655 vs 0.714; PM25 0.525 vs 0.917; no uncertainty. > "the sensor dropout component in ISensD shows promising robustness results." (p. 1)
+- Remedies named: > "Impute", "Exemplar", "Reconstruction", "Ignore" (p. 2-3 headings; the paper uses the words "Impute. As ML models operate with fixed-size matrices, if sensor features are missing, we need to fill in some numerical value to yield a prediction." p. 2).
+- Compared: mean imputation (Input), TempD-masking (ITempD), exemplar (Feature), ignore (Ensemble), plus proposed sensor dropout (ISensD) and shared-head ensemble (ESensI). Costs on complete inputs are in Table 1 (p. 8) and quoted above: ISensD CH F1 0.598 vs 0.648 for Input; LFMC 0.655 vs 0.714; PM25 0.525 vs 0.917; no uncertainty. > "the sensor dropout component in ISensD shows promising robustness results." (p. 1)
 - Bearing on SQ5: supports (dropout augmentation raises robustness but costs accuracy on complete inputs; cost is large on PM25 and reported without intervals)
 
 ## Caveats for citing this paper

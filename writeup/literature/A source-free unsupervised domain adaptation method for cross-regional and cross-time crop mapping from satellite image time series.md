@@ -4,7 +4,7 @@
 adaptation method for cross-regional and cross-time crop mapping from satellite image time series.
 *Remote Sensing of Environment*, 314, 114385. DOI: 10.1016/j.rse.2024.114385 (verified against
 Crossref; title, authors, volume and article number match).
-**BibTeX key:** `mohammadi2024sourcefree`
+**Key:** `mohammadi2024`
 
 ## Objectives
 

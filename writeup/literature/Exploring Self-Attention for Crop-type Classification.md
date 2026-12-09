@@ -1,6 +1,7 @@
 # Exploring Self-Attention for Crop-type Classification Explainability
 
 **Citation:** Ivica Obadic, Ribana Roscher, Dario Augusto Borges Oliveira, and Xiao Xiang Zhu
+**Key:** `obadic2022exploring`
 (2022, revised 2025). arXiv preprint `arXiv:2210.13167` (v2, 20 Apr 2025). DOI:
 `10.48550/arXiv.2210.13167` **(unverified on Crossref: `api.crossref.org/works/10.48550/arXiv.2210.13167`
 returns 404 because arXiv DOIs are registered with DataCite, not Crossref; the DataCite record

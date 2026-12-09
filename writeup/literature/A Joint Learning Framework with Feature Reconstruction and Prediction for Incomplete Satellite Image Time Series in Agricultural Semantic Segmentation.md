@@ -1,6 +1,7 @@
 # A Joint Learning Framework with Feature Reconstruction and Prediction for Incomplete Satellite Image Time Series in Agricultural Semantic Segmentation
 
 **Citation:** Yuze Wang, Mariana Belgiu, Haiyang Wu, Dandan Zhong, Yangyang Cao, and Chao Tao
+**Key:** `wang2026joint`
 (2025). arXiv:2505.19159v1 [cs.CV], 25 May 2025 (preprint; the PDF in this folder is the arXiv
 version, which carries no DOI). Published version: Wang, Belgiu, Wu, Zhong, Cao, Li, and Tao (2026),
 "Joint Learning for Feature Reconstruction and Prediction in Agricultural Semantic Segmentation From
@@ -10,6 +11,8 @@ volume, and six of seven authors match; the print title was revised from the pre
 author, Li, was added, so the Crossref title is not a substring match of the file name; treat the
 DOI as verified for the published version and cite the preprint by arXiv id if quoting preprint
 tables). Code: `https://github.com/wangyuze-csu/Joint_FRP`.
+
+**PDF:** `A Joint Learning Framework with Feature Reconstruction and Prediction for Incomplete Satellite Image Time Series in Agricultural Semantic Segmentation.pdf`
 
 ## Objectives
 
@@ -237,7 +240,7 @@ makes the sparse reconstruction work; sparsity alone is not a missingness fix.
 3D U-Net baseline is the least robust backbone to random gaps (54.09 cropland F1 against 77.34 for
 U-TAE), and their attention backbones are the least robust to contiguous gaps. Our pixel models are
 1D temporal rather than 3D spatio-temporal, and our gap is a single month, so the mapping is loose,
-but the direction supports treating any apparent "dense model fails on holdout" result as
+but the direction supports treating any apparent dense model fails on holdout result as
 suspicious until the missingness regime is matched. Under matched regimes their U-TAE sits at 84.77
 mean F1 on complete S4A inputs, and under our median fill the dense models sit at 0.63 to 0.66
 macro-F1: both are the top of their respective tables once the shift is removed.
@@ -289,7 +292,7 @@ training-statistic (mean or median) filling are not tested.
    whether its interpolation losses come from interpolation error or from any fixed-length filled
    representation; that is the comparison our revision needed and had to run ourselves.
 8. **Hyperparameters for the loss weights** (sigma, gamma, lambda) and the distillation temperature
-   are not given in the preprint text, and the mask-ratio range "25 to 75 percent" is truncated mid
+   are not given in the preprint text, and the mask-ratio range 25 to 75 percent is truncated mid
    sentence in the PDF; reproducibility relies on the released code.
 9. **Computational cost** of the teacher-student setup (two forward passes per step, a pretrained
    teacher per dataset) is not reported.

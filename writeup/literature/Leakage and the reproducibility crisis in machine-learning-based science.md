@@ -1,6 +1,7 @@
 # Leakage and the Reproducibility Crisis in Machine-Learning-Based Science
 
 **Citation:** Kapoor, S., & Narayanan, A. (2023). Leakage and the reproducibility crisis in
+**Key:** `kapoor2023leakage`
 machine-learning-based science. *Patterns*, 4(9), 100804. DOI: 10.1016/j.patter.2023.100804
 (verified via Crossref: title "Leakage and the reproducibility crisis in machine-learning-based
 science", *Patterns* vol. 4 issue 9, article 100804, issued 2023-09, authors Kapoor and Narayanan).

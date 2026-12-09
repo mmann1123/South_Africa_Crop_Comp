@@ -8,7 +8,7 @@ Transfer Learning for Cross-Regional Crop Mapping", whereas the PDF prints "Tran
 Cross-Regional Crop Mapping" on the title page and in its own citation footer; the PDF footer
 also mis-prints the DOI without the `10.15292/` prefix. Treat the DOI as verified and the title
 as the PDF form.)
-**BibTeX key:** `pandzic2026transfer`
+**Key:** `pandzic2026transfer`
 
 Identification from the first page: bilingual Slovenian/English peer-reviewed article in
 Geodetski vestnik (the journal of the Association of Surveyors of Slovenia), UDK 528.9+633:004.85,

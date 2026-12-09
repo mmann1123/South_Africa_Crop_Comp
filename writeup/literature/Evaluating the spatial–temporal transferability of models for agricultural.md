@@ -4,7 +4,7 @@
 transferability of models for agricultural land cover mapping using Landsat archive. *ISPRS
 Journal of Photogrammetry and Remote Sensing*, 213, 72–86. DOI: 10.1016/j.isprsjprs.2024.05.020
 (verified against Crossref; title, authors, volume and pages match).
-**BibTeX key:** `wijesingha2024transferability`
+**Key:** `wijesingha2024transferability`
 
 ## Objectives
 

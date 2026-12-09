@@ -1,6 +1,7 @@
 # Selecting Relevant Features for Random Forest-Based Crop Type Classifications by Spatial Assessments of Backward Feature Reduction
 
 **Citation:** Talha Mahmood, Muhammad Usman, and Christopher Conrad (2025). *PFG - Journal of Photogrammetry, Remote Sensing and Geoinformation Science*, 93(2), 173-196. DOI: 10.1007/s41064-024-00329-4 (verified against Crossref: title, all three authors, journal, volume 93, issue 2, pages 173-196 and publication date 9 January 2025 match).
+**Key:** `mahmood2025selecting`
 **Data:** Sentinel-1 and Sentinel-2 are public; field polygons available from the authors on request.
 
 ## Objectives

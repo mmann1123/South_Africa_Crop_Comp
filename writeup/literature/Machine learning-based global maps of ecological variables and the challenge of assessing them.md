@@ -1,6 +1,6 @@
 # Machine learning-based global maps of ecological variables and the challenge of assessing them
 **Citation:** Meyer, H. & Pebesma, E. (2022). Machine learning-based global maps of ecological variables and the challenge of assessing them. Nature Communications 13:2208. DOI: 10.1038/s41467-022-29838-9
-**Key:** `meyer2022global` (provisional; to be filled by lc bib)
+**Key:** `meyer2022global`
 **DOI status:** verified (DOI printed on p. 1 of the PDF; Crossref title matches)
 **PDF:** `Machine learning-based global maps of ecological variables and the challenge of assessing them.pdf`
 **PDF sha256:** `133326cc0100996e`

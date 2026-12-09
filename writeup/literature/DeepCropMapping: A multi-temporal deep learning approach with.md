@@ -1,6 +1,7 @@
 # DeepCropMapping: A multi-temporal deep learning approach with improved spatial generalizability for dynamic corn and soybean mapping
 
 **Citation:** Jinfan Xu, Yue Zhu, Renhai Zhong, Zhixian Lin, Jialu Xu, Hao Jiang, Jingfeng Huang,
+**Key:** `xu2020deepcropmapping`
 Haifeng Li, and Tao Lin (2020). "DeepCropMapping: A multi-temporal deep learning approach with
 improved spatial generalizability for dynamic corn and soybean mapping." *Remote Sensing of
 Environment*, 247, 111946. DOI: `10.1016/j.rse.2020.111946` (printed on the PDF first page; verified

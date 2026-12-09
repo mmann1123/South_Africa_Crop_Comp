@@ -1,6 +1,7 @@
 # TimeMatch: Unsupervised cross-region adaptation by temporal shift estimation
 
 **Citation:** Joachim Nyborg, Charlotte Pelletier, Sébastien Lefèvre, and Ira Assent (2022). *ISPRS
+**Key:** `nyborg2022timematch`
 Journal of Photogrammetry and Remote Sensing* 188, 301–313. DOI: `10.1016/j.isprsjprs.2022.04.018`
 (verified: extracted from the PDF's first page; Crossref returns the identical title, ISPRS JPRS,
 issued 2022-06). Received 4 Nov 2021, accepted 20 Apr 2022; CC BY 4.0. Code and dataset:

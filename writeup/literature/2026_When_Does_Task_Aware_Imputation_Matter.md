@@ -1,6 +1,6 @@
 # When Does Task-Aware Imputation Matter? An Analysis of Robustness Under Train-Test Mismatch
 **Citation:** Salvador, M. V.; Sequeira, A. F.; Cardoso, J. S. (2026). When Does Task-Aware Imputation Matter? An Analysis of Robustness Under Train-Test Mismatch. XSci Preprint (arXiv:2610.20342v1, 14 Oct 2026). DOI: 10.66977/xsci.2611.004o
-**Key:** `{filled by lc bib}`
+**Key:** `salvador2026when`
 **DOI status:** verified (Crossref title, publisher XSci Ltd, first author and year match; DOI printed on every page of the PDF)
 **PDF:** `2026_When_Does_Task_Aware_Imputation_Matter.pdf`
 **PDF sha256:** `63426b81e6bc9ce1`

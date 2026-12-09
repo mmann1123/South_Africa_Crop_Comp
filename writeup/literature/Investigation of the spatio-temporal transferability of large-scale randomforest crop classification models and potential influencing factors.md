@@ -5,7 +5,7 @@ transferability of large-scale random forest crop classification models and pote
 influencing factors. *International Journal of Digital Earth*, 18(2), 2563211.
 DOI: 10.1080/17538947.2025.2563211 (verified against Crossref; title, authors, volume, issue and
 article number match).
-**BibTeX key:** `xie2025transferability`
+**Key:** `xie2025`
 
 ## Objectives
 

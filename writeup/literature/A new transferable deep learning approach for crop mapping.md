@@ -1,6 +1,7 @@
 # A new transferable deep learning approach for crop mapping
 
 **Citation:** Hongyan Che, Yaozhong Pan, Xingsheng Xia, Xiufang Zhu, Le Li, Yongsheng Huang, Xuechang Zheng, and Lingang Wang (2024). *GIScience & Remote Sensing* 61(1), 2395700. DOI: `10.1080/15481603.2024.2395700` (verified: extracted from the PDF first page; Crossref returns the identical title, volume 61, article 2395700, 2024). Open access (CC BY-NC). Code: https://github.com/Maria-hyChe/DSH (see Evaluation Caveats).
+**Key:** `che2024new`
 
 ## Objectives
 

@@ -1,6 +1,6 @@
 # An Analysis of Temporal Dropout in Earth Observation Time Series for Regression Tasks
 **Citation:** Miranda, M.; Mena, F.; Dengel, A. (2025). An Analysis of Temporal Dropout in Earth Observation Time Series for Regression Tasks. In: Advances in Intelligent Data Analysis XXIII, Lecture Notes in Computer Science. DOI: 10.1007/978-3-031-91398-3_29
-**Key:** `{filled by lc bib}`
+**Key:** `miranda2025analysis`
 **DOI status:** verified (Crossref title, volume, first author and year match; the PDF itself does not print the DOI)
 **PDF:** `2025_Analysis_Temporal_Dropout_Earth_Observation_Time.pdf`
 **PDF sha256:** `39533b0809ca6590`

@@ -1,6 +1,7 @@
 # Mapping crops within the growing season across the United States
 
 **Citation:** Venkata Shashank Konduri, Jitendra Kumar, William W. Hargrove, Forrest M. Hoffman, and
+**Key:** `konduri2020mapping`
 Auroop R. Ganguly (2020). "Mapping crops within the growing season across the United States."
 *Remote Sensing of Environment*, 251, 112048. DOI: `10.1016/j.rse.2020.112048` (extracted from the
 PDF first page; verified against Crossref on 2026-11-09: the returned title matches exactly). Open

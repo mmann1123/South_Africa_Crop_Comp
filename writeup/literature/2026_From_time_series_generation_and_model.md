@@ -1,12 +1,12 @@
 # From Time-series Generation, Model Selection to Transfer Learning: A Comparative Review of Pixel-wise Approaches for Large-scale Crop Mapping
 **Citation:** Long, J., Liu, T., Woznicki, S. A., Marković, M., Marko, O., Sears, M. (2026). From time-series generation and model selection to transfer learning: A review and comparative analysis of pixel-wise approaches for large-scale crop mapping (the PDF on file is the arXiv 2507.12590v2 preprint, titled "...A Comparative Review of Pixel-wise Approaches..."). Computers and Electronics in Agriculture. DOI: 10.1016/j.compag.2026.111646
-**Key:** `{filled by lc bib}`
+**Key:** `long2026time`
 **DOI status:** verified (the DOI is not printed in the PDF, which is the arXiv preprint; it was supplied by the requester and Crossref returns this author list and a title that differs only in wording from the preprint title; same work)
 **PDF:** `2026_From_time_series_generation_and_model.pdf`
 **PDF sha256:** `5ca0044e8fa87c0f`
 **Status:** complete
 
-Page numbers below are PDF page numbers (the printed footer reads "Page n-1 of 43", so PDF page 17 is printed page 16).
+Page numbers below are PDF page numbers (the printed footer reads Page n-1 of 43, so PDF page 17 is printed page 16).
 
 ## Type
 Empirical comparative study plus literature review. Pixel-wise crop-type mapping from Landsat 8 time series, comparing six time-series construction methods, eleven classifiers, and three transfer strategies. Preprint version (preprint submitted to Elsevier).
@@ -47,7 +47,8 @@ Five sites of about 185 km by 170 km: Sites A, B, C, D in the U.S. Corn and Soyb
 - CDL labels are noisy. > "85% to 95% producer's accuracy" (p. 33)
 
 ## Silences
-- No seeds, repeated training runs, or confidence intervals on model rankings. Spread comes only from 10-fold CV (box plots and "8 out of 10 folds, excluding the lowest and highest", p. 22, p. 24); DANN is one split (p. 12). No significance tests (silent).
+- No seeds, repeated training runs, or confidence intervals on model rankings. Spread comes only from 10-fold CV (box plots and "8 out of 10 cross-validation folds, excluding the lowest and highest" (p. 22), also p. 24). No significance tests (silent).
+- DANN is evaluated on one split (p. 12).
 - No per-domain or per-site report of observation coverage at test time beyond the raw-time-step counts (9, 7, 9 steps) and a valid-pixel-count map for 2023 (Fig. 3, p. 9; text: "Sites B and C exhibiting higher contamination levels", p. 9). No coverage statistics for the 2022 transfer targets or Site E in the text (silent).
 - No experiment varies cloudiness or removes observations at test time; no evaluation where a different gap-filling rule is used at test than at training. The construction rule is applied by design equally to source and target but this is not stated (silent).
 - No uncertainty on the 3,000-per-class threshold beyond one site's curve; the text says it "varies by region and crop complexity" (p. 2).
@@ -78,5 +79,5 @@ Five sites of about 185 km by 170 km: Sites A, B, C, D in the U.S. Corn and Soyb
 - Pixel-level point samples with three classes and mostly random in-domain splits, so in-domain ranking differences of about 1 point (Transformer 95.8 vs RF) are not backed by seed variance or intervals.
 - Landsat 8 at 30 m in large-field U.S. sites plus one Serbian site; not winter-crop, smallholder South African conditions, and the "other" class is heterogeneous.
 - Preprocessing and model selection and final reporting use the same sites and folds; no clearly separated test step is described.
-- Citation of "preprocessing changes the transfer ranking" should name the sensor transfer (p. 23) and the temporal transfer at Site C (p. 22); do not state it as a claim about cloud-gap shift, since cloudiness was not manipulated.
+- A citation saying that preprocessing changes the transfer ranking should name the sensor transfer (p. 23) and the temporal transfer at Site C (p. 22); do not state it as a claim about cloud-gap shift, since cloudiness was not manipulated.
 - DOI is supplied from the published version; page references here are to the arXiv preprint PDF and may not match the journal pagination or wording.

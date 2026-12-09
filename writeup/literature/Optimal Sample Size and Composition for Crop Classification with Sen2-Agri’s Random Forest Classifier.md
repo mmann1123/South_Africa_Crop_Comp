@@ -1,6 +1,7 @@
 # Optimal Sample Size and Composition for Crop Classification with Sen2-Agri's Random Forest Classifier
 
 **Citation:** Urs Schulthess, Francelino Rodrigues, Matthieu Taymans, Nicolas Bellemans, Sophie Bontemps, Ivan Ortiz-Monasterio, Bruno Gérard, and Pierre Defourny (2023). *Remote Sensing*, 15(3), 608. DOI: 10.3390/rs15030608 (verified against Crossref: title, all eight authors, journal, volume 15, issue 3, article 608 and year 2023 match).
+**Key:** `schulthess2023optimal`
 **Data:** Schulthess and Ortiz-Monasterio (2021), "Crop types of the Yaqui Valley during the 2016-2017 winter growing season", CIMMYT Research Data Repository, https://hdl.handle.net/11529/10548637.
 
 ## Objectives

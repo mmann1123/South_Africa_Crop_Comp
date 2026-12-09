@@ -1,6 +1,7 @@
 # Tabular Data: Deep Learning Is Not All You Need
 
 **Citation:** Shwartz-Ziv, R., & Armon, A. (2022). Tabular data: Deep learning is not all you need.
+**Key:** `shwartzziv2022tabular`
 *Information Fusion*, 81, 84–90. DOI: 10.1016/j.inffus.2021.11.011 (verified via Crossref: title
 "Tabular data: Deep learning is not all you need", *Information Fusion* vol. 81, pp. 84–90, issued
 2022-05, authors Shwartz-Ziv and Armon). The PDF in this folder is the arXiv preprint

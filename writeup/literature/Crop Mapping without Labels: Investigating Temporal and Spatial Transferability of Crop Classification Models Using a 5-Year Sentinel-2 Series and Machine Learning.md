@@ -5,7 +5,7 @@ D., & Halabuk, A. (2023). Crop Mapping without Labels: Investigating Temporal an
 Transferability of Crop Classification Models Using a 5-Year Sentinel-2 Series and Machine
 Learning. *Remote Sensing*, 15(13), 3414. DOI: 10.3390/rs15133414 (verified against Crossref;
 title, authors, volume, issue and article number match).
-**BibTeX key:** `rusnak2023cropmapping`
+**Key:** `rusnak2023cropmapping`
 
 ## Objectives
 

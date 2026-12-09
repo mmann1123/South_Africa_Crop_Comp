@@ -1,6 +1,7 @@
 # Multi-Modal Temporal Attention Models for Crop Mapping from Satellite Time Series
 
 **Citation:** Vivien Sainte Fare Garnot, Loic Landrieu, and Nesrine Chehata (2022). *ISPRS Journal of
+**Key:** `saintefaregarnot2022multi`
 Photogrammetry and Remote Sensing* 187, 294–305. DOI: `10.1016/j.isprsjprs.2022.03.012` (verified:
 Crossref returns "Multi-modal temporal attention models for crop mapping from satellite time series",
 ISPRS JPRS vol. 187, pp. 294–305, issued 2022-05). The PDF in the folder is the 21-page arXiv preprint

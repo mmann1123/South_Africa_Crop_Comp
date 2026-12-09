@@ -1,6 +1,6 @@
 # Predicting into unknown space? Estimating the area of applicability of spatial prediction models
 **Citation:** Meyer, H. and Pebesma, E. (2021). Predicting into unknown space? Estimating the area of applicability of spatial prediction models. Methods in Ecology and Evolution 12(9): 1620-1633. DOI: 10.1111/2041-210X.13650
-**Key:** `provisional (meyer2021predicting)`
+**Key:** `meyer2021predicting`
 **DOI status:** verified
 **PDF:** `Predicting into unknown space Estimating the area of applicability of spatial prediction models.pdf`
 **PDF sha256:** `21aac4b9a78a949f`

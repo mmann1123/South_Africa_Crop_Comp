@@ -1,6 +1,7 @@
 # Cross-temporal domain generalization approach combined with self-organizing-maps for classifying MODIS time series data
 
 **Citation:** Daniel H. Shibuya, Júlio C. D. M. Esquerdo, João P. S. Werner, André S. Tavares, and Filipe C. Felix (2025). *International Journal of Remote Sensing*, 46(15), 5802-5831. DOI: 10.1080/01431161.2025.2527988 (verified against Crossref: title, all five authors, journal, volume 46, issue 15, pages 5802-5831 and publication date 13 July 2025 match).
+**Key:** `shibuya2025cross`
 **Data:** MODIS MOD13Q1/MYD13Q1 from LP DAAC; TerraClass 2020 maps (www.terraclass.gov.br); Embrapa ground samples available on request. Software: the `sits` R package.
 
 ## Objectives

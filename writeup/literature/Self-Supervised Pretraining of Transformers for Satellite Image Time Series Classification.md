@@ -1,6 +1,7 @@
 # Self-Supervised Pretraining of Transformers for Satellite Image Time Series Classification
 
 **Citation:** Yuan Yuan and Lei Lin (2021). *IEEE Journal of Selected Topics in Applied Earth
+**Key:** `yuan2021sitsbert`
 Observations and Remote Sensing* 14, 474–487. DOI: `10.1109/JSTARS.2020.3036602` (verified: extracted
 from the PDF's first-page footer; Crossref returns the identical title, JSTARS, issued 2021).
 Published online 9 Nov 2020; CC BY 4.0. Model name: SITS-BERT. Code and pretrained weights:

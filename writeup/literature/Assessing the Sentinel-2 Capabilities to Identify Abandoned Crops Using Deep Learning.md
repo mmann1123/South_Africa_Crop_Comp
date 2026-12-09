@@ -1,6 +1,7 @@
 # Assessing the Sentinel-2 Capabilities to Identify Abandoned Crops Using Deep Learning
 
 **Citation:** Enrique Portalés-Julià, Manuel Campos-Taberner, Francisco Javier García-Haro, and María Amparo Gilabert (2021). *Agronomy*, 11(4), 654. DOI: 10.3390/agronomy11040654 (verified against Crossref: title, all four authors, journal, volume 11, issue 4, article 654 and year 2021 match).
+**Key:** `portalsjuli2021assessing`
 **Data:** Ground truth from the Generalitat Valenciana (2018 in-situ inspections); not publicly released ("Data Availability Statement: Not applicable").
 
 ## Objectives

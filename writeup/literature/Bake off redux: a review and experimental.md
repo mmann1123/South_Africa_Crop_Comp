@@ -1,6 +1,7 @@
 # Bake off redux: a review and experimental evaluation of recent time series classification algorithms
 
 **Citation:** Matthew Middlehurst, Patrick Schäfer, and Anthony Bagnall (2024).
+**Key:** `middlehurst2024bake`
 *Data Mining and Knowledge Discovery*, 38(4):1958-2031. Published online 19 April 2024.
 DOI: 10.1007/s10618-024-01022-1 (from Crossref title match; verified against
 `https://api.crossref.org/works/10.1007/s10618-024-01022-1`, title, authors, journal,

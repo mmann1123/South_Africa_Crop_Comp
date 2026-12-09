@@ -1,6 +1,7 @@
 # Linearly interpolating missing values in time series helps little for land cover classification using recurrent or attention networks
 
 **Citation:** Xianghong Che, Hankui K. Zhang, Zhongbin B. Li, Yong Wang, Qing Sun, Dong Luo, and
+**Key:** `che2024linearly`
 Hao Wang (2024). *ISPRS Journal of Photogrammetry and Remote Sensing*, 212, 73-95.
 DOI: `10.1016/j.isprsjprs.2024.04.021` (verified against Crossref on 2026-10-21: title, journal,
 volume, pages, and author list match). Open access (CC BY). Training data:

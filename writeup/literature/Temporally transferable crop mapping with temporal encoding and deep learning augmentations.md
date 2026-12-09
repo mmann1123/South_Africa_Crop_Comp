@@ -1,6 +1,7 @@
 # Temporally transferable crop mapping with temporal encoding and deep learning augmentations
 
 **Citation:** Pham, V.-D., Tetteh, G., Thiel, F., Erasmi, S., Schwieder, M., Frantz, D., van der Linden, S. (2024). Temporally transferable crop mapping with temporal encoding and deep learning augmentations. *International Journal of Applied Earth Observation and Geoinformation* 129, 103867. DOI: [10.1016/j.jag.2024.103867](https://doi.org/10.1016/j.jag.2024.103867) (verified against Crossref, title match). Open access, CC BY 4.0. PDF from the Thünen Institute repository (`literatur.thuenen.de/digbib_extern/dn068235.pdf`).
+**Key:** `pham2024temporal`
 
 Suggested cite key: `pham2024temporal`.
 

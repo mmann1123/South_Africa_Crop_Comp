@@ -1,6 +1,7 @@
 # Crop type mapping without field-level labels: Random forest transfer and unsupervised clustering techniques
 
 **Citation:** Sherrie Wang, George Azzari, and David B. Lobell (2019). "Crop type mapping without
+**Key:** `wang2019crop`
 field-level labels: Random forest transfer and unsupervised clustering techniques." *Remote Sensing
 of Environment*, 222, 303-317. DOI: `10.1016/j.rse.2018.12.026` (extracted from the PDF first page;
 verified against Crossref on 2026-11-09: title, journal, volume 222 and pages 303-317 all match).

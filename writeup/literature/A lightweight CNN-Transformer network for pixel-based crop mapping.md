@@ -1,6 +1,7 @@
 # A lightweight CNN-Transformer network for pixel-based crop mapping using time-series Sentinel-2 imagery
 
 **Citation:** Yumiao Wang, Luwei Feng, Weiwei Sun, Lihua Wang, Gang Yang, and Binjie Chen (2024).
+**Key:** `wang2024lightweight`
 *Computers and Electronics in Agriculture* 226, 109370. DOI: `10.1016/j.compag.2024.109370`
 (verified: extracted from the PDF's first page; Crossref returns the identical title, authors,
 volume 226, article 109370, 2024). Received 31 Mar 2024, revised 26 Jul 2024, accepted 21 Aug 2024.

@@ -1,6 +1,6 @@
 # Spatial validation reveals poor predictive performance of large-scale ecological mapping models
 **Citation:** Ploton, P., Mortier, F., Réjou-Méchain, M., Barbier, N., Picard, N., Rossi, V., Dormann, C., Cornu, G., Viennois, G., Bayol, N., Lyapustin, A., Gourlet-Fleury, S. & Pélissier, R. (2020). Spatial validation reveals poor predictive performance of large-scale ecological mapping models. Nature Communications 11:4540. DOI: 10.1038/s41467-020-18321-y
-**Key:** `ploton2020spatial` (provisional; to be filled by lc bib)
+**Key:** `ploton2020spatial`
 **DOI status:** verified (DOI printed on p. 1 of the PDF; Crossref title matches)
 **PDF:** `Spatial validation reveals poor predictive performance of large-scale ecological mapping models.pdf`
 **PDF sha256:** `897445ab6aefc7ee`

@@ -84,6 +84,16 @@
   "source": "experiments/missingness/figures/per_class_f1_filled.pdf",
   "why": "filled predictions (filled_rescoring.py)"
  },
+ "rank_scatter.pdf": {
+  "sha256": "f37ceac53cb858db457a34f8882aa38e0c02bb8b9da1c48ac5331951cfcea772",
+  "source": "writeup/missingness_paper/figures/rank_scatter.pdf",
+  "why": "generated from table1_filled.csv and rank_correlations.csv (make_rank_scatter.py)"
+ },
+ "rank_scatter.png": {
+  "sha256": "2f24f5c9c0a6db858fa5b452f2cfdb3510013c7e236781940cfe30f695bda198",
+  "source": "writeup/missingness_paper/figures/rank_scatter.png",
+  "why": "PNG of the same (make_rank_scatter.py)"
+ },
  "sept_gap_error_map.pdf": {
   "sha256": "a2c7af89c3deaeb4598bb80cbbb2c234f31cd773369a75393a9700ecb5fa06d6",
   "source": "experiments/missingness/figures/sept_gap_error_map.pdf",

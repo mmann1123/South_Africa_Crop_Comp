@@ -1,6 +1,7 @@
 # Deploying Geospatial Foundation Models in the Real World: Lessons from WorldCereal
 
 **Citation:** Christina Butsko, Kristof Van Tricht, Gabriel Tseng, Giorgia Milli, David Rolnick, Ruben Cartuyvels, Inbal Becker-Reshef, Zoltan Szantoi, and Hannah Kerner (2025). *Proceedings of TerraBytes: Towards Global Datasets and Models for Earth Observation Workshop at the 42nd International Conference on Machine Learning (ICML 2025)*. arXiv:2508.00858v1 [cs.LG], 16 Jul 2025. DOI: not found in PDF (Crossref title search on 2026-10-09 returned no matching record; the paper is cited here by its arXiv ID).
+**Key:** `butsko2025deploying`
 **BibTeX key (suggested):** `butsko2025worldcereal`
 
 ## Objectives
