@@ -2,14 +2,14 @@
 
 **Citation:** Kapoor, S., & Narayanan, A. (2023). Leakage and the reproducibility crisis in
 **Key:** `kapoor2023leakage`
-**PDF:** `Leakage and the reproducibility crisis in machine-learning-based science.pdf`
-**PDF sha256:** `3d367f74dd82e70b`
 machine-learning-based science. *Patterns*, 4(9), 100804. DOI: 10.1016/j.patter.2023.100804
 (verified via Crossref: title "Leakage and the reproducibility crisis in machine-learning-based
 science", *Patterns* vol. 4 issue 9, article 100804, issued 2023-09, authors Kapoor and Narayanan).
 Open access, CC BY. Published online 4 August 2023; issue date 8 September 2023. Code and data for
 the case study are on CodeOcean (DOI 10.24433/CO.4899453.v1, as printed in the paper; not separately
 verified).
+**PDF:** `Leakage and the reproducibility crisis in machine-learning-based science.pdf`
+**PDF sha256:** `3d367f74dd82e70b`
 
 > Methodology paper. Per authoring rule 7, the spatial-evaluation-protocol question does not apply to the paper itself: it is a cross-disciplinary survey, a taxonomy, a reporting proposal, and a reproducibility case study in political science. Its relevance to us is entirely methodological: it supplies the vocabulary (leakage types L1 to L3, with imputation named explicitly under L1.2), the documentation instrument (model info sheets), and a worked example of an ML-versus-baseline ranking that reversed once preprocessing was fixed.
 
