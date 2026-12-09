@@ -1,0 +1,11 @@
+{
+ "RUN-20261209-162211-c3c9e9": {
+  "date": "2026-12-09",
+  "ok": true,
+  "lines": [
+   "replay exit code 0 (recorded 0)",
+   "SAME     experiments/e001/retrain_noise.csv",
+   "SAME     experiments/e001/retrain_noise_contrasts.csv"
+  ]
+ }
+}
