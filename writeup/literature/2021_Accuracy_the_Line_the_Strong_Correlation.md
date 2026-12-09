@@ -1,6 +1,6 @@
 # Accuracy on the Line: On the Strong Correlation Between Out-of-Distribution and In-Distribution Generalization
 **Citation:** Miller, J.; Taori, R.; Raghunathan, A.; Sagawa, S.; Koh, P. W.; Shankar, V.; Liang, P.; Carmon, Y.; Schmidt, L. (2021). Accuracy on the Line: On the Strong Correlation Between Out-of-Distribution and In-Distribution Generalization. Proceedings of the 38th International Conference on Machine Learning, PMLR 139. DOI: 10.48550/arxiv.2107.04649
-**Key:** `{filled by lc bib}`
+**Key:** `miller2021accuracy`
 **DOI status:** verified (arXiv DOI; Crossref returns 404 for it, but DataCite returns the matching title and authors)
 **PDF:** `2021_Accuracy_the_Line_the_Strong_Correlation.pdf`
 **PDF sha256:** `a8101097f7c02f24`
