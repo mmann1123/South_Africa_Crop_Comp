@@ -1,12 +1,12 @@
 # Improving crop type mapping by integrating LSTM with temporal random masking and pixel-set spatial information
 
 **Citation:** Xinyu Zhang, Zhiwen Cai, Qiong Hu, Jingya Yang, Haodong Wei, Liangzhi You, and
-**Key:** `zhang2024improving`
 Baodong Xu (2024). "Improving crop type mapping by integrating LSTM with temporal random masking and
 pixel-set spatial information." *ISPRS Journal of Photogrammetry and Remote Sensing*, 218, 87-101.
 DOI: `10.1016/j.isprsjprs.2024.10.013` (extracted from the PDF first page; verified against Crossref
 on 2026-11-02: title, journal, volume 218, pages 87-101, and author list Zhang, Cai, Hu, Yang, Wei,
 You, Xu all match). Zhang and Cai contributed equally; Hu and Xu are corresponding authors.
+**Key:** `zhang2024improving`
 
 Sources for this briefer: the full text (a Gelman Library interlibrary-loan scan, kept locally as
 `... (ILL full text, do not commit).pdf` because its cover sheet forbids further distribution; the

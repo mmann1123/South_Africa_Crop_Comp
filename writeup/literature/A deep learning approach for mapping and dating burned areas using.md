@@ -1,12 +1,12 @@
 # A deep learning approach for mapping and dating burned areas using temporal sequences of satellite images
 
 **Citation:** Miguel M. Pinto, Renata Libonati, Ricardo M. Trigo, Isabel F. Trigo, and Carlos C. DaCamara
-**Key:** `pinto2020deep`
 (2020). "A deep learning approach for mapping and dating burned areas using temporal sequences of
 satellite images." *ISPRS Journal of Photogrammetry and Remote Sensing*, 160, 260-274.
 DOI: `10.1016/j.isprsjprs.2019.12.014` (extracted from the PDF first page; verified against Crossref
 on 2026-11-09: title, journal, volume 160, pages 260-274 and author list Pinto, Libonati, Trigo,
 Trigo, DaCamara all match).
+**Key:** `pinto2020deep`
 
 Sources for this briefer: the full text of the PDF in this folder (`pdftotext -layout`, 15 pages). The
 statements about the authors' released code (`mnpinto/banet`) come from the audit's code reading

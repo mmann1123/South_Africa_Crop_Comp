@@ -1,6 +1,6 @@
 # Increasing the Robustness of Model Predictions to Missing Sensors in Earth Observation
 **Citation:** Mena, F., Arenas, D., Dengel, A. (2026). Increasing the Robustness of Model Predictions to Missing Sensors in Earth Observation. Communications in Computer and Information Science (Machine Learning and Principles and Practice of Knowledge Discovery in Databases); PDF is the arXiv 2407.15512v2 (4 Sep 2024) version. DOI: 10.1007/978-3-032-25311-8_14
-**Key:** `lc`
+**Key:** `mena2026missing`
 **DOI status:** verified (Crossref title and authors match; DOI is not printed in the PDF, supplied by caller)
 **PDF:** `2026_Increasing_the_Robustness_Model_Predictions_Missing.pdf`
 **PDF sha256:** `c63ebc753727e00d`

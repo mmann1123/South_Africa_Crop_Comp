@@ -1,7 +1,6 @@
 # Lightweight, Pre-trained Transformers for Remote Sensing Timeseries (Presto)
 
 **Citation:** Gabriel Tseng, Ruben Cartuyvels, Ivan Zvonkov, Mirali Purohit, David Rolnick, and
-**Key:** `tseng2023lightweight`
 Hannah Kerner (2023; v4 revised 5 Feb 2024). *Lightweight, Pre-trained Transformers for Remote
 Sensing Timeseries.* arXiv preprint `arXiv:2304.14065` [cs.CV] (labelled "Preprint" in the PDF; no
 journal or proceedings venue is printed). DOI: not found in PDF. A Crossref title search
@@ -9,6 +8,7 @@ journal or proceedings venue is printed). DOI: not found in PDF. A Crossref titl
 no matching record (top hits were unrelated 2024-2026 papers), so no DOI is recorded. Not present in
 `writeup/literature/references.bib` or `writeup/literature/README.md` at the time of writing.
 Code: `https://github.com/nasaharvest/presto`.
+**Key:** `tseng2023lightweight`
 **Suggested BibTeX key:** `tseng2023presto`
 
 ## Objectives

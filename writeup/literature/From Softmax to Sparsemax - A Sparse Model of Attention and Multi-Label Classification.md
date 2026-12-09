@@ -1,7 +1,7 @@
 # From Softmax to Sparsemax: A Sparse Model of Attention and Multi-Label Classification
 
 **Citation:** Martins, A. F. T. & Astudillo, R. F. (2016). *From Softmax to Sparsemax: A Sparse Model of Attention and Multi-Label Classification.* Proceedings of the 33rd International Conference on Machine Learning (ICML 2016), PMLR v48, pp. 1614–1623. arXiv:1602.02068. DOI: not found in PDF (PMLR proceedings paper; no Crossref DOI assigned — identify by PMLR v48 / arXiv:1602.02068).
-**Key:** `martins2016softmax`
+**Key:** `sparsemax2016`
 **PDF:** `From Softmax to Sparsemax - A Sparse Model of Attention and Multi-Label Classification.pdf`
 **PDF sha256:** `6c68b6e6d09f2f3c`
 

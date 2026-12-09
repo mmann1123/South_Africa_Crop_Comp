@@ -1,7 +1,6 @@
 # Why Not to Use Zero Imputation? Correcting Sparsity Bias in Training Neural Networks
 
 **Citation:** Joonyoung Yi, Juhyuk Lee, Kwang Joon Kim, Sung Ju Hwang, and Eunho Yang (2020).
-**Key:** `yi2019why`
 *International Conference on Learning Representations (ICLR 2020)*. arXiv:1906.00150v5 [cs.LG],
 6 February 2020 (the PDF in this folder is the arXiv v5 camera-ready marked "Published as a
 conference paper at ICLR 2020"). DOI: not found in PDF. Crossref title searches
@@ -9,6 +8,7 @@ conference paper at ICLR 2020"). DOI: not found in PDF. Crossref title searches
 and `query.bibliographic=Why Not to Use Zero Imputation`) on 2026-10-21 returned no matching record
 (top hits were unrelated imputation papers), consistent with ICLR proceedings not being
 DOI-registered. Cite via arXiv / OpenReview.
+**Key:** `yi2019why`
 
 ## Objectives
 

@@ -7,7 +7,8 @@ Valencia, Spain, PMLR volume 206. DOI: not found in PDF. Crossref title searches
 `query.bibliographic=Domain Adaptation under Missingness Shift Zhou Balakrishnan Lipton`) on
 2026-10-21 returned no matching record (top hits were other Lipton-group papers on label shift and
 unrelated domain-adaptation work), consistent with PMLR proceedings not being DOI-registered. Cite
-via PMLR. The PDF carries no arXiv identifier.
+via PMLR. The PDF carries no arXiv identifier; the arXiv version is arXiv:2211.02093 (title and authors match, checked 2026-12-09).
+**Key:** `zhou2023missingness`
 **PDF:** `Domain Adaptation under Missingness Shift.pdf`
 **PDF sha256:** `7b82eb5125462601`
 

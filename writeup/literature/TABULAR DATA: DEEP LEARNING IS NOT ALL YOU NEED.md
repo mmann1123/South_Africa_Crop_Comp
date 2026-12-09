@@ -1,12 +1,12 @@
 # Tabular Data: Deep Learning Is Not All You Need
 
 **Citation:** Shwartz-Ziv, R., & Armon, A. (2022). Tabular data: Deep learning is not all you need.
-**Key:** `shwartzziv2022tabular`
 *Information Fusion*, 81, 84–90. DOI: 10.1016/j.inffus.2021.11.011 (verified via Crossref: title
 "Tabular data: Deep learning is not all you need", *Information Fusion* vol. 81, pp. 84–90, issued
 2022-05, authors Shwartz-Ziv and Armon). The PDF in this folder is the arXiv preprint
 `arXiv:2106.03253v2` (dated 24 November 2021), not the journal typeset version; section numbering
 and table numbers below follow the preprint.
+**Key:** `shwartzziv2022tabular`
 
 > Methodology / benchmark paper. Per authoring rule 7, the spatial-evaluation-protocol question does not apply: there is no scene, tile, field, year, or sensor. The paper is a controlled re-benchmark of deep tabular architectures (`TabNet`, `NODE`, `DNF-Net`, `1D-CNN`) against `XGBoost` under one shared tuning and preprocessing protocol. Its value to us is methodological: what happens to a model's apparent advantage when every competitor is treated identically.
 

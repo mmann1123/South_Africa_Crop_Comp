@@ -1,7 +1,6 @@
 # A Joint Learning Framework with Feature Reconstruction and Prediction for Incomplete Satellite Image Time Series in Agricultural Semantic Segmentation
 
 **Citation:** Yuze Wang, Mariana Belgiu, Haiyang Wu, Dandan Zhong, Yangyang Cao, and Chao Tao
-**Key:** `wang2026joint`
 (2025). arXiv:2505.19159v1 [cs.CV], 25 May 2025 (preprint; the PDF in this folder is the arXiv
 version, which carries no DOI). Published version: Wang, Belgiu, Wu, Zhong, Cao, Li, and Tao (2026),
 "Joint Learning for Feature Reconstruction and Prediction in Agricultural Semantic Segmentation From
@@ -11,6 +10,7 @@ volume, and six of seven authors match; the print title was revised from the pre
 author, Li, was added, so the Crossref title is not a substring match of the file name; treat the
 DOI as verified for the published version and cite the preprint by arXiv id if quoting preprint
 tables). Code: `https://github.com/wangyuze-csu/Joint_FRP`.
+**Key:** `wang2026joint`
 
 **PDF:** `A Joint Learning Framework with Feature Reconstruction and Prediction for Incomplete Satellite Image Time Series in Agricultural Semantic Segmentation.pdf`
 

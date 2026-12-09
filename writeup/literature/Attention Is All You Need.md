@@ -1,5 +1,5 @@
 # Attention Is All You Need
-**Citation:** Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., & Polosukhin, I. (2017). Attention Is All You Need. 31st Conference on Neural Information Processing Systems (NIPS 2017), Long Beach, CA, USA. DOI: not found
+**Citation:** Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., & Polosukhin, I. (2017). Attention Is All You Need. 31st Conference on Neural Information Processing Systems (NIPS 2017), Long Beach, CA, USA. arXiv:1706.03762. DOI: not found
 **Key:** `vaswani2017`
 **DOI status:** not found (none printed in the PDF; no DOI is expected for the NIPS proceedings version)
 **PDF:** `Attention Is All You Need.pdf`

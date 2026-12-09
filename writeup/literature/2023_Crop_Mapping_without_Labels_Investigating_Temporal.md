@@ -1,6 +1,6 @@
 # Crop Mapping without Labels: Investigating Temporal and Spatial Transferability of Crop Classification Models Using a 5-Year Sentinel-2 Series and Machine Learning
 **Citation:** Rusňák, T.; Kasanický, T.; Malík, P.; Mojžiš, J.; Zelenka, J.; Sviček, M.; Abrahám, D.; Halabuk, A. (2023). Crop Mapping without Labels: Investigating Temporal and Spatial Transferability of Crop Classification Models Using a 5-Year Sentinel-2 Series and Machine Learning. Remote Sensing, 15(13), 3414. DOI: 10.3390/rs15133414
-**Key:** `rusk2023crop`
+**Key:** `rusnak2023cropmapping`
 **DOI status:** verified
 **PDF:** `2023_Crop_Mapping_without_Labels_Investigating_Temporal.pdf`
 **PDF sha256:** `36c835534a529d46`

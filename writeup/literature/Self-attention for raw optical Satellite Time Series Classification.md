@@ -1,12 +1,12 @@
 # Self-attention for raw optical Satellite Time Series Classification
 
 **Citation:** Marc Rußwurm and Marco Körner (2020). *ISPRS Journal of Photogrammetry and Remote
-**Key:** `russwurm2020`
 Sensing* 169, 421–435. DOI: `10.1016/j.isprsjprs.2020.06.006` (from Crossref title match; the PDF in
 the folder is arXiv:1910.10536v3, 23 Oct 2020, whose header states "Accepted at Journal of
 Photogrammetry and Remote Sensing Volume 169, November 2020, Pages 421-435"; Crossref returns the
 identical title, ISPRS JPRS, issued 2020-11). Code: `github.com/marccoru/crop-type-mapping`. Dataset
 is the "BavarianCrops" parcel time-series set reused by Obadić et al. (arXiv:2210.13167).
+**Key:** `russwurm2020`
 **PDF:** `Self-attention for raw optical Satellite Time Series Classification.pdf`
 **PDF sha256:** `32d16c9685cac737`
 
