@@ -18,7 +18,9 @@ To keep this inference-only and fast, at most 50 pixels per field are used (fixe
 identical for every model and condition; absolute scores differ slightly from all-pixel scores,
 comparisons across conditions do not. Writes results/month_injection.csv and
 figures/month_injection.{pdf,png}. Run in the deep_field env:
-  python experiments/missingness/month_injection.py
+  python experiments/missingness/month_injection.py [--out PATH]
+--out writes the table to PATH instead (resuming from it after a crash) and skips the figure, so a
+verification re-run leaves the committed results untouched and can be diffed against them.
 """
 import os
 import sys
@@ -141,6 +143,9 @@ def main():
              for bb in ("tempcnn", "cnn_bilstm") for a, lab in ARMS.items()]
     specs += [(lab, lambda n=n: attn_spec(n)) for n, lab in ATTN.items()]
     out = os.path.join(HERE, "results", "month_injection.csv")
+    custom = "--out" in sys.argv
+    if custom:
+        out = os.path.abspath(sys.argv[sys.argv.index("--out") + 1])
     rows = pd.read_csv(out).to_dict("records") if os.path.exists(out) else []
     done = {r["model"] for r in rows}
     for name, make in specs:
@@ -165,7 +170,8 @@ def main():
         print(name, z[z.treatment != "none"].groupby(["data", "treatment"]).f1m.mean().round(3).to_dict(),
               "base", z[z.treatment == "none"].set_index("data").f1m.round(3).to_dict(), flush=True)
         del spec; torch.cuda.empty_cache()
-    figure(pd.DataFrame(rows))
+    if not custom:
+        figure(pd.DataFrame(rows))
 
 
 def figure(d):
