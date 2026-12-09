@@ -45,7 +45,7 @@
   "arxiv": null,
   "status": "verified",
   "overlap": 1.0,
-  "key": "rusk2023crop",
+  "key": "rusnak2023cropmapping",
   "source": "crossref",
   "bibtex": "@article{Rus_k_2023, title={Crop Mapping without Labels: Investigating Temporal and Spatial Transferability of Crop Classification Models Using a 5-Year Sentinel-2 Series and Machine Learning}, volume={15}, ISSN={2072-4292}, url={http://dx.doi.org/10.3390/rs15133414}, DOI={10.3390/rs15133414}, number={13}, journal={Remote Sensing}, publisher={MDPI AG}, author={Rus\u0148\u00e1k, Tom\u00e1\u0161 and Kasanick\u00fd, Tom\u00e1\u0161 and Mal\u00edk, Peter and Moj\u017ei\u0161, J\u00e1n and Zelenka, J\u00e1n and Svi\u010dek, Michal and Abrah\u00e1m, Dominik and Halabuk, Andrej}, year={2023}, month=July, pages={3414} }"
  },
@@ -95,7 +95,7 @@
   "arxiv": "2407.15512",
   "status": "verified",
   "overlap": 1.0,
-  "key": "lc",
+  "key": "mena2026missing",
   "source": "crossref",
   "bibtex": "@inbook{Mena_2026, title={Increasing the\u00a0Robustness of\u00a0Model Predictions to\u00a0Missing Sensors in\u00a0Earth Observation}, ISBN={9783032253118}, ISSN={1865-0937}, url={http://dx.doi.org/10.1007/978-3-032-25311-8_14}, DOI={10.1007/978-3-032-25311-8_14}, booktitle={Machine Learning and Principles and Practice of Knowledge Discovery in Databases}, publisher={Springer Nature Switzerland}, author={Mena, Francisco and Arenas, Diego and Dengel, Andreas}, year={2026}, pages={180\u2013192} }"
  },
@@ -212,9 +212,12 @@
  "Attention Is All You Need.md": {
   "title": "Attention Is All You Need",
   "doi": null,
-  "arxiv": null,
-  "status": "no-identifier",
-  "key": "vaswani2017"
+  "arxiv": "1706.03762",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "vaswani2017",
+  "source": "arxiv",
+  "bibtex": "@misc{x,\n  title = {Attention Is All You Need},\n  author = {Ashish Vaswani and Noam Shazeer and Niki Parmar and Jakob Uszkoreit and Llion Jones and Aidan N. Gomez and Lukasz Kaiser and Illia Polosukhin},\n  year = {2017},\n  eprint = {1706.03762},\n  archivePrefix = {arXiv},\n}"
  },
  "Bake off redux: a review and experimental.md": {
   "title": "Bake off redux: a review and experimental evaluation of recent time series classification algorithms",
@@ -409,9 +412,12 @@
  "Domain Adaptation under Missingness Shift.md": {
   "title": "Domain Adaptation under Missingness Shift",
   "doi": null,
-  "arxiv": null,
-  "status": "no-identifier",
-  "key": null
+  "arxiv": "2211.02093",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "zhou2023missingness",
+  "source": "arxiv",
+  "bibtex": "@misc{x,\n  title = {Domain Adaptation under Missingness Shift},\n  author = {Helen Zhou and Sivaraman Balakrishnan and Zachary C. Lipton},\n  year = {2022},\n  eprint = {2211.02093},\n  archivePrefix = {arXiv},\n}"
  },
  "Enhanced crop classification through integrated optical and SAR data  a deep learning approach for multi-source image fusion.md": {
   "title": "Enhanced Crop Classification Through Integrated Optical and SAR Data: A Deep Learning Approach for Multi-Source Image Fusion",
@@ -459,7 +465,7 @@
   "arxiv": "1602.02068",
   "status": "verified",
   "overlap": 1.0,
-  "key": "martins2016softmax",
+  "key": "sparsemax2016",
   "source": "arxiv",
   "bibtex": "@misc{x,\n  title = {From Softmax to Sparsemax: A Sparse Model of Attention and Multi-Label Classification},\n  author = {Andr\u00e9 F. T. Martins and Ram\u00f3n Fernandez Astudillo},\n  year = {2016},\n  eprint = {1602.02068},\n  archivePrefix = {arXiv},\n}"
  },
@@ -819,7 +825,7 @@
   "arxiv": "2210.02186",
   "status": "verified",
   "overlap": 1.0,
-  "key": "wu2022timesnet",
+  "key": "timesnet2023",
   "source": "arxiv",
   "bibtex": "@misc{x,\n  title = {TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis},\n  author = {Haixu Wu and Tengge Hu and Yong Liu and Hang Zhou and Jianmin Wang and Mingsheng Long},\n  year = {2022},\n  eprint = {2210.02186},\n  archivePrefix = {arXiv},\n}"
  },
