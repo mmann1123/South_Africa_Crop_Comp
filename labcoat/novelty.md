@@ -30,6 +30,8 @@
 | 2026-12-09 | OpenAlex | training set size learning curve crop type classification deep learning random forest spatial transfer | 16339 | see labcoat/search/2026-12-09_training_set_size_learning_curve_crop_type_classif.csv |
 | 2026-12-09 | OpenAlex | in-distribution out-of-distribution accuracy correlation model ranking remote sensing | 32301 | see labcoat/search/2026-12-09_in_distribution_out_of_distribution_accuracy_corre.csv |
 | 2026-12-09 | OpenAlex | missing acquisitions imputation crop mapping domain shift target region Sentinel-2 | 148 | see labcoat/search/2026-12-09_missing_acquisitions_imputation_crop_mapping_domai.csv |
+| 2026-12-09 | OpenAlex | zero filling versus mean imputation missing timesteps deep learning classifier robustness satellite | 32 | see labcoat/search/2026-12-09_zero_filling_versus_mean_imputation_missing_timest.csv |
+| 2026-12-09 | OpenAlex | inconsistent preprocessing between training and deployment model comparison benchmark remote sensing | 10895 | see labcoat/search/2026-12-09_inconsistent_preprocessing_between_training_and_de.csv |
 
 ## Closest prior work
 
@@ -47,3 +49,5 @@
 Also gate-5 search: Mena et al. 2026 (10.1007/978-3-032-25311-8_14, briefed): whole-sensor dropout for missing modalities, 10-fold CV only; not close.
 
 Also close on mechanism, outside crop mapping: Zhou et al. 2023 [@zhou2023missingness] (missingness shift, no imagery) and Rußwurm and Körner 2020 [@russwurm2020] (ranking depends on cloud preprocessing, with retraining).
+
+Stage-5 rerun search (2026-12-09, D-025): the two queries above (zero vs mean fill for missing timesteps; inconsistent preprocessing between training and deployment) returned nothing on crop mapping or a training-versus-target fill mismatch; the hits are hydrology, forecasting and vision-language benchmarks. arXiv 2605.24003 (multispectral imputation) is a gap-filling method paper, judged from its title, not close.

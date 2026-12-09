@@ -150,3 +150,14 @@
 - reason: R-005 and R-006 objections, checked against the Pham PDF and the Wang, Long and Rusnak briefers; the gate-5 refresh search found Long et al. 2026 in the target journal.
 - revisit-if: the author rejects the case-study framing, or 10.1016/j.compag.2025.110855 (to download) makes C3.
 - alternatives: keep C3 framed as the first measurement of a train-test fill mismatch (rejected: Wang 2026).
+
+## D-025 2026-12-09 Rerun stage 5 (scope) under labcoat 0.5.1
+- decision: reopen stage 5 at the author's request and redo the scope with labcoat 0.5.1, whose /labcoat-scope opens with a framing conversation. Gate 5 (R-006) is superseded; scope.md as of D-024 is the starting draft, not a constraint.
+- reason: author decision; the earlier scope pass did not use the 0.5.1 framing step.
+- revisit-if: the 0.5.1 framing conversation lands on the D-024 framing unchanged (then gate 5 can pass on the existing scope with a fresh review)
+
+## D-026 2026-12-09 Framing A with the benchmark promoted: two co-headlines (C1 benchmark, C3 fill mechanism)
+- decision: in the 0.5.1 framing conversation the author chose framing A (a target-only month filled differently by each pipeline reordered the comparison, and the fill value, not the lost information, caused it) but asked to highlight the 27-model comparison. C1 (benchmark under a consistent fill, F-005) becomes a co-headline beside C3 (F-007). C2 is reported first as selection regret of the in-region top three (\nInregTopThreeOorRanks, regret \nInregTopThreeRegretMin to \nInregTopThreeRegretMax), then as rank correlation (F-006). C4's aggregation result (F-008) is named in the abstract; the low-data band stays exploratory. Fig. rankscatter (in-region vs holdout rank under median and native fills) becomes the central figure. Working title: "Twenty-seven crop classifiers transferred to an adjacent tile: dense temporal models lead, in-region validation chooses well, and a missing month filled inconsistently hid both". The abstract runs benchmark, then the native-fill reversal, then the mechanism, then caveats.
+- reason: author decision. C3 is the only claim whose cause was tested three ways and that does not depend on the post hoc fill; the benchmark is what CEA readers use, and C3 is what justifies reading it under the median fill (D-008).
+- revisit-if: the gate-5 reviewer shows C1 cannot carry a headline while conditional on the post hoc fill, or the CEA length limit forces the mechanism or the benchmark out of the main text.
+- alternatives: A with C3 alone as headline (D-024 framing); B benchmark-first with the fill as a caveat; C in-region validation as a selection tool; D correction of the earlier public version.

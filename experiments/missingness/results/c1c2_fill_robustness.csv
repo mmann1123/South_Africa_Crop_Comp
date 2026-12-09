@@ -1,0 +1,91 @@
+treatment,statistic,estimate,ci_lo,ci_hi,share_le_0,n_fields,n_models,n_dense,n_other,inreg_top3,inreg_top3_holdout_ranks,best_dense,best_other,B
+zero,lead_best,0.0827,0.0569,0.1081,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 7, 5","L-TAE-S, pixel","TabNet (raw), pixel",10000
+zero,lead_top3,0.0786,0.0599,0.0935,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 7, 5","L-TAE-S, pixel","TabNet (raw), pixel",10000
+zero,regret_top1,0.0292,0.0088,0.0599,0.003,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 7, 5","L-TAE-S, pixel","TabNet (raw), pixel",10000
+zero,regret_top3,0.0452,0.0285,0.072,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 7, 5","L-TAE-S, pixel","TabNet (raw), pixel",10000
+zero,regret_random,0.0983,0.0849,0.1206,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 7, 5","L-TAE-S, pixel","TabNet (raw), pixel",10000
+zero,beat_random_top1,0.0691,0.0508,0.0868,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 7, 5","L-TAE-S, pixel","TabNet (raw), pixel",10000
+zero,beat_random_top3,0.0531,0.0407,0.0652,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 7, 5","L-TAE-S, pixel","TabNet (raw), pixel",10000
+zero,rho_all,0.6669,0.5731,0.7169,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 7, 5","L-TAE-S, pixel","TabNet (raw), pixel",10000
+zero,rho_raw,0.4,0.2607,0.5107,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 7, 5","L-TAE-S, pixel","TabNet (raw), pixel",10000
+zero,rho_xr,0.6121,0.2848,0.7939,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 7, 5","L-TAE-S, pixel","TabNet (raw), pixel",10000
+self_median,lead_best,0.0277,0.0084,0.0444,0.0024,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 2","CNN-BiLSTM, pixel","TabNet (raw), pixel",10000
+self_median,lead_top3,0.0288,0.013,0.0453,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 2","CNN-BiLSTM, pixel","TabNet (raw), pixel",10000
+self_median,regret_top1,0.0126,0.0,0.0332,0.0533,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 2","CNN-BiLSTM, pixel","TabNet (raw), pixel",10000
+self_median,regret_top3,0.0109,0.0027,0.0273,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 2","CNN-BiLSTM, pixel","TabNet (raw), pixel",10000
+self_median,regret_random,0.0627,0.0502,0.0797,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 2","CNN-BiLSTM, pixel","TabNet (raw), pixel",10000
+self_median,beat_random_top1,0.0501,0.0328,0.0676,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 2","CNN-BiLSTM, pixel","TabNet (raw), pixel",10000
+self_median,beat_random_top3,0.0519,0.0392,0.0647,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 2","CNN-BiLSTM, pixel","TabNet (raw), pixel",10000
+self_median,rho_all,0.72,0.6023,0.7685,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 2","CNN-BiLSTM, pixel","TabNet (raw), pixel",10000
+self_median,rho_raw,0.75,0.6143,0.8429,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 2","CNN-BiLSTM, pixel","TabNet (raw), pixel",10000
+self_median,rho_xr,0.2242,0.0545,0.3939,0.0013,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 2","CNN-BiLSTM, pixel","TabNet (raw), pixel",10000
+train_mean,lead_best,0.0284,0.0096,0.0473,0.0016,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 1","TempCNN, pixel","TabNet (raw), pixel",10000
+train_mean,lead_top3,0.0308,0.0138,0.0481,0.0003,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 1","TempCNN, pixel","TabNet (raw), pixel",10000
+train_mean,regret_top1,0.0101,0.0,0.0314,0.0456,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 1","TempCNN, pixel","TabNet (raw), pixel",10000
+train_mean,regret_top3,0.0062,0.0022,0.0218,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 1","TempCNN, pixel","TabNet (raw), pixel",10000
+train_mean,regret_random,0.0612,0.0515,0.0795,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 1","TempCNN, pixel","TabNet (raw), pixel",10000
+train_mean,beat_random_top1,0.0511,0.0335,0.0688,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 1","TempCNN, pixel","TabNet (raw), pixel",10000
+train_mean,beat_random_top3,0.055,0.042,0.0684,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 1","TempCNN, pixel","TabNet (raw), pixel",10000
+train_mean,rho_all,0.7315,0.6223,0.7792,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 1","TempCNN, pixel","TabNet (raw), pixel",10000
+train_mean,rho_raw,0.825,0.6821,0.8714,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 1","TempCNN, pixel","TabNet (raw), pixel",10000
+train_mean,rho_xr,0.2485,0.0424,0.3818,0.0027,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","4, 3, 1","TempCNN, pixel","TabNet (raw), pixel",10000
+train_median,lead_best,0.0452,0.022,0.0603,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median,lead_top3,0.0429,0.0249,0.0584,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median,regret_top1,0.0179,0.0046,0.0396,0.0061,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median,regret_top3,0.0092,0.0037,0.0259,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median,regret_random,0.0667,0.0567,0.0845,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median,beat_random_top1,0.0488,0.0311,0.0665,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median,beat_random_top3,0.0575,0.0447,0.0704,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median,rho_all,0.7469,0.6415,0.8046,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median,rho_raw,0.825,0.6929,0.8786,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median,rho_xr,0.3212,0.0545,0.4424,0.0054,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+interp,lead_best,0.0329,0.0074,0.0477,0.0043,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","3, 2, 4","CNN-BiLSTM, pixel","Logistic Regression, pixel",10000
+interp,lead_top3,0.0264,0.0115,0.0431,0.0005,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","3, 2, 4","CNN-BiLSTM, pixel","Logistic Regression, pixel",10000
+interp,regret_top1,0.0134,0.0,0.0329,0.0589,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","3, 2, 4","CNN-BiLSTM, pixel","Logistic Regression, pixel",10000
+interp,regret_top3,0.0137,0.0035,0.03,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","3, 2, 4","CNN-BiLSTM, pixel","Logistic Regression, pixel",10000
+interp,regret_random,0.0596,0.0461,0.0765,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","3, 2, 4","CNN-BiLSTM, pixel","Logistic Regression, pixel",10000
+interp,beat_random_top1,0.0462,0.0285,0.064,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","3, 2, 4","CNN-BiLSTM, pixel","Logistic Regression, pixel",10000
+interp,beat_random_top3,0.046,0.0333,0.0589,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","3, 2, 4","CNN-BiLSTM, pixel","Logistic Regression, pixel",10000
+interp,rho_all,0.6592,0.53,0.7438,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","3, 2, 4","CNN-BiLSTM, pixel","Logistic Regression, pixel",10000
+interp,rho_raw,0.7464,0.4856,0.8321,0.0,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","3, 2, 4","CNN-BiLSTM, pixel","Logistic Regression, pixel",10000
+interp,rho_xr,0.0303,-0.0182,0.2606,0.0486,2292,25,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","3, 2, 4","CNN-BiLSTM, pixel","Logistic Regression, pixel",10000
+native,lead_best,-0.0324,-0.0572,-0.0073,0.9938,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","7, 14, 8","L-TAE-S, pixel","TabNet (raw), pixel",10000
+native,lead_top3,-0.0162,-0.0334,0.0013,0.9667,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","7, 14, 8","L-TAE-S, pixel","TabNet (raw), pixel",10000
+native,regret_top1,0.0556,0.0303,0.0832,0.0,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","7, 14, 8","L-TAE-S, pixel","TabNet (raw), pixel",10000
+native,regret_top3,0.0716,0.0475,0.0969,0.0,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","7, 14, 8","L-TAE-S, pixel","TabNet (raw), pixel",10000
+native,regret_random,0.0972,0.0776,0.1182,0.0,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","7, 14, 8","L-TAE-S, pixel","TabNet (raw), pixel",10000
+native,beat_random_top1,0.0416,0.0214,0.0609,0.0,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","7, 14, 8","L-TAE-S, pixel","TabNet (raw), pixel",10000
+native,beat_random_top3,0.0256,0.0116,0.0392,0.0002,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","7, 14, 8","L-TAE-S, pixel","TabNet (raw), pixel",10000
+native,rho_all,0.3462,0.21,0.4524,0.0,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","7, 14, 8","L-TAE-S, pixel","TabNet (raw), pixel",10000
+native,rho_raw,0.5098,0.4216,0.6005,0.0,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","7, 14, 8","L-TAE-S, pixel","TabNet (raw), pixel",10000
+native,rho_xr,0.3212,0.0909,0.4061,0.0005,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","7, 14, 8","L-TAE-S, pixel","TabNet (raw), pixel",10000
+train_median_27,lead_best,0.0452,0.022,0.0603,0.0,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median_27,lead_top3,0.0429,0.0249,0.0584,0.0,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median_27,regret_top1,0.0179,0.0046,0.0396,0.0061,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median_27,regret_top3,0.0092,0.0037,0.0259,0.0,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median_27,regret_random,0.0668,0.0567,0.0849,0.0,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median_27,beat_random_top1,0.0489,0.031,0.0668,0.0,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median_27,beat_random_top3,0.0576,0.0446,0.0705,0.0,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median_27,rho_all,0.7192,0.6105,0.7869,0.0,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median_27,rho_raw,0.8186,0.6863,0.8799,0.0,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+train_median_27,rho_xr,0.3212,0.0545,0.4424,0.0054,2292,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","5, 3, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|native,lead_best,0.0233,-0.0045,0.0409,0.0569,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|native,lead_top3,0.0175,-0.0021,0.0358,0.0407,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|native,regret_top1,0.0291,0.0129,0.0584,0.0006,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|native,regret_top3,0.0205,0.0114,0.0446,0.0,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|native,regret_random,0.0504,0.0429,0.0719,0.0,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|native,beat_random_top1,0.0213,0.0005,0.0427,0.0216,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|native,beat_random_top3,0.0299,0.0139,0.0458,0.0001,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|native,rho_all,0.5256,0.3114,0.6929,0.0,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|native,rho_raw,0.3824,-0.0196,0.7206,0.0335,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|native,rho_xr,0.1636,0.0182,0.3455,0.0072,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|train_median_27,lead_best,0.0233,-0.0044,0.0409,0.0565,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|train_median_27,lead_top3,0.0184,-0.0017,0.0364,0.0373,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|train_median_27,regret_top1,0.0291,0.0129,0.0584,0.0006,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|train_median_27,regret_top3,0.0205,0.0114,0.0446,0.0,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|train_median_27,regret_random,0.0504,0.0429,0.0719,0.0,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|train_median_27,beat_random_top1,0.0213,0.0005,0.0427,0.0217,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|train_median_27,beat_random_top3,0.0299,0.0139,0.0457,0.0001,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|train_median_27,rho_all,0.5317,0.3138,0.6923,0.0,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|train_median_27,rho_raw,0.3971,-0.0123,0.7182,0.0316,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
+observed|train_median_27,rho_xr,0.1636,0.0182,0.3455,0.0072,1229,27,6,12,"Transformer, pixel; L-TAE, pixel; TempCNN, pixel","12, 11, 2","CNN-BiLSTM, pixel","XGBoost, field",10000
