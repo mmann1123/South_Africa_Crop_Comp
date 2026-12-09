@@ -17,6 +17,7 @@ by hand in prose.
 | `in_region` | `experiments/holdout_fill_check/results/in_region_f1.csv` | in-region macro-F1 (fill-independent) | `experiments/holdout_fill_check/in_region_f1.py` | no |
 | `rank_corr` | `experiments/holdout_fill_check/results/rank_correlations.csv` | Spearman between in-region, published and filled rankings | `experiments/holdout_fill_check/make_table1.py` | no |
 | `sept_observed_subset` | `experiments/holdout_fill_check/results/sept_observed_subset.csv` | published predictions scored on September-observed vs -missing fields | `experiments/holdout_fill_check/score_sept_observed.py` | no |
+| `c1c2_robust` | `experiments/missingness/results/c1c2_fill_robustness.csv` | C1 lead, C2 in-region selection regret vs random pick and Spearman under every fill, native fill and September-observed fields (R-007 O-1, O-2) | `experiments/missingness/c1c2_fill_robustness.py` | no |
 | `subset_bootstrap` | `experiments/missingness/results/subset_bootstrap.csv` | subset F1 with CIs and ranks (imputation-free check) | `experiments/missingness/subset_bootstrap.py` | no |
 | `paired_filled` | `experiments/missingness/results/paired_bootstrap_filled.csv` | paired field bootstraps between filled models | `experiments/missingness/filled_rescoring.py` | no |
 | `best_of_family` | `experiments/missingness/results/best_of_family_bootstrap.csv` | best dense vs best tree/linear/TabNet model, re-selected in each resample (R-003 O-3) | `experiments/missingness/best_of_family_bootstrap.py` | no |
@@ -46,6 +47,7 @@ by hand in prose.
 | `holdout_distance` | `experiments/missingness/results/holdout_distance.csv` | min, median and max distance of the scored holdout fields to the nearest training field | `experiments/missingness/sept_gap_map.py` | no |
 | `distance_sensitivity` | `experiments/e001/results/distance_sensitivity.csv` | filled F1 of the 27 models by distance band (1-3, 3-5, >5 km) | `experiments/e001/distance_sensitivity.py` | no |
 | `distance_rank` | `experiments/e001/results/distance_rank.csv` | Spearman of each distance band's ranking with all scored fields | `experiments/e001/distance_sensitivity.py` | no |
+| `rank_bootstrap` | `experiments/e003/results/rank_bootstrap.csv` | field-bootstrap intervals for the in-region vs filled-holdout Spearman, all models and by feature set (R-004 O-2) | `experiments/e003/rank_bootstrap.py` | no |
 | `dumb_baselines` | `experiments/e001/results/dumb_baselines.csv` | majority-class and random-guess macro-F1 on the scored holdout | `experiments/e001/dumb_baselines.py` | no |
 | `class_counts` | `writeup/study_area_class_counts.csv` | labelled fields per crop and region | `writeup/figures/study_area_stats.py` | no |
 | `lc_100` | `experiments/missingness/results/learning_curve_100pct.csv` | single-seed vs ensemble at 100 percent | `experiments/missingness/learning_curves/single_seed_100.py` | yes |

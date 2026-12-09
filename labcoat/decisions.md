@@ -161,3 +161,9 @@
 - reason: author decision. C3 is the only claim whose cause was tested three ways and that does not depend on the post hoc fill; the benchmark is what CEA readers use, and C3 is what justifies reading it under the median fill (D-008).
 - revisit-if: the gate-5 reviewer shows C1 cannot carry a headline while conditional on the post hoc fill, or the CEA length limit forces the mechanism or the benchmark out of the main text.
 - alternatives: A with C3 alone as headline (D-024 framing); B benchmark-first with the fill as a caveat; C in-region validation as a selection tool; D correction of the earlier public version.
+
+## D-027 2026-12-09 Keep C1 and C2 as headlines after R-007, on fill-robustness checks added post hoc
+- decision: answer R-007 O-1 and O-2 by re-scoring saved predictions (no retraining) under every fill in the sweep, the native fills and the September-observed fields (experiments/missingness/c1c2_fill_robustness.py; F-010, F-011). C1 is stated as a lead under every consistent fill, with the fill-free subset reported as same sign but unresolved; C2 as selection that beats a random pick under every treatment and is near-best only under consistent in-range fills. Title changed from "in-region validation chooses well ... filled inconsistently hid both" to "... picks near-best models when a missing month is filled in range". C3 re-sized to out-of-range value vs in-range fill or deletion (R-007 O-4, O-5).
+- reason: author asked to keep C1 and C2 as headlines; the checks could have demoted either and did not. They were designed after the review, not registered, so the paper presents them as robustness checks.
+- revisit-if: a reviewer requires the lead on unfilled input to be resolved (the September-observed interval includes zero), or a family-prior selection baseline beats in-region selection.
+- alternatives: demote C1 and C2 to supporting (the D-024 framing).

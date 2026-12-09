@@ -33,6 +33,7 @@ ALLOW = {
     "rank_corr": S(f"{HFC}/results/rank_correlations.csv", "Spearman between in-region, published and filled rankings", f"{HFC}/make_table1.py", False),
     "sept_observed_subset": S(f"{HFC}/results/sept_observed_subset.csv", "published predictions scored on September-observed vs -missing fields",
                               f"{HFC}/score_sept_observed.py", False),
+    "c1c2_robust": S(f"{MIS}/results/c1c2_fill_robustness.csv", "C1 lead, C2 in-region selection regret vs random pick and Spearman under every fill, native fill and September-observed fields (R-007 O-1, O-2)", f"{MIS}/c1c2_fill_robustness.py", False),
     "subset_bootstrap": S(f"{MIS}/results/subset_bootstrap.csv", "subset F1 with CIs and ranks (imputation-free check)", f"{MIS}/subset_bootstrap.py", False),
     "paired_filled": S(f"{MIS}/results/paired_bootstrap_filled.csv", "paired field bootstraps between filled models", f"{MIS}/filled_rescoring.py", False),
     "best_of_family": S(f"{MIS}/results/best_of_family_bootstrap.csv", "best dense vs best tree/linear/TabNet model, re-selected in each resample (R-003 O-3)", f"{MIS}/best_of_family_bootstrap.py", False),

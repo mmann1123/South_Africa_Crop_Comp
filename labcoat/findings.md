@@ -103,3 +103,25 @@ and a headline finding also needs a review (R-###).
 - review: R-004
 - headline: yes
 - date: 2026-12-09
+
+## F-010 The dense-network lead holds under every consistent fill and reverses only under the mixed native fills (H1 robustness, R-007 O-1)
+- status: confirmed
+- claim: with the winners re-selected in each resample, the best dense pixel temporal network leads the best tree, linear or TabNet model under all five consistent fills of the holdout (zero applied to every model, the holdout's own median, training mean, training median, linear interpolation), and every 95% interval excludes zero (c1c2_robust, statistic lead_best). Under each pipeline's native fill the lead reverses with an interval excluding zero (treatment native). On the September-observed fields alone, where no pipeline fills September, the lead has the same sign but its interval includes zero (treatment observed|native, about half the fields), so the fill-free check is directional, not resolved. The training-median row reproduces best_of_family exactly. The fill sweep has 25 models (no patch CNNs); neither patch CNN is in the dense-pixel or comparison set.
+- evidence: c1c2_robust@ee848ec5ccac (RUN-20261209-154552-c4d0d9, clean tree at bfe30b4)
+- experiment: E-002
+- audit: labcoat/audits/E-002.json
+- audit-note: 0 errors on 2026-12-09; the evidence run is tagged E-002
+- review: R-007
+- headline: no (supports F-005)
+- date: 2026-12-09
+
+## F-011 In-region selection beats a random pick under every fill; it is near-best only when the fill is consistent and in range (H2 robustness, R-007 O-2)
+- status: confirmed
+- claim: the holdout regret of the in-region top three (mean) and top one is smaller than the expected regret of a uniformly random pick under every treatment (five consistent fills, native fills, September-observed fields), with every random-minus-in-region interval excluding zero (c1c2_robust, statistics beat_random_top1 and beat_random_top3). Under the in-range fills (holdout median, training mean, training median, interpolation) the top-three regret is about a hundredth; under zero fill for every model and under the native fills it is several times larger. The in-region/holdout Spearman across all models stays between the native-fill and training-median values under every in-range fill; within the xr_fresh models it is weak under every fill, and its interval includes zero under interpolation (statistic rho_xr). In-region scores are held fixed (no interval for them); the only baseline is a random pick, since a family-prior pick needs holdout knowledge.
+- evidence: c1c2_robust@ee848ec5ccac (RUN-20261209-154552-c4d0d9, clean tree at bfe30b4)
+- experiment: E-003
+- audit: labcoat/audits/E-003.json
+- audit-note: 0 errors on 2026-12-09; the evidence run is tagged E-002
+- review: R-007
+- headline: no (supports F-006)
+- date: 2026-12-09
