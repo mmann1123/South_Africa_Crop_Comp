@@ -1,0 +1,1037 @@
+{
+ "2021_Accuracy_the_Line_the_Strong_Correlation.md": {
+  "title": "Accuracy on the Line: On the Strong Correlation Between Out-of-Distribution and In-Distribution Generalization",
+  "doi": "10.48550/arxiv.2107.04649",
+  "arxiv": "2107.04649",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "miller2021accuracy",
+  "source": "doi.org",
+  "bibtex": "@misc{https://doi.org/10.48550/arxiv.2107.04649,\n  doi = {10.48550/ARXIV.2107.04649},\n  url = {https://arxiv.org/abs/2107.04649},\n  author = {Miller, John and Taori, Rohan and Raghunathan, Aditi and Sagawa, Shiori and Koh, Pang Wei and Shankar, Vaishaal and Liang, Percy and Carmon, Yair and Schmidt, Ludwig},\n  keywords = {Machine Learning (cs.LG), Machine Learning (stat.ML), FOS: Computer and information sciences, FOS: Computer and information sciences},\n  title = {Accuracy on the Line: On the Strong Correlation Between Out-of-Distribution and In-Distribution Generalization},\n  publisher = {arXiv},\n  year = {2021},\n  copyright = {arXiv.org perpetual, non-exclusive license}\n}"
+ },
+ "2021_Evaluation_Five_Deep_Learning_Models_for.md": {
+  "title": "Evaluation of Five Deep Learning Models for Crop Type Mapping Using Sentinel-2 Time Series Images with Missing Information",
+  "doi": "10.3390/rs13142790",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "zhao2021fivedl",
+  "source": "crossref",
+  "bibtex": "@article{Zhao_2021, title={Evaluation of Five Deep Learning Models for Crop Type Mapping Using Sentinel-2 Time Series Images with Missing Information}, volume={13}, ISSN={2072-4292}, url={http://dx.doi.org/10.3390/rs13142790}, DOI={10.3390/rs13142790}, number={14}, journal={Remote Sensing}, publisher={MDPI AG}, author={Zhao, Hongwei and Duan, Sibo and Liu, Jia and Sun, Liang and Reymondin, Louis}, year={2021}, month=July, pages={2790} }"
+ },
+ "2021_Search_Lost_Domain_Generalization.md": {
+  "title": "In Search of Lost Domain Generalization",
+  "doi": "10.48550/arXiv.2007.01434",
+  "arxiv": "2007.01434",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "gulrajani2020search",
+  "source": "doi.org",
+  "bibtex": "@misc{https://doi.org/10.48550/arxiv.2007.01434,\n  doi = {10.48550/ARXIV.2007.01434},\n  url = {https://arxiv.org/abs/2007.01434},\n  author = {Gulrajani, Ishaan and Lopez-Paz, David},\n  keywords = {Machine Learning (cs.LG), Machine Learning (stat.ML), FOS: Computer and information sciences, FOS: Computer and information sciences},\n  title = {In Search of Lost Domain Generalization},\n  publisher = {arXiv},\n  year = {2020},\n  copyright = {arXiv.org perpetual, non-exclusive license}\n}"
+ },
+ "2022_Assaying_Out_Distribution_Generalization_Transfer_Learning.md": {
+  "title": "Assaying Out-Of-Distribution Generalization in Transfer Learning",
+  "doi": "10.48550/arXiv.2207.09239",
+  "arxiv": "2207.09239",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "wenzel2022assaying",
+  "source": "doi.org",
+  "bibtex": "@misc{https://doi.org/10.48550/arxiv.2207.09239,\n  doi = {10.48550/ARXIV.2207.09239},\n  url = {https://arxiv.org/abs/2207.09239},\n  author = {Wenzel, Florian and Dittadi, Andrea and Gehler, Peter Vincent and Simon-Gabriel, Carl-Johann and Horn, Max and Zietlow, Dominik and Kernert, David and Russell, Chris and Brox, Thomas and Schiele, Bernt and Sch\u00f6lkopf, Bernhard and Locatello, Francesco},\n  keywords = {Machine Learning (cs.LG), Machine Learning (stat.ML), FOS: Computer and information sciences, FOS: Computer and information sciences},\n  title = {Assaying Out-Of-Distribution Generalization in Transfer Learning},\n  publisher = {arXiv},\n  year = {2022},\n  copyright = {arXiv.org perpetual, non-exclusive license}\n}"
+ },
+ "2023_Crop_Mapping_without_Labels_Investigating_Temporal.md": {
+  "title": "Crop Mapping without Labels: Investigating Temporal and Spatial Transferability of Crop Classification Models Using a 5-Year Sentinel-2 Series and Machine Learning",
+  "doi": "10.3390/rs15133414",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "rusk2023crop",
+  "source": "crossref",
+  "bibtex": "@article{Rus_k_2023, title={Crop Mapping without Labels: Investigating Temporal and Spatial Transferability of Crop Classification Models Using a 5-Year Sentinel-2 Series and Machine Learning}, volume={15}, ISSN={2072-4292}, url={http://dx.doi.org/10.3390/rs15133414}, DOI={10.3390/rs15133414}, number={13}, journal={Remote Sensing}, publisher={MDPI AG}, author={Rus\u0148\u00e1k, Tom\u00e1\u0161 and Kasanick\u00fd, Tom\u00e1\u0161 and Mal\u00edk, Peter and Moj\u017ei\u0161, J\u00e1n and Zelenka, J\u00e1n and Svi\u010dek, Michal and Abrah\u00e1m, Dominik and Halabuk, Andrej}, year={2023}, month=July, pages={3414} }"
+ },
+ "2025_Analysis_Temporal_Dropout_Earth_Observation_Time.md": {
+  "title": "An Analysis of Temporal Dropout in Earth Observation Time Series for Regression Tasks",
+  "doi": "10.1007/978-3-031-91398-3_29",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "miranda2025analysis",
+  "source": "crossref",
+  "bibtex": "@inbook{Miranda_2025, title={An Analysis of\u00a0Temporal Dropout in\u00a0Earth Observation Time Series for\u00a0Regression Tasks}, ISBN={9783031913983}, ISSN={1611-3349}, url={http://dx.doi.org/10.1007/978-3-031-91398-3_29}, DOI={10.1007/978-3-031-91398-3_29}, booktitle={Advances in Intelligent Data Analysis XXIII}, publisher={Springer Nature Switzerland}, author={Miranda, Miro and Mena, Francisco and Dengel, Andreas}, year={2025}, pages={389\u2013402} }"
+ },
+ "2026_Cross_region_second_crop_detection_Brazil.md": {
+  "title": "Cross-region second-crop detection in Brazil: model comparison and loss on scarce crop sequences",
+  "doi": "10.31223/x59c1c",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "melo2026secondcrop",
+  "source": "crossref",
+  "bibtex": "@article{Melo_2026, title={Cross-region second-crop detection in Brazil: model comparison and loss on scarce crop sequences}, url={http://dx.doi.org/10.31223/x59c1c}, DOI={10.31223/x59c1c}, publisher={California Digital Library (CDL)}, author={Melo, Jo\u00e3o and Kolodziej, Javier and Kuhn, Eduardo}, year={2026}, month=Dec }"
+ },
+ "2026_Evaluation_Choices_Shape_Reported_Gains_Cross.md": {
+  "title": "Evaluation Choices Shape Reported Gains in Cross-Regional Crop Classification: A Controlled Re-Evaluation of Observation-Aware Expert Routing",
+  "doi": "10.1109/ACCESS.2026.3756218",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "ni2026evaluation",
+  "source": "crossref",
+  "bibtex": "@article{Ni_2026, title={Evaluation Choices Shape Reported Gains in Cross-Regional Crop Classification: A Controlled Re-Evaluation of Observation-Aware Expert Routing}, volume={14}, ISSN={2169-3536}, url={http://dx.doi.org/10.1109/ACCESS.2026.3756218}, DOI={10.1109/access.2026.3756218}, journal={IEEE Access}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Ni, Jun}, year={2026}, pages={183136\u2013183145} }"
+ },
+ "2026_From_time_series_generation_and_model.md": {
+  "title": "From Time-series Generation, Model Selection to Transfer Learning: A Comparative Review of Pixel-wise Approaches for Large-scale Crop Mapping",
+  "doi": "10.1016/j.compag.2026.111646",
+  "arxiv": "2507.12590",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "long2026time",
+  "source": "crossref",
+  "bibtex": "@article{Long_2026, title={From time-series generation and model selection to transfer learning: A review and comparative analysis of pixel-wise approaches for large-scale crop mapping}, volume={246}, ISSN={0168-1699}, url={http://dx.doi.org/10.1016/j.compag.2026.111646}, DOI={10.1016/j.compag.2026.111646}, journal={Computers and Electronics in Agriculture}, publisher={Elsevier BV}, author={Long, Judy and Liu, Tao and Woznicki, Sean Alexander and Markovi\u0107, Miljana and Marko, Oskar and Sears, Molly}, year={2026}, month=May, pages={111646} }"
+ },
+ "2026_Increasing_the_Robustness_Model_Predictions_Missing.md": {
+  "title": "Increasing the Robustness of Model Predictions to Missing Sensors in Earth Observation",
+  "doi": "10.1007/978-3-032-25311-8_14",
+  "arxiv": "2407.15512",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "lc",
+  "source": "crossref",
+  "bibtex": "@inbook{Mena_2026, title={Increasing the\u00a0Robustness of\u00a0Model Predictions to\u00a0Missing Sensors in\u00a0Earth Observation}, ISBN={9783032253118}, ISSN={1865-0937}, url={http://dx.doi.org/10.1007/978-3-032-25311-8_14}, DOI={10.1007/978-3-032-25311-8_14}, booktitle={Machine Learning and Principles and Practice of Knowledge Discovery in Databases}, publisher={Springer Nature Switzerland}, author={Mena, Francisco and Arenas, Diego and Dengel, Andreas}, year={2026}, pages={180\u2013192} }"
+ },
+ "2026_Transferability_and_operational_reliability_Prithvi_crop.md": {
+  "title": "Transferability and operational reliability of a Prithvi crop classification foundation model under phenological and geographic shift across three continents",
+  "doi": "10.48550/arxiv.2610.08810",
+  "arxiv": "2610.08810",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "kolluru2026prithvi",
+  "source": "doi.org",
+  "bibtex": "@misc{https://doi.org/10.48550/arxiv.2610.08810,\n  doi = {10.48550/ARXIV.2610.08810},\n  url = {https://arxiv.org/abs/2610.08810},\n  author = {Kolluru, Venkatesh and Shinde, Rajat and Marouane, Abdelhak and Helbling, Caden and Shah, Deepak and Drew, Othneil and Kolluru, Srinivas and Gurung, Iksha and Maskey, Manil and Ramachandran, Rahul},\n  keywords = {Machine Learning (cs.LG), Artificial Intelligence (cs.AI), FOS: Computer and information sciences},\n  title = {Transferability and operational reliability of a Prithvi crop classification foundation model under phenological and geographic shift across three continents},\n  publisher = {arXiv},\n  year = {2026},\n  copyright = {Creative Commons Attribution 4.0 International}\n}"
+ },
+ "2026_When_Does_Task_Aware_Imputation_Matter.md": {
+  "title": "When Does Task-Aware Imputation Matter? An Analysis of Robustness Under Train-Test Mismatch",
+  "doi": "10.66977/xsci.2611.004o",
+  "arxiv": "2610.20342",
+  "status": "verified",
+  "overlap": 0.82,
+  "key": "salvador2026when",
+  "source": "crossref",
+  "bibtex": "@article{Salvador_2026, title={When Does Task-Aware Imputation Matter? An Analysis of Robustness Under Train\u2013Test Mismatch}, url={http://dx.doi.org/10.66977/xsci.2611.004o}, DOI={10.66977/xsci.2611.004o}, publisher={XSci Ltd.}, author={Salvador, Maria V. and Sequeira, Ana F. and Cardoso, Jaime S.}, year={2026}, month=Nov }"
+ },
+ "A CNN-SVM study based on selected deep features for grapevine leaves classification.md": {
+  "title": "A CNN-SVM Study Based on Selected Deep Features for Grapevine Leaves Classification",
+  "doi": "10.1016/j.measurement.2021.110425",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "koklu2022cnn",
+  "source": "crossref",
+  "bibtex": "@article{Koklu_2022, title={A CNN-SVM study based on selected deep features for grapevine leaves classification}, volume={188}, ISSN={0263-2241}, url={http://dx.doi.org/10.1016/j.measurement.2021.110425}, DOI={10.1016/j.measurement.2021.110425}, journal={Measurement}, publisher={Elsevier BV}, author={Koklu, Murat and Unlersen, M. Fahri and Ozkan, Ilker Ali and Aslan, M. Fatih and Sabanci, Kadir}, year={2022}, month=Jan, pages={110425} }"
+ },
+ "A Joint Learning Framework with Feature Reconstruction and Prediction for Incomplete Satellite Image Time Series in Agricultural Semantic Segmentation.md": {
+  "title": "A Joint Learning Framework with Feature Reconstruction and Prediction for Incomplete Satellite Image Time Series in Agricultural Semantic Segmentation",
+  "doi": "10.1109/TGRS.2025.3649017",
+  "arxiv": "2505.19159",
+  "status": "verified",
+  "overlap": 0.93,
+  "key": "wang2026joint",
+  "source": "crossref",
+  "bibtex": "@article{Wang_2026, title={Joint Learning for Feature Reconstruction and Prediction in Agricultural Semantic Segmentation From Incomplete Satellite Image Time Series}, volume={64}, ISSN={1558-0644}, url={http://dx.doi.org/10.1109/TGRS.2025.3649017}, DOI={10.1109/tgrs.2025.3649017}, journal={IEEE Transactions on Geoscience and Remote Sensing}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Wang, Yuze and Belgiu, Mariana and Wu, Haiyang and Zhong, Dandan and Cao, Yangyang and Li, Haifeng and Tao, Chao}, year={2026}, pages={1\u201323} }"
+ },
+ "A deep learning approach for mapping and dating burned areas using.md": {
+  "title": "A deep learning approach for mapping and dating burned areas using temporal sequences of satellite images",
+  "doi": "10.1016/j.isprsjprs.2019.12.014",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "pinto2020deep",
+  "source": "crossref",
+  "bibtex": "@article{Pinto_2020, title={A deep learning approach for mapping and dating burned areas using temporal sequences of satellite images}, volume={160}, ISSN={0924-2716}, url={http://dx.doi.org/10.1016/j.isprsjprs.2019.12.014}, DOI={10.1016/j.isprsjprs.2019.12.014}, journal={ISPRS Journal of Photogrammetry and Remote Sensing}, publisher={Elsevier BV}, author={Pinto, Miguel M. and Libonati, Renata and Trigo, Ricardo M. and Trigo, Isabel F. and DaCamara, Carlos C.}, year={2020}, month=Feb, pages={260\u2013274} }"
+ },
+ "A lightweight CNN-Transformer network for pixel-based crop mapping.md": {
+  "title": "A lightweight CNN-Transformer network for pixel-based crop mapping using time-series Sentinel-2 imagery",
+  "doi": "10.1016/j.compag.2024.109370",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "wang2024lightweight",
+  "source": "crossref",
+  "bibtex": "@article{Wang_2024, title={A lightweight CNN-Transformer network for pixel-based crop mapping using time-series Sentinel-2 imagery}, volume={226}, ISSN={0168-1699}, url={http://dx.doi.org/10.1016/j.compag.2024.109370}, DOI={10.1016/j.compag.2024.109370}, journal={Computers and Electronics in Agriculture}, publisher={Elsevier BV}, author={Wang, Yumiao and Feng, Luwei and Sun, Weiwei and Wang, Lihua and Yang, Gang and Chen, Binjie}, year={2024}, month=Nov, pages={109370} }"
+ },
+ "A new transferable deep learning approach for crop mapping.md": {
+  "title": "A new transferable deep learning approach for crop mapping",
+  "doi": "10.1080/15481603.2024.2395700",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "che2024new",
+  "source": "crossref",
+  "bibtex": "@article{Che_2024, title={A new transferable deep learning approach for crop mapping}, volume={61}, ISSN={1943-7226}, url={http://dx.doi.org/10.1080/15481603.2024.2395700}, DOI={10.1080/15481603.2024.2395700}, number={1}, journal={GIScience &amp; Remote Sensing}, publisher={Informa UK Limited}, author={Che, Hongyan and Pan, Yaozhong and Xia, Xingsheng and Zhu, Xiufang and Li, Le and Huang, Yongsheng and Zheng, Xuechang and Wang, Lingang}, year={2024}, month=Aug }"
+ },
+ "A source-free unsupervised domain adaptation method for cross-regional and cross-time crop mapping from satellite image time series.md": {
+  "title": "A source-free unsupervised domain adaptation method for cross-regional and cross-time crop mapping from satellite image time series",
+  "doi": "10.1016/j.rse.2024.114385",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "mohammadi2024",
+  "source": "crossref",
+  "bibtex": "@article{Mohammadi_2024, title={A source-free unsupervised domain adaptation method for cross-regional and cross-time crop mapping from satellite image time series}, volume={314}, ISSN={0034-4257}, url={http://dx.doi.org/10.1016/j.rse.2024.114385}, DOI={10.1016/j.rse.2024.114385}, journal={Remote Sensing of Environment}, publisher={Elsevier BV}, author={Mohammadi, Sina and Belgiu, Mariana and Stein, Alfred}, year={2024}, month=Dec, pages={114385} }"
+ },
+ "An unsupervised domain adaptation deep learning method for spatial and.md": {
+  "title": "An unsupervised domain adaptation deep learning method for spatial and temporal transferable crop type mapping using Sentinel-2 imagery",
+  "doi": "10.1016/j.isprsjprs.2023.04.002",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "wang2023uda",
+  "source": "crossref",
+  "bibtex": "@article{Wang_2023, title={An unsupervised domain adaptation deep learning method for spatial and temporal transferable crop type mapping using Sentinel-2 imagery}, volume={199}, ISSN={0924-2716}, url={http://dx.doi.org/10.1016/j.isprsjprs.2023.04.002}, DOI={10.1016/j.isprsjprs.2023.04.002}, journal={ISPRS Journal of Photogrammetry and Remote Sensing}, publisher={Elsevier BV}, author={Wang, Yumiao and Feng, Luwei and Zhang, Zhou and Tian, Feng}, year={2023}, month=May, pages={102\u2013117} }"
+ },
+ "Analysis of time-series MODIS 250 m vegetation index data for crop classification in the U.S. Central Great Plains.md": {
+  "title": "Analysis of Time-Series MODIS 250 m Vegetation Index Data for Crop Classification in the U.S. Central Great Plains",
+  "doi": "10.1016/j.rse.2006.11.021",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "wardlow2007analysis",
+  "source": "crossref",
+  "bibtex": "@article{Wardlow_2007, title={Analysis of time-series MODIS 250\u00a0m vegetation index data for crop classification in the U.S. Central Great Plains}, volume={108}, ISSN={0034-4257}, url={http://dx.doi.org/10.1016/j.rse.2006.11.021}, DOI={10.1016/j.rse.2006.11.021}, number={3}, journal={Remote Sensing of Environment}, publisher={Elsevier BV}, author={Wardlow, Brian D. and Egbert, Stephen L. and Kastens, Jude H.}, year={2007}, month=June, pages={290\u2013310} }"
+ },
+ "Assessing the Sentinel-2 Capabilities to Identify Abandoned Crops Using Deep Learning.md": {
+  "title": "Assessing the Sentinel-2 Capabilities to Identify Abandoned Crops Using Deep Learning",
+  "doi": "10.3390/agronomy11040654",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "portalsjuli2021assessing",
+  "source": "crossref",
+  "bibtex": "@article{Portal_s_Juli__2021, title={Assessing the Sentinel-2 Capabilities to Identify Abandoned Crops Using Deep Learning}, volume={11}, ISSN={2073-4395}, url={http://dx.doi.org/10.3390/agronomy11040654}, DOI={10.3390/agronomy11040654}, number={4}, journal={Agronomy}, publisher={MDPI AG}, author={Portal\u00e9s-Juli\u00e0, Enrique and Campos-Taberner, Manuel and Garc\u00eda-Haro, Francisco Javier and Gilabert, Mar\u00eda Amparo}, year={2021}, month=Mar, pages={654} }"
+ },
+ "Attention Is All You Need.md": {
+  "title": "Attention Is All You Need",
+  "doi": null,
+  "arxiv": null,
+  "status": "no-identifier",
+  "key": "vaswani2017"
+ },
+ "Bake off redux: a review and experimental.md": {
+  "title": "Bake off redux: a review and experimental evaluation of recent time series classification algorithms",
+  "doi": "10.1007/s10618-024-01022-1",
+  "arxiv": "2304.13029",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "middlehurst2024bake",
+  "source": "crossref",
+  "bibtex": "@article{Middlehurst_2024, title={Bake off redux: a review and experimental evaluation of recent time series classification algorithms}, volume={38}, ISSN={1573-756X}, url={http://dx.doi.org/10.1007/s10618-024-01022-1}, DOI={10.1007/s10618-024-01022-1}, number={4}, journal={Data Mining and Knowledge Discovery}, publisher={Springer Science and Business Media LLC}, author={Middlehurst, Matthew and Sch\u00e4fer, Patrick and Bagnall, Anthony}, year={2024}, month=Apr, pages={1958\u20132031} }"
+ },
+ "Benchmarking for practice: Few-shot time-series crop-type classification on the EuroCropsML dataset.md": {
+  "title": "Benchmarking for practice: Few-shot time-series crop-type classification on the EuroCropsML dataset",
+  "doi": "10.1016/j.ophoto.2026.100117",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "reuss2026benchmarking",
+  "source": "crossref",
+  "bibtex": "@article{Reuss_2026, title={Benchmarking for practice: Few-shot time-series crop-type classification on the EuroCropsML dataset}, volume={19}, ISSN={2667-3932}, url={http://dx.doi.org/10.1016/j.ophoto.2026.100117}, DOI={10.1016/j.ophoto.2026.100117}, journal={ISPRS Open Journal of Photogrammetry and Remote Sensing}, publisher={Elsevier BV}, author={Reuss, Joana and Macdonald, Jan and Becker, Simon and Gikalo, Ekaterina and Schultka, Konrad and Richter, Lorenz and K\u00f6rner, Marco}, year={2026}, month=Jan, pages={100117} }"
+ },
+ "BreizhCrops A Time Series Dataset for Crop Type Mapping.md": {
+  "title": "BreizhCrops: A Time Series Dataset for Crop Type Mapping",
+  "doi": "10.5194/isprs-archives-XLIII-B2-2020-1545-2020",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "breizhcrops2020",
+  "source": "crossref",
+  "bibtex": "@article{Ru_wurm_2020, title={BREIZHCROPS: A TIME SERIES DATASET FOR CROP TYPE MAPPING}, volume={XLIII-B2-2020}, ISSN={2194-9034}, url={http://dx.doi.org/10.5194/isprs-archives-XLIII-B2-2020-1545-2020}, DOI={10.5194/isprs-archives-xliii-b2-2020-1545-2020}, journal={The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences}, publisher={Copernicus GmbH}, author={Ru\u00dfwurm, M. and Pelletier, C. and Zollner, M. and Lef\u00e8vre, S. and K\u00f6rner, M.}, year={2020}, month=Aug, pages={1545\u20131551} }"
+ },
+ "Characterising maize and intercropped maize spectral signatures for cropping pattern classification.md": {
+  "title": "Characterising maize and intercropped maize spectral signatures for cropping pattern classification",
+  "doi": "10.1016/j.jag.2024.103699",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "mahlayeye2024",
+  "source": "crossref",
+  "bibtex": "@article{Mahlayeye_2024, title={Characterising maize and intercropped maize spectral signatures for cropping pattern classification}, volume={128}, ISSN={1569-8432}, url={http://dx.doi.org/10.1016/j.jag.2024.103699}, DOI={10.1016/j.jag.2024.103699}, journal={International Journal of Applied Earth Observation and Geoinformation}, publisher={Elsevier BV}, author={Mahlayeye, Mbali and Darvishzadeh, Roshanak and Nelson, Andrew}, year={2024}, month=Apr, pages={103699} }"
+ },
+ "Crop Classification Method Based on Optimal Feature Selection and Hybrid CNN-RF Networks for Multi-Temporal Remote Sensing Imagery.md": {
+  "title": "Crop Classification Method Based on Optimal Feature Selection and Hybrid CNN-RF Networks for Multi-Temporal Remote Sensing Imagery",
+  "doi": "10.3390/rs12193119",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "yang2020",
+  "source": "crossref",
+  "bibtex": "@article{Yang_2020, title={Crop Classification Method Based on Optimal Feature Selection and Hybrid CNN-RF Networks for Multi-Temporal Remote Sensing Imagery}, volume={12}, ISSN={2072-4292}, url={http://dx.doi.org/10.3390/rs12193119}, DOI={10.3390/rs12193119}, number={19}, journal={Remote Sensing}, publisher={MDPI AG}, author={Yang, Shuting and Gu, Lingjia and Li, Xiaofeng and Jiang, Tao and Ren, Ruizhi}, year={2020}, month=Sept, pages={3119} }"
+ },
+ "Crop Mapping without Labels: Investigating Temporal and Spatial Transferability of Crop Classification Models Using a 5-Year Sentinel-2 Series and Machine Learning.md": {
+  "title": "Crop Mapping without Labels: Investigating Temporal and Spatial Transferability of Crop Classification Models Using a 5-Year Sentinel-2 Series and Machine Learning",
+  "doi": "10.3390/rs15133414",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "rusnak2023cropmapping",
+  "source": "crossref",
+  "bibtex": "@article{Rus_k_2023, title={Crop Mapping without Labels: Investigating Temporal and Spatial Transferability of Crop Classification Models Using a 5-Year Sentinel-2 Series and Machine Learning}, volume={15}, ISSN={2072-4292}, url={http://dx.doi.org/10.3390/rs15133414}, DOI={10.3390/rs15133414}, number={13}, journal={Remote Sensing}, publisher={MDPI AG}, author={Rus\u0148\u00e1k, Tom\u00e1\u0161 and Kasanick\u00fd, Tom\u00e1\u0161 and Mal\u00edk, Peter and Moj\u017ei\u0161, J\u00e1n and Zelenka, J\u00e1n and Svi\u010dek, Michal and Abrah\u00e1m, Dominik and Halabuk, Andrej}, year={2023}, month=July, pages={3414} }"
+ },
+ "Crop classification based on phenology information by using time series of optical and synthetic-aperture radar images.md": {
+  "title": "Crop classification based on phenology information by using time series of optical and synthetic-aperture radar images",
+  "doi": "10.1016/j.rsase.2022.100812",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "kordi2022phenology",
+  "source": "crossref",
+  "bibtex": "@article{Kordi_2022, title={Crop classification based on phenology information by using time series of optical and synthetic-aperture radar images}, volume={27}, ISSN={2352-9385}, url={http://dx.doi.org/10.1016/j.rsase.2022.100812}, DOI={10.1016/j.rsase.2022.100812}, journal={Remote Sensing Applications: Society and Environment}, publisher={Elsevier BV}, author={Kordi, Fatemeh and Yousefi, Hossein}, year={2022}, month=Aug, pages={100812} }"
+ },
+ "Crop identification and disease classification using traditional machine learning and deep learning approaches.md": {
+  "title": "Crop identification and disease classification using traditional machine learning and deep learning approaches",
+  "doi": "10.36909/jer.11941",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "rangarajan2023identification",
+  "source": "crossref",
+  "bibtex": "@article{Rangarajan_2023, title={Crop identification and disease classification using traditional machine learning and deep learning approaches}, volume={11}, ISSN={2307-1877}, url={http://dx.doi.org/10.36909/jer.11941}, DOI={10.36909/jer.11941}, number={1}, journal={Journal of Engineering Research}, publisher={Elsevier BV}, author={Rangarajan, Aravind Krishnaswamy and Purushothaman, Raja and Prabhakar, Maheswari and Szczepa\u0144ski, Cezary}, year={2023}, month=Mar, pages={228\u2013252} }"
+ },
+ "Crop type mapping by using transfer learning.md": {
+  "title": "Crop type mapping by using transfer learning",
+  "doi": "10.1016/j.jag.2021.102313",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "nowakowski2021type",
+  "source": "crossref",
+  "bibtex": "@article{Nowakowski_2021, title={Crop type mapping by using transfer learning}, volume={98}, ISSN={1569-8432}, url={http://dx.doi.org/10.1016/j.jag.2021.102313}, DOI={10.1016/j.jag.2021.102313}, journal={International Journal of Applied Earth Observation and Geoinformation}, publisher={Elsevier BV}, author={Nowakowski, Artur and Mrziglod, John and Spiller, Dario and Bonifacio, Rogerio and Ferrari, Irene and Mathieu, Pierre Philippe and Garcia-Herranz, Manuel and Kim, Do-Hyung}, year={2021}, month=June, pages={102313} }"
+ },
+ "Crop type mapping without field-level labels: Random forest transfer and.md": {
+  "title": "Crop type mapping without field-level labels: Random forest transfer and unsupervised clustering techniques",
+  "doi": "10.1016/j.rse.2018.12.026",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "wang2019crop",
+  "source": "crossref",
+  "bibtex": "@article{Wang_2019, title={Crop type mapping without field-level labels: Random forest transfer and unsupervised clustering techniques}, volume={222}, ISSN={0034-4257}, url={http://dx.doi.org/10.1016/j.rse.2018.12.026}, DOI={10.1016/j.rse.2018.12.026}, journal={Remote Sensing of Environment}, publisher={Elsevier BV}, author={Wang, Sherrie and Azzari, George and Lobell, David B.}, year={2019}, month=Mar, pages={303\u2013317} }"
+ },
+ "Cross-Regional Transferability of AI Crop-Type Mapping Insights and Challenges.md": {
+  "title": "Cross-Regional Transferability of AI Crop-Type Mapping: Insights and Challenges",
+  "doi": "10.1145/3677525.3678696",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "antonio2024",
+  "source": "crossref",
+  "bibtex": "@inproceedings{Ant_nio_2024, series={GoodIT \u201924}, title={Cross-Regional Transferability of AI Crop-Type Mapping: Insights and Challenges}, url={http://dx.doi.org/10.1145/3677525.3678696}, DOI={10.1145/3677525.3678696}, booktitle={Proceedings of the 2024 International Conference on Information Technology for Social Good}, publisher={ACM}, author={Ant\u00f3nio, Valinho and Kimani, Geoffrey and Umohoza, Eric and Busogi, Moise}, year={2024}, month=Sept, pages={453\u2013461}, collection={GoodIT \u201924} }"
+ },
+ "Cross-temporal domain generalization approach combined with self-organizing-maps for classifying MODIS time series data.md": {
+  "title": "Cross-temporal domain generalization approach combined with self-organizing-maps for classifying MODIS time series data",
+  "doi": "10.1080/01431161.2025.2527988",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "shibuya2025cross",
+  "source": "crossref",
+  "bibtex": "@article{Shibuya_2025, title={Cross-temporal domain generalization approach combined with self-organizing-maps for classifying MODIS time series data}, volume={46}, ISSN={1366-5901}, url={http://dx.doi.org/10.1080/01431161.2025.2527988}, DOI={10.1080/01431161.2025.2527988}, number={15}, journal={International Journal of Remote Sensing}, publisher={Informa UK Limited}, author={Shibuya, Daniel H. and Esquerdo, J\u00falio C.D.M. and Werner, Jo\u00e3o P.S. and Tavares, Andr\u00e9 S. and Felix, Filipe C.}, year={2025}, month=July, pages={5802\u20135831} }"
+ },
+ "Deep Architectures Fail to Generalize: A Lightweight Alternative for Agricultural Domain Transfer in Hyperspectral Images.md": {
+  "title": "Deep Architectures Fail to Generalize: A Lightweight Alternative for Agricultural Domain Transfer in Hyperspectral Images",
+  "doi": "10.3390/s26010174",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "pankajakshan2025",
+  "source": "crossref",
+  "bibtex": "@article{Pankajakshan_2025, title={Deep Architectures Fail to Generalize: A Lightweight Alternative for Agricultural Domain Transfer in Hyperspectral Images}, volume={26}, ISSN={1424-8220}, url={http://dx.doi.org/10.3390/s26010174}, DOI={10.3390/s26010174}, number={1}, journal={Sensors}, publisher={MDPI AG}, author={Pankajakshan, Praveen and Padmasanan, Aravind and Sundar, S.}, year={2025}, month=Dec, pages={174} }"
+ },
+ "Deep Learning Applications for Crop Mapping Using Multi-Temporal Sentinel-2 Data and Red-Edge Vegetation Indices: Integrating Convolutional and Recurrent Neural Networks.md": {
+  "title": "Deep Learning Applications for Crop Mapping Using Multi-Temporal Sentinel-2 Data and Red-Edge Vegetation Indices: Integrating Convolutional and Recurrent Neural Networks",
+  "doi": "10.3390/rs17183207",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "tufail2025cnnrnn",
+  "source": "crossref",
+  "bibtex": "@article{Tufail_2025, title={Deep Learning Applications for Crop Mapping Using Multi-Temporal Sentinel-2 Data and Red-Edge Vegetation Indices: Integrating Convolutional and Recurrent Neural Networks}, volume={17}, ISSN={2072-4292}, url={http://dx.doi.org/10.3390/rs17183207}, DOI={10.3390/rs17183207}, number={18}, journal={Remote Sensing}, publisher={MDPI AG}, author={Tufail, Rahat and Tassinari, Patrizia and Torreggiani, Daniele}, year={2025}, month=Sept, pages={3207} }"
+ },
+ "Deep Learning Classification of Land Cover and.md": {
+  "title": "Deep Learning Classification of Land Cover and Crop Types Using Remote Sensing Data",
+  "doi": "10.1109/LGRS.2017.2681128",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "cnn_multitemp",
+  "source": "crossref",
+  "bibtex": "@article{Kussul_2017, title={Deep Learning Classification of Land Cover and Crop Types Using Remote Sensing Data}, volume={14}, ISSN={1558-0571}, url={http://dx.doi.org/10.1109/LGRS.2017.2681128}, DOI={10.1109/lgrs.2017.2681128}, number={5}, journal={IEEE Geoscience and Remote Sensing Letters}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Kussul, Nataliia and Lavreniuk, Mykola and Skakun, Sergii and Shelestov, Andrii}, year={2017}, month=May, pages={778\u2013782} }"
+ },
+ "Deep Learning Models for the Classification of Crops in Aerial Imagery: A Review.md": {
+  "title": "Deep Learning Models for the Classification of Crops in Aerial Imagery: A Review",
+  "doi": "10.3390/agriculture13050965",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "teixeira2023deep",
+  "source": "crossref",
+  "bibtex": "@article{Teixeira_2023, title={Deep Learning Models for the Classification of Crops in Aerial Imagery: A Review}, volume={13}, ISSN={2077-0472}, url={http://dx.doi.org/10.3390/agriculture13050965}, DOI={10.3390/agriculture13050965}, number={5}, journal={Agriculture}, publisher={MDPI AG}, author={Teixeira, Igor and Morais, Raul and Sousa, Joaquim J. and Cunha, Ant\u00f3nio}, year={2023}, month=Apr, pages={965} }"
+ },
+ "Deep learning based multi-temporal crop classification\u2606.md": {
+  "title": "Deep learning based multi-temporal crop classification",
+  "doi": "10.1016/j.rse.2018.11.032",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "zhong2019deep",
+  "source": "crossref",
+  "bibtex": "@article{Zhong_2019, title={Deep learning based multi-temporal crop classification}, volume={221}, ISSN={0034-4257}, url={http://dx.doi.org/10.1016/j.rse.2018.11.032}, DOI={10.1016/j.rse.2018.11.032}, journal={Remote Sensing of Environment}, publisher={Elsevier BV}, author={Zhong, Liheng and Hu, Lina and Zhou, Hang}, year={2019}, month=Feb, pages={430\u2013443} }"
+ },
+ "DeepCropMapping: A multi-temporal deep learning approach with.md": {
+  "title": "DeepCropMapping: A multi-temporal deep learning approach with improved spatial generalizability for dynamic corn and soybean mapping",
+  "doi": "10.1016/j.rse.2020.111946",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "xu2020deepcropmapping",
+  "source": "crossref",
+  "bibtex": "@article{Xu_2020, title={DeepCropMapping: A multi-temporal deep learning approach with improved spatial generalizability for dynamic corn and soybean mapping}, volume={247}, ISSN={0034-4257}, url={http://dx.doi.org/10.1016/j.rse.2020.111946}, DOI={10.1016/j.rse.2020.111946}, journal={Remote Sensing of Environment}, publisher={Elsevier BV}, author={Xu, Jinfan and Zhu, Yue and Zhong, Renhai and Lin, Zhixian and Xu, Jialu and Jiang, Hao and Huang, Jingfeng and Li, Haifeng and Lin, Tao}, year={2020}, month=Sept, pages={111946} }"
+ },
+ "Deploying Geospatial Foundation Models in the Real World: Lessons from WorldCereal.md": {
+  "title": "Deploying Geospatial Foundation Models in the Real World: Lessons from WorldCereal",
+  "doi": null,
+  "arxiv": "2508.00858",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "butsko2025deploying",
+  "source": "arxiv",
+  "bibtex": "@misc{x,\n  title = {Deploying Geospatial Foundation Models in the Real World: Lessons from WorldCereal},\n  author = {Christina Butsko and Kristof Van Tricht and Gabriel Tseng and Giorgia Milli and David Rolnick and Ruben Cartuyvels and Inbal Becker Reshef and Zoltan Szantoi and Hannah Kerner},\n  year = {2025},\n  eprint = {2508.00858},\n  archivePrefix = {arXiv},\n}"
+ },
+ "Domain Adaptation under Missingness Shift.md": {
+  "title": "Domain Adaptation under Missingness Shift",
+  "doi": null,
+  "arxiv": null,
+  "status": "no-identifier",
+  "key": null
+ },
+ "Enhanced crop classification through integrated optical and SAR data  a deep learning approach for multi-source image fusion.md": {
+  "title": "Enhanced Crop Classification Through Integrated Optical and SAR Data: A Deep Learning Approach for Multi-Source Image Fusion",
+  "doi": "10.1080/01431161.2023.2232552",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "liu2023enhanced",
+  "source": "crossref",
+  "bibtex": "@article{Liu_2023, title={Enhanced crop classification through integrated optical and SAR data: a deep learning approach for multi-source image fusion}, volume={45}, ISSN={1366-5901}, url={http://dx.doi.org/10.1080/01431161.2023.2232552}, DOI={10.1080/01431161.2023.2232552}, number={19-20}, journal={International Journal of Remote Sensing}, publisher={Informa UK Limited}, author={Liu, Niantang and Zhao, Qunshan and Williams, Richard and Barrett, Brian}, year={2023}, month=July, pages={7605\u20137633} }"
+ },
+ "Enhancing Crop Type Mapping in Data-Scarce Regions Through.md": {
+  "title": "Enhancing Crop Type Mapping in Data-Scarce Regions Through Transfer Learning: A Case Study of the Hexi Corridor",
+  "doi": "10.3390/rs17091494",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "mai2025",
+  "source": "crossref",
+  "bibtex": "@article{Mai_2025, title={Enhancing Crop Type Mapping in Data-Scarce Regions Through Transfer Learning: A Case Study of the Hexi Corridor}, volume={17}, ISSN={2072-4292}, url={http://dx.doi.org/10.3390/rs17091494}, DOI={10.3390/rs17091494}, number={9}, journal={Remote Sensing}, publisher={MDPI AG}, author={Mai, Jingjing and Feng, Qisheng and Fu, Shuai and Wang, Ruijing and Zhang, Shuhui and Zhang, Ruoqi and Liang, Tiangang}, year={2025}, month=Apr, pages={1494} }"
+ },
+ "Evaluating the spatial\u2013temporal transferability of models for agricultural.md": {
+  "title": "Evaluating the spatial\u2013temporal transferability of models for agricultural land cover mapping using Landsat archive",
+  "doi": "10.1016/j.isprsjprs.2024.05.020",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "wijesingha2024transferability",
+  "source": "crossref",
+  "bibtex": "@article{Wijesingha_2024, title={Evaluating the spatial\u2013temporal transferability of models for agricultural land cover mapping using Landsat archive}, volume={213}, ISSN={0924-2716}, url={http://dx.doi.org/10.1016/j.isprsjprs.2024.05.020}, DOI={10.1016/j.isprsjprs.2024.05.020}, journal={ISPRS Journal of Photogrammetry and Remote Sensing}, publisher={Elsevier BV}, author={Wijesingha, Jayan and Dzene, Ilze and Wachendorf, Michael}, year={2024}, month=July, pages={72\u201386} }"
+ },
+ "Exploring Self-Attention for Crop-type Classification.md": {
+  "title": "Exploring Self-Attention for Crop-type Classification Explainability",
+  "doi": "10.48550/arXiv.2210.13167",
+  "arxiv": "2210.13167",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "obadic2022exploring",
+  "source": "doi.org",
+  "bibtex": "@misc{https://doi.org/10.48550/arxiv.2210.13167,\n  doi = {10.48550/ARXIV.2210.13167},\n  url = {https://arxiv.org/abs/2210.13167},\n  author = {Obadic, Ivica and Roscher, Ribana and Oliveira, Dario Augusto Borges and Zhu, Xiao Xiang},\n  keywords = {Computer Vision and Pattern Recognition (cs.CV), FOS: Computer and information sciences, FOS: Computer and information sciences},\n  title = {Exploring Self-Attention for Crop-type Classification Explainability},\n  publisher = {arXiv},\n  year = {2022},\n  copyright = {Creative Commons Attribution 4.0 International}\n}"
+ },
+ "From Softmax to Sparsemax - A Sparse Model of Attention and Multi-Label Classification.md": {
+  "title": "From Softmax to Sparsemax: A Sparse Model of Attention and Multi-Label Classification",
+  "doi": null,
+  "arxiv": "1602.02068",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "martins2016softmax",
+  "source": "arxiv",
+  "bibtex": "@misc{x,\n  title = {From Softmax to Sparsemax: A Sparse Model of Attention and Multi-Label Classification},\n  author = {Andr\u00e9 F. T. Martins and Ram\u00f3n Fernandez Astudillo},\n  year = {2016},\n  eprint = {1602.02068},\n  archivePrefix = {arXiv},\n}"
+ },
+ "GREEDY FUNCTION APPROXIMATION:.md": {
+  "title": "Greedy Function Approximation: A Gradient Boosting Machine",
+  "doi": "10.1214/aos/1013203451",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "friedman2001",
+  "source": "crossref",
+  "bibtex": "@article{Friedman_2001, title={Greedy function approximation: A gradient boosting machine.}, volume={29}, ISSN={2168-8966}, url={http://dx.doi.org/10.1214/aos/1013203451}, DOI={10.1214/aos/1013203451}, number={5}, journal={The Annals of Statistics}, publisher={Institute of Mathematical Statistics}, author={Friedman, Jerome H.}, year={2001}, month=Oct, pages={1189\u20131232} }"
+ },
+ "How accurate are existing land cover maps for agriculture in Sub-Saharan Africa.md": {
+  "title": "How accurate are existing land cover maps for agriculture in Sub-Saharan Africa?",
+  "doi": "10.1038/s41597-024-03306-z",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "kerner2024",
+  "source": "crossref",
+  "bibtex": "@article{Kerner_2024, title={How accurate are existing land cover maps for agriculture in Sub-Saharan Africa?}, volume={11}, ISSN={2052-4463}, url={http://dx.doi.org/10.1038/s41597-024-03306-z}, DOI={10.1038/s41597-024-03306-z}, number={1}, journal={Scientific Data}, publisher={Springer Science and Business Media LLC}, author={Kerner, Hannah and Nakalembe, Catherine and Yang, Adam and Zvonkov, Ivan and McWeeny, Ryan and Tseng, Gabriel and Becker-Reshef, Inbal}, year={2024}, month=May }"
+ },
+ "Implementation of machine-learning classification in remote sensing  an applied review.md": {
+  "title": "Implementation of Machine-Learning Classification in Remote Sensing: An Applied Review",
+  "doi": "10.1080/01431161.2018.1433343",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "maxwell2019",
+  "source": "crossref",
+  "bibtex": "@article{Maxwell_2018, title={Implementation of machine-learning classification in remote sensing: an applied review}, volume={39}, ISSN={1366-5901}, url={http://dx.doi.org/10.1080/01431161.2018.1433343}, DOI={10.1080/01431161.2018.1433343}, number={9}, journal={International Journal of Remote Sensing}, publisher={Informa UK Limited}, author={Maxwell, Aaron E. and Warner, Timothy A. and Fang, Fang}, year={2018}, month=Feb, pages={2784\u20132817} }"
+ },
+ "Improving crop type mapping by integrating LSTM with temporal random masking and pixel-set spatial information.md": {
+  "title": "Improving crop type mapping by integrating LSTM with temporal random masking and pixel-set spatial information",
+  "doi": "10.1016/j.isprsjprs.2024.10.013",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "zhang2024improving",
+  "source": "crossref",
+  "bibtex": "@article{Zhang_2024, title={Improving crop type mapping by integrating LSTM with temporal random masking and pixel-set spatial information}, volume={218}, ISSN={0924-2716}, url={http://dx.doi.org/10.1016/j.isprsjprs.2024.10.013}, DOI={10.1016/j.isprsjprs.2024.10.013}, journal={ISPRS Journal of Photogrammetry and Remote Sensing}, publisher={Elsevier BV}, author={Zhang, Xinyu and Cai, Zhiwen and Hu, Qiong and Yang, Jingya and Wei, Haodong and You, Liangzhi and Xu, Baodong}, year={2024}, month=Dec, pages={87\u2013101} }"
+ },
+ "Investigation of the spatio-temporal transferability of large-scale randomforest crop classification models and potential influencing factors.md": {
+  "title": "Investigation of the spatio-temporal transferability of large-scale random forest crop classification models and potential influencing factors",
+  "doi": "10.1080/17538947.2025.2563211",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "xie2025",
+  "source": "crossref",
+  "bibtex": "@article{Xie_2025, title={Investigation of the spatio-temporal transferability of large-scale random forest crop classification models and potential influencing factors}, volume={18}, ISSN={1753-8955}, url={http://dx.doi.org/10.1080/17538947.2025.2563211}, DOI={10.1080/17538947.2025.2563211}, number={2}, journal={International Journal of Digital Earth}, publisher={Informa UK Limited}, author={Xie, Shuai and Zhang, Naijie and Liu, Liangyun and Sun, Lin}, year={2025}, month=Sept }"
+ },
+ "Leakage and the reproducibility crisis in machine-learning-based science.md": {
+  "title": "Leakage and the Reproducibility Crisis in Machine-Learning-Based Science",
+  "doi": "10.1016/j.patter.2023.100804",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "kapoor2023leakage",
+  "source": "crossref",
+  "bibtex": "@article{Kapoor_2023, title={Leakage and the reproducibility crisis in machine-learning-based science}, volume={4}, ISSN={2666-3899}, url={http://dx.doi.org/10.1016/j.patter.2023.100804}, DOI={10.1016/j.patter.2023.100804}, number={9}, journal={Patterns}, publisher={Elsevier BV}, author={Kapoor, Sayash and Narayanan, Arvind}, year={2023}, month=Sept, pages={100804} }"
+ },
+ "Learning the variations in annual spectral-temporal metrics to enhance the transferability of regression models for land cover fraction monitoring.md": {
+  "title": "Learning the variations in annual spectral-temporal metrics to enhance the transferability of regression models for land cover fraction monitoring",
+  "doi": "10.1016/j.rse.2024.114206",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "pham2024fractions",
+  "source": "crossref",
+  "bibtex": "@article{Pham_2024, title={Learning the variations in annual spectral-temporal metrics to enhance the transferability of regression models for land cover fraction monitoring}, volume={308}, ISSN={0034-4257}, url={http://dx.doi.org/10.1016/j.rse.2024.114206}, DOI={10.1016/j.rse.2024.114206}, journal={Remote Sensing of Environment}, publisher={Elsevier BV}, author={Pham, Vu-Dong and Thiel, Fabian and Frantz, David and Okujeni, Akpona and Schug, Franz and van der Linden, Sebastian}, year={2024}, month=July, pages={114206} }"
+ },
+ "Linearly interpolating missing values in time series helps little for land cover classification using recurrent or attention networks.md": {
+  "title": "Linearly interpolating missing values in time series helps little for land cover classification using recurrent or attention networks",
+  "doi": "10.1016/j.isprsjprs.2024.04.021",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "che2024linearly",
+  "source": "crossref",
+  "bibtex": "@article{Che_2024, title={Linearly interpolating missing values in time series helps little for land cover classification using recurrent or attention networks}, volume={212}, ISSN={0924-2716}, url={http://dx.doi.org/10.1016/j.isprsjprs.2024.04.021}, DOI={10.1016/j.isprsjprs.2024.04.021}, journal={ISPRS Journal of Photogrammetry and Remote Sensing}, publisher={Elsevier BV}, author={Che, Xianghong and Zhang, Hankui K. and Li, Zhongbin B. and Wang, Yong and Sun, Qing and Luo, Dong and Wang, Hao}, year={2024}, month=June, pages={73\u201395} }"
+ },
+ "Lite Learning Efficient Crop Classification in Tanzania Using Feature Extraction With Machine Learning and Crowd Sourcing.md": {
+  "title": "Lite Learning: Efficient Crop Classification in Tanzania Using Feature Extraction With Machine Learning and Crowd Sourcing",
+  "doi": "10.1109/JSTARS.2026.3708028",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "mann2023",
+  "source": "crossref",
+  "bibtex": "@article{Mann_2026, title={Lite Learning: Efficient Crop Classification in Tanzania Using Feature Extraction With Machine Learning and Crowd Sourcing}, volume={19}, ISSN={2151-1535}, url={http://dx.doi.org/10.1109/JSTARS.2026.3708028}, DOI={10.1109/jstars.2026.3708028}, journal={IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Mann, Michael L. and Colson, Lisa and Nealon, Rory and Engstrom, Ryan and Nakacwa, Stellamaris}, year={2026}, pages={24506\u201324519} }"
+ },
+ "Machine learning-based global maps of ecological variables and the challenge of assessing them.md": {
+  "title": "Machine learning-based global maps of ecological variables and the challenge of assessing them",
+  "doi": "10.1038/s41467-022-29838-9",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "meyer2022global",
+  "source": "crossref",
+  "bibtex": "@article{Meyer_2022, title={Machine learning-based global maps of ecological variables and the challenge of assessing them}, volume={13}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-022-29838-9}, DOI={10.1038/s41467-022-29838-9}, number={1}, journal={Nature Communications}, publisher={Springer Science and Business Media LLC}, author={Meyer, Hanna and Pebesma, Edzer}, year={2022}, month=Apr }"
+ },
+ "Mapping crops within the growing season across the United States.md": {
+  "title": "Mapping crops within the growing season across the United States",
+  "doi": "10.1016/j.rse.2020.112048",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "konduri2020mapping",
+  "source": "crossref",
+  "bibtex": "@article{Konduri_2020, title={Mapping crops within the growing season across the United States}, volume={251}, ISSN={0034-4257}, url={http://dx.doi.org/10.1016/j.rse.2020.112048}, DOI={10.1016/j.rse.2020.112048}, journal={Remote Sensing of Environment}, publisher={Elsevier BV}, author={Konduri, Venkata Shashank and Kumar, Jitendra and Hargrove, William W. and Hoffman, Forrest M. and Ganguly, Auroop R.}, year={2020}, month=Dec, pages={112048} }"
+ },
+ "MiniRocket: A Very Fast (Almost) Deterministic Transform for Time Series Classification.md": {
+  "title": "MiniRocket: A Very Fast (Almost) Deterministic Transform for Time Series Classification",
+  "doi": "10.1145/3447548.3467231",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "minirocket2021",
+  "source": "crossref",
+  "bibtex": "@inproceedings{Dempster_2021, series={KDD \u201921}, title={MiniRocket: A Very Fast (Almost) Deterministic Transform for Time Series Classification}, url={http://dx.doi.org/10.1145/3447548.3467231}, DOI={10.1145/3447548.3467231}, booktitle={Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery &amp; Data Mining}, publisher={ACM}, author={Dempster, Angus and Schmidt, Daniel F. and Webb, Geoffrey I.}, year={2021}, month=Aug, pages={248\u2013257}, collection={KDD \u201921} }"
+ },
+ "Multi-Modal Temporal Attention Models.md": {
+  "title": "Multi-Modal Temporal Attention Models for Crop Mapping from Satellite Time Series",
+  "doi": "10.1016/j.isprsjprs.2022.03.012",
+  "arxiv": "2112.07558",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "saintefaregarnot2022multi",
+  "source": "crossref",
+  "bibtex": "@article{Sainte_Fare_Garnot_2022, title={Multi-modal temporal attention models for crop mapping from satellite time series}, volume={187}, ISSN={0924-2716}, url={http://dx.doi.org/10.1016/j.isprsjprs.2022.03.012}, DOI={10.1016/j.isprsjprs.2022.03.012}, journal={ISPRS Journal of Photogrammetry and Remote Sensing}, publisher={Elsevier BV}, author={Sainte Fare Garnot, Vivien and Landrieu, Loic and Chehata, Nesrine}, year={2022}, month=May, pages={294\u2013305} }"
+ },
+ "Multi-Temporal Land Cover Classification with Sequential Recurrent Encoders.md": {
+  "title": "Multi-Temporal Land Cover Classification with Sequential Recurrent Encoders",
+  "doi": "10.3390/ijgi7040129",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "russwurm2018",
+  "source": "crossref",
+  "bibtex": "@article{Ru_wurm_2018, title={Multi-Temporal Land Cover Classification with Sequential Recurrent Encoders}, volume={7}, ISSN={2220-9964}, url={http://dx.doi.org/10.3390/ijgi7040129}, DOI={10.3390/ijgi7040129}, number={4}, journal={ISPRS International Journal of Geo-Information}, publisher={MDPI AG}, author={Ru\u00dfwurm, Marc and K\u00f6rner, Marco}, year={2018}, month=Mar, pages={129} }"
+ },
+ "Multimodal Deep Learning Based Crop Classification Using Multispectral and Multitemporal Satellite Imagery.md": {
+  "title": "Multimodal Deep Learning Based Crop Classification Using Multispectral and Multitemporal Satellite Imagery",
+  "doi": "10.1145/3394486.3403375",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "gadiraju2020multimodal",
+  "source": "crossref",
+  "bibtex": "@inproceedings{Gadiraju_2020, series={KDD \u201920}, title={Multimodal Deep Learning Based Crop Classification Using Multispectral and Multitemporal Satellite Imagery}, url={http://dx.doi.org/10.1145/3394486.3403375}, DOI={10.1145/3394486.3403375}, booktitle={Proceedings of the 26th ACM SIGKDD International Conference on Knowledge Discovery &amp; Data Mining}, publisher={ACM}, author={Gadiraju, Krishna Karthik and Ramachandra, Bharathkumar and Chen, Zexi and Vatsavai, Ranga Raju}, year={2020}, month=Aug, pages={3234\u20133242}, collection={KDD \u201920} }"
+ },
+ "Object-based crop identification using multiple vegetation indices, textural features and crop phenology.md": {
+  "title": "Object-based crop identification using multiple vegetation indices, textural features and crop phenology",
+  "doi": "10.1016/j.rse.2011.01.009",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "penabarragan2011",
+  "source": "crossref",
+  "bibtex": "@article{Pe_a_Barrag_n_2011, title={Object-based crop identification using multiple vegetation indices, textural features and crop phenology}, volume={115}, ISSN={0034-4257}, url={http://dx.doi.org/10.1016/j.rse.2011.01.009}, DOI={10.1016/j.rse.2011.01.009}, number={6}, journal={Remote Sensing of Environment}, publisher={Elsevier BV}, author={Pe\u00f1a-Barrag\u00e1n, Jos\u00e9 M. and Ngugi, Moffatt K. and Plant, Richard E. and Six, Johan}, year={2011}, month=June, pages={1301\u20131316} }"
+ },
+ "Object-based crop identification using multiple vegetation indices, textural features.md": {
+  "title": "Object-based crop identification using multiple vegetation indices, textural features and crop phenology",
+  "doi": "10.1016/j.rse.2011.01.009",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "penabarragan2011",
+  "source": "crossref",
+  "bibtex": "@article{Pe_a_Barrag_n_2011, title={Object-based crop identification using multiple vegetation indices, textural features and crop phenology}, volume={115}, ISSN={0034-4257}, url={http://dx.doi.org/10.1016/j.rse.2011.01.009}, DOI={10.1016/j.rse.2011.01.009}, number={6}, journal={Remote Sensing of Environment}, publisher={Elsevier BV}, author={Pe\u00f1a-Barrag\u00e1n, Jos\u00e9 M. and Ngugi, Moffatt K. and Plant, Richard E. and Six, Johan}, year={2011}, month=June, pages={1301\u20131316} }"
+ },
+ "Optimal Sample Size and Composition for Crop Classification with Sen2-Agri\u2019s Random Forest Classifier.md": {
+  "title": "Optimal Sample Size and Composition for Crop Classification with Sen2-Agri's Random Forest Classifier",
+  "doi": "10.3390/rs15030608",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "schulthess2023optimal",
+  "source": "crossref",
+  "bibtex": "@article{Schulthess_2023, title={Optimal Sample Size and Composition for Crop Classification with Sen2-Agri\u2019s Random Forest Classifier}, volume={15}, ISSN={2072-4292}, url={http://dx.doi.org/10.3390/rs15030608}, DOI={10.3390/rs15030608}, number={3}, journal={Remote Sensing}, publisher={MDPI AG}, author={Schulthess, Urs and Rodrigues, Francelino and Taymans, Matthieu and Bellemans, Nicolas and Bontemps, Sophie and Ortiz-Monasterio, Ivan and G\u00e9rard, Bruno and Defourny, Pierre}, year={2023}, month=Jan, pages={608} }"
+ },
+ "Panoptic Segmentation of Satellite Image Time Series with Convolutional Temporal Attention Networks.md": {
+  "title": "Panoptic Segmentation of Satellite Image Time Series with Convolutional Temporal Attention Networks",
+  "doi": "10.1109/ICCV48922.2021.00483",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "garnot2021utae",
+  "source": "crossref",
+  "bibtex": "@inproceedings{Fare_Garnot_2021, title={Panoptic Segmentation of Satellite Image Time Series with Convolutional Temporal Attention Networks}, url={http://dx.doi.org/10.1109/ICCV48922.2021.00483}, DOI={10.1109/iccv48922.2021.00483}, booktitle={2021 IEEE/CVF International Conference on Computer Vision (ICCV)}, publisher={IEEE}, author={Fare Garnot, Vivien Sainte and Landrieu, Loic}, year={2021}, month=Oct, pages={4852\u20134861} }"
+ },
+ "Phenological normalization can improve in-season classification of maize.md": {
+  "title": "Phenological normalization can improve in-season classification of maize and soybean: A case study in the central US Corn Belt",
+  "doi": "10.1016/j.srs.2022.100059",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "kerner2022phenological",
+  "source": "crossref",
+  "bibtex": "@article{Kerner_2022, title={Phenological normalization can improve in-season classification of maize and soybean: A case study in the central US Corn Belt}, volume={6}, ISSN={2666-0172}, url={http://dx.doi.org/10.1016/j.srs.2022.100059}, DOI={10.1016/j.srs.2022.100059}, journal={Science of Remote Sensing}, publisher={Elsevier BV}, author={Kerner, Hannah R. and Sahajpal, Ritvik and Pai, Dhruv B. and Skakun, Sergii and Puricelli, Estefania and Hosseini, Mehdi and Meyer, Seth and Becker-Reshef, Inbal}, year={2022}, month=Dec, pages={100059} }"
+ },
+ "Predicting high-magnitude, low-frequency crop losses using machine learning: an application to cereal crops in Ethiopia.md": {
+  "title": "Predicting high-magnitude, low-frequency crop losses using machine learning: an application to cereal crops in Ethiopia",
+  "doi": "10.1007/s10584-019-02432-7",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "mann2019predicting",
+  "source": "crossref",
+  "bibtex": "@article{Mann_2019, title={Predicting high-magnitude, low-frequency crop losses using machine learning: an application to cereal crops in Ethiopia}, volume={154}, ISSN={1573-1480}, url={http://dx.doi.org/10.1007/s10584-019-02432-7}, DOI={10.1007/s10584-019-02432-7}, number={1-2}, journal={Climatic Change}, publisher={Springer Science and Business Media LLC}, author={Mann, Michael L. and Warner, James M. and Malik, Arun S.}, year={2019}, month=Apr, pages={211\u2013227} }"
+ },
+ "Predicting into unknown space Estimating the area of applicability of spatial prediction models.md": {
+  "title": "Predicting into unknown space? Estimating the area of applicability of spatial prediction models",
+  "doi": "10.1111/2041-210X.13650",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "meyer2021predicting",
+  "source": "crossref",
+  "bibtex": "@article{Meyer_2021, title={Predicting into unknown space? Estimating the area of applicability of spatial prediction models}, volume={12}, ISSN={2041-210X}, url={http://dx.doi.org/10.1111/2041-210X.13650}, DOI={10.1111/2041-210x.13650}, number={9}, journal={Methods in Ecology and Evolution}, publisher={Wiley}, author={Meyer, Hanna and Pebesma, Edzer}, year={2021}, month=July, pages={1620\u20131633} }"
+ },
+ "Presto lightweight pretrained transformers for remote sensing timeseries.md": {
+  "title": "Lightweight, Pre-trained Transformers for Remote Sensing Timeseries (Presto)",
+  "doi": null,
+  "arxiv": "2304.14065",
+  "status": "verified",
+  "overlap": 0.88,
+  "key": "tseng2023lightweight",
+  "source": "arxiv",
+  "bibtex": "@misc{x,\n  title = {Lightweight, Pre-trained Transformers for Remote Sensing Timeseries},\n  author = {Gabriel Tseng and Ruben Cartuyvels and Ivan Zvonkov and Mirali Purohit and David Rolnick and Hannah Kerner},\n  year = {2023},\n  eprint = {2304.14065},\n  archivePrefix = {arXiv},\n}"
+ },
+ "Random forest in remote sensing: A review of applications and future.md": {
+  "title": "Random forest in remote sensing: A review of applications and future directions",
+  "doi": "10.1016/j.isprsjprs.2016.01.011",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "belgiu2016",
+  "source": "crossref",
+  "bibtex": "@article{Belgiu_2016, title={Random forest in remote sensing: A review of applications and future directions}, volume={114}, ISSN={0924-2716}, url={http://dx.doi.org/10.1016/j.isprsjprs.2016.01.011}, DOI={10.1016/j.isprsjprs.2016.01.011}, journal={ISPRS Journal of Photogrammetry and Remote Sensing}, publisher={Elsevier BV}, author={Belgiu, Mariana and Dr\u0103gu\u0163, Lucian}, year={2016}, month=Apr, pages={24\u201331} }"
+ },
+ "Remotely Sensed High-Resolution Global Cloud Dynamics for Predicting Ecosystem and Biodiversity Distributions.md": {
+  "title": "Remotely Sensed High-Resolution Global Cloud Dynamics for Predicting Ecosystem and Biodiversity Distributions",
+  "doi": "10.1371/journal.pbio.1002415",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "wilson2016cloud",
+  "source": "crossref",
+  "bibtex": "@article{Wilson_2016, title={Remotely Sensed High-Resolution Global Cloud Dynamics for Predicting Ecosystem and Biodiversity Distributions}, volume={14}, ISSN={1545-7885}, url={http://dx.doi.org/10.1371/journal.pbio.1002415}, DOI={10.1371/journal.pbio.1002415}, number={3}, journal={PLOS Biology}, publisher={Public Library of Science (PLoS)}, author={Wilson, Adam M. and Jetz, Walter}, editor={Loreau, Michel}, year={2016}, month=Mar, pages={e1002415} }"
+ },
+ "Satellite Imagery Analysis for Crop Type Segmentation Using U-Net Architecture.md": {
+  "title": "Satellite Imagery Analysis for Crop Type Segmentation Using U-Net Architecture",
+  "doi": "10.1016/j.procs.2024.04.322",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "ayushi2024satellite",
+  "source": "crossref",
+  "bibtex": "@article{Ayushi_2024, title={Satellite Imagery Analysis for Crop Type Segmentation Using U-Net Architecture}, volume={235}, ISSN={1877-0509}, url={http://dx.doi.org/10.1016/j.procs.2024.04.322}, DOI={10.1016/j.procs.2024.04.322}, journal={Procedia Computer Science}, publisher={Elsevier BV}, author={Ayushi and Buttar, Preetpal Kaur}, year={2024}, pages={3418\u20133427} }"
+ },
+ "Selecting Relevant Features for Random Forest-Based Crop Type.md": {
+  "title": "Selecting Relevant Features for Random Forest-Based Crop Type Classifications by Spatial Assessments of Backward Feature Reduction",
+  "doi": "10.1007/s41064-024-00329-4",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "mahmood2025selecting",
+  "source": "crossref",
+  "bibtex": "@article{Mahmood_2025, title={Selecting Relevant Features for Random Forest-Based Crop Type Classifications by Spatial Assessments of Backward Feature Reduction}, volume={93}, ISSN={2512-2819}, url={http://dx.doi.org/10.1007/s41064-024-00329-4}, DOI={10.1007/s41064-024-00329-4}, number={2}, journal={PFG \u2013 Journal of Photogrammetry, Remote Sensing and Geoinformation Science}, publisher={Springer Science and Business Media LLC}, author={Mahmood, Talha and Usman, Muhammad and Conrad, Christopher}, year={2025}, month=Jan, pages={173\u2013196} }"
+ },
+ "Self-Supervised Pretraining of Transformers for Satellite Image Time Series Classification.md": {
+  "title": "Self-Supervised Pretraining of Transformers for Satellite Image Time Series Classification",
+  "doi": "10.1109/JSTARS.2020.3036602",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "yuan2021sitsbert",
+  "source": "crossref",
+  "bibtex": "@article{Yuan_2021, title={Self-Supervised Pretraining of Transformers for Satellite Image Time Series Classification}, volume={14}, ISSN={2151-1535}, url={http://dx.doi.org/10.1109/JSTARS.2020.3036602}, DOI={10.1109/jstars.2020.3036602}, journal={IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Yuan, Yuan and Lin, Lei}, year={2021}, pages={474\u2013487} }"
+ },
+ "Self-attention for raw optical Satellite Time Series Classification.md": {
+  "title": "Self-attention for raw optical Satellite Time Series Classification",
+  "doi": "10.1016/j.isprsjprs.2020.06.006",
+  "arxiv": "1910.10536",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "russwurm2020",
+  "source": "crossref",
+  "bibtex": "@article{Ru_wurm_2020, title={Self-attention for raw optical Satellite Time Series Classification}, volume={169}, ISSN={0924-2716}, url={http://dx.doi.org/10.1016/j.isprsjprs.2020.06.006}, DOI={10.1016/j.isprsjprs.2020.06.006}, journal={ISPRS Journal of Photogrammetry and Remote Sensing}, publisher={Elsevier BV}, author={Ru\u00dfwurm, Marc and K\u00f6rner, Marco}, year={2020}, month=Nov, pages={421\u2013435} }"
+ },
+ "Smallholder maize area and yield mapping at national scales with Google Earth Engine.md": {
+  "title": "Smallholder Maize Area and Yield Mapping at National Scales with Google Earth Engine",
+  "doi": "10.1016/j.rse.2019.04.016",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "jin2019",
+  "source": "crossref",
+  "bibtex": "@article{Jin_2019, title={Smallholder maize area and yield mapping at national scales with Google Earth Engine}, volume={228}, ISSN={0034-4257}, url={http://dx.doi.org/10.1016/j.rse.2019.04.016}, DOI={10.1016/j.rse.2019.04.016}, journal={Remote Sensing of Environment}, publisher={Elsevier BV}, author={Jin, Zhenong and Azzari, George and You, Calum and Di Tommaso, Stefania and Aston, Stephen and Burke, Marshall and Lobell, David B.}, year={2019}, month=July, pages={115\u2013128} }"
+ },
+ "Spatial validation reveals poor predictive performance of large-scale ecological mapping models.md": {
+  "title": "Spatial validation reveals poor predictive performance of large-scale ecological mapping models",
+  "doi": "10.1038/s41467-020-18321-y",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "ploton2020spatial",
+  "source": "crossref",
+  "bibtex": "@article{Ploton_2020, title={Spatial validation reveals poor predictive performance of large-scale ecological mapping models}, volume={11}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-020-18321-y}, DOI={10.1038/s41467-020-18321-y}, number={1}, journal={Nature Communications}, publisher={Springer Science and Business Media LLC}, author={Ploton, Pierre and Mortier, Fr\u00e9d\u00e9ric and R\u00e9jou-M\u00e9chain, Maxime and Barbier, Nicolas and Picard, Nicolas and Rossi, Vivien and Dormann, Carsten and Cornu, Guillaume and Viennois, Ga\u00eblle and Bayol, Nicolas and Lyapustin, Alexei and Gourlet-Fleury, Sylvie and P\u00e9lissier, Rapha\u00ebl}, year={2020}, month=Sept }"
+ },
+ "TABULAR DATA: DEEP LEARNING IS NOT ALL YOU NEED.md": {
+  "title": "Tabular Data: Deep Learning Is Not All You Need",
+  "doi": "10.1016/j.inffus.2021.11.011",
+  "arxiv": "2106.03253",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "shwartzziv2022tabular",
+  "source": "crossref",
+  "bibtex": "@article{Shwartz_Ziv_2022, title={Tabular data: Deep learning is not all you need}, volume={81}, ISSN={1566-2535}, url={http://dx.doi.org/10.1016/j.inffus.2021.11.011}, DOI={10.1016/j.inffus.2021.11.011}, journal={Information Fusion}, publisher={Elsevier BV}, author={Shwartz-Ziv, Ravid and Armon, Amitai}, year={2022}, month=May, pages={84\u201390} }"
+ },
+ "Temporal Convolutional Neural Network for the Classification of Satellite Image Time Series.md": {
+  "title": "Temporal Convolutional Neural Network for the Classification of Satellite Image Time Series",
+  "doi": "10.3390/rs11050523",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "tempcnn2019",
+  "source": "crossref",
+  "bibtex": "@article{Pelletier_2019, title={Temporal Convolutional Neural Network for the Classification of Satellite Image Time Series}, volume={11}, ISSN={2072-4292}, url={http://dx.doi.org/10.3390/rs11050523}, DOI={10.3390/rs11050523}, number={5}, journal={Remote Sensing}, publisher={MDPI AG}, author={Pelletier, Charlotte and Webb, Geoffrey and Petitjean, Fran\u00e7ois}, year={2019}, month=Mar, pages={523} }"
+ },
+ "Temporally transferable crop mapping with temporal encoding and deep learning augmentations.md": {
+  "title": "Temporally transferable crop mapping with temporal encoding and deep learning augmentations",
+  "doi": "10.1016/j.jag.2024.103867",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "pham2024temporal",
+  "source": "crossref",
+  "bibtex": "@article{Pham_2024, title={Temporally transferable crop mapping with temporal encoding and deep learning augmentations}, volume={129}, ISSN={1569-8432}, url={http://dx.doi.org/10.1016/j.jag.2024.103867}, DOI={10.1016/j.jag.2024.103867}, journal={International Journal of Applied Earth Observation and Geoinformation}, publisher={Elsevier BV}, author={Pham, Vu-Dong and Tetteh, Gideon and Thiel, Fabian and Erasmi, Stefan and Schwieder, Marcel and Frantz, David and van der Linden, Sebastian}, year={2024}, month=May, pages={103867} }"
+ },
+ "TimeMatch: Unsupervised cross-region adaptation by temporal shift estimation.md": {
+  "title": "TimeMatch: Unsupervised cross-region adaptation by temporal shift estimation",
+  "doi": "10.1016/j.isprsjprs.2022.04.018",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "nyborg2022timematch",
+  "source": "crossref",
+  "bibtex": "@article{Nyborg_2022, title={TimeMatch: Unsupervised cross-region adaptation by temporal shift estimation}, volume={188}, ISSN={0924-2716}, url={http://dx.doi.org/10.1016/j.isprsjprs.2022.04.018}, DOI={10.1016/j.isprsjprs.2022.04.018}, journal={ISPRS Journal of Photogrammetry and Remote Sensing}, publisher={Elsevier BV}, author={Nyborg, Joachim and Pelletier, Charlotte and Lef\u00e8vre, S\u00e9bastien and Assent, Ira}, year={2022}, month=June, pages={301\u2013313} }"
+ },
+ "TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis.md": {
+  "title": "TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis",
+  "doi": null,
+  "arxiv": "2210.02186",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "wu2022timesnet",
+  "source": "arxiv",
+  "bibtex": "@misc{x,\n  title = {TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis},\n  author = {Haixu Wu and Tengge Hu and Yong Liu and Hang Zhou and Jianmin Wang and Mingsheng Long},\n  year = {2022},\n  eprint = {2210.02186},\n  archivePrefix = {arXiv},\n}"
+ },
+ "Towards weeds identification assistance through transfer learning.md": {
+  "title": "Towards weeds identification assistance through transfer learning",
+  "doi": "10.1016/j.compag.2020.105306",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "espejogarcia2020towards",
+  "source": "crossref",
+  "bibtex": "@article{Espejo_Garcia_2020, title={Towards weeds identification assistance through transfer learning}, volume={171}, ISSN={0168-1699}, url={http://dx.doi.org/10.1016/j.compag.2020.105306}, DOI={10.1016/j.compag.2020.105306}, journal={Computers and Electronics in Agriculture}, publisher={Elsevier BV}, author={Espejo-Garcia, Borja and Mylonas, Nikos and Athanasakos, Loukas and Fountas, Spyros and Vasilakoglou, Ioannis}, year={2020}, month=Apr, pages={105306} }"
+ },
+ "Transfer Learning for CrossRegional Crop Mapping.md": {
+  "title": "Transfer Learning for Cross-Regional Crop Mapping",
+  "doi": "10.15292/geodetski-vestnik.2026.02.268-288",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "pandzic2026transfer",
+  "source": "crossref",
+  "bibtex": "@article{Pand_i__2026, title={Transfer Learning for Cross-Regional Crop Mapping}, volume={70}, ISSN={0351-0271}, url={http://dx.doi.org/10.15292/geodetski-vestnik.2026.02.268-288}, DOI={10.15292/geodetski-vestnik.2026.02.268-288}, number={02}, journal={Geodetski vestnik}, publisher={University of Ljubljana}, author={Pand\u017ei\u0107, Milo\u0161 and Pavlovi\u0107, Dejan and Marko, Oskar and Kilibarda, Milan}, year={2026}, pages={268\u2013288} }"
+ },
+ "Transfer learning in environmental remote sensing.md": {
+  "title": "Transfer learning in environmental remote sensing",
+  "doi": "10.1016/j.rse.2023.113924",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "ma2024",
+  "source": "crossref",
+  "bibtex": "@article{Ma_2024, title={Transfer learning in environmental remote sensing}, volume={301}, ISSN={0034-4257}, url={http://dx.doi.org/10.1016/j.rse.2023.113924}, DOI={10.1016/j.rse.2023.113924}, journal={Remote Sensing of Environment}, publisher={Elsevier BV}, author={Ma, Yuchi and Chen, Shuo and Ermon, Stefano and Lobell, David B.}, year={2024}, month=Feb, pages={113924} }"
+ },
+ "Transferability of Machine Learning Models for Crop Classification in Remote Sensing Imagery Using a New Test Methodology.md": {
+  "title": "Transferability of Machine Learning Models for Crop Classification in Remote Sensing Imagery Using a New Test Methodology: A Study on Phenological, Temporal, and Spatial Influences",
+  "doi": "10.3390/rs16091493",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "hoppe2024",
+  "source": "crossref",
+  "bibtex": "@article{Hoppe_2024, title={Transferability of Machine Learning Models for Crop Classification in Remote Sensing Imagery Using a New Test Methodology: A Study on Phenological, Temporal, and Spatial Influences}, volume={16}, ISSN={2072-4292}, url={http://dx.doi.org/10.3390/rs16091493}, DOI={10.3390/rs16091493}, number={9}, journal={Remote Sensing}, publisher={MDPI AG}, author={Hoppe, Hauke and Dietrich, Peter and Marzahn, Philip and Wei\u00df, Thomas and Nitzsche, Christian and Freiherr von Lukas, Uwe and Wengerek, Thomas and Borg, Erik}, year={2024}, month=Apr, pages={1493} }"
+ },
+ "Unsupervised Cross-Regional and Cross-Year Adaptation by Climate Indicator Discrepancy.md": {
+  "title": "Unsupervised Cross-Regional and Cross-Year Adaptation by Climate Indicator Discrepancy for Crop Classification",
+  "doi": "10.34133/remotesensing.0439",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "wang2025climate",
+  "source": "crossref",
+  "bibtex": "@article{Wang_2025, title={Unsupervised Cross-Regional and Cross-Year Adaptation by Climate Indicator Discrepancy for Crop Classification}, volume={5}, ISSN={2694-1589}, url={http://dx.doi.org/10.34133/remotesensing.0439}, DOI={10.34133/remotesensing.0439}, journal={Journal of Remote Sensing}, publisher={American Association for the Advancement of Science (AAAS)}, author={Wang, Hengbin and Yao, Yu and Liu, Junyi and Zhang, Xindan and Zhao, Yuanyuan and Li, Shaoming and Liu, Zhe and Zhang, Xiaodong and Zeng, Yelu}, year={2025}, month=Jan }"
+ },
+ "Why Not to Use Zero Imputation? Correcting Sparsity Bias in Training Neural Networks.md": {
+  "title": "Why Not to Use Zero Imputation? Correcting Sparsity Bias in Training Neural Networks",
+  "doi": null,
+  "arxiv": "1906.00150",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "yi2019why",
+  "source": "arxiv",
+  "bibtex": "@misc{x,\n  title = {Why Not to Use Zero Imputation? Correcting Sparsity Bias in Training Neural Networks},\n  author = {Joonyoung Yi and Juhyuk Lee and Kwang Joon Kim and Sung Ju Hwang and Eunho Yang},\n  year = {2019},\n  eprint = {1906.00150},\n  archivePrefix = {arXiv},\n}"
+ },
+ "WorldCereal a dynamic open-source system for global-scale, seasonal, and reproducible crop and irrigation mapping.md": {
+  "title": "WorldCereal: a dynamic open-source system for global-scale, seasonal, and reproducible crop and irrigation mapping",
+  "doi": "10.5194/essd-15-5491-2023",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "vantricht2023worldcereal",
+  "source": "crossref",
+  "bibtex": "@article{Van_Tricht_2023, title={WorldCereal: a dynamic open-source system for global-scale, seasonal, and reproducible crop and irrigation mapping}, volume={15}, ISSN={1866-3516}, url={http://dx.doi.org/10.5194/essd-15-5491-2023}, DOI={10.5194/essd-15-5491-2023}, number={12}, journal={Earth System Science Data}, publisher={Copernicus GmbH}, author={Van Tricht, Kristof and Degerickx, Jeroen and Gilliams, Sven and Zanaga, Daniele and Battude, Marjorie and Grosu, Alex and Brombacher, Joost and Lesiv, Myroslava and Bayas, Juan Carlos Laso and Karanam, Santosh and Fritz, Steffen and Becker-Reshef, Inbal and Franch, Bel\u00e9n and Moll\u00e0-Bononad, Bertran and Boogaard, Hendrik and Pratihast, Arun Kumar and Koetz, Benjamin and Szantoi, Zoltan}, year={2023}, month=Dec, pages={5491\u20135515} }"
+ },
+ "ball2017_DL_RemoteSensing_survey.md": {
+  "title": "A Comprehensive Survey of Deep Learning in Remote Sensing: Theories, Tools and Challenges for the Community",
+  "doi": "10.1117/1.JRS.11.042609",
+  "arxiv": "1709.00308",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "ball2017comprehensive",
+  "source": "crossref",
+  "bibtex": "@article{Ball_2017, title={Comprehensive survey of deep learning in remote sensing: theories, tools, and challenges for the community}, volume={11}, ISSN={1931-3195}, url={http://dx.doi.org/10.1117/1.JRS.11.042609}, DOI={10.1117/1.jrs.11.042609}, number={04}, journal={Journal of Applied Remote Sensing}, publisher={SPIE-Intl Soc Optical Eng}, author={Ball, John E. and Anderson, Derek T. and Chan, Chee Seng}, year={2017}, month=Sept, pages={1\u201354} }"
+ },
+ "bandar2024_BiLSTM_TCN.md": {
+  "title": "Crop Classification with Attention Based BI-LSTM and Temporal Convolution Neural Network Combination for Remote Sensing Breizhcrop Time Series Data",
+  "doi": "10.53433/yyufbed.1335866",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "bandar2024attention",
+  "source": "crossref",
+  "bibtex": "@article{Bandar_2024, title={Crop Classification with Attention Based BI-LSTM and Temporal Convolution Neural Network Combination for Remote Sensing Breizhcrop Time Series Data}, volume={29}, ISSN={1300-5413}, url={http://dx.doi.org/10.53433/yyufbed.1335866}, DOI={10.53433/yyufbed.1335866}, number={1}, journal={Y\u00fcz\u00fcnc\u00fc Y\u0131l \u00dcniversitesi Fen Bilimleri Enstit\u00fcs\u00fc Dergisi}, publisher={Van Yuzuncu Yil University}, author={Bandar, Amer and Co\u015fkun\u00e7ay, Ahmet}, year={2024}, month=Apr, pages={173\u2013188} }"
+ },
+ "begue2020_RS_Africa_policy.md": {
+  "title": "Remote Sensing Products and Services in Support of Agricultural Public Policies in Africa: Overview and Challenges",
+  "doi": "10.3389/fsufs.2020.00058",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "begue2020",
+  "source": "crossref",
+  "bibtex": "@article{B_gu__2020, title={Remote Sensing Products and Services in Support of Agricultural Public Policies in Africa: Overview and Challenges}, volume={4}, ISSN={2571-581X}, url={http://dx.doi.org/10.3389/fsufs.2020.00058}, DOI={10.3389/fsufs.2020.00058}, journal={Frontiers in Sustainable Food Systems}, publisher={Frontiers Media SA}, author={B\u00e9gu\u00e9, Agn\u00e8s and Leroux, Louise and Soumar\u00e9, Mamy and Faure, Jean-Fran\u00e7ois and Diouf, Abdoul Aziz and Augusseau, Xavier and Tour\u00e9, Labaly and Tonneau, Jean-Philippe}, year={2020}, month=May }"
+ },
+ "breiman2001_RandomForests.md": {
+  "title": "Random Forests",
+  "doi": "10.1023/A:1010933404324",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "breiman2001",
+  "source": "crossref",
+  "bibtex": "@article{Breiman_2001, title={Random Forests}, volume={45}, ISSN={1573-0565}, url={http://dx.doi.org/10.1023/A:1010933404324}, DOI={10.1023/a:1010933404324}, number={1}, journal={Machine Learning}, publisher={Springer Science and Business Media LLC}, author={Breiman, Leo}, year={2001}, month=Oct, pages={5\u201332} }"
+ },
+ "cropformer2023_Wang.md": {
+  "title": "Cropformer: A new generalized deep learning classification approach for multi-scenario crop classification",
+  "doi": "10.3389/fpls.2023.1130659",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "cropformer2023",
+  "source": "crossref",
+  "bibtex": "@article{Wang_2023, title={Cropformer: A new generalized deep learning classification approach for multi-scenario crop classification}, volume={14}, ISSN={1664-462X}, url={http://dx.doi.org/10.3389/fpls.2023.1130659}, DOI={10.3389/fpls.2023.1130659}, journal={Frontiers in Plant Science}, publisher={Frontiers Media SA}, author={Wang, Hengbin and Chang, Wanqiu and Yao, Yu and Yao, Zhiying and Zhao, Yuanyuan and Li, Shaoming and Liu, Zhe and Zhang, Xiaodong}, year={2023}, month=Mar }"
+ },
+ "forests-14-01881.md": {
+  "title": "Land Cover Classification of Remote Sensing Images Based on Hierarchical Convolutional Recurrent Neural Network",
+  "doi": "10.3390/f14091881",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "fan2023land",
+  "source": "crossref",
+  "bibtex": "@article{Fan_2023, title={Land Cover Classification of Remote Sensing Images Based on Hierarchical Convolutional Recurrent Neural Network}, volume={14}, ISSN={1999-4907}, url={http://dx.doi.org/10.3390/f14091881}, DOI={10.3390/f14091881}, number={9}, journal={Forests}, publisher={MDPI AG}, author={Fan, Xiangsuo and Chen, Lin and Xu, Xinggui and Yan, Chuan and Fan, Jinlong and Li, Xuyang}, year={2023}, month=Sept, pages={1881} }"
+ },
+ "hohl2024_XAI_RemoteSensing.md": {
+  "title": "Recent Trends, Challenges, and Limitations of Explainable AI in Remote Sensing",
+  "doi": null,
+  "arxiv": null,
+  "status": "no-identifier",
+  "key": null
+ },
+ "ieee2017_Ienco_RNN.md": {
+  "title": "Land Cover Classification via Multitemporal Spatial Data by Deep Recurrent Neural Networks",
+  "doi": "10.1109/lgrs.2017.2728698",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "ieee2017",
+  "source": "crossref",
+  "bibtex": "@article{Ienco_2017, title={Land Cover Classification via Multitemporal Spatial Data by Deep Recurrent Neural Networks}, volume={14}, ISSN={1558-0571}, url={http://dx.doi.org/10.1109/lgrs.2017.2728698}, DOI={10.1109/lgrs.2017.2728698}, number={10}, journal={IEEE Geoscience and Remote Sensing Letters}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Ienco, Dino and Gaetano, Raffaele and Dupaquier, Claire and Maurel, Pierre}, year={2017}, month=Oct, pages={1685\u20131689} }"
+ },
+ "ke2017_LightGBM_NeurIPS.md": {
+  "title": "LightGBM: A Highly Efficient Gradient Boosting Decision Tree",
+  "doi": null,
+  "arxiv": null,
+  "status": "no-identifier",
+  "key": null
+ },
+ "ltae2020_Garnot_LTAE.md": {
+  "title": "Lightweight Temporal Self-Attention for Classifying Satellite Images Time Series",
+  "doi": "10.1007/978-3-030-65742-0_12",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "ltae2020",
+  "source": "crossref",
+  "bibtex": "@inbook{Garnot_2020, title={Lightweight Temporal Self-attention for\u00a0Classifying Satellite Images Time\u00a0Series}, ISBN={9783030657420}, ISSN={1611-3349}, url={http://dx.doi.org/10.1007/978-3-030-65742-0_12}, DOI={10.1007/978-3-030-65742-0_12}, booktitle={Advanced Analytics and Learning on Temporal Data}, publisher={Springer International Publishing}, author={Garnot, Vivien Sainte Fare and Landrieu, Loic}, year={2020}, pages={171\u2013181} }"
+ },
+ "rustowicz2019_CropType_Africa.md": {
+  "title": "Semantic Segmentation of Crop Type in Africa: A Novel Dataset and Analysis of Deep Learning Methods",
+  "doi": null,
+  "arxiv": null,
+  "status": "no-identifier",
+  "key": null
+ },
+ "saini2018_RF_SVM_Sentinel2.md": {
+  "title": "Crop Classification on Single Date Sentinel-2 Imagery Using Random Forest and Support Vector Machine",
+  "doi": "10.5194/isprs-archives-XLII-5-683-2018",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 0.92,
+  "key": "saini2018single",
+  "source": "crossref",
+  "bibtex": "@article{Saini_2018, title={CROP CLASSIFICATION ON SINGLE DATE SENTINEL-2 IMAGERY USING RANDOM FOREST AND SUPPOR VECTOR MACHINE}, volume={XLII-5}, ISSN={2194-9034}, url={http://dx.doi.org/10.5194/isprs-archives-XLII-5-683-2018}, DOI={10.5194/isprs-archives-xlii-5-683-2018}, journal={The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences}, publisher={Copernicus GmbH}, author={Saini, R. and Ghosh, S. K.}, year={2018}, month=Nov, pages={683\u2013688} }"
+ },
+ "tabnet_orig_Arik.md": {
+  "title": "TabNet: Attentive Interpretable Tabular Learning",
+  "doi": "10.1609/aaai.v35i8.16826",
+  "arxiv": "1908.07442",
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "tabnet_orig",
+  "source": "crossref",
+  "bibtex": "@article{Arik_2021, title={TabNet: Attentive Interpretable Tabular Learning}, volume={35}, ISSN={2159-5399}, url={http://dx.doi.org/10.1609/aaai.v35i8.16826}, DOI={10.1609/aaai.v35i8.16826}, number={8}, journal={Proceedings of the AAAI Conference on Artificial Intelligence}, publisher={Association for the Advancement of Artificial Intelligence (AAAI)}, author={Arik, Sercan \u00d6. and Pfister, Tomas}, year={2021}, month=May, pages={6679\u20136687} }"
+ },
+ "xgboost_chen2016.md": {
+  "title": "XGBoost: A Scalable Tree Boosting System",
+  "doi": "10.1145/2939672.2939785",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "chen2016",
+  "source": "crossref",
+  "bibtex": "@inproceedings{Chen_2016, series={KDD \u201916}, title={XGBoost: A Scalable Tree Boosting System}, url={http://dx.doi.org/10.1145/2939672.2939785}, DOI={10.1145/2939672.2939785}, booktitle={Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining}, publisher={ACM}, author={Chen, Tianqi and Guestrin, Carlos}, year={2016}, month=Aug, pages={785\u2013794}, collection={KDD \u201916} }"
+ },
+ "xr_fresh Automated Time Series Feature Extraction for Remote Sensing and Gridded Data.md": {
+  "title": "xr_fresh: Automated Time Series Feature Extraction for Remote Sensing and Gridded Data",
+  "doi": "10.21105/joss.09009",
+  "arxiv": null,
+  "status": "verified",
+  "overlap": 1.0,
+  "key": "mann2025",
+  "source": "crossref",
+  "bibtex": "@article{Mann_2025, title={xr_fresh: Automated Time Series Feature Extraction for Remote Sensing and Gridded Data}, volume={10}, ISSN={2475-9066}, url={http://dx.doi.org/10.21105/joss.09009}, DOI={10.21105/joss.09009}, number={115}, journal={Journal of Open Source Software}, publisher={The Open Journal}, author={Mann, Michael L.}, year={2025}, month=Nov, pages={9009} }"
+ }
+}

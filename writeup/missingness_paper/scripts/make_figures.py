@@ -46,6 +46,8 @@ MANIFEST = {
     "attribution_september.pdf": (f"{MISS}/attribution_september.pdf", "integrated gradients at September (attribution.py)"),
     # generated in place by scripts/make_graphical_abstract.py from allowlisted CSVs; hashed, not copied
     "graphical_abstract.pdf": (f"{LOCAL}/graphical_abstract.pdf", "generated from table1_filled.csv and rank_correlations.csv (make_graphical_abstract.py)"),
+    "rank_scatter.pdf": (f"{LOCAL}/rank_scatter.pdf", "generated from table1_filled.csv and rank_correlations.csv (make_rank_scatter.py)"),
+    "rank_scatter.png": (f"{LOCAL}/rank_scatter.png", "PNG of the same (make_rank_scatter.py)"),
     "graphical_abstract.png": (f"{LOCAL}/graphical_abstract.png", "PNG of the same (make_graphical_abstract.py)"),
 }
 

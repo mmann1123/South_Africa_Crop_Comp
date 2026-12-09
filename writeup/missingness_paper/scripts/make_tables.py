@@ -480,6 +480,74 @@ def stab_fill_sweep():
     num("ZeroCostXr", f(abs(cost.get(xr_key, np.nan)), 3))
 
 
+def tab_robust():
+    """Main-text table: the C1 lead and C2 in-region selection under every treatment (R-007 O-1, O-2, O-7)."""
+    d = S.load("c1c2_robust")
+    fb = S.load("f1_by_fill")
+    v = d.set_index(["treatment", "statistic"])
+    p = fb.pivot(index="model", columns="fill", values="f1m_all")
+    rho_med = {c: (1.0 if c == "train_median" else spearmanr(*p[[c, "train_median"]].dropna().T.values)[0])
+               for c in ["zero", "self_median", "train_mean", "train_median", "interp"] if c in p}
+    fc_ = S.load("fill_comparison")
+    rho_med["native"] = spearmanr(fc_["orig_f1m"], fc_["med_f1m"])[0]
+    inrange = ["self_median", "train_mean", "train_median", "interp"]
+    fills = ["zero"] + inrange
+    order = [("native", "native (each pipeline's rule)", "native"), ("zero", "zero, every model", "zero"),
+             ("self_median", "holdout median", "self_median"), ("train_mean", "training mean", "train_mean"),
+             ("train_median_27", "training median", "train_median"), ("interp", "interpolation", "interp"),
+             ("observed|native", "September-observed fields only", None)]
+
+    def g(t, s, c="estimate"):
+        return v.loc[(t, s), c]
+
+    rows = []
+    for t, lab, fc in order:
+        rows.append(" & ".join([
+            esc(lab), str(int(g(t, "lead_best", "n_models"))), str(int(g(t, "lead_best", "n_fields"))),
+            f(rho_med[fc], 2) if fc in rho_med else "--",
+            sg(g(t, "lead_best")) + " " + ci(g(t, "lead_best", "ci_lo"), g(t, "lead_best", "ci_hi")),
+            f(g(t, "regret_top3")), f(g(t, "regret_random")),
+            sg(g(t, "beat_random_top3")) + " " + ci(g(t, "beat_random_top3", "ci_lo"), g(t, "beat_random_top3", "ci_hi")),
+            f(g(t, "rho_all"), 2), esc(g(t, "lead_best", "inreg_top3_holdout_ranks"))]))
+    note = (r"Saved predictions re-scored with no retraining; field bootstrap ($B = 10{,}000$, seed 42), one set of resamples per row. "
+            r"\emph{Lead}: best dense pixel temporal network minus best tree, linear, TabNet or classical-ensemble model, both re-selected in every resample. "
+            r"\emph{Regret}: best holdout F1$_m$ minus that of the in-region top three (mean) or of a uniformly random model (expected); "
+            r"\emph{in-region gain} is random-pick regret minus top-three regret, so a positive value means in-region selection beats chance. "
+            r"In-region scores are held fixed. $\rho$: Spearman between in-region and holdout F1$_m$; $\rho_{\mathrm{med}}$: Spearman of the row's holdout "
+            r"ranking with the training-median ranking. The fill-sweep rows exclude the two patch CNNs (25 models), which belong to neither side of the lead. "
+            r"The native row re-runs each pipeline's own rule from the saved models (Table~\ref{tab:gap} reports the published files, which differ for some classical models and pixel TabNet). "
+            r"On September-observed fields no pipeline fills September, so the native and training-median rows coincide there. The training-median fill was "
+            r"chosen after the holdout scores were seen.")
+    table("tab_robust", ["c1c2_robust", "f1_by_fill", "fill_comparison"], "tab:robust",
+          r"The dense-network lead and in-region selection under every treatment of the missing month",
+          "lrrcccccrc",
+          r"\textbf{Treatment} & \textbf{Models} & \textbf{Fields} & $\rho_{\mathrm{med}}$ & \textbf{Lead (95\% CI)} & \textbf{Top-3 regret} & "
+          r"\textbf{Random regret} & \textbf{In-region gain (95\% CI)} & $\rho$ & \textbf{Top-3 ranks}",
+          rows, note, size=r"\scriptsize", star=True, resize=True)
+    lead = {t: g(t, "lead_best") for t in fills}
+    num("LeadFillMin", sg(min(lead.values())))
+    num("LeadFillMax", sg(max(lead.values())))
+    num("LeadFillLoMin", f(min(g(t, "lead_best", "ci_lo") for t in fills)))
+    num("LeadNative", sg(g("native", "lead_best")))
+    num("LeadNativeCI", ci(g("native", "lead_best", "ci_lo"), g("native", "lead_best", "ci_hi")))
+    num("LeadObserved", sg(g("observed|native", "lead_best")))
+    num("LeadObservedCI", ci(g("observed|native", "lead_best", "ci_lo"), g("observed|native", "lead_best", "ci_hi")))
+    num("ObservedFields", str(int(g("observed|native", "lead_best", "n_fields"))))
+    alltr = fills + ["native", "observed|native"]
+    num("BeatRandomTopThreeMin", sg(min(g(t, "beat_random_top3") for t in alltr)))
+    num("BeatRandomTopThreeMax", sg(max(g(t, "beat_random_top3") for t in alltr)))
+    num("BeatRandomTopThreeLoMin", f(min(g(t, "beat_random_top3", "ci_lo") for t in alltr)))
+    num("RegretTopThreeInRangeMin", f(min(g(t, "regret_top3") for t in inrange)))
+    num("RegretTopThreeInRangeMax", f(max(g(t, "regret_top3") for t in inrange)))
+    num("RegretRandomInRangeMin", f(min(g(t, "regret_random") for t in inrange)))
+    num("RegretTopThreeNative", f(g("native", "regret_top3")))
+    num("RegretTopThreeZero", f(g("zero", "regret_top3")))
+    num("SpearmanInregXrFreshFillMin", f(min(g(t, "rho_xr") for t in inrange), 2))
+    num("SpearmanInregXrFreshFillMax", f(max(g(t, "rho_xr") for t in inrange), 2))
+    num("SpearmanInregXrFreshZero", f(g("zero", "rho_xr"), 2))
+    num("SpearmanInregNativeRerun", f(g("native", "rho_all"), 2))
+
+
 def stab_step_deletion():
     d = S.load("step_deletion")
     lab = {"ltae": "L-TAE", "ltae_s": "L-TAE-S", "transformer": "Transformer", "ltae_md0.2": "L-TAE + month dropout",
@@ -977,7 +1045,7 @@ def write_numbers():
 
 
 ALL = [tab_gap, stab_pixfield, tab_repr, stab_cost, stab_ens, stab_loss, stab_cereal, stab_mrsparse, stab_missing_month,
-       stab_fill_sheet, stab_fill_sweep, stab_step_deletion, tab_dropout, stab_learning_curve, stab_ensemble_vote,
+       stab_fill_sheet, stab_fill_sweep, tab_robust, stab_step_deletion, tab_dropout, stab_learning_curve, stab_ensemble_vote,
        stab_sept_zone, stab_sept_subset, stab_paired_filled, stab_per_class, stab_per_seed, stab_gate_backbones, stab_injection, stab_distance,
        macros_attribution, macros_descriptive]
 
