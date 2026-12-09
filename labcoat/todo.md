@@ -26,3 +26,10 @@
 - [x] 2026-12-09 E-004 ablation: step_deletion.py and month_injection.py re-run under lc run on committed code (experiments/e004/queue_gpu_evidence.sh); step deletion outputs byte-identical, month injection 646/646 rows identical; RUN-20261209-101051-caafcb, RUN-20261209-102045-87fe57
 - [ ] Input audit M6: holdout B2 is darker than training in Feb, Mar and Apr in the raw data (March 0.075 vs 0.091, 1.1 training SD), so a real tile difference, not preprocessing. Decide whether the paper's domain-shift description should mention it (cloud/haze or land cover)
 - [ ] labcoat/inputs covers pixel L-TAE and pixel TabNet only; the contract's inputs key audits L-TAE (one tag per contract); TabNet is checked by lc check inputs
+
+## From gate 4 (R-004, 2026-12-09)
+- [ ] O-9: add findings F-005.. for the H1-H5 outcomes (family ranking, rank agreement, fill as cause, aggregation and data efficiency, remedies), each citing its result files and the 2026-12-09 RUN ids; confirm where the runs reproduced
+- [ ] O-2: paper: the 27 models are not independent (pixel/field variants of one architecture) and the field bootstrap holds the model set fixed; put rank_bootstrap.csv intervals in (see item above)
+- [ ] O-4: rescore dumb_baselines.py on the 2292 fields the 25 models are scored on; say in Limitations that no linear model on raw monthly inputs was run (tab:repr separates representation for XGBoost only)
+- [ ] O-7: paper: one sentence that the challenge's field-level cross-entropy is not reported (hard-label predictions, D-022)
+- [ ] O-8: paper: field-level intervals ignore spatial dependence among fields; consider a block bootstrap by zone
