@@ -33,5 +33,22 @@
    "review": "R-004-G4.md",
    "novelty_rows": 16
   }
+ ],
+ "reopened": [
+  {
+   "date": "2026-12-09",
+   "from": 6,
+   "to": 5,
+   "decision": "D-023",
+   "superseded_gates": [
+    {
+     "n": 5,
+     "date": "2026-12-09",
+     "head": "22a0a6d442e7",
+     "review": "R-005-G5.md",
+     "novelty_rows": 21
+    }
+   ]
+  }
  ]
 }

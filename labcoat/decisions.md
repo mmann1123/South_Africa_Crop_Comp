@@ -139,3 +139,8 @@
 - reason: infeasible: the saved holdout predictions (experiments/holdout_fill_check/predictions/*_trainmed.csv) hold hard labels only, so field-level cross-entropy needs re-inference of all 27 models with class probabilities. The registered plan wrongly said table1_filled.csv carries it; found while filling the evidence column on 2026-12-09. The paper reports no calibration or cross-entropy result.
 - checklist-decline: E-002/calibration
 - revisit-if: the predictions are re-exported with class probabilities, or the paper makes a claim about calibration or the challenge's cross-entropy metric
+
+## D-023 2026-12-09 Withdraw the R-005 scope revision and reopen stage 5
+- decision: the author asked to unwind the scope changes made in answer to R-005; labcoat/scope.md is back to its pre-review draft, the R-005 edits to gaps.md, novelty.md and todo.md are removed, and R-005's answer lines are blank again. Stage 5 is reopened; gate 5 had passed on the revised scope.
+- reason: author decision.
+- revisit-if: R-005's objections are answered against the current scope.md

@@ -21,6 +21,11 @@
 | 2026-12-08 | OpenAlex | AI4FoodSecurity crop type Western Cape | 1 | see labcoat/search/2026-12-08_AI4FoodSecurity_crop_type_Western_Cape.csv |
 
 | 2026-12-08 | reviewer R-002 (OpenAlex, Crossref, WebSearch) | 29 queries and citation chasing from Pham 2024, BreizhCrops, Hoppe 2024; log in labcoat/reviews/R-002-G2.md | 29 | 6 fetched (10.1109/access.2026.3756218, 10.3390/rs13142790, 10.31223/x59c1c, 10.48550/arxiv.2107.04649, 10.1007/978-3-031-91398-3_29, 10.66977/xsci.2611.004o) |
+| 2026-12-09 | OpenAlex | missing month fill value imputation shift crop classification transfer Sentinel-2 | 82 | see labcoat/search/2026-12-09_missing_month_fill_value_imputation_shift_crop_cla.csv |
+| 2026-12-09 | OpenAlex | in-region validation ranking out-of-region crop classification models rank correlation | 6752 | see labcoat/search/2026-12-09_in_region_validation_ranking_out_of_region_crop_cl.csv |
+| 2026-12-09 | OpenAlex | observation dropout masking cloud gaps satellite time series crop mapping robustness | 456 | see labcoat/search/2026-12-09_observation_dropout_masking_cloud_gaps_satellite_t.csv |
+| 2026-12-09 | OpenAlex | benchmark deep learning tree models crop type mapping spatial transfer holdout region | 260 | see labcoat/search/2026-12-09_benchmark_deep_learning_tree_models_crop_type_mapp.csv |
+| 2026-12-09 | OpenAlex | test-time missing data inconsistent imputation model comparison satellite image time series | 1074 | see labcoat/search/2026-12-09_test_time_missing_data_inconsistent_imputation_mod.csv |
 
 ## Closest prior work
 
@@ -28,5 +33,9 @@
 2. BreizhCrops [@breizhcrops2020] (writeup/literature/BreizhCrops A Time Series Dataset for Crop Type Mapping.md). Eight models on a held-out NUTS-3 region in one year. We differ: 27 models across five families on identical inputs, an in-region comparator and its rank correlation with the holdout, aggregation and training-size sweeps, and the missing-month audit.
 3. Ni 2026 [@ni2026evaluation] (writeup/literature/2026_Evaluation_Choices_Shape_Reported_Gains_Cross.md), found by the gate-2 reviewer (R-002). Within-region and cross-region tests reach opposite conclusions for three models on BreizhCrops, and training-time masking improves robustness to simulated observation loss. We differ: 27 models across five families, a rank correlation with intervals, and a natural missing month present only in the target tile whose fill differs by pipeline.
 4. Hoppe et al. 2024 [@hoppe2024] (writeup/literature/Transferability of Machine Learning Models for Crop Classification in Remote Sensing Imagery Using a New Test Methodology.md). A test methodology for spatial transfer of XGBoost, RF and MLP crop classifiers. We differ: more families, paired bootstrap intervals, a field-grouped in-region split, and the missingness confound.
+
+5. Kolluru et al. 2026 (arXiv 2610.08810; writeup/literature/2026_Transferability_and_operational_reliability_Prithvi_crop.md), found in the gate-5 search. One frozen Prithvi crop classifier on 37 events in 12 countries; attributes much of the apparent cross-continent decline to phenological misalignment and finds zero fill worse than mean fill for simulated band loss. We differ: 27 models from five families, a natural month missing only in the target, fills that differ by pipeline and reorder the ranking, and the fill value separated from the information loss by sweep, deletion and injection.
+
+Also gate-5 search: Mena et al. 2026 (10.1007/978-3-032-25311-8_14, briefed): whole-sensor dropout for missing modalities, 10-fold CV only; not close.
 
 Also close on mechanism, outside crop mapping: Zhou et al. 2023 [@zhou2023missingness] (missingness shift, no imagery) and Rußwurm and Körner 2020 [@russwurm2020] (ranking depends on cloud preprocessing, with retraining).
