@@ -83,6 +83,8 @@ ALLOW = {
     "paired_summary": S(f"{MIS}/learning_curves/paired/results/paired_summary.csv", "paired 5 to 15 percent means", f"{MIS}/learning_curves/paired/summarize.py", True),
     "paired_contrasts": S(f"{MIS}/learning_curves/paired/results/paired_contrasts.csv", "paired contrasts vs logistic regression and gate contrasts",
                           f"{MIS}/learning_curves/paired/summarize.py", True),
+    "band_shift": S("experiments/e001/results/band_shift.csv", "raw per-band monthly means, training tiles vs holdout, shift in training SDs (audit M6)",
+                    "experiments/e001/band_shift.py", False),
     "retrain_noise": S("experiments/e001/retrain_noise.csv", "retraining shift of each paired 5 to 15 percent cell, two runs of the same draws (F-004, D-028)",
                        "experiments/e001/retrain_noise.py", False),
     # ablations and baselines under the fill

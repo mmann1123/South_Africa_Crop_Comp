@@ -1007,6 +1007,13 @@ def macros_attribution():
 
 def macros_descriptive():
     """Field counts and the phenology statistics quoted in the Data section and supplement S-G."""
+    bs = S.load("band_shift")  # audit M6: raw holdout B2 darker than training in the dry months
+    b2 = bs[bs["band"] == "B2"].dropna(subset=["shift_sd"]).set_index("month")
+    dry = b2.loc[["November", "December", "January", "February", "March", "April"], "shift_sd"]
+    assert (dry < 0).all(), "B2 dry-season shift changed sign; re-read the Data section"
+    num("BTwoDarkerMonths", str(int((b2["shift_sd"] < 0).sum()))); num("BTwoMonths", str(len(b2)))
+    num("BTwoDryShiftMin", f(dry.abs().min(), 1)); num("BTwoDryShiftMax", f(dry.abs().max(), 1))
+    num("BTwoMarTrain", f(b2.loc["March", "train_mean"], 3)); num("BTwoMarHoldout", f(b2.loc["March", "holdout_mean"], 3))
     cc = S.load("class_counts")
     tr_col, ho_col = cc.columns[1], cc.columns[2]
     num("TrainFieldsLabelled", f"{int(cc[tr_col].sum()):,}"); num("HoldoutFieldsLabelled", f"{int(cc[ho_col].sum()):,}")

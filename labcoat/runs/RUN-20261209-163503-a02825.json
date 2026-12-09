@@ -1,0 +1,27 @@
+{
+ "id": "RUN-20261209-163503-a02825",
+ "experiment": "E-001",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python",
+  "experiments/e001/band_shift.py"
+ ],
+ "cwd": ".",
+ "seed": 0,
+ "git": {
+  "head": "3bfecc7393a5cd78ecbe8f9b12810a48231813d3",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {
+  "data/merged_dl_train.parquet": "259088d725aab1ed1d7f5584f104a57cf9ccaff251c40aad87939e1d80b5ecd5",
+  "data/merged_dl_test.parquet": "cb15a3cbc529a38fb304a685ffc90c9cf55d0fbc9c0087fa89ceec9fe568bda7"
+ },
+ "start": "2026-12-09T16:35:05",
+ "seconds": 10.9,
+ "exit": 0,
+ "end": "2026-12-09T16:35:15",
+ "outputs": {
+  "experiments/e001/results/band_shift.csv": "521c7dac10fcc87b839a624e70d0ce819fcaa50a976f6e6309fcfaecc3dcddc9"
+ }
+}
