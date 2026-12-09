@@ -1,0 +1,10 @@
+2026-12-09 10:10:48 queue start, head 8dcadc2, gpu monitor pid 1851463
+2026-12-09 10:10:48 step_deletion: try 1
+2026-12-09 10:20:41 step_deletion: exit 0, RUN-20261209-101051-caafcb.json
+2026-12-09 10:20:41 step_deletion: outputs identical to the committed files
+2026-12-09 10:20:41 month_injection: try 1
+2026-12-09 10:39:50 month_injection: exit 0, RUN-20261209-102045-87fe57.json
+month_injection rows: committed 646 rerun 646 unmatched 0
+  f1m: rows differing 0, max abs diff 0.0
+  fields_changed: rows differing 0, max abs diff 0
+2026-12-09 10:39:50 queue finished
