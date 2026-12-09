@@ -1,0 +1,86 @@
+{
+ "experiment": "E-004",
+ "contract": "experiments/e001/contract.json",
+ "date": "2026-12-09",
+ "head": "7339fd487caf",
+ "level": "full",
+ "errors": 0,
+ "warnings": 15,
+ "items": [
+  {
+   "severity": "WARNING",
+   "code": "M6",
+   "message": "inputs/ltae_pixel_trainmed/holdout B2_March: mean moved 1.1 training SDs (1.176e-15 -> -1.147); real shift, or a preprocessing difference?"
+  },
+  {
+   "severity": "WARNING",
+   "code": "M2",
+   "message": "inputs/ltae_pixel_trainmed/holdout B2_September: the single value -0.1299 is 41.7% of holdout inputs but 0.0% of training; usually a fill. Add a missing indicator, or train with the gap (dropout)"
+  },
+  {
+   "severity": "WARNING",
+   "code": "M2",
+   "message": "inputs/ltae_pixel_trainmed/holdout B6_September: the single value -0.1822 is 40.8% of holdout inputs but 0.0% of training; usually a fill. Add a missing indicator, or train with the gap (dropout)"
+  },
+  {
+   "severity": "WARNING",
+   "code": "M2",
+   "message": "inputs/ltae_pixel_trainmed/holdout B11_September: the single value -0.2759 is 40.8% of holdout inputs but 0.0% of training; usually a fill. Add a missing indicator, or train with the gap (dropout)"
+  },
+  {
+   "severity": "WARNING",
+   "code": "M2",
+   "message": "inputs/ltae_pixel_trainmed/holdout B12_September: the single value -0.3409 is 40.6% of holdout inputs but 0.0% of training; usually a fill. Add a missing indicator, or train with the gap (dropout)"
+  },
+  {
+   "severity": "WARNING",
+   "code": "M2",
+   "message": "inputs/ltae_pixel_trainmed/holdout EVI_September: the single value 0.0886 is 41.5% of holdout inputs but 0.0% of training; usually a fill. Add a missing indicator, or train with the gap (dropout)"
+  },
+  {
+   "severity": "WARNING",
+   "code": "M2",
+   "message": "inputs/ltae_pixel_trainmed/holdout hue_September: the single value 0.1571 is 41.5% of holdout inputs but 0.0% of training; usually a fill. Add a missing indicator, or train with the gap (dropout)"
+  },
+  {
+   "severity": "WARNING",
+   "code": "P4",
+   "message": "E-004 dumb_baseline: evidence RUN-20261207-163224-0c4cba is tagged to E-001, not E-004"
+  },
+  {
+   "severity": "WARNING",
+   "code": "P4",
+   "message": "E-004 dumb_baseline: evidence RUN-20261209-095458-6d2e23 is tagged to E-002, not E-004"
+  },
+  {
+   "severity": "WARNING",
+   "code": "P4",
+   "message": "E-004 published_baseline: evidence RUN-20261209-095438-1c15f5 is tagged to E-002, not E-004"
+  },
+  {
+   "severity": "WARNING",
+   "code": "P4",
+   "message": "E-004 published_baseline: evidence RUN-20261209-095458-6d2e23 is tagged to E-002, not E-004"
+  },
+  {
+   "severity": "WARNING",
+   "code": "P4",
+   "message": "E-004 unit_uncertainty: evidence RUN-20261209-095509-dba3c5 is tagged to E-002, not E-004"
+  },
+  {
+   "severity": "WARNING",
+   "code": "P4",
+   "message": "E-004 seeds: evidence RUN-20261209-095509-dba3c5 is tagged to E-002, not E-004"
+  },
+  {
+   "severity": "WARNING",
+   "code": "P4",
+   "message": "E-004 missing_subsets: evidence RUN-20261209-095548-87754b is tagged to E-002, not E-004"
+  },
+  {
+   "severity": "WARNING",
+   "code": "P4",
+   "message": "E-004 missing_subsets: evidence RUN-20261209-095606-82c8b7 is tagged to E-003, not E-004"
+  }
+ ]
+}

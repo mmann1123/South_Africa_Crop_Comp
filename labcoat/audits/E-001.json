@@ -1,10 +1,46 @@
 {
  "experiment": "E-001",
  "contract": "experiments/e001/contract.json",
- "date": "2026-12-04",
- "head": "e6a02080e3a3",
+ "date": "2026-12-09",
+ "head": "7339fd487caf",
  "level": "full",
  "errors": 0,
- "warnings": 0,
- "items": []
+ "warnings": 7,
+ "items": [
+  {
+   "severity": "WARNING",
+   "code": "M6",
+   "message": "inputs/ltae_pixel_trainmed/holdout B2_March: mean moved 1.1 training SDs (1.176e-15 -> -1.147); real shift, or a preprocessing difference?"
+  },
+  {
+   "severity": "WARNING",
+   "code": "M2",
+   "message": "inputs/ltae_pixel_trainmed/holdout B2_September: the single value -0.1299 is 41.7% of holdout inputs but 0.0% of training; usually a fill. Add a missing indicator, or train with the gap (dropout)"
+  },
+  {
+   "severity": "WARNING",
+   "code": "M2",
+   "message": "inputs/ltae_pixel_trainmed/holdout B6_September: the single value -0.1822 is 40.8% of holdout inputs but 0.0% of training; usually a fill. Add a missing indicator, or train with the gap (dropout)"
+  },
+  {
+   "severity": "WARNING",
+   "code": "M2",
+   "message": "inputs/ltae_pixel_trainmed/holdout B11_September: the single value -0.2759 is 40.8% of holdout inputs but 0.0% of training; usually a fill. Add a missing indicator, or train with the gap (dropout)"
+  },
+  {
+   "severity": "WARNING",
+   "code": "M2",
+   "message": "inputs/ltae_pixel_trainmed/holdout B12_September: the single value -0.3409 is 40.6% of holdout inputs but 0.0% of training; usually a fill. Add a missing indicator, or train with the gap (dropout)"
+  },
+  {
+   "severity": "WARNING",
+   "code": "M2",
+   "message": "inputs/ltae_pixel_trainmed/holdout EVI_September: the single value 0.0886 is 41.5% of holdout inputs but 0.0% of training; usually a fill. Add a missing indicator, or train with the gap (dropout)"
+  },
+  {
+   "severity": "WARNING",
+   "code": "M2",
+   "message": "inputs/ltae_pixel_trainmed/holdout hue_September: the single value 0.1571 is 41.5% of holdout inputs but 0.0% of training; usually a fill. Add a missing indicator, or train with the gap (dropout)"
+  }
+ ]
 }
