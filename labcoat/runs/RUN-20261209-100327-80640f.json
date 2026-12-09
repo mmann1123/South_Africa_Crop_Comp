@@ -1,0 +1,24 @@
+{
+ "id": "RUN-20261209-100327-80640f",
+ "experiment": "E-003",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/e003/rank_bootstrap.py"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "b7707be536ced13d66069804158b120dd6104d47",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-09T10:03:27",
+ "seconds": 2.3,
+ "exit": 0,
+ "end": "2026-12-09T10:03:29",
+ "outputs": {
+  "experiments/e003/results/rank_bootstrap.csv": "2437579b2aac80fbaecfe5056b462b31c02ae7a8807787abb9fd0eedb949cd81"
+ }
+}
