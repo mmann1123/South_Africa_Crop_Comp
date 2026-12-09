@@ -44,7 +44,7 @@ No variance across seeds or significance tests in the pages read. Nothing on tab
 - Silent on aggregation. Training-set size is not varied; the two corpora differ in size, but are different tasks.
 - Bearing on SQ3: silent
 ### SQ4: Observations missing at prediction time
-- Silent for missing observations. The only masking is of future tokens in the decoder. > "We implement this inside of scaled dot-product attention by masking out (setting to -inf) all values in the input of the softmax which correspond to illegal connections." (p. 5). Positions are indices, with no irregular time steps. Sinusoidal encoding is said to possibly allow longer sequences: > "it may allow the model to extrapolate to sequence lengths longer than the ones encountered during training." (p. 6) This is not tested.
+- Silent for missing observations. The only masking is of future tokens in the decoder. > "We implement this inside of scaled dot-product attention by masking out ... all values in the input of the softmax which correspond to illegal connections." (p. 5). Positions are indices, with no irregular time steps. Sinusoidal encoding is said to possibly allow longer sequences: > "it may allow the model to extrapolate to sequence lengths longer than the ones encountered during training." (p. 6) This is not tested.
 - Bearing on SQ4: silent
 ### SQ5: Remedies for missing observations
 - Silent. Dropout (0.1) and label smoothing are used as regularisation, not as remedies for missing inputs. > "dropout is very helpful in avoiding over-fitting." (p. 9)

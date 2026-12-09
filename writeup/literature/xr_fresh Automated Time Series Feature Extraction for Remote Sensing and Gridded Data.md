@@ -45,7 +45,7 @@ No accuracy, F1 or any predictive result. No timing table or hardware for the 16
 - Features are computed per pixel, with aggregation to fields suggested but not tested. > "enabling efficient training of models or aggregation to coarser units (e.g., fields or regions)." (p. 2) No accuracy against training-set size.
 - Bearing on SQ3: silent
 ### SQ4: Observations missing at prediction time
-- Missing values are filled by interpolation along time for each pixel. > "where some x_{i,j,t} may be missing due to clouds or sensor gaps. The interpolation estimates these missing values by fitting a function f(t) to the observed time steps" (p. 3). Irregular dates: > "If acquisition times are irregular, the time t is replaced by a datetime indexes." (p. 3) The example call passes a nodata value: > "nodata=-9999" (p. 3). Whether the same rule applies at training and prediction time, and per-domain coverage, are not reported.
+- Missing values are filled by interpolation along time for each pixel. > "may be missing due to clouds or sensor gaps. The interpolation estimates these missing values by fitting a function f(t) to the observed time steps" (p. 3). Irregular dates: > "If acquisition times are irregular, the time t is replaced by a datetime indexes." (p. 3) The example call passes a nodata value: > "nodata=-9999" (p. 3). Whether the same rule applies at training and prediction time, and per-domain coverage, are not reported.
 - Bearing on SQ4: mixed (a fill rule is described, but nothing is evaluated)
 ### SQ5: Remedies for missing observations
 - Interpolation is the only remedy described (listed above). No comparison with dropout augmentation, masking or gating, and no cost on complete inputs.

@@ -24,7 +24,7 @@ Conceptual argument plus distance-distribution plots computed with the R package
 - Missing data: not addressed.
 
 ## Key findings
-- Reference data are clustered, unlike a random sample. > "None of the global studies mentioned above is based on data collected as a probability sample; most of them are based on creating a database by merging all data available from different sources. As a consequence, these data are strongly concentrated, e.g., in Europe and Northern America, and within these regions, they are extremely clustered around areas that received intense research." (p. 1-2)
+- Reference data are clustered, unlike a random sample. > "None of the global studies mentioned above is based on data collected as a probability sample; most of them are based on creating a database by merging all data available from ... different sources. As a consequence, these data are strongly concentrated, e.g., in Europe and Northern America, and within these regions, they are extremely clustered around areas that received intense research." (p. 1-2)
 - Naive random CV is biased when data are not i.i.d. (no numbers given). > "When this is not the case, dependencies between nearby samples, e.g., in a spatial cluster, are ignored and result in biased, overly optimistic model assessment, as shown in, e.g., Ploton et al." (p. 3)
 - Validation must mimic the prediction situation. > "If the aim is to assess the accuracy of a global map, the prediction situations created need to resemble those encountered while predicting the global map from the reference data (see Fig. 1 and discussions in Milà et al.). This occurs naturally when reference data were obtained by (completely spatially random) probability sampling, but in other cases, this has to be forced for instance by controlling spatial distances (spatial cross-validation)." (p. 3)
 - Limit of that forcing. > "Such forcing, however, is only possible when the distances in space that need to be resembled are available in the reference data. In the extreme case where all reference data come from a single cluster, this is impossible." (p. 3)
@@ -34,7 +34,7 @@ Conceptual argument plus distance-distribution plots computed with the R package
 - Opposing view reported. > "Wadoux et al. argue that spatial cross-validation is not the right way to evaluate map accuracy." (p. 1)
 
 ## Authors' stated limitations
-> "We are aware that large gaps in geographic space do not always imply large gaps in feature space, but it is the former that most concerns accuracy of the maps of focus here, as we will discuss." (p. 2). Alternative assessment routes are named as options when distances are unavailable: > "experiments with synthetic data or a validation using independent data at a higher level of integration" (p. 3).
+> "We are aware that large gaps in geographic space do not always imply large gaps in feature space, but it is the former that most concerns accuracy of the maps of focus here, as we will discuss." (p. 2). Alternative assessment routes are named as options when distances are unavailable: > "experiments with synthetic data ... or a validation using independent data at a higher level of" (p. 3) integration (footnote markers in the PDF text break the quote at "data" and "integration").
 
 ## Silences
 No quantitative gap between random and spatial CV is reported by these authors (they defer to Ploton et al.). No experiment tests the area-of-applicability procedure here (it is in Meyer and Pebesma 2021, cited as ref. 7). Does not discuss categorical or crop classification, small regions, or temporal gaps. Does not give a threshold for how much training-prediction distance is too much. The figure gives distributions only; no distance values are quoted in text.
@@ -49,7 +49,7 @@ No quantitative gap between random and spatial CV is reported by these authors (
 - Bearing on SQ2: supports (argument only, no new numbers)
 
 ### SQ3: Aggregation level and training-set size
-- At what level (pixel, object, field) are inputs modelled and scored? Is accuracy reported against training-set size? Silent on training-set size. On support, they note predictions may refer to larger cells: > "If the model accounts for change of support, predictions errors may refer to average values over larger areas such as 1 x 1, 5 x 5, or 10 x 10 km grid cells." (p. 3)
+- At what level (pixel, object, field) are inputs modelled and scored? Is accuracy reported against training-set size? Silent on training-set size. On support, they note predictions may refer to larger cells: > "If the model accounts for change of support ... predictions errors may refer to average values over larger areas such as 1 x 1, 5 x 5, or 10 x 10 km grid cells." (p. 3)
 - Bearing on SQ3: silent
 
 ### SQ4: Observations missing at prediction time
