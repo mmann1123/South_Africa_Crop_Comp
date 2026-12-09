@@ -1,5 +1,5 @@
 {
- "written": "2026-12-08",
+ "written": "2026-12-09",
  "sources": {
   "table1": "6c0b232b0b1764d04187754a840a6f8d9400fd7b50a234d02b30abc78b7c55c9",
   "fill_comparison": "7f604cdcc516af88756bd3a7e96b4e9a7e87fb870bde42a27dd7c1e654c61139",
@@ -35,7 +35,8 @@
   "holdout_distance": "9e3e6ea20ce2e84981db7b86eff61edd02f33e0e012e0b648074f3e461e8c7cd",
   "distance_sensitivity": "e903bd18495d2b6d50c892378a00c1c571db1be37ded11287d307c47907f730e",
   "distance_rank": "47d22e10f3074c9e422f0b70aaa1baadb087a52f2f90caef5befc99f1897e038",
-  "dumb_baselines": "30515247f4d2f1becdff5ef269cc6dbcfc4dda123f53884c8d93f4a93ddb6e27",
+  "rank_bootstrap": "2437579b2aac80fbaecfe5056b462b31c02ae7a8807787abb9fd0eedb949cd81",
+  "dumb_baselines": "6de9d57c38ad066e8e2f4ca0b7d98871021846d0d5b5139c08376b6405c55576",
   "class_counts": "fde5091555209d2eb16d73b8102f5c5b039961ed56bb34ac019076201a630c7e",
   "lc_100": "276439b7bd6afd11c7b6f90bd0c1a3d064a891ac15954f58db76e5602304662d",
   "paired_summary": "bcabb48b0c521a90b3c57da3bf2477e124090dd5bba81840e52bd88ff6777b25",
