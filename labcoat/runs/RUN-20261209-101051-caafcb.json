@@ -1,0 +1,24 @@
+{
+ "id": "RUN-20261209-101051-caafcb",
+ "experiment": "E-004",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/missingness/step_deletion.py"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "8dcadc2440b4ba616539422c57e84b015314e8f7",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-09T10:10:51",
+ "seconds": 590.4,
+ "exit": 0,
+ "end": "2026-12-09T10:20:41",
+ "outputs": {
+  "experiments/missingness/results/step_deletion.csv": "4dbee9a69f60db990395ed69c92b2282df7fc4df6f24472157d24786b8046e56"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "RUN-20261209-102045-87fe57",
+ "experiment": "E-004",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/missingness/month_injection.py",
+  "--out",
+  "experiments/e004/results/month_injection_rerun.csv"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "8dcadc2440b4ba616539422c57e84b015314e8f7",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-09T10:20:45",
+ "seconds": 1144.8,
+ "exit": 0,
+ "end": "2026-12-09T10:39:50",
+ "outputs": {
+  "experiments/e004/results/month_injection_rerun.csv": "f0ee64ac1e153802cf4a651199e49df8cef36194e2d7cdbcdbf1eaa5de761688"
+ }
+}
