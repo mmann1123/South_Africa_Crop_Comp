@@ -40,6 +40,7 @@ All five are post hoc: stated on 2026-12-04 after the results existed (D-006). T
   - wrong if: field aggregation raises holdout macro-F1 for half or more of the pixel/field architecture pairs.
 - H5: Month dropout during training removes the missing-month damage at no detectable cost on complete inputs.
   - wrong if: the paired interval for complete-input macro-F1 (dropout minus standard) extends below -0.01 (non-inferiority margin 0.01), or the gap-field deficit remains.
+  - outcome (2026-12-08): refuted as stated; the paired lower bounds reach -0.025 on the median-filled holdout (D-020, R-003 O-1).
 
 ## Out of scope
 

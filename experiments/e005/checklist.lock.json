@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-08",
+ "rows": {
+  "holdout#": "22024889f2b3",
+  "leakage#": "5f39caca1866",
+  "contract#": "7193e7b7fe9a",
+  "inputs#": "7641c66dc85f",
+  "dumb_baseline#": "ed9b0b1caa39",
+  "published_baseline#": "c85cd4f5abb5",
+  "ablation#": "9a9152797444",
+  "unit_uncertainty#": "366c8d76cef7",
+  "seeds#": "bdb2a20686bc",
+  "missing_subsets#": "0e921b1b8d23"
+ }
+}

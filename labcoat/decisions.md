@@ -68,3 +68,68 @@
 - alternatives: keep the default (Results and Discussion only), which would have missed 29 of the 31 problems because they sit in the Introduction, related work and Methods
 - evidence: labcoat/claims.csv; a briefer-only pass and a PDF pass disagreed on 10 of 35 flagged rows
 - revisit-if: never for this paper; new text gets claim rows as it is written
+
+## D-011 2026-12-08 E-002 declines contract
+- decision: E-002 does not do: Data contract audit
+- reason: irrelevant: E-002..E-006 re-score the same saved models on the same holdout inputs as E-001, whose contract and audit (lc audit E-001) cover the shared splits and the two pipelines with training-fitted preprocessing that could leak (pixel L-TAE, pixel TabNet). The fill rules of the other 25 pipelines are recorded from their code in the fill sheet (fill_sheet.csv, Supplementary Table S4), not audited automatically; the paper states this coverage in its limitations (R-003 O-3).
+- checklist-decline: E-002/contract
+- revisit-if: the design changes so that Data contract audit applies
+
+## D-012 2026-12-08 E-003 declines contract
+- decision: E-003 does not do: Data contract audit
+- reason: irrelevant: E-002..E-006 re-score the same saved models on the same holdout inputs as E-001, whose contract and audit (lc audit E-001) cover the shared splits and the two pipelines with training-fitted preprocessing that could leak (pixel L-TAE, pixel TabNet). The fill rules of the other 25 pipelines are recorded from their code in the fill sheet (fill_sheet.csv, Supplementary Table S4), not audited automatically; the paper states this coverage in its limitations (R-003 O-3).
+- checklist-decline: E-003/contract
+- revisit-if: the design changes so that Data contract audit applies
+
+## D-013 2026-12-08 E-004 declines contract
+- decision: E-004 does not do: Data contract audit
+- reason: irrelevant: E-002..E-006 re-score the same saved models on the same holdout inputs as E-001, whose contract and audit (lc audit E-001) cover the shared splits and the two pipelines with training-fitted preprocessing that could leak (pixel L-TAE, pixel TabNet). The fill rules of the other 25 pipelines are recorded from their code in the fill sheet (fill_sheet.csv, Supplementary Table S4), not audited automatically; the paper states this coverage in its limitations (R-003 O-3).
+- checklist-decline: E-004/contract
+- revisit-if: the design changes so that Data contract audit applies
+
+## D-014 2026-12-08 E-005 declines contract
+- decision: E-005 does not do: Data contract audit
+- reason: irrelevant: E-002..E-006 re-score the same saved models on the same holdout inputs as E-001, whose contract and audit (lc audit E-001) cover the shared splits and the two pipelines with training-fitted preprocessing that could leak (pixel L-TAE, pixel TabNet). The fill rules of the other 25 pipelines are recorded from their code in the fill sheet (fill_sheet.csv, Supplementary Table S4), not audited automatically; the paper states this coverage in its limitations (R-003 O-3).
+- checklist-decline: E-005/contract
+- revisit-if: the design changes so that Data contract audit applies
+
+## D-015 2026-12-08 E-006 declines contract
+- decision: E-006 does not do: Data contract audit
+- reason: irrelevant: E-002..E-006 re-score the same saved models on the same holdout inputs as E-001, whose contract and audit (lc audit E-001) cover the shared splits and the two pipelines with training-fitted preprocessing that could leak (pixel L-TAE, pixel TabNet). The fill rules of the other 25 pipelines are recorded from their code in the fill sheet (fill_sheet.csv, Supplementary Table S4), not audited automatically; the paper states this coverage in its limitations (R-003 O-3).
+- checklist-decline: E-006/contract
+- revisit-if: the design changes so that Data contract audit applies
+
+## D-016 2026-12-08 E-001 declines published_baseline
+- decision: E-001 does not do: Strongest published baseline
+- reason: irrelevant: E-001 is an audit of splits and preprocessing and compares no models against a published baseline; the model comparisons and their baselines are E-002..E-006.
+- checklist-decline: E-001/published_baseline
+- revisit-if: the design changes so that Strongest published baseline applies
+
+## D-017 2026-12-08 E-001 declines unit_uncertainty
+- decision: E-001 does not do: Uncertainty over the independent unit
+- reason: irrelevant: E-001's outputs are counts and checks (shared fields, distances, fit-on-train). Its one score comparison, the 1 km overlap sensitivity, moves macro-F1 by at most 0.013, below the paired field-bootstrap resolution reported for E-002; the distance-band intervals are in distance_sensitivity.csv.
+- checklist-decline: E-001/unit_uncertainty
+- revisit-if: the design changes so that Uncertainty over the independent unit applies
+
+## D-018 2026-12-08 E-001 declines seeds
+- decision: E-001 does not do: Multiple seeds
+- reason: irrelevant: E-001 re-scores the saved five-seed ensembles and fits nothing; seed variability belongs to E-002 (per_seed_sd_filled.csv).
+- checklist-decline: E-001/seeds
+- revisit-if: the design changes so that Multiple seeds applies
+
+## D-019 2026-12-08 E-001 declines missing_subsets
+- decision: E-001 does not do: Observed vs missing subset scores
+- reason: irrelevant: E-001 checks overlap and preprocessing, not the missing month; observed versus missing subsets are scored in E-002 and E-004 (sept_observed_subset.csv, subset_bootstrap.csv, f1_by_fill.csv).
+- checklist-decline: E-001/missing_subsets
+- revisit-if: the design changes so that Observed vs missing subset scores applies
+
+## D-020 2026-12-08 H5 is refuted as stated; the paper claims no detected cost, not no cost
+- decision: keep H5 and its 0.01 non-inferiority margin unchanged and record it as refuted: under the training-median fill the paired intervals for dropout minus standard reach -0.025 (TempCNN) and -0.014 (CNN-BiLSTM), below -0.01 (month_dropout/results/contrasts.csv). The paper now says dropout has no detected cost on median-filled input and that the intervals cannot exclude a small loss (macro DropoutCostLowestLo), at article.tex 47, 218, 234. "Complete input" is no longer used for the median-filled holdout.
+- reason: R-003 O-1. Loosening the margin after seeing the intervals would be fitting the hypothesis to the result.
+- revisit-if: a scoring of dropout on genuinely complete inputs (in-region test fields, or September-observed holdout fields) with narrower intervals
+- alternatives: widen the margin to 0.03 (rejected: post hoc)
+
+## D-021 2026-12-08 Report in-region rank agreement within feature sets and as selection regret
+- decision: the paper keeps the 27-model Spearman but adds the within-feature-set correlations (raw 0.82, n 17; xr_fresh 0.32, p 0.37, n 10) and the holdout ranks and regret of the in-region top three (ranks 2, 3, 5; 0.002 to 0.018 below the best), all as macros from make_tables.py tab_gap. Abstract, contributions, discussion and highlight now say the rankings agree across model families, not within the xr_fresh models.
+- reason: R-003 O-2. The 27-model correlation is driven by the raw vs xr_fresh split and its "interval excludes zero" test could not fail.
+- revisit-if: in-region scores are recomputed with a spatially blocked split or with field-bootstrap intervals

@@ -35,6 +35,7 @@ ALLOW = {
                               f"{HFC}/score_sept_observed.py", False),
     "subset_bootstrap": S(f"{MIS}/results/subset_bootstrap.csv", "subset F1 with CIs and ranks (imputation-free check)", f"{MIS}/subset_bootstrap.py", False),
     "paired_filled": S(f"{MIS}/results/paired_bootstrap_filled.csv", "paired field bootstraps between filled models", f"{MIS}/filled_rescoring.py", False),
+    "best_of_family": S(f"{MIS}/results/best_of_family_bootstrap.csv", "best dense vs best tree/linear/TabNet model, re-selected in each resample (R-003 O-3)", f"{MIS}/best_of_family_bootstrap.py", False),
     "per_class": S(f"{MIS}/results/per_class_filled.csv", "per-class F1 with CIs, filled", f"{MIS}/filled_rescoring.py", False),
     "cereal": S(f"{MIS}/results/cereal_merge_filled.csv", "merged-cereal scores, filled", f"{MIS}/filled_rescoring.py", False),
     "per_seed_sd": S(f"{MIS}/results/per_seed_sd_filled.csv", "per-seed SD under both fills", f"{MIS}/filled_rescoring.py", False),

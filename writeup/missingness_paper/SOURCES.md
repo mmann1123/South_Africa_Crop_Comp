@@ -19,6 +19,7 @@ by hand in prose.
 | `sept_observed_subset` | `experiments/holdout_fill_check/results/sept_observed_subset.csv` | published predictions scored on September-observed vs -missing fields | `experiments/holdout_fill_check/score_sept_observed.py` | no |
 | `subset_bootstrap` | `experiments/missingness/results/subset_bootstrap.csv` | subset F1 with CIs and ranks (imputation-free check) | `experiments/missingness/subset_bootstrap.py` | no |
 | `paired_filled` | `experiments/missingness/results/paired_bootstrap_filled.csv` | paired field bootstraps between filled models | `experiments/missingness/filled_rescoring.py` | no |
+| `best_of_family` | `experiments/missingness/results/best_of_family_bootstrap.csv` | best dense vs best tree/linear/TabNet model, re-selected in each resample (R-003 O-3) | `experiments/missingness/best_of_family_bootstrap.py` | no |
 | `per_class` | `experiments/missingness/results/per_class_filled.csv` | per-class F1 with CIs, filled | `experiments/missingness/filled_rescoring.py` | no |
 | `cereal` | `experiments/missingness/results/cereal_merge_filled.csv` | merged-cereal scores, filled | `experiments/missingness/filled_rescoring.py` | no |
 | `per_seed_sd` | `experiments/missingness/results/per_seed_sd_filled.csv` | per-seed SD under both fills | `experiments/missingness/filled_rescoring.py` | no |

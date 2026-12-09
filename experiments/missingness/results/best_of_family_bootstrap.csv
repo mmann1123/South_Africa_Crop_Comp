@@ -1,0 +1,3 @@
+contrast,estimate,boot_mean,ci_lo,ci_hi,share_le_0,n_fields,n_dense,n_other,B,most_picked_dense,most_picked_dense_share,most_picked_other,most_picked_other_share
+"best dense minus best non-dense, reselected",0.0452,0.0419,0.022,0.0603,0.0,2292,6,12,10000,"CNN-BiLSTM, pixel",0.5057,"TabNet (raw), pixel",0.4014
+"top-3 mean dense minus top-3 mean non-dense, reselected",0.0429,0.0421,0.0249,0.0584,0.0,2292,6,12,10000,"CNN-BiLSTM, pixel",0.5057,"TabNet (raw), pixel",0.4014

@@ -169,6 +169,29 @@ def tab_gap():
     num("SpearmanNativeFilled", f(r27[("oor_pub_f1m", "oor_filled_f1m")], 2))
     num("SpearmanInregNativeTwentyFive", f(r25[("in_region_f1m", "oor_pub_f1m")], 2))
     num("SpearmanInregFilledTwentyFive", f(r25[("in_region_f1m", "oor_filled_f1m")], 2))
+    # R-003 O-2: within-feature-set rank agreement and regret of choosing by in-region score
+    from scipy.stats import spearmanr
+    for feat, nm in [("raw", "Raw"), ("xr_fresh", "XrFresh")]:
+        g = t[t["features"] == feat]
+        rho, pv = spearmanr(g["in_region_f1m"], g["oor_filled_f1m"])
+        num("SpearmanInregFilled" + nm, f(rho, 2))
+        num("SpearmanInregFilled" + nm + "P", f(pv, 2))
+        num("NModels" + nm, str(len(g)))
+    top = t.sort_values("in_region_f1m", ascending=False).head(3)
+    oor_rank = t["oor_filled_f1m"].rank(ascending=False, method="min")
+    _rk = [str(int(oor_rank[i])) for i in sorted(top.index, key=lambda i: oor_rank[i])]
+    num("InregTopThreeOorRanks", ", ".join(_rk[:-1]) + " and " + _rk[-1])
+    reg = best - top["oor_filled_f1m"]
+    num("InregTopThreeRegretMin", f(reg.min(), 3))
+    num("InregTopThreeRegretMax", f(reg.max(), 3))
+    num("InregWinnerRegret", f(best - top["oor_filled_f1m"].iloc[0], 3))
+    bf = S.load("best_of_family").set_index("contrast")
+    r = bf.loc["best dense minus best non-dense, reselected"]
+    num("BestOfFamilyD", sg(r["boot_mean"], 3))
+    num("BestOfFamilyCI", ci(r["ci_lo"], r["ci_hi"]))
+    r = bf.loc["top-3 mean dense minus top-3 mean non-dense, reselected"]
+    num("TopThreeFamilyD", sg(r["boot_mean"], 3))
+    num("TopThreeFamilyCI", ci(r["ci_lo"], r["ci_hi"]))
     ti = t.set_index("key")
     for key, nm in [("cnn_bilstm", "CnnBilstm"), ("tempcnn", "TempCnn"), ("ltae", "Ltae"), ("ltae_s", "LtaeS"),
                     ("transformer", "Transformer"), ("timesnet", "TimesNet"), ("tabnet", "TabNet"), ("xgboost", "XgbField"),
@@ -522,6 +545,10 @@ def tab_dropout():
     num("DropoutMedianDenseCnnBilstmF", f(ci_.loc[("cnn_bilstm", "train_median", 1, "dense"), "f1m"]))
     r = ki.loc[("ltae", "train_median", "dropout | dense")]
     num("DropoutGainMedianLtaeCI", ci(r["ci_lo"], r["ci_hi"]))
+    # R-003 O-1: lowest lower bound of the dropout cost on median-filled input (non-inferiority at 0.01 not shown)
+    dm = ki.xs(("train_median", "dropout | dense"), level=(1, 2))
+    num("DropoutCostLowestLo", sg(dm["ci_lo"].min(), 3))
+    num("DropoutCostHighestHi", sg(dm["ci_hi"].max(), 3))
     num("DropoutGainMedianLtaeP", f(r["mcnemar_p"], 3))
     num("DropoutMedianDenseLtaeZero", f(ci_.loc[("ltae", "zero", 1, "dense"), "f1m"]))
 

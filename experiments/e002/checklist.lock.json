@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-08",
+ "rows": {
+  "holdout#": "22024889f2b3",
+  "leakage#": "5f39caca1866",
+  "contract#": "69b4462bf091",
+  "inputs#": "7641c66dc85f",
+  "dumb_baseline#": "ed9b0b1caa39",
+  "published_baseline#": "c85cd4f5abb5",
+  "ablation#": "fe61fb70f860",
+  "unit_uncertainty#": "6fd4a6040eb7",
+  "seeds#": "7d00bf4a7988",
+  "calibration#": "4b82d8e0de3f",
+  "missing_subsets#": "0e921b1b8d23",
+  "subgroups#": "ccfb0d6c2d32"
+ }
+}

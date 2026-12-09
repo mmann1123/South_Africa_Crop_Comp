@@ -1,5 +1,5 @@
 {
- "written": "2026-12-07",
+ "written": "2026-12-08",
  "sources": {
   "table1": "6c0b232b0b1764d04187754a840a6f8d9400fd7b50a234d02b30abc78b7c55c9",
   "fill_comparison": "7f604cdcc516af88756bd3a7e96b4e9a7e87fb870bde42a27dd7c1e654c61139",
@@ -8,6 +8,7 @@
   "sept_observed_subset": "3b55dd38cb66063881e6a6824e503b652ad89f84587b6ccd89afae4d164271c5",
   "subset_bootstrap": "b975b1619cf04ad0ade5455acd192be9fe09ed459899cab2801afb0614b122ab",
   "paired_filled": "3fba80dcaf76b522ba1c34c1c783de0df7931f7b21ae332f9435ec150c1914d2",
+  "best_of_family": "3795d0a5541fe6d63168f95ee05fc1676b8cefeb17eafa4cd870efb5f31fc54d",
   "per_class": "148e299c176833b10f5fe38d2ba5a869c9f34073e95a79cff6e179c86f67311b",
   "cereal": "bfe9b87040a3491deff7f10a61578542e427efc1cc55ebd7ba4d656e19273103",
   "per_seed_sd": "d8072e99953b3eaac499d677e9e40b6c464cceb25309421c0c6884fd7df22e89",

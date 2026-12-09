@@ -1,0 +1,12 @@
+item,instance,tier,status,plan,decision,evidence,added
+holdout,,core,planned,"Split file experiments/e001/splits.csv (id, split, group=tile, x, y); holdout = tile 34S_20E_259N minus the 123 fields within 1 km of training (holdout_exclude_1km.csv, D-008); checked with lc audit E-001 (audit:K).",,,
+leakage,,core,planned,"lc audit E-001 leakage checks (audit:K): no FID shared after removing 187813 (F-001), no holdout field within 1 km; fills and scalers fitted on training only (F-003 fixed TabNet v2).",,,
+contract,,recommended,declined,,D-013,,
+inputs,,recommended,planned,"Capture the holdout arrays actually fed to the L-TAE pixel and TabNet pixel pipelines (lc inputs, audit:M) and confirm September is training-median filled, not zero. Also for the native zero fill.",,,
+dumb_baseline,,recommended,planned,"Majority class and stratified random guess on the scored holdout (experiments/e001/dumb_baselines.py) and logistic regression on flattened monthly composites, all under the same fill.",,,
+published_baseline,,recommended,planned,"Published SITS architectures re-run on these data under the same fill: L-TAE, TempCNN, Transformer, TimesNet, MiniRocket; XGBoost and LightGBM as the standard tree baselines.",,,
+ablation,,optional,planned,"Fill sweep over five fills for 27 models, step deletion of September for attention models, month-by-month injection (score_fill_sweep.py, step_deletion.py, month_injection.py).",,,
+unit_uncertainty,,recommended,planned,"Paired field bootstrap, 2000 resamples over the 2294 scored fields (experiments/missingness/filled_rescoring.py).",,,
+seeds,,recommended,planned,Five-seed ensembles for deep models; per-seed SD under both fills (per_seed_sd_filled.csv).,,,
+missing_subsets,,recommended,planned,"Score September-observed and September-missing fields separately (sept_observed_subset.csv, subset_bootstrap.csv).",,,
+subgroups,,optional,planned,"Correctness by zone (8 to 16 km band) and September status, with a logit on distance and September share (sept_gap_map.py).",,,

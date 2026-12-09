@@ -1,0 +1,10 @@
+item,instance,tier,status,plan,decision,evidence,added
+holdout,,core,planned,"Split file experiments/e001/splits.csv (id, split, group=tile, x, y); holdout = tile 34S_20E_259N minus the 123 fields within 1 km of training (holdout_exclude_1km.csv, D-008); checked with lc audit E-001 (audit:K).",,,
+leakage,,core,planned,"lc audit E-001 leakage checks (audit:K): no FID shared after removing 187813 (F-001), no holdout field within 1 km; fills and scalers fitted on training only (F-003 fixed TabNet v2).",,,
+contract,,recommended,planned,"lc audit E-001 against experiments/e001/contract.json: L-TAE pixel and TabNet pixel pipelines, train-median fill and standard scaling fitted on train, both paths declared; profiles profile_train.csv and profile_holdout.csv (audit:D).",,,
+inputs,,recommended,planned,"Capture the holdout arrays actually fed to the L-TAE pixel and TabNet pixel pipelines (lc inputs, audit:M) and confirm September is training-median filled, not zero.",,,
+dumb_baseline,,recommended,planned,"experiments/e001/dumb_baselines.py: majority-class and random-guess macro-F1 on the scored holdout, as the floor every model is compared with.",,,
+published_baseline,,recommended,declined,,D-016,,
+unit_uncertainty,,recommended,declined,,D-017,,
+seeds,,recommended,declined,,D-018,,
+missing_subsets,,recommended,declined,,D-019,,

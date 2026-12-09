@@ -1,0 +1,66 @@
+{
+ "experiment": "E-002",
+ "contract": "experiments/e001/contract.json",
+ "date": "2026-12-09",
+ "head": "ce13b9258c23",
+ "level": "full",
+ "errors": 11,
+ "warnings": 0,
+ "items": [
+  {
+   "severity": "ERROR",
+   "code": "P3",
+   "message": "E-002 holdout: E-002 is done but this row has no evidence"
+  },
+  {
+   "severity": "ERROR",
+   "code": "P3",
+   "message": "E-002 leakage: E-002 is done but this row has no evidence"
+  },
+  {
+   "severity": "ERROR",
+   "code": "P3",
+   "message": "E-002 inputs: E-002 is done but this row has no evidence"
+  },
+  {
+   "severity": "ERROR",
+   "code": "P3",
+   "message": "E-002 dumb_baseline: E-002 is done but this row has no evidence"
+  },
+  {
+   "severity": "ERROR",
+   "code": "P3",
+   "message": "E-002 published_baseline: E-002 is done but this row has no evidence"
+  },
+  {
+   "severity": "ERROR",
+   "code": "P3",
+   "message": "E-002 ablation: E-002 is done but this row has no evidence"
+  },
+  {
+   "severity": "ERROR",
+   "code": "P3",
+   "message": "E-002 unit_uncertainty: E-002 is done but this row has no evidence"
+  },
+  {
+   "severity": "ERROR",
+   "code": "P3",
+   "message": "E-002 seeds: E-002 is done but this row has no evidence"
+  },
+  {
+   "severity": "ERROR",
+   "code": "P3",
+   "message": "E-002 calibration: E-002 is done but this row has no evidence"
+  },
+  {
+   "severity": "ERROR",
+   "code": "P3",
+   "message": "E-002 missing_subsets: E-002 is done but this row has no evidence"
+  },
+  {
+   "severity": "ERROR",
+   "code": "P3",
+   "message": "E-002 subgroups: E-002 is done but this row has no evidence"
+  }
+ ]
+}

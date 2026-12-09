@@ -16,6 +16,6 @@
 - [ ] 34 older briefers lack a **PDF:** line (lc check cites C4) and 48 bib entries were never run through Crossref (C2): add PDF lines and verify bib fields
 
 ## From gate 2 (2026-12-08)
-- [ ] Paper: cite ni2026evaluation where the intro says in-region vs holdout comparisons are uncommon (three-model ranking reversal on BreizhCrops), and beside pham2024temporal for training-time masking; consider melo2026secondcrop (preprint) and zhao2021fivedl. Each new citation needs a claims.csv row checked against the PDF (D-010).
+- [x] Paper: cite ni2026evaluation (done 2026-12-08: intro holdout examples, observation-pattern sentence, beside Pham; melo2026secondcrop added as a holdout example; zhao2021fivedl not cited) where the intro says in-region vs holdout comparisons are uncommon (three-model ranking reversal on BreizhCrops), and beside pham2024temporal for training-time masking; consider melo2026secondcrop (preprint) and zhao2021fivedl. Each new citation needs a claims.csv row checked against the PDF (D-010).
 - [ ] Paper: decide whether to cite the SSRN preprint 10.2139/ssrn.7360015 ("Sparse Feature Selection, Not Deep Learning Capacity, Drives Spatial Transfer in Crop Classification"), which looks like the earlier zero-fill version of this study, and say what changed.
 - [ ] 118 screened-in records are not on the reading list (L4 warnings); fetch or record why not before gate 5's fresh search.

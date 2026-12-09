@@ -1,7 +1,7 @@
 {
  "version": 1,
  "created": "2026-12-03",
- "stage": 3,
+ "stage": 4,
  "level": "full",
  "question": "When crop-type classifiers trained on Sentinel-2 time series in two Western Cape tiles are applied to an adjacent unlabelled tile, which model families transfer best, does in-region validation predict that ranking, and how much of an apparent transfer failure is a missing month in the target tile filled differently by each pipeline?",
  "gates": [
@@ -17,6 +17,13 @@
    "date": "2026-12-08",
    "head": "883cbfb03893",
    "review": "R-002-G2.md",
+   "novelty_rows": 16
+  },
+  {
+   "n": 3,
+   "date": "2026-12-08",
+   "head": "ce13b9258c23",
+   "review": "R-003-G3.md",
    "novelty_rows": 16
   }
  ]
