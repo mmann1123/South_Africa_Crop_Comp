@@ -83,6 +83,8 @@ ALLOW = {
     "paired_summary": S(f"{MIS}/learning_curves/paired/results/paired_summary.csv", "paired 5 to 15 percent means", f"{MIS}/learning_curves/paired/summarize.py", True),
     "paired_contrasts": S(f"{MIS}/learning_curves/paired/results/paired_contrasts.csv", "paired contrasts vs logistic regression and gate contrasts",
                           f"{MIS}/learning_curves/paired/summarize.py", True),
+    "retrain_noise": S("experiments/e001/retrain_noise.csv", "retraining shift of each paired 5 to 15 percent cell, two runs of the same draws (F-004, D-028)",
+                       "experiments/e001/retrain_noise.py", False),
     # ablations and baselines under the fill
     "ens_size": S("experiments/ablations/results/ensemble_size_sweep_filled.csv", "ensemble size ablation, filled with published beside",
                   "experiments/ablations/rescore_filled.py", True),

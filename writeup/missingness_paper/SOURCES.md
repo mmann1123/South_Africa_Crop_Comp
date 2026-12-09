@@ -53,6 +53,7 @@ by hand in prose.
 | `lc_100` | `experiments/missingness/results/learning_curve_100pct.csv` | single-seed vs ensemble at 100 percent | `experiments/missingness/learning_curves/single_seed_100.py` | yes |
 | `paired_summary` | `experiments/missingness/learning_curves/paired/results/paired_summary.csv` | paired 5 to 15 percent means | `experiments/missingness/learning_curves/paired/summarize.py` | yes |
 | `paired_contrasts` | `experiments/missingness/learning_curves/paired/results/paired_contrasts.csv` | paired contrasts vs logistic regression and gate contrasts | `experiments/missingness/learning_curves/paired/summarize.py` | yes |
+| `retrain_noise` | `experiments/e001/retrain_noise.csv` | retraining shift of each paired 5 to 15 percent cell, two runs of the same draws (F-004, D-028) | `experiments/e001/retrain_noise.py` | no |
 | `ens_size` | `experiments/ablations/results/ensemble_size_sweep_filled.csv` | ensemble size ablation, filled with published beside | `experiments/ablations/rescore_filled.py` | yes |
 | `loss_sampler` | `experiments/ablations/results/loss_sampler_ablation_filled.csv` | loss and sampler ablation, filled with published beside | `experiments/ablations/rescore_filled.py` | yes |
 | `minirocket` | `experiments/recent_baselines/minirocket_sparsity/results/filled_rescoring.csv` | heads on MiniRocket features, filled with published beside | `experiments/recent_baselines/minirocket_sparsity/rescore_filled.py` | yes |

@@ -45,7 +45,10 @@ def sg(x, dp=3):
 
 
 def ci(lo, hi, dp=3):
-    return "--" if pd.isna(lo) else f"$[{lo:.{dp}f}, {hi:.{dp}f}]$"
+    if pd.isna(lo):
+        return "--"
+    z = lambda x: 0.0 if abs(x) < 0.5 * 10 ** (-dp) else x  # no "-0.000"
+    return f"$[{z(lo):.{dp}f}, {z(hi):.{dp}f}]$"
 
 
 def esc(s):
@@ -632,6 +635,11 @@ def stab_learning_curve():
     l100 = S.load("lc_100")
     ps = S.load("paired_summary")
     pc = S.load("paired_contrasts")
+    rn = S.load("retrain_noise")  # F-004 / D-028: two runs of the same draws
+    noisy = rn[rn["model"].str.startswith(("tempcnn", "cnn_bilstm"))]
+    others = rn[~rn["model"].str.startswith(("tempcnn", "cnn_bilstm"))]
+    assert noisy["reproduces"].eq(False).all() and others["reproduces"].all(), "F-004 pattern changed; re-read the prose"
+    shift_mean, shift_draw = f(noisy["retrain_shift"].abs().max(), 3), f(noisy["max_abs_draw_retrain_shift"].max(), 2)
     t1 = S.load("table1").set_index("model")["oor_filled_f1m"]
     pfr = [0.05, 0.1, 0.15]
     order = ["TempCNN", "TempCNN, gated", "CNN-BiLSTM", "CNN-BiLSTM, gated", "L-TAE", "L-TAE-S", "TabNet (pixel)", "XGBoost (field)", "Logistic regression (pixel)"]
@@ -671,15 +679,17 @@ def stab_learning_curve():
             r"Table~1); for XGBoost and logistic regression the deterministic full-data model of Table~1. (b) Mean of the paired "
             r"per-draw differences against pixel logistic regression, $t$ interval and the number of draws favouring the model (bold: "
             r"interval excludes zero); the last three rows are gated-minus-dense contrasts. TempCNN and CNN-BiLSTM cells do not "
-            r"reproduce exactly on retraining (cell means moved by up to 0.02 between two runs of the same draws); TabNet, L-TAE, "
-            r"XGBoost and logistic regression reproduce exactly.")
-    panel_table("stab_learning_curve", ["lc_100", "paired_summary", "paired_contrasts", "table1"], "stab:lc", "Data efficiency",
+            r"reproduce exactly on retraining: between two runs of the same draws their cell means moved by up to " + shift_mean +
+            r" and single draws by up to " + shift_draw + r", so their contrasts with $p$ near 0.05 (TempCNN and gated minus dense "
+            r"TempCNN at 10\%, CNN-BiLSTM at 15\%) are unresolved. TabNet, L-TAE, L-TAE-S, XGBoost and logistic regression reproduce.")
+    panel_table("stab_learning_curve", ["lc_100", "paired_summary", "paired_contrasts", "table1", "retrain_noise"], "stab:lc", "Data efficiency",
                 [("Mean F1$_m$ [95\\% CI] by share of training fields", "lccccc",
                   r"\textbf{Model} & 5\% & 10\% & 15\% & 100\%, single seed & 100\%, ensemble", rows),
                  ("Paired contrasts", "lccc", r"\textbf{Model} & 5\% & 10\% & 15\%", crow)],
                 note, size=r"\scriptsize", resize=True)
     lr100 = t1[t1map[ref]]
     num("LcDrawsLow", str(nd))
+    num("RetrainShiftMax", shift_mean); num("RetrainDrawShiftMax", shift_draw)
     num("LcFullLeadTempCnn", f(e.loc["TempCNN", "single"] - lr100, 3))
     num("LcFullLeadTempCnnEns", f(e.loc["TempCNN", "ens"] - lr100, 3))
     low = ps[ps["model"].isin(order)]
