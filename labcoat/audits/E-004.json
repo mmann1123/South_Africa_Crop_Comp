@@ -2,7 +2,7 @@
  "experiment": "E-004",
  "contract": "experiments/e001/contract.json",
  "date": "2026-12-09",
- "head": "7339fd487caf",
+ "head": "b07c501640c7",
  "level": "full",
  "errors": 0,
  "warnings": 15,
