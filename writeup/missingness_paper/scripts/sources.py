@@ -72,6 +72,8 @@ ALLOW = {
                               "experiments/e001/distance_sensitivity.py", False),
     "distance_rank": S("experiments/e001/results/distance_rank.csv", "Spearman of each distance band's ranking with all scored fields",
                        "experiments/e001/distance_sensitivity.py", False),
+    "rank_bootstrap": S("experiments/e003/results/rank_bootstrap.csv", "field-bootstrap intervals for the in-region vs filled-holdout Spearman, all models and by feature set (R-004 O-2)",
+                        "experiments/e003/rank_bootstrap.py", False),
     "dumb_baselines": S("experiments/e001/results/dumb_baselines.csv", "majority-class and random-guess macro-F1 on the scored holdout",
                         "experiments/e001/dumb_baselines.py", False),
     "class_counts": S("writeup/study_area_class_counts.csv", "labelled fields per crop and region", "writeup/figures/study_area_stats.py", False),

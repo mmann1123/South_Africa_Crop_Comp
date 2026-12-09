@@ -157,7 +157,7 @@ def tab_gap():
             r"$^{\dagger}$The re-run under the native rule differs from the published prediction file on some fields "
             r"(library versions; the pixel TabNet checkpoint postdates its published file), see Supplementary Table~\Sref{stab:fill}. "
             r"The patch CNNs score all 2,417 holdout fields; every other model scores the 2,415 with pixel series.")
-    table("tab_gap", ["table1", "rank_corr"], "tab:gap",
+    table("tab_gap", ["table1", "rank_corr", "rank_bootstrap"], "tab:gap",
           "In-region and out-of-region macro-F1 of the 27 models under each pipeline's native fill and under the consistent training-median fill",
           "llcc ccc c cc c", head, rows, note, size=r"\scriptsize", tabcolsep="3pt", resize=True)
     # macros
@@ -177,6 +177,10 @@ def tab_gap():
         num("SpearmanInregFilled" + nm, f(rho, 2))
         num("SpearmanInregFilled" + nm + "P", f(pv, 2))
         num("NModels" + nm, str(len(g)))
+    # R-004 O-2: field-bootstrap intervals with the model set fixed (experiments/e003/rank_bootstrap.py)
+    rb = S.load("rank_bootstrap").set_index("models")
+    for key, nm in [("all", ""), ("raw", "Raw"), ("xr_fresh", "XrFresh")]:
+        num("SpearmanInregFilled" + nm + "CI", ci(rb.loc[key, "ci_lo"], rb.loc[key, "ci_hi"], 2))
     top = t.sort_values("in_region_f1m", ascending=False).head(3)
     oor_rank = t["oor_filled_f1m"].rank(ascending=False, method="min")
     _rk = [str(int(oor_rank[i])) for i in sorted(top.index, key=lambda i: oor_rank[i])]

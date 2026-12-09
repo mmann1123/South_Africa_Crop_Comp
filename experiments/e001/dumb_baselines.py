@@ -6,6 +6,8 @@
 (c) uniform random: draw each label with equal probability (same summary).
 Training class frequencies are the field counts of the two training tiles
 (the label GeoJSONs under deep_learn/src/config.py LABELS_DIR). Macro-F1 over the five crops, as in Table 1.
+Scored on the holdout fields that have pixels in the holdout pixel file (2,292; R-004 O-4), the set 25 of the
+27 models are scored on; the two fields without pixels are scored only by the patch CNNs.
 Writes experiments/e001/results/dumb_baselines.csv.
 Run: python experiments/e001/dumb_baselines.py
 """
@@ -16,6 +18,7 @@ import sys
 
 import numpy as np
 import pandas as pd
+import pyarrow.parquet as pq
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
@@ -36,6 +39,8 @@ def main():
     assert len(paths) == 2, paths
     tr = pd.concat([labels(p) for p in paths]).drop_duplicates("fid")
     ho = labels(C.HOLDOUT_LABELS_GEOJSON)
+    with_pixels = set(pq.read_table(C.MERGED_DL_TEST_PATH, columns=["fid"]).column("fid").to_pylist())
+    ho = ho[ho["fid"].isin(with_pixels)]
     classes = sorted(ho["crop_name"].unique())
     cid = {c: i for i, c in enumerate(classes)}
     y = ho["crop_name"].map(cid).values
