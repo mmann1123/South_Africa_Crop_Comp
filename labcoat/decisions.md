@@ -173,3 +173,9 @@
 - reason: author decision. A deterministic rerun costs an estimated 15 to 20 GPU hours (about 15 h for the original run, 120 trainings) on a workstation that crashes under multi-hour GPU load; the low-data band is exploratory in the scope (D-026), and no headline claim rests on these contrasts.
 - revisit-if: a deterministic rerun is done (cudnn.benchmark off, deterministic on), a headline or abstract claim comes to depend on a TempCNN or CNN-BiLSTM low-data contrast, or a reviewer asks for the cells to be stabilised.
 - alternatives: deterministic rerun of all 120 cells (15 to 20 h); dense-only rerun (60 cells, about 1.5 h), leaving the gated cells noisy.
+
+## D-029 2026-12-09 Cite the SSRN preprint once as the superseded earlier version
+- decision: the paper cites 10.2139/ssrn.7360015 (mann2026sparse, same six authors) once, at the first mention of the earlier version in the introduction, with one sentence on what changed (consistent fill, 1 km holdout buffer, pixel TabNet with training-only preprocessing, paired data-efficiency sweep). Later mentions stay "the earlier version" without a citation. "Withdrawn" is dropped from Sec. 3.3, since the CEA submission was withdrawn but the preprint is still public. The key is cite_exempt (own superseded work, not literature supporting a claim), so it needs no briefer or claim row; its bib fields come from the Crossref record.
+- reason: author decision (todo item; R-005 O-2, R-006 O-3, scope.md "Prior version"). A public version of the same data with the opposite ranking would otherwise be unexplained.
+- revisit-if: the preprint is withdrawn or revised on SSRN (then say so in the citation), or the journal asks for the earlier version to be described in the cover letter only.
+- alternatives: a footnote; no citation.

@@ -25,7 +25,8 @@
  "cite_exempt": {
   "mlhub": "dataset: Radiant MLHub crop type labels for the Western Cape (DOI 10.34911/rdnt.j0co8q)",
   "ai4foodsecurity": "dataset: AI4FoodSecurity challenge (South Africa) data and benchmark definition",
-  "primary_repo": "software: this study's own source-code repository"
+  "primary_repo": "software: this study's own source-code repository",
+  "mann2026sparse": "own work: the superseded earlier version of this study (SSRN preprint 10.2139/ssrn.7360015), cited only to say what changed (D-029)"
  },
  "claim_sections": []
 }
