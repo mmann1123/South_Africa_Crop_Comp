@@ -2,6 +2,8 @@
 
 **Citation:** Angus Dempster, Daniel F. Schmidt, and Geoffrey I. Webb (2021). *Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery & Data Mining (KDD '21)*, pp. 248-257. DOI: 10.1145/3447548.3467231 (verified against Crossref: title, authors, venue, year and pages match).
 **Key:** `minirocket2021`
+**PDF:** `MiniRocket: A Very Fast (Almost) Deterministic Transform for Time Series Classification.pdf`
+**PDF sha256:** `d3786fb9ed7964e9`
 **Code:** https://github.com/angus924/minirocket (also implemented in `sktime` and `aeon` as `MiniRocket` / `MiniRocketMultivariate`).
 
 ## Objectives

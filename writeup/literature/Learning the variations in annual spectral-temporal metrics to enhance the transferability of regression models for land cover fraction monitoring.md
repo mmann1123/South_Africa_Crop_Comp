@@ -2,6 +2,8 @@
 
 **Citation:** Pham, V.-D., Thiel, F., Frantz, D., Okujeni, A., Schug, F., van der Linden, S. (2024). Learning the variations in annual spectral-temporal metrics to enhance the transferability of regression models for land cover fraction monitoring. *Remote Sensing of Environment* 308, 114206. DOI: [10.1016/j.rse.2024.114206](https://doi.org/10.1016/j.rse.2024.114206) (verified against Crossref, title match). Open access, CC BY 4.0.
 **Key:** `pham2024fractions`
+**PDF:** `Learning the variations in annual spectral-temporal metrics to enhance the transferability of regression models for land cover fraction monitoring.pdf`
+**PDF sha256:** `4f41c36bdfd691a0`
 
 Suggested cite key: `pham2024fractions`. Companion to `pham2024temporal` (same first author, same lab, same Random Observation Selection idea applied to crop-type classification).
 

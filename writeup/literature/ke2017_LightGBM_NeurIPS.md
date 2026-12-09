@@ -1,6 +1,8 @@
 # LightGBM: A Highly Efficient Gradient Boosting Decision Tree
 
 **Citation:** Guolin Ke, Qi Meng, Thomas Finley, Taifeng Wang, Wei Chen, Weidong Ma, Qiwei Ye, Tie-Yan Liu (2017). "LightGBM: A Highly Efficient Gradient Boosting Decision Tree." *Advances in Neural Information Processing Systems 30 (NIPS 2017)*, pp. 3146–3154. DOI: not found in PDF (NeurIPS 2017 proceedings papers were not assigned Crossref DOIs; canonical reference is the NeurIPS proceedings page). This is a **method/theory paper** — per the briefer rules, the evaluation-protocol question (pooled vs spatially-disjoint) does not apply; the focus is methodological and conceptual.
+**PDF:** `ke2017_LightGBM_NeurIPS.pdf`
+**PDF sha256:** `32ddfe0c7a8e1acb`
 
 ## Objectives
 

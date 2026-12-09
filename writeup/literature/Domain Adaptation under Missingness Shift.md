@@ -1,6 +1,8 @@
 # Domain Adaptation under Missingness Shift
 
 **Citation:** Helen Zhou, Sivaraman Balakrishnan, and Zachary C. Lipton (2023). *Proceedings of
+**PDF:** `Domain Adaptation under Missingness Shift.pdf`
+**PDF sha256:** `7b82eb5125462601`
 the 26th International Conference on Artificial Intelligence and Statistics (AISTATS 2023)*,
 Valencia, Spain, PMLR volume 206. DOI: not found in PDF. Crossref title searches
 (`query.title=Domain Adaptation under Missingness Shift` and

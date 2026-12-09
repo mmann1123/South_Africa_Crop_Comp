@@ -2,6 +2,8 @@
 
 **Citation:** Hengbin Wang, Wanqiu Chang, Yu Yao, Zhiying Yao, Yuanyuan Zhao, Shaoming Li, Zhe Liu, and Xiaodong Zhang (2023). *Frontiers in Plant Science*, 14:1130659. DOI: 10.3389/fpls.2023.1130659
 **Key:** `cropformer2023`
+**PDF:** `cropformer2023_Wang.pdf`
+**PDF sha256:** `359d8cceb13c1987`
 
 ## Objectives
 

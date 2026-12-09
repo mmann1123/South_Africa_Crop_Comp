@@ -2,6 +2,8 @@
 
 **Citation:** Mbali Mahlayeye, Roshanak Darvishzadeh, and Andrew Nelson (2024). *International Journal of Applied Earth Observation and Geoinformation*, Vol. 128, Article 103699. DOI: 10.1016/j.jag.2024.103699
 **Key:** `mahlayeye2024`
+**PDF:** `Characterising maize and intercropped maize spectral signatures for cropping pattern classification.pdf`
+**PDF sha256:** `571b83c0778e75a0`
 
 ## Objectives
 

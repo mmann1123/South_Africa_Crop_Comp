@@ -2,6 +2,8 @@
 
 **Citation:** Pankajakshan, P., Padmasanan, A., & Sundar, S. (2025). Deep Architectures Fail to Generalize: A Lightweight Alternative for Agricultural Domain Transfer in Hyperspectral Images. *Sensors*, 26(1), 174. DOI: 10.3390/s26010174
 **Key:** `pankajakshan2025`
+**PDF:** `Deep Architectures Fail to Generalize: A Lightweight Alternative for Agricultural Domain Transfer in Hyperspectral Images.pdf`
+**PDF sha256:** `12573c6a229c2dcf`
 
 ## Objectives
 

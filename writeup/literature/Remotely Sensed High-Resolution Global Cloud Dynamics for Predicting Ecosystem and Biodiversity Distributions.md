@@ -3,6 +3,8 @@
 **Citation:** Wilson, A. M., & Jetz, W. (2016). Remotely Sensed High-Resolution Global Cloud Dynamics for Predicting Ecosystem and Biodiversity Distributions. *PLOS Biology*, 14(3), e1002415. DOI: 10.1371/journal.pbio.1002415 (verified via Crossref; returned title matches).
 **Key:** `wilson2016cloud`
 **DOI status:** verified
+**PDF:** `Remotely Sensed High-Resolution Global Cloud Dynamics for Predicting Ecosystem and Biodiversity Distributions.pdf`
+**PDF sha256:** `4788458bed1e5f6e`
 **PDF sha256:** 4788458bed1e5f6e
 **Status:** full text read (20 pp; page numbers below are the printed "n / 20" PLOS pages, which equal PDF pages)
 

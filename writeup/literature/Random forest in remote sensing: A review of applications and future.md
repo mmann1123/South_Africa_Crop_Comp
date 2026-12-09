@@ -2,6 +2,8 @@
 
 **Citation:** Belgiu, M. & Drăguț, L. (2016). *Random forest in remote sensing: A review of applications and future directions.* ISPRS Journal of Photogrammetry and Remote Sensing, 114, 24–31. DOI: `10.1016/j.isprsjprs.2016.01.011` (verified via Crossref).
 **Key:** `belgiu2016`
+**PDF:** `Random forest in remote sensing: A review of applications and future.pdf`
+**PDF sha256:** `e9169dde5e9ebaf5`
 
 ## Objectives
 

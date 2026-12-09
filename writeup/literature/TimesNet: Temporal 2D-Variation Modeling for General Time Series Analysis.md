@@ -2,6 +2,8 @@
 
 **Citation:** Haixu Wu, Tengge Hu, Yong Liu, Hang Zhou, Jianmin Wang, and Mingsheng Long (2023).
 **Key:** `wu2022timesnet`
+**PDF:** `TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis.pdf`
+**PDF sha256:** `a45cb3d35c7b4db7`
 *International Conference on Learning Representations (ICLR 2023)*. arXiv:2210.02186 (v3, 12 Apr 2023);
 OpenReview id `ju_Uqw384Oq`. DOI: not found in PDF. A Crossref title search
 (`query.title=TimesNet Temporal 2D-Variation Modeling for General Time Series Analysis`) returned no

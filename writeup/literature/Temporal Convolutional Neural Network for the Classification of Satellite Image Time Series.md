@@ -2,6 +2,8 @@
 
 **Citation:** Pelletier, C., Webb, G. I., & Petitjean, F. (2019). Temporal Convolutional Neural Network for the Classification of Satellite Image Time Series. *Remote Sensing*, 11(5), 523. DOI: 10.3390/rs11050523 (verified via Crossref).
 **Key:** `tempcnn2019`
+**PDF:** `Temporal Convolutional Neural Network for the Classification of Satellite Image Time Series.pdf`
+**PDF sha256:** `60f884ea2bb727c3`
 
 ## Objectives
 

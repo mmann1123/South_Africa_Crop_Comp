@@ -6,6 +6,8 @@ influencing factors. *International Journal of Digital Earth*, 18(2), 2563211.
 DOI: 10.1080/17538947.2025.2563211 (verified against Crossref; title, authors, volume, issue and
 article number match).
 **Key:** `xie2025`
+**PDF:** `Investigation of the spatio-temporal transferability of large-scale randomforest crop classification models and potential influencing factors.pdf`
+**PDF sha256:** `0da50a848fc4f39e`
 
 ## Objectives
 

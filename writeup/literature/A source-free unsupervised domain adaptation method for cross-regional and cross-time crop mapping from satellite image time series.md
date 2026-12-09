@@ -5,6 +5,8 @@ adaptation method for cross-regional and cross-time crop mapping from satellite 
 *Remote Sensing of Environment*, 314, 114385. DOI: 10.1016/j.rse.2024.114385 (verified against
 Crossref; title, authors, volume and article number match).
 **Key:** `mohammadi2024`
+**PDF:** `A source-free unsupervised domain adaptation method for cross-regional and cross-time crop mapping from satellite image time series.pdf`
+**PDF sha256:** `cce67b7eda7af4d6`
 
 ## Objectives
 

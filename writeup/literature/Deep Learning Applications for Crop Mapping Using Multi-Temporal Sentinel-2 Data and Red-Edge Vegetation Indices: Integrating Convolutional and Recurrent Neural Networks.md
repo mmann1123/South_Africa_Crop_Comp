@@ -2,6 +2,8 @@
 
 **Citation:** Tufail, R., Tassinari, P., & Torreggiani, D. (2025). Deep Learning Applications for Crop Mapping Using Multi-Temporal Sentinel-2 Data and Red-Edge Vegetation Indices: Integrating Convolutional and Recurrent Neural Networks. *Remote Sensing*, 17(18), 3207. DOI: 10.3390/rs17183207
 **Key:** `tufail2025cnnrnn`
+**PDF:** `Deep Learning Applications for Crop Mapping Using Multi-Temporal Sentinel-2 Data and Red-Edge Vegetation Indices: Integrating Convolutional and Recurrent Neural Networks.pdf`
+**PDF sha256:** `c67a37e9f74cfa24`
 
 ## Objectives
 

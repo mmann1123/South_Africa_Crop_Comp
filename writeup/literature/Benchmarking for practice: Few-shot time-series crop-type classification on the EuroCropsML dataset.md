@@ -2,6 +2,8 @@
 
 **Citation:** Joana Reuss, Jan Macdonald, Simon Becker, Ekaterina Gikalo, Konrad Schultka, Lorenz Richter, and Marco Körner (2026). *ISPRS Open Journal of Photogrammetry and Remote Sensing*, 19, 100117. DOI: 10.1016/j.ophoto.2026.100117 (verified against Crossref: title, authors, journal, volume 19, article 100117 and year 2026 all match).
 **Key:** `reuss2026benchmarking`
+**PDF:** `Benchmarking for practice: Few-shot time-series crop-type classification on the EuroCropsML dataset.pdf`
+**PDF sha256:** `7eda889b7ebcd675`
 **Code:** https://github.com/jsreu/EurocropsML-Meta-Learning and https://github.com/jsreu/EuroCropsML-SSL. Data: EuroCropsML (Reuss and Macdonald, 2024; Reuss et al., 2025b), Sentinel-2 L1C parcel time series for Estonia, Latvia and Portugal, 2021.
 
 ## Objectives
