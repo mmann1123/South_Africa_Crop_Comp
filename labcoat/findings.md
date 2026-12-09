@@ -53,3 +53,53 @@ and a headline finding also needs a review (R-###).
 - experiment: E-001
 - headline: no
 - date: 2026-12-07
+
+## F-005 Dense pixel temporal networks lead out-of-region on the consistently filled holdout (H1)
+- status: confirmed
+- claim: with the best model re-selected on each side in every resample, the best dense pixel temporal network leads the best tree, linear or TabNet model by \nBestOfFamilyD (95% CI \nBestOfFamilyCI), and the top three by \nTopThreeFamilyD (\nTopThreeFamilyCI); the leaders differ among themselves by a hundredth or two, so no single best architecture is claimed. H1's wrong-if (interval includes zero) did not occur
+- evidence: best_of_family@3795d0a5541f, table1@6c0b232b0b17, paired_filled@3fba80dcaf76 (RUN-20261209-095552-523e7e, RUN-20261209-095458-6d2e23, RUN-20261209-095509-dba3c5, all reproduce the locked files)
+- experiment: E-002
+- audit: labcoat/audits/E-002.json
+- review: R-004
+- headline: yes
+- date: 2026-12-09
+
+## F-006 In-region ranking predicts the holdout ranking across feature sets, weakly within xr_fresh (H2)
+- status: confirmed
+- claim: Spearman between in-region and filled-holdout macro-F1 is \nSpearmanInregFilled (field-bootstrap 95% CI \nSpearmanInregFilledCI, 27 models); within the raw-sequence models \nSpearmanInregFilledRaw (\nSpearmanInregFilledRawCI), within the xr_fresh models \nSpearmanInregFilledXrFresh (\nSpearmanInregFilledXrFreshCI; p over models \nSpearmanInregFilledXrFreshP). Against the native-fill holdout it is \nSpearmanInregNative. The intervals hold the model set fixed and the models are not independent (R-004 O-2); H2's wrong-if cannot fail on the 27-model correlation (R-003 O-2), so the within-set values carry the claim
+- evidence: rank_bootstrap@2437579b2aac, rank_corr@f15ea75ffa45, table1@6c0b232b0b17 (RUN-20261209-100327-80640f, RUN-20261209-095458-6d2e23)
+- experiment: E-003
+- audit: labcoat/audits/E-003.json
+- review: R-004
+- headline: yes
+- date: 2026-12-09
+
+## F-007 The native-fill reordering is caused by the fill value, not the missing information (H3)
+- status: confirmed
+- claim: under any in-range fill the 27-model ranking correlates \nFillSpearmanMin to \nFillSpearmanMax with the training-median ranking, zero fill \nFillSpearmanZero; zero fill costs \nZeroCostRaw (raw-sequence) and \nZeroCostXr (xr_fresh) on average; deleting the cloudy month from attention matches the median fill within \nStepDelMaxAbsVsMedian and beats zero by \nStepDelGainVsZeroMin to \nStepDelGainVsZeroMax; injecting any single month with zero does the same damage in-region (month_injection). With the median fill the dense networks lead (F-005), so H3's wrong-if did not occur. The training-median fill was chosen after holdout scores were seen (Limitations)
+- evidence: f1_by_fill@d6fd0cc83b6f, zero_vs_median@91e91c5ab1a9, step_deletion@4dbee9a69f60, month_injection@f0ee64ac1e15, sept_observed_subset@3b55dd38cb66 (RUN-20261209-095634-f342de, RUN-20261209-101051-caafcb, RUN-20261209-102045-87fe57: step deletion byte-identical, month injection 646/646 rows identical on re-run)
+- experiment: E-004
+- audit: labcoat/audits/E-004.json
+- review: R-004
+- headline: yes
+- date: 2026-12-09
+
+## F-008 Aggregating pixels to fields before modelling lowers holdout accuracy for most architectures (H4)
+- status: confirmed
+- claim: field-level modelling is below its pixel-level counterpart for \nAggLowersCount of \nAggPairs architecture pairs (\nAggLowersSig with the paired CI excluding zero); XGBoost and LightGBM are the exceptions. Each pair uses the same features at both levels (R-003 O-6), but the levels differ in training rows. H4's wrong-if (field higher in half or more) did not occur. At 5 to 15% of training fields the models fall in a band from \nLcLowMin to \nLcLowMax and the deep networks are not separable from logistic regression (paired_contrasts, 10 draws per fraction, exploratory)
+- evidence: table1@6c0b232b0b17, paired_filled@3fba80dcaf76, paired_contrasts@a677b0e9a643 (RUN-20261209-095458-6d2e23, RUN-20261209-095509-dba3c5, RUN-20261209-100121-21760c)
+- experiment: E-005
+- audit: labcoat/audits/E-005.json
+- review: R-004
+- headline: yes
+- date: 2026-12-09
+
+## F-009 Month dropout removes the zero-fill damage, but no-cost on filled input is not shown (H5 refuted as stated)
+- status: confirmed
+- claim: month dropout raises macro-F1 on the zero-filled holdout for both TempCNN and CNN-BiLSTM, with paired intervals that exclude zero (dropout_contrasts, fill zero, rows dropout | dense and dropout | sparse), while on the median-filled holdout the paired dropout-minus-standard intervals reach \nDropoutCostLowestLo, below the 0.01 non-inferiority margin, so H5 is refuted as stated (D-020). The sparse gate does not help on consistent inputs (gate_backbones); a mixed-family vote does not beat the deep-only vote (ensemble_family, row mixed-10 minus deep-5, interval includes zero)
+- evidence: dropout_contrasts@bf77e44a992b, gate_backbones@d1b182f70f88 (RUN-20261209-100126-9a0017, RUN-20261209-100136-7b7dc8, RUN-20261209-100145-5b4428)
+- experiment: E-006
+- audit: labcoat/audits/E-006.json
+- review: R-004
+- headline: yes
+- date: 2026-12-09
