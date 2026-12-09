@@ -144,3 +144,9 @@
 - decision: the author asked to unwind the scope changes made in answer to R-005; labcoat/scope.md is back to its pre-review draft, the R-005 edits to gaps.md, novelty.md and todo.md are removed, and R-005's answer lines are blank again. Stage 5 is reopened; gate 5 had passed on the revised scope.
 - reason: author decision.
 - revisit-if: R-005's objections are answered against the current scope.md
+
+## D-024 2026-12-09 Rescope after D-023: C3 is the headline, sized to Wang 2026 and Pham 2024; C1, C2, C4, C5 supporting
+- decision: scope.md answers R-005 (O-1..O-9) and R-006 (O-1..O-7). C3's novelty is the separation of fill value from information loss across 27 models for one natural target-only month; the train/test missingness mismatch is Wang et al. 2026 (TGRS) and "gap handling changes which model wins" is Pham 2024. No "first" claims. C1 and C2 are conditional on the post hoc training-median fill. Fig. rankscatter (new) and compact fill-sheet and pixfield tables enter the main text; Fig. lc, Fig. perclass and Table repr go to the supplement. The paper must explain the earlier public version's inversion; citing the SSRN DOI stays the author's decision before gate 6.
+- reason: R-005 and R-006 objections, checked against the Pham PDF and the Wang, Long and Rusnak briefers; the gate-5 refresh search found Long et al. 2026 in the target journal.
+- revisit-if: the author rejects the case-study framing, or 10.1016/j.compag.2025.110855 (to download) makes C3.
+- alternatives: keep C3 framed as the first measurement of a train-test fill mismatch (rejected: Wang 2026).
