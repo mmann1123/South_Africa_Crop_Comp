@@ -1,0 +1,2 @@
+model_name,accuracy,cohen_kappa,f1_weighted,f1_macro,level
+SMOTE Stacked Ensemble,0.744578313253012,0.6424812564764207,0.7353199596544351,0.6772723526125404,test

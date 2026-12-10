@@ -1,0 +1,136 @@
+{
+  "model_name": "TabNet Field-Level (xr_fresh)",
+  "timestamp": "2026-12-10T10:55:50.008689",
+  "script_path": "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/Classical Machine Learning/Field Level/tabnet_field.py",
+  "hyperparameters": {
+    "n_d": 64,
+    "n_a": 64,
+    "n_steps": 5,
+    "gamma": 1.5,
+    "n_independent": 2,
+    "n_shared": 2,
+    "lr": 0.001,
+    "scheduler": "StepLR(step=10, gamma=0.9)",
+    "loss": "WeightedFocalLoss(gamma=2.0, alpha=1/class_counts)",
+    "model_selection": "val F1 macro (maximize)",
+    "max_epochs": 100,
+    "patience": 10,
+    "batch_size": 1024,
+    "n_models": 5,
+    "seeds": [
+      42,
+      101,
+      202,
+      303,
+      404
+    ],
+    "features": "xr_fresh time-series (field-level mean)"
+  },
+  "split_info": {
+    "train_count": 2653,
+    "val_count": 664,
+    "test_count": 830,
+    "random_seed": 42,
+    "split_method": "fid-wise (field-level)"
+  },
+  "metrics": {
+    "level": "test",
+    "accuracy": 0.5927710843373494,
+    "cohen_kappa": 0.4553816347092774,
+    "f1_weighted": 0.6023813958453039,
+    "f1_macro": 0.5345035993306285,
+    "macro_avg": {
+      "precision": 0.5368052199866152,
+      "recall": 0.5429549997728408,
+      "f1-score": 0.5345035993306285,
+      "support": 830.0
+    },
+    "weighted_avg": {
+      "precision": 0.6220200245067923,
+      "recall": 0.5927710843373494,
+      "f1-score": 0.6023813958453039,
+      "support": 830.0
+    }
+  },
+  "class_names": [
+    "Barley",
+    "Canola",
+    "Lucerne/Medics",
+    "Small grain grazing",
+    "Wheat"
+  ],
+  "confusion_matrix": [
+    [
+      82,
+      3,
+      9,
+      16,
+      28
+    ],
+    [
+      12,
+      56,
+      4,
+      7,
+      8
+    ],
+    [
+      7,
+      13,
+      262,
+      43,
+      27
+    ],
+    [
+      14,
+      6,
+      23,
+      33,
+      12
+    ],
+    [
+      69,
+      5,
+      10,
+      22,
+      59
+    ]
+  ],
+  "per_class": {
+    "Barley": {
+      "precision": 0.44565217391304346,
+      "recall": 0.5942028985507246,
+      "f1-score": 0.5093167701863354,
+      "support": 138.0
+    },
+    "Canola": {
+      "precision": 0.6746987951807228,
+      "recall": 0.6436781609195402,
+      "f1-score": 0.6588235294117647,
+      "support": 87.0
+    },
+    "Lucerne/Medics": {
+      "precision": 0.8506493506493507,
+      "recall": 0.7443181818181818,
+      "f1-score": 0.793939393939394,
+      "support": 352.0
+    },
+    "Small grain grazing": {
+      "precision": 0.2727272727272727,
+      "recall": 0.375,
+      "f1-score": 0.3157894736842105,
+      "support": 88.0
+    },
+    "Wheat": {
+      "precision": 0.44029850746268656,
+      "recall": 0.3575757575757576,
+      "f1-score": 0.39464882943143814,
+      "support": 165.0
+    }
+  },
+  "training_history": null,
+  "feature_importance": null,
+  "training_time_seconds": 40.16342091560364,
+  "notes": null,
+  "pdf_path": "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/reports/TabNet_Field-Level__xr_fresh_20261210_105550/report.pdf"
+}

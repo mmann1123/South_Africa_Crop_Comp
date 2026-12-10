@@ -1,0 +1,2 @@
+model_name,accuracy,cohen_kappa,f1_weighted,f1_macro,level
+LightGBM Field-Level,0.7530120481927711,0.6535335908499473,0.7425369270653859,0.6847570532843321,test

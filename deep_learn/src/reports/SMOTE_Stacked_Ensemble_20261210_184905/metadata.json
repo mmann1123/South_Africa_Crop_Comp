@@ -1,0 +1,134 @@
+{
+  "model_name": "SMOTE Stacked Ensemble",
+  "timestamp": "2026-12-10T18:49:05.710257",
+  "script_path": "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/Classical Machine Learning/Field Level/SMOTE_meta.py",
+  "hyperparameters": {
+    "base_rf": {
+      "n_estimators": 500,
+      "max_depth": "None (unlimited)",
+      "class_weight": "balanced"
+    },
+    "base_xgb": {
+      "colsample_bylevel": "0.667636983991228",
+      "colsample_bytree": "0.8600171321562413",
+      "gamma": "0.2357489376164579",
+      "learning_rate": "0.005832226719303646",
+      "max_depth": "11",
+      "min_child_weight": "2",
+      "n_estimators": "2000",
+      "reg_alpha": "0.37308806455630705",
+      "reg_lambda": "0.00032971398008737576",
+      "subsample": "0.5236840081468498"
+    },
+    "xgb_tuned": true,
+    "meta": "LogisticRegression(max_iter=1000, class_weight=balanced)",
+    "resampler": "SMOTETomek(random_state=42)"
+  },
+  "split_info": {
+    "train_count": 2653,
+    "val_count": 664,
+    "test_count": 830,
+    "random_seed": 42,
+    "split_method": "fid-wise"
+  },
+  "metrics": {
+    "level": "test",
+    "accuracy": 0.744578313253012,
+    "cohen_kappa": 0.6424812564764207,
+    "f1_weighted": 0.7353199596544351,
+    "f1_macro": 0.6772723526125404,
+    "macro_avg": {
+      "precision": 0.703870512144652,
+      "recall": 0.6619340329835082,
+      "f1-score": 0.6772723526125404,
+      "support": 830.0
+    },
+    "weighted_avg": {
+      "precision": 0.7341565100581814,
+      "recall": 0.744578313253012,
+      "f1-score": 0.7353199596544351,
+      "support": 830.0
+    }
+  },
+  "class_names": [
+    "Barley",
+    "Canola",
+    "Lucerne/Medics",
+    "Small grain grazing",
+    "Wheat"
+  ],
+  "confusion_matrix": [
+    [
+      72,
+      3,
+      9,
+      7,
+      47
+    ],
+    [
+      4,
+      70,
+      5,
+      2,
+      6
+    ],
+    [
+      4,
+      1,
+      336,
+      5,
+      6
+    ],
+    [
+      8,
+      3,
+      32,
+      34,
+      11
+    ],
+    [
+      36,
+      1,
+      12,
+      10,
+      106
+    ]
+  ],
+  "per_class": {
+    "Barley": {
+      "precision": 0.5806451612903226,
+      "recall": 0.5217391304347826,
+      "f1-score": 0.549618320610687,
+      "support": 138.0
+    },
+    "Canola": {
+      "precision": 0.8974358974358975,
+      "recall": 0.8045977011494253,
+      "f1-score": 0.8484848484848485,
+      "support": 87.0
+    },
+    "Lucerne/Medics": {
+      "precision": 0.8527918781725888,
+      "recall": 0.9545454545454546,
+      "f1-score": 0.900804289544236,
+      "support": 352.0
+    },
+    "Small grain grazing": {
+      "precision": 0.5862068965517241,
+      "recall": 0.38636363636363635,
+      "f1-score": 0.4657534246575342,
+      "support": 88.0
+    },
+    "Wheat": {
+      "precision": 0.6022727272727273,
+      "recall": 0.6424242424242425,
+      "f1-score": 0.6217008797653959,
+      "support": 165.0
+    }
+  },
+  "training_history": null,
+  "feature_importance": null,
+  "training_time_seconds": 127.27346706390381,
+  "notes": null,
+  "pdf_path": "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/reports/SMOTE_Stacked_Ensemble_20261210_184905/report.pdf"
+}

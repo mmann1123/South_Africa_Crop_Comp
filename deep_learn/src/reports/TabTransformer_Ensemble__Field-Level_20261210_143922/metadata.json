@@ -1,0 +1,135 @@
+{
+  "model_name": "TabTransformer Ensemble (Field-Level)",
+  "timestamp": "2026-12-10T14:39:22.869795",
+  "script_path": "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/Deep Learning/Pixel_Field_Level/TabTransformer_Final_Field.py",
+  "hyperparameters": {
+    "n_d": 64,
+    "n_a": 64,
+    "n_steps": 5,
+    "gamma": 1.5,
+    "n_independent": 2,
+    "n_shared": 2,
+    "lr": 0.001,
+    "scheduler": "StepLR(step=10, gamma=0.9)",
+    "loss": "WeightedFocalLoss(gamma=2.0, alpha=1/class_counts)",
+    "model_selection": "val F1 macro (maximize)",
+    "max_epochs": 100,
+    "patience": 10,
+    "batch_size": 1024,
+    "n_models": 5,
+    "seeds": [
+      42,
+      101,
+      202,
+      303,
+      404
+    ]
+  },
+  "split_info": {
+    "train_count": 4802658,
+    "val_count": 1205790,
+    "test_count": 1531914,
+    "random_seed": 42,
+    "split_method": "fid-wise"
+  },
+  "metrics": {
+    "level": "test",
+    "accuracy": 0.827710843373494,
+    "cohen_kappa": 0.757228531221364,
+    "f1_weighted": 0.8261150253500176,
+    "f1_macro": 0.7743013292802203,
+    "macro_avg": {
+      "precision": 0.7835349773276616,
+      "recall": 0.7672747486326446,
+      "f1-score": 0.7743013292802203,
+      "support": 830.0
+    },
+    "weighted_avg": {
+      "precision": 0.8258139650339223,
+      "recall": 0.827710843373494,
+      "f1-score": 0.8261150253500176,
+      "support": 830.0
+    }
+  },
+  "class_names": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "confusion_matrix": [
+    [
+      82,
+      20,
+      0,
+      11,
+      7
+    ],
+    [
+      21,
+      108,
+      3,
+      5,
+      3
+    ],
+    [
+      5,
+      4,
+      94,
+      2,
+      2
+    ],
+    [
+      6,
+      6,
+      1,
+      356,
+      11
+    ],
+    [
+      8,
+      8,
+      4,
+      16,
+      47
+    ]
+  ],
+  "per_class": {
+    "1": {
+      "precision": 0.6721311475409836,
+      "recall": 0.6833333333333333,
+      "f1-score": 0.6776859504132231,
+      "support": 120.0
+    },
+    "2": {
+      "precision": 0.7397260273972602,
+      "recall": 0.7714285714285715,
+      "f1-score": 0.7552447552447552,
+      "support": 140.0
+    },
+    "3": {
+      "precision": 0.9215686274509803,
+      "recall": 0.8785046728971962,
+      "f1-score": 0.8995215311004785,
+      "support": 107.0
+    },
+    "4": {
+      "precision": 0.9128205128205128,
+      "recall": 0.9368421052631579,
+      "f1-score": 0.9246753246753247,
+      "support": 380.0
+    },
+    "5": {
+      "precision": 0.6714285714285714,
+      "recall": 0.5662650602409639,
+      "f1-score": 0.6143790849673203,
+      "support": 83.0
+    }
+  },
+  "training_history": null,
+  "feature_importance": null,
+  "training_time_seconds": 13339.715522050858,
+  "notes": null,
+  "pdf_path": "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/reports/TabTransformer_Ensemble__Field-Level_20261210_143922/report.pdf"
+}

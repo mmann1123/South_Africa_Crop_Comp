@@ -1,0 +1,2 @@
+model_name,accuracy,cohen_kappa,f1_weighted,f1_macro,level
+XGBoost Field-Level,0.7433734939759036,0.643041026355481,0.7372073103396711,0.6793801847595443,test

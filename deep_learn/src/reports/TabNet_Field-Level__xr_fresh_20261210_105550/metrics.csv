@@ -1,0 +1,2 @@
+model_name,accuracy,cohen_kappa,f1_weighted,f1_macro,level
+TabNet Field-Level (xr_fresh),0.5927710843373494,0.4553816347092774,0.6023813958453039,0.5345035993306285,test
