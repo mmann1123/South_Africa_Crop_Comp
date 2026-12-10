@@ -35,17 +35,19 @@ step() {  # step <name> <outputs...> -- <command...>
     if $LC run --experiment E-002 --seed 42 --out "${outs[@]}" -- "$@" > "$LOG/d033_$name.log" 2>&1; then
       touch "$DONE/$name"; echo "[done] $name $(date)"; commit_outputs "$name"; return 0
     fi
-    grep -q "uncommitted changes to tracked files" "$LOG/d033_$name.log" || break
-    sleep 30
+    # retry a refused start (dirty tree) or a GPU crash (Xid 69 on this workstation); the Optuna
+    # searches resume from their sqlite study, so a retry only runs the unfinished trials
+    grep -qE "uncommitted changes to tracked files|cudaError|CUDA error|exit -6" "$LOG/d033_$name.log" || break
+    cp "$LOG/d033_$name.log" "$LOG/d033_$name.try$try.log"; sleep 60
   done
   echo "[FAILED] $name $(date) (see $LOG/d033_$name.log)"; return 1
 }
 
 lane_ml() {
   step xgb_field deep_learn/src/xgb_tuner/final_xgb_model.joblib deep_learn/src/xgb_tuner/best_xgb_params.joblib -- \
-    bash -c "cd '$SRC' && '$ML' '$FL/xg_boost_hyper.py'" || return 1
+    bash -c "cd '$SRC' && OPTUNA_STORAGE='sqlite:///$LOG/optuna_xgb_field.db' '$ML' '$FL/xg_boost_hyper.py'" || return 1
   step lgbm_field deep_learn/src/lgbm_tuner/final_lgbm_model.joblib deep_learn/src/lgbm_tuner/best_lgbm_params.joblib -- \
-    bash -c "cd '$SRC' && '$ML' '$FL/lgbm_hyper.py'" || return 1
+    bash -c "cd '$SRC' && OPTUNA_STORAGE='sqlite:///$LOG/optuna_lgbm_field.db' '$ML' '$FL/lgbm_hyper.py'" || return 1
   step smote_stacked deep_learn/src/models/stacked_model_v1.joblib -- \
     bash -c "cd '$SRC' && '$ML' '$FL/SMOTE_meta.py'" || return 1
 }

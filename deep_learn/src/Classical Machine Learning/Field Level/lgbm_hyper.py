@@ -123,12 +123,22 @@ def objective(trial):
     return np.mean(scores)
 
 
+# OPTUNA_STORAGE (e.g. sqlite:///path.db) makes the search resumable after a crash:
+# finished trials are kept and only the remainder of the 150 is run.
+N_TRIALS = 150
+_storage = os.environ.get("OPTUNA_STORAGE")
 study = optuna.create_study(
     direction='maximize',
     sampler=optuna.samplers.TPESampler(seed=42),
     pruner=MedianPruner(n_startup_trials=10, n_warmup_steps=2),
+    storage=_storage,
+    study_name="lgbm_field" if _storage else None,
+    load_if_exists=bool(_storage),
 )
-study.optimize(objective, n_trials=150)
+_done = len([t for t in study.trials if t.state.is_finished()])
+if _done:
+    print(f"Resuming Optuna study: {_done} trials already finished")
+study.optimize(objective, n_trials=max(0, N_TRIALS - _done))
 
 print("\nBest hyperparameters found:")
 print(study.best_params)

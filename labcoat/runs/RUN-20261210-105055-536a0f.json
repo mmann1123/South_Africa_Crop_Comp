@@ -1,0 +1,23 @@
+{
+ "id": "RUN-20261210-105055-536a0f",
+ "experiment": "E-002",
+ "command": [
+  "bash",
+  "-c",
+  "cd '/home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src' && '/home/mmann1123/miniconda3/envs/ml_field/bin/python' '/home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/Classical Machine Learning/Field Level/xg_boost_hyper.py'"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "95dc1aafb01b9eb9f254b361c7046e70f0f235fc",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "215a17bc8b28",
+ "inputs": {},
+ "start": "2026-12-10T10:50:55",
+ "seconds": 16006.6,
+ "exit": -6,
+ "end": "2026-12-10T15:17:41",
+ "outputs": {}
+}
