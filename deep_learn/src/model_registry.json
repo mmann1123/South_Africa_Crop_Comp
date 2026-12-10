@@ -3584,6 +3584,46 @@
         ]
       },
       "notes": null
+    },
+    {
+      "run_id": "xgboost_field-level_20261210_165342",
+      "name": "XGBoost Field-Level",
+      "model_type": "xgboost",
+      "timestamp": "2026-12-10T16:53:42.658978",
+      "metrics": {
+        "level": "test",
+        "accuracy": 0.7433734939759036,
+        "cohen_kappa": 0.643041026355481,
+        "f1_weighted": 0.7372073103396711,
+        "f1_macro": 0.6793801847595443,
+        "macro_avg": {
+          "precision": 0.6958784095445176,
+          "recall": 0.6678219413020763,
+          "f1-score": 0.6793801847595443,
+          "support": 830.0
+        },
+        "weighted_avg": {
+          "precision": 0.7350070169781114,
+          "recall": 0.7433734939759036,
+          "f1-score": 0.7372073103396711,
+          "support": 830.0
+        }
+      },
+      "artifacts": {
+        "report_dir": "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/reports/XGBoost_Field-Level_20261210_165342"
+      },
+      "hyperparameters": {
+        "max_depth": 11,
+        "learning_rate": 0.005832226719303646,
+        "subsample": 0.5236840081468498,
+        "colsample_bytree": 0.8600171321562413,
+        "colsample_bylevel": 0.667636983991228,
+        "gamma": 0.2357489376164579,
+        "reg_alpha": 0.37308806455630705,
+        "reg_lambda": 0.00032971398008737576,
+        "min_child_weight": 2
+      },
+      "notes": null
     }
   ]
 }

@@ -1,0 +1,26 @@
+{
+ "id": "RUN-20261210-151832-0d2839",
+ "experiment": "E-002",
+ "command": [
+  "bash",
+  "-c",
+  "cd '/home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src' && OPTUNA_STORAGE='sqlite:////home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/e002/logs/optuna_xgb_field.db' '/home/mmann1123/miniconda3/envs/ml_field/bin/python' '/home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/Classical Machine Learning/Field Level/xg_boost_hyper.py'"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "d92f657875a9c0065cf8f323c89c51a121dccea5",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "215a17bc8b28",
+ "inputs": {},
+ "start": "2026-12-10T15:18:32",
+ "seconds": 5711.0,
+ "exit": 0,
+ "end": "2026-12-10T16:53:43",
+ "outputs": {
+  "deep_learn/src/xgb_tuner/final_xgb_model.joblib": "6cf8b9acbe8be6229255925dd8973abfbf6788dd911d272e6afc5633a0e78c15",
+  "deep_learn/src/xgb_tuner/best_xgb_params.joblib": "b82a9bf1d79c6606870ceff284ce7bc39b10755101e14f52afba710592aed054"
+ }
+}
