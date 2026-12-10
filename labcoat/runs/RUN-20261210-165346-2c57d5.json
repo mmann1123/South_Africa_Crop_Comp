@@ -1,0 +1,26 @@
+{
+ "id": "RUN-20261210-165346-2c57d5",
+ "experiment": "E-002",
+ "command": [
+  "bash",
+  "-c",
+  "cd '/home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src' && OPTUNA_STORAGE='sqlite:////home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/e002/logs/optuna_lgbm_field.db' '/home/mmann1123/miniconda3/envs/ml_field/bin/python' '/home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/Classical Machine Learning/Field Level/lgbm_hyper.py'"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "bed78eedabd0ffbcda31a436c1e4321105ec2edf",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "215a17bc8b28",
+ "inputs": {},
+ "start": "2026-12-10T16:53:46",
+ "seconds": 6773.6,
+ "exit": 0,
+ "end": "2026-12-10T18:46:40",
+ "outputs": {
+  "deep_learn/src/lgbm_tuner/final_lgbm_model.joblib": "4666ab9d8d177712a149a4d116ff9dc627d23999cf589c9e1769ea60f166d57d",
+  "deep_learn/src/lgbm_tuner/best_lgbm_params.joblib": "c108371265f30c52909bf3599a04470a597ee32d257f68e260ebaf33e49151d3"
+ }
+}
