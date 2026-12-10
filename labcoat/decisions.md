@@ -179,3 +179,21 @@
 - reason: author decision (todo item; R-005 O-2, R-006 O-3, scope.md "Prior version"). A public version of the same data with the opposite ranking would otherwise be unexplained.
 - revisit-if: the preprint is withdrawn or revised on SSRN (then say so in the citation), or the journal asks for the earlier version to be described in the cover letter only.
 - alternatives: a footnote; no citation.
+
+## D-030 2026-12-10 Acknowledge the input-audit flags on the pixel TabNet and L-TAE captures as properties of the data the paper reports
+- decision: acknowledge in labcoat/config.json (ack) the M2, M3 and M6 flags raised by lc check inputs on inputs/ltae_pixel_trainmed and inputs/tabnet_pixel_trainmed. M2 (September, six bands, about 41% of holdout values at one value, 0% in training) is the training-median fill of the target-only missing month, which is the paper's subject (F-007, D-008); training has no gap, so the point mass cannot appear there. M6 (B2 March mean 1.1 training SDs lower on the holdout) is a real radiometric shift, measured in raw reflectance by experiments/e001/band_shift.py (band_shift) and reported in the Data section. M3 (May, six bands, constant in training) is the excluded month: the column is zero in training and on the holdout alike, so it carries no information and cannot shift.
+- reason: each flag describes the inputs as the paper reports them; none is a preprocessing difference between training and inference. A missing indicator is not added because the experiments compare fills, not indicator designs.
+- revisit-if: a capture shows a holdout May value that is not zero, or the B2 shift is found in the standardisation rather than the raw bands.
+- alternatives: drop the May columns from the pixel models (changes the trained models; not done for a column that carries nothing).
+
+## D-031 2026-12-10 Shared runs stand as checklist evidence across experiments
+- decision: E-002 to E-006 keep citing the runs that produced their evidence even where those runs are tagged to another experiment (RUN-20261207-163224-0c4cba and RUN-20261207-163229-97653e tagged E-001; RUN-20261209-095438-1c15f5, -095458-6d2e23, -095509-dba3c5 and -095548-87754b tagged E-002; RUN-20261209-095606-82c8b7 tagged E-003). The baselines, seed spread, paired bootstrap and observed/missing subsets were computed once on the filled holdout and are the same evidence for every experiment that compares against them. The runs are not repeated under each experiment id.
+- reason: the checklist items involved take only run evidence, and re-running identical scripts under new ids would add records without adding evidence. lc check plan reports these as P4 warnings; gate 6 (strict) reports them as errors and offers no acknowledgment for P4.
+- revisit-if: labcoat gains a way to acknowledge a shared run, or a reviewer asks for each experiment's evidence to be reproduced under its own id (then lc run each script once per experiment and re-point the rows).
+- alternatives: re-run each shared script once per citing experiment (about 30 short runs).
+
+## D-032 2026-12-10 Accept ke2017 (LightGBM, NeurIPS 2017) as a bibliography entry that cannot be verified against Crossref
+- decision: keep the manual .bib entry for ke2017. NeurIPS 2017 proceedings carry no DOI and the paper has no arXiv version, so lc bib cannot verify it; the briefer is written from the PDF (writeup/literature/ke2017_LightGBM_NeurIPS.md) and the authors and title in the .bib entry match the PDF title page; its footer gives the venue (31st Conference on Neural Information Processing Systems, NIPS 2017, which is volume 30).
+- reason: the citation is needed (LightGBM is one of the baselines) and no machine-verifiable identifier exists. lc check cites reports C2 as a warning; gate 6 (strict) reports it as an error and offers no acknowledgment for C2.
+- revisit-if: an identifier appears (DOI or arXiv), or labcoat gains a manual-verification status.
+- alternatives: cite the LightGBM software release instead (cite_exempt as software), which drops the paper.

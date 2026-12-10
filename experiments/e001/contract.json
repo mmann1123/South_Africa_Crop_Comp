@@ -101,7 +101,27 @@
   },
   "ack": {
     "D2:L-TAE pixel, train_median fill": "D-001",
-    "D4:*": "D-002"
+    "D4:*": "D-002",
+    "M:ltae_pixel_trainmed:B2_September": "D-030",
+    "M:ltae_pixel_trainmed:B6_September": "D-030",
+    "M:ltae_pixel_trainmed:B11_September": "D-030",
+    "M:ltae_pixel_trainmed:B12_September": "D-030",
+    "M:ltae_pixel_trainmed:EVI_September": "D-030",
+    "M:ltae_pixel_trainmed:hue_September": "D-030",
+    "M:ltae_pixel_trainmed:B2_March": "D-030",
+    "M:tabnet_pixel_trainmed:B2_September": "D-030",
+    "M:tabnet_pixel_trainmed:B6_September": "D-030",
+    "M:tabnet_pixel_trainmed:B11_September": "D-030",
+    "M:tabnet_pixel_trainmed:B12_September": "D-030",
+    "M:tabnet_pixel_trainmed:EVI_September": "D-030",
+    "M:tabnet_pixel_trainmed:hue_September": "D-030",
+    "M:tabnet_pixel_trainmed:B2_March": "D-030",
+    "M:tabnet_pixel_trainmed:B2_May": "D-030",
+    "M:tabnet_pixel_trainmed:B6_May": "D-030",
+    "M:tabnet_pixel_trainmed:B11_May": "D-030",
+    "M:tabnet_pixel_trainmed:B12_May": "D-030",
+    "M:tabnet_pixel_trainmed:EVI_May": "D-030",
+    "M:tabnet_pixel_trainmed:hue_May": "D-030"
   },
   "inputs": "ltae_pixel_trainmed"
 }
