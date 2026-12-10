@@ -22,5 +22,11 @@
     "script": "experiments/e001/feature_columns.py",
     "feeds": "Data and Methods: feature counts, mean field size",
     "experiment": "E-001"
+  },
+  "study_area": {
+    "path": "experiments/e001/results/study_area.csv",
+    "script": "experiments/e001/study_area.py",
+    "feeds": "Data section: labelled field area per region",
+    "experiment": "E-001"
   }
 }

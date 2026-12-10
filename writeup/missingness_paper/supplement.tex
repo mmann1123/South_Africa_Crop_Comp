@@ -269,12 +269,12 @@ Table~\ref{stab:cereal} re-scores the consistent-fill predictions of every model
 \emph{Supports main paper Sections~2 and~5.}
 %% from cea-supplement.tex:547 (kept)
 Figure~\ref{sfig:pheno} shows field-level monthly profiles of EVI, SWIR (B11, B12) and hue for each crop over the ten months used by the models. Lucerne/medics, a pasture class, has the most distinct profile: a weak winter peak (median EVI \nPhenoLucernePeak, against \nPhenoAnnualPeakMin{} to \nPhenoAnnualPeakMax{} for the annual crops) and higher SWIR reflectance in August and September. Canola greens up earliest (median EVI \nPhenoCanolaJuly{} already in July) and has the lowest mid-season SWIR.
-The three cereals follow nearly the same curve in every band; small-grain grazing is a cereal such as oats sown as winter fodder rather than harvested for grain, so it is often the same kind of plant as wheat or barley. The largest standardized difference (Cohen's $d$) between two cereals in any band and month is \nPhenoDCerealMax{} (barley versus small-grain grazing) and only \nPhenoDWheatBarley{} for wheat versus barley, against \nPhenoDOtherMin{} to \nPhenoDOtherMax{} for every pair involving lucerne/medics or canola.
+The three cereals follow nearly the same curve in every band; small-grain grazing is, as its name says, a small-grain cereal grown for grazing. The largest standardized difference (Cohen's $d$) between two cereals in any band and month is \nPhenoDCerealMax{} (barley versus small-grain grazing) and only \nPhenoDWheatBarley{} for wheat versus barley, against \nPhenoDOtherMin{} to \nPhenoDOtherMax{} for every pair involving lucerne/medics or canola.
 Time-series features alone therefore separate lucerne/medics and canola well but not the cereals, consistent with the per-class results and the merged-cereal analysis.
 
 %% from cea-supplement.tex:551 (kept)
 The holdout season is also later. July EVI of the annual crops is \nPhenoJulyDropMin{} to \nPhenoJulyDropMax{} lower on the holdout tile than in the training region, and October EVI is \nPhenoOctRiseMin{} to \nPhenoOctRiseMax{} higher, whereas lucerne/medics changes little in July (\nPhenoJulyDropLucerne).
-This shift is larger than the differences among the cereals, so it adds to their confusion under transfer, and it remains after the missing cloudy month is accounted for. May and June, when the winter crops are sown and emerge, are absent because of cloud cover, which removes early-season information that could help separate them.
+This shift is larger than the differences among the cereals, so it adds to their confusion under transfer, and it remains after the missing cloudy month is accounted for. May and June, between the bare fields of April and the green canopies of July, are absent because of cloud cover, which removes early-season information that could help separate them.
 \begin{figure*}[!ht]
 \centering
 \includegraphics[width=\textwidth]{crop_phenology.pdf}

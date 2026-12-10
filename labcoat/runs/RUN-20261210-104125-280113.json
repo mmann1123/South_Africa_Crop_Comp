@@ -1,0 +1,30 @@
+{
+ "id": "RUN-20261210-104125-280113",
+ "experiment": "E-001",
+ "command": [
+  "conda",
+  "run",
+  "-n",
+  "ml_field",
+  "python",
+  "experiments/e001/study_area.py"
+ ],
+ "cwd": ".",
+ "seed": 1,
+ "git": {
+  "head": "65d1380fd6263ff9098433553e901a03bd5b8790",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "0daa77c0a783",
+ "inputs": {
+  "data/test_fields.geojson": "45d64743a1a4935134e8acdd3173a2dba194bd98cac50b2d80b29e78178cdeb4"
+ },
+ "start": "2026-12-10T10:41:25",
+ "seconds": 1.1,
+ "exit": 0,
+ "end": "2026-12-10T10:41:26",
+ "outputs": {
+  "experiments/e001/results/study_area.csv": "b931d61667e26581913f35532b7145356348c2f6823600ac967e7242824e5ee0"
+ }
+}

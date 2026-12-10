@@ -4,6 +4,7 @@
   "retrain_noise": "fa05210c192adac3d08677aa1b3fa8b2053309782111ff8ae016c5efb2f49b9b",
   "retrain_noise_contrasts": "30daf0d662e1ab7dad8af953ad41be15bd2655349e14b55a7c7ebe81ff4aa218",
   "band_shift": "521c7dac10fcc87b839a624e70d0ce819fcaa50a976f6e6309fcfaecc3dcddc9",
-  "feature_columns": "2947553848e9db32ac139f9ba212af2d8b6a7edc8c94a9a6aaecc39715e4304f"
+  "feature_columns": "2947553848e9db32ac139f9ba212af2d8b6a7edc8c94a9a6aaecc39715e4304f",
+  "study_area": "b931d61667e26581913f35532b7145356348c2f6823600ac967e7242824e5ee0"
  }
 }

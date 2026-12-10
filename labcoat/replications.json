@@ -15,5 +15,13 @@
    "replay exit code 0 (recorded 0)",
    "SAME     experiments/e001/results/feature_columns.csv"
   ]
+ },
+ "RUN-20261210-104125-280113": {
+  "date": "2026-12-10",
+  "ok": true,
+  "lines": [
+   "replay exit code 0 (recorded 0)",
+   "SAME     experiments/e001/results/study_area.csv"
+  ]
  }
 }

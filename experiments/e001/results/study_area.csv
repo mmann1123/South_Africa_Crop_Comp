@@ -1,0 +1,3 @@
+region,n_fields,field_area_km2,mean_field_ha
+training,4150,622.15,14.99
+holdout,2417,281.92,11.66

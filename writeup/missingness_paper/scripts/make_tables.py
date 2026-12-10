@@ -1030,6 +1030,9 @@ def macros_descriptive():
     cc = S.load("class_counts")
     tr_col, ho_col = cc.columns[1], cc.columns[2]
     num("TrainFieldsLabelled", f"{int(cc[tr_col].sum()):,}"); num("HoldoutFieldsLabelled", f"{int(cc[ho_col].sum()):,}")
+    sa = S.load("study_area").set_index("region")
+    assert sa.loc["training", "n_fields"] == cc[tr_col].sum() and sa.loc["holdout", "n_fields"] == cc[ho_col].sum(), "field polygons and class counts disagree"
+    num("TrainFieldAreaKm", f(sa.loc["training", "field_area_km2"], 0)); num("HoldoutFieldAreaKm", f(sa.loc["holdout", "field_area_km2"], 0))
     ex = S.load("holdout_exclude")
     num("HoldoutExcluded", f"{len(ex):,}"); num("HoldoutFieldsScored", f"{int(cc[ho_col].sum()) - len(ex):,}")
     hd = S.load("holdout_distance").iloc[0]
@@ -1055,7 +1058,7 @@ def macros_descriptive():
     num("PhenoDCerealMax", f(sep[both]["max_abs_d"].max(), 2))
     num("PhenoDWheatBarley", f(sep[sep["pair"].isin(["Wheat vs Barley", "Barley vs Wheat"])]["max_abs_d"].iloc[0], 2))
     num("PhenoDOtherMin", f(sep[~both]["max_abs_d"].min(), 1)); num("PhenoDOtherMax", f(sep[~both]["max_abs_d"].max(), 1))
-    USED["macros_descriptive"] = ["class_counts", "holdout_exclude", "holdout_distance", "missing_month", "phenology_medians", "separability"]
+    USED["macros_descriptive"] = ["class_counts", "study_area", "holdout_exclude", "holdout_distance", "missing_month", "phenology_medians", "separability"]
 
 
 def write_numbers():
