@@ -34,3 +34,10 @@
 - [x] 2026-12-09 O-7: paper: one sentence that the challenge's field-level cross-entropy is not reported (hard-label predictions, D-022)
 - [x] 2026-12-09 O-8: paper: field-level intervals ignore spatial dependence among fields; consider a block bootstrap by zone
 - 2026-12-09 closed: F-005..F-009 in findings.md (H1-H5); article.tex 4.1 rank intervals (rank_bootstrap source, SpearmanInregFilled*CI macros) and a sentence on non-independent models; Limitations: spatial dependence of field-level intervals, no cross-entropy or calibration, no raw-input linear model; dumb_baselines.py now scores the 2292 fields with pixels (RUN-20261209-105132-0c4cba); abstract and discussion say rankings agree "only weakly" within xr_fresh. Block bootstrap (O-8) not run.
+
+## From gate 6 (2026-12-10)
+- [ ] Shared runs as checklist evidence (D-031): gate 6 reports 34 P4 errors because E-002..E-006 cite runs tagged to E-001, E-002 or E-003 (RUN-20261207-163224-0c4cba, -163229-97653e; RUN-20261209-095438-1c15f5, -095458-6d2e23, -095509-dba3c5, -095548-87754b, -095606-82c8b7) and the items (dumb_baseline, published_baseline, subgroups, missing_subsets, seeds, unit_uncertainty, ablation) take only run evidence, with no ack. The author is updating labcoat to handle shared experiment runs; after the update, re-run lc gate 6 and revise D-031 to match how the new version records shared runs.
+- [ ] ke2017 C2 (D-032): no DOI or arXiv id, so lc bib cannot verify it and gate 6 has no ack; revisit with the same labcoat update (a manual-verification status).
+- [ ] N6: labcoat/numbers.json is empty because make_tables.py writes numbers.tex itself; decide whether to route macros through prov.Numbers or waive by decision.
+- [ ] Gate 6 deliverables: lc package (REPLICATION.md), labcoat/reporting.md (prediction reporting checklist), then /labcoat-review for gate 6.
+- [ ] Partial citations: 18 claim rows are partial after the blind check (labcoat/claims.csv adjudication); begue2020 line 63 would read "supports" if the sentence said "timely agricultural information" instead of "crop classification".
