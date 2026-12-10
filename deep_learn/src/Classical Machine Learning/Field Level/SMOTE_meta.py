@@ -47,7 +47,7 @@ print("Aggregating per field split...")
 def aggregate_field(df):
     y = df.groupby('fid')['crop_name_encoded'].agg(lambda x: x.mode()[0])
     df = df.drop(columns=['crop_name_encoded', 'crop_name'], errors='ignore')  # Drop target columns before feature averaging
-    X = df.groupby('fid').mean(numeric_only=True).drop(columns=['crop_id', 'SHAPE_AREA', 'SHAPE_LEN'], errors='ignore')
+    X = df.groupby('fid').mean(numeric_only=True).drop(columns=['id', 'point', 'crop_id', 'SHAPE_AREA', 'SHAPE_LEN'], errors='ignore')
     return X, y
 
 X_train, y_train = aggregate_field(train_data)

@@ -93,7 +93,7 @@ def aggregate_field(df):
     y = df.groupby('fid')['crop_name_encoded'].agg(lambda x: x.mode()[0])
     feats = df.drop(columns=['crop_name_encoded', 'crop_name'], errors='ignore')
     X = feats.groupby('fid').mean(numeric_only=True).drop(
-        columns=['crop_id', 'SHAPE_AREA', 'SHAPE_LEN'], errors='ignore')
+        columns=['id', 'point', 'crop_id', 'SHAPE_AREA', 'SHAPE_LEN'], errors='ignore')
     return X, y
 
 

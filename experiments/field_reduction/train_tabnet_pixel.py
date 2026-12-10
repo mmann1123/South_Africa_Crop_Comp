@@ -82,7 +82,7 @@ def main():
     print(f"Shape: {df.shape}")
 
     # Preprocess (matches TabTransformer_Final_Field.py)
-    exclude_cols = {'id', 'point', 'fid', 'crop_id', 'crop_name'}
+    exclude_cols = {'id', 'point', 'fid', 'crop_id', 'crop_name', 'SHAPE_AREA', 'SHAPE_LEN'}
     numeric_cols = [col for col in df.select_dtypes(include=[np.number]).columns
                     if col not in exclude_cols]
     df[numeric_cols] = df[numeric_cols].fillna(df[numeric_cols].median())

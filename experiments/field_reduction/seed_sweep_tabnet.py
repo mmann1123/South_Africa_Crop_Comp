@@ -61,7 +61,7 @@ def main():
     # fields (labcoat audit E-001). They are now fitted on each draw's training fields only.
     print("Loading train pixels...")
     df = pd.read_parquet(MERGED_DL_PATH).drop(columns=["May"], errors="ignore")
-    exclude = {"id", "point", "fid", "crop_id", "crop_name"}
+    exclude = {"id", "point", "fid", "crop_id", "crop_name", "SHAPE_AREA", "SHAPE_LEN"}
     numeric_cols = [c for c in df.select_dtypes(include=[np.number]).columns if c not in exclude]
     if "Type" in df.columns:
         df = pd.get_dummies(df, columns=["Type"])

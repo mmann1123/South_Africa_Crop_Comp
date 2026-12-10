@@ -79,7 +79,7 @@ test_mask = df['fid'].isin(test_fids)
 # =================== Step 3: Preprocess (fitted on training fields) ===================
 t1 = time.time()
 print("[TIMER] Preprocessing...")
-exclude_cols = {'id', 'point', 'fid', 'crop_id', 'crop_name'}
+exclude_cols = {'id', 'point', 'fid', 'crop_id', 'crop_name', 'SHAPE_AREA', 'SHAPE_LEN'}
 numeric_cols = [col for col in df.select_dtypes(include=[np.number]).columns if col not in exclude_cols]
 # Fill NaN with training-field medians, then fill remaining NaN (all-NaN columns) with 0
 df[numeric_cols] = df[numeric_cols].fillna(df.loc[train_mask, numeric_cols].median())

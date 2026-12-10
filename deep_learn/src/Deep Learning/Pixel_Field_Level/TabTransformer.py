@@ -24,7 +24,7 @@ df = df.drop(columns=['May'], errors='ignore')
 # 2. Preprocess Data
 # --------------------------
 print("Preprocessing data...")
-exclude_cols = {'id', 'point', 'fid', 'crop_id', 'crop_name'}
+exclude_cols = {'id', 'point', 'fid', 'crop_id', 'crop_name', 'SHAPE_AREA', 'SHAPE_LEN'}
 numeric_cols = [col for col in df.select_dtypes(include=[np.number]).columns if col not in exclude_cols]
 df[numeric_cols] = df[numeric_cols].fillna(df[numeric_cols].median())
 

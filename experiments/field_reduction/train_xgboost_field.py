@@ -39,7 +39,7 @@ def aggregate_field(df):
     X = (
         df_feat.groupby('fid')
         .mean(numeric_only=True)
-        .drop(columns=['crop_id', 'SHAPE_AREA', 'SHAPE_LEN'], errors='ignore')
+        .drop(columns=['id', 'point', 'crop_id', 'SHAPE_AREA', 'SHAPE_LEN'], errors='ignore')
     )
     return X, y
 

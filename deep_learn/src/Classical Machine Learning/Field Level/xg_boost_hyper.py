@@ -43,7 +43,7 @@ print("Aggregating per field split...")
 def aggregate_field(df):
     y = df.groupby('fid')['crop_name_encoded'].agg(lambda x: x.mode()[0])
     df = df.drop(columns=['crop_name_encoded', 'crop_name'], errors='ignore')
-    X = df.groupby('fid').mean(numeric_only=True).drop(columns=['crop_id', 'SHAPE_AREA', 'SHAPE_LEN'], errors='ignore')
+    X = df.groupby('fid').mean(numeric_only=True).drop(columns=['id', 'point', 'crop_id', 'SHAPE_AREA', 'SHAPE_LEN'], errors='ignore')
     return X, y
 
 
@@ -125,6 +125,7 @@ def objective(trial):
 
 study = optuna.create_study(
     direction='maximize',
+    sampler=optuna.samplers.TPESampler(seed=42),
     pruner=MedianPruner(n_startup_trials=10, n_warmup_steps=2),
 )
 study.optimize(objective, n_trials=150)
@@ -149,12 +150,15 @@ final_model = xgb.XGBClassifier(
     **best_params
 )
 
+t_final_fit = time.time()
 final_model.fit(
     X_train_scaled, y_train,
     sample_weight=compute_sample_weight('balanced', y_train),
     eval_set=[(X_val_scaled, y_val)],
     verbose=False,
 )
+final_fit_seconds = time.time() - t_final_fit
+print(f"  Final best-configuration fit: {final_fit_seconds:.1f}s")
 print(f"  Best iteration: {final_model.best_iteration} / {best_params['n_estimators']}")
 
 # ===================== EVALUATE =====================
@@ -184,7 +188,7 @@ report.set_predictions(X_test.index, y_test, y_pred, le.classes_)
 report.set_feature_importance(final_model.feature_importances_, X_train.columns)
 report.add_notes(
     f"Optuna tuning: {len(study.trials)} trials ({study.best_trial.number + 1} best), "
-    f"F1 macro={study.best_value:.4f}, best_iteration={final_model.best_iteration}"
+    f"F1 macro={study.best_value:.4f}, best_iteration={final_model.best_iteration}, final_fit_seconds={final_fit_seconds:.1f}"
 )
 report.set_training_time(time.time() - t_train_start)
 report.generate()
