@@ -84,7 +84,11 @@ def main():
     parser.add_argument('--models', nargs='*', default=list(MODELS.keys()))
     args = parser.parse_args()
 
+    # keep the rows of models not re-run here (a --models subset must not drop the others)
     rows = []
+    if os.path.exists(RESULTS_CSV):
+        prev = pd.read_csv(RESULTS_CSV)
+        rows = prev[~prev["model"].isin(args.models)].to_dict("records")
     for name in args.models:
         subdir, cmd_fn, predict_fn = MODELS[name]
         for loss, samp in VARIANTS:
