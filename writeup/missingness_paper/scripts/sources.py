@@ -85,6 +85,8 @@ ALLOW = {
                           f"{MIS}/learning_curves/paired/summarize.py", True),
     "feature_columns": S("experiments/e001/results/feature_columns.csv", "xr_fresh feature columns, duplicated autocorrelation columns, mean training field area (RUN-20261210-102930-b89111)",
                     "experiments/e001/feature_columns.py", False),
+    "training_cost": S("experiments/e002/results/training_cost.csv", "training time per model, read from the run records with the record named per row (D-033)",
+                        "experiments/e002/training_cost.py", False),
     "study_area": S("experiments/e001/results/study_area.csv", "labelled field count, total field area and mean field size per region (RUN-20261210-104125-280113)",
                      "experiments/e001/study_area.py", False),
     "band_shift": S("experiments/e001/results/band_shift.csv", "raw per-band monthly means, training tiles vs holdout, shift in training SDs (audit M6)",
