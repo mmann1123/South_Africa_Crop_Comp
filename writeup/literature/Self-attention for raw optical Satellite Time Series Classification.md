@@ -150,14 +150,7 @@ subset, so its row is not strictly comparable.
 | Mean F1, 12 cl. | pre | 0.55 | 0.60 | 0.66 | 0.66 | 0.64 | 0.60 |
 | Mean F1, 12 cl. | raw | 0.34 | 0.63 | 0.64 | 0.51 | 0.55 | 0.41 |
 
-Raw-minus-preprocessed kappa, 12 classes: RF -0.24, TempCNN -0.17, MS-ResNet -0.07, DuPLO -0.11,
-Transformer -0.05, LSTM-RNN -0.04. The paper's own summary sentences, usable verbatim: "data
-preprocessing still increased the overall classification performance for all models while the choice
-of model was less crucial"; "self-attention and recurrent neural networks, by their architecture,
-outperformed convolutional neural networks on raw satellite time series"; and, from the gradient
-analysis, the LSTM-RNN and Transformer "were able to suppress these cloudy observations even if they
-appeared in a single time instance," whereas the convolutional models "require at least two
-subsequent observations to reduce the influence of the particular time instance."
+Raw-minus-preprocessed kappa, 12 classes: RF -0.24, TempCNN -0.17, MS-ResNet -0.07, DuPLO -0.11, Transformer -0.05, LSTM-RNN -0.04. The paper's own summary sentences, usable verbatim: "data preprocessing still increased the overall classification performance for all models while the choice of model was less crucial"; "self-attention and recurrent neural networks, by their architecture, outperformed convolutional neural networks on raw satellite time series"; and, from the gradient analysis, the LSTM-RNN and Transformer "were able to suppress these cloudy observations even if they appeared in a single time instance," whereas the convolutional models "require at least two subsequent observations to reduce the influence of the particular time instance."
 
 ## Relevance to Our Crop-Classification Study
 
@@ -230,7 +223,7 @@ matters (the paper reports no pixel-level results).
 not bear on finding 3 beyond the observation that RF needed a class-balanced subset to train at all,
 a hint that tree models are sensitive to the composition of small training sets.
 
-**Caution on citing this paper for "attention or recurrence transfers better."** Its evaluation never
+**Caution on citing this paper for *attention or recurrence transfers better.*** Its evaluation never
 leaves the three Bavarian training landscapes; its robustness claim is to in-distribution noise, not
 to spatial or temporal shift. It should be cited for (a) the raw-vs-clean ranking change, (b) the
 mechanism (gating/attention zeroing single anomalous time steps while shallow convolutions cannot),

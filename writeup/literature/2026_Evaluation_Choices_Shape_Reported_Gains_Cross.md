@@ -57,4 +57,4 @@ CropHarvest, four regions (Canada, Ile-de-France, Central Asia, Germany), 12 mon
 - Bearing on SQ5: supports masking as a remedy for simulated loss; gating adds little.
 
 ## Caveats for citing this paper
-Single author; regions were seen during development; within-region BreizhCrops runs are one seed. Cite for "rankings can disagree between within- and cross-region tests" and "training-time masking improves robustness to simulated observation loss", not for natural cloud gaps or cross-region missingness shift.
+Single author; regions were seen during development; within-region BreizhCrops runs are one seed. Cite for *rankings can disagree between within- and cross-region tests* and *training-time masking improves robustness to simulated observation loss*, not for natural cloud gaps or cross-region missingness shift.

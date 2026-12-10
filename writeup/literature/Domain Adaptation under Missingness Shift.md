@@ -168,7 +168,7 @@ every output. Our tree and xr_fresh-feature models were the least affected by th
 the old pipeline, and the dense networks, which push every input through affine layers, were the
 most affected; that is the paper's ordering. The same table warns against over-reading tree
 robustness: in the confounded scenario XGBoost source is 2.4x its oracle (0.475 vs 0.200). The
-apparent "sparse models transfer best" story of the original manuscript was this
+apparent *sparse models transfer best* story of the original manuscript was this
 scenario-dependent robustness to an unindicated shift, not a transfer property.
 
 **Its two remedies correspond to the two fixes we tested.** Algorithm 1 adds missingness to the
@@ -180,7 +180,7 @@ source-distribution value. Both restore exchangeability between training and tes
 Theorem 5.2 says is what matters. The paper's Proposition 1 adds a third, cleaner option that we
 have not tried: append the missingness indicator as an input. With the indicator present,
 missingness shift becomes covariate shift, and the authors note that with overlapping support
-"often no adaptation is needed." A masked-input model (Che et al. 2024's masking Bi-LSTM and
+*often no adaptation is needed.* A masked-input model (Che et al. 2024's masking Bi-LSTM and
 Transformer) is this option in architectural form; for TempCNN and other models that cannot skip
 steps, an explicit indicator channel is the equivalent. The paper's MissForest arm is a caution
 against the one thing we did *not* do: treating every zero as missing and imputing it, which

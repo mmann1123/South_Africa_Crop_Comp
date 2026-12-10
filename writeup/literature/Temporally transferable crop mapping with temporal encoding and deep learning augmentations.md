@@ -122,7 +122,7 @@ Pham et al. show three things:
 2. A model that has never seen sparse inputs "only performed well in the training year and poorly in unseen years".
 3. Training-time observation dropout (ROS) recovers most of that loss, with far more effect than augmenting phenology. A plain change of input representation does not recover it.
 
-That is our month-dropout result (2 x 2 in `experiments/missingness/month_dropout/`), found earlier, in a cross-year rather than cross-region setting, and with its own independent attribution of transfer loss to density rather than phenology. It also matches the 2×2 finding that dropout restores accuracy under zero fill, while the in-domain gain stays small (their "about 5 points in the training year"; our near-zero differences under the training-median fill).
+That is our month-dropout result (2 x 2 in `experiments/missingness/month_dropout/`), found earlier, in a cross-year rather than cross-region setting, and with its own independent attribution of transfer loss to density rather than phenology. It also matches the 2×2 finding that dropout restores accuracy under zero fill, while the in-domain gain stays small (their *about 5 points in the training year*; our near-zero differences under the training-median fill).
 
 **What is not in Pham et al., and what defines our contribution relative to it:**
 
@@ -150,8 +150,8 @@ The user's audit (`reports/Missingness confound audit of transfer papers.md`) ra
 - **No repeated runs, seeds or intervals.** Differences of a few points between Baseline and Transformer or between ROS and RDS in a given year cannot be judged for significance.
 - **Year, density, sensor constellation and phenology all change together.** ROS beating RDS is the paper's evidence that density dominates, but the two augmentations have different strengths (5–100% retention against ±16 days), so the comparison depends on those parameters, as the authors concede for RDS.
 - **The TE-only versus Baseline comparison bundles ROS with RDS.** The density attribution rests on the separate TE-ROS and TE-RDS arms, which were run only with the 1D-CNN.
-- **LI changes the representation as well as the gap handling.** "Interpolation fails on long gaps" therefore cannot be separated from "interpolated daily series differ in distribution from training".
+- **LI changes the representation as well as the gap handling.** *Interpolation fails on long gaps* therefore cannot be separated from *interpolated daily series differ in distribution from training*.
 - **Input scaling is not described**, so it is unknown whether the zero token falls inside the range of real values after normalisation.
 - **Spatial separation is coarse.** The north/south split is one division without distance or landscape statistics, so how much of the 2018 result is spatial transfer is not measured.
-- **Training is pixel-sampled, at 4,000 per class**, with no field-level aggregation and no field-disjoint validation inside the training area. Neither the hyperparameter selection nor the "train until sufficient accuracy" stopping rule is described in enough detail to reproduce.
+- **Training is pixel-sampled, at 4,000 per class**, with no field-level aggregation and no field-disjoint validation inside the training area. Neither the hyperparameter selection nor the stopping rule (training "until it reached sufficient accuracy", p. 6) is described in enough detail to reproduce.
 - **No code, and data on request.** The density statistics per year (Fig. 1b, Supplement 1) are the one auditable artefact, and they are what make the paper a counter-example in the user's audit.

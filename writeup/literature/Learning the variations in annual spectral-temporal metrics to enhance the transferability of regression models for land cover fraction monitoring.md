@@ -82,7 +82,7 @@ ROS is used in training only; inference uses the original STM. Unlike the crop p
 **The year being mapped matters too.**
 
 - Every model is most accurate when mapping 2018, the densest year, and least accurate on 2017, the sparsest.
-- The authors note that density is confounded with weather and land-cover condition between years. They state that isolating density "would need constant land cover conditions under varying data density", which they did not have.
+- The authors note that density is confounded with weather and land-cover condition between years. They state that isolating density "would need to have constant land cover conditions under varying data density" (p. 14), which they did not have.
 
 **ROS improves transfer, mostly for models trained on dense years (Fig. 9).**
 
@@ -122,7 +122,7 @@ This is the second, independent Pham et al. demonstration that a difference in o
 - **Size of the density difference:** theirs is a matter of degree (13 against 35 CSO). Ours is one specific month that is never missing in training, encoded as an out-of-range value after scaling.
 - **What we add:** a fill-value contrast (step deletion), a model-ranking reversal across a 27-model, multi-family benchmark, field-level macro-F1 with bootstrap intervals and McNemar tests, and the sparse-gate comparison.
 
-**How to cite it.** Cite it alongside `pham2024temporal` wherever the manuscript says density or missingness differences can masquerade as transfer failure. Its "train-dense, transfer-poorly" asymmetry belongs in the Discussion of why our holdout was hit so hard. Its external-tile ROS gain is the one published hint of a spatial, same-year version of the effect.
+**How to cite it.** Cite it alongside `pham2024temporal` wherever the manuscript says density or missingness differences can masquerade as transfer failure. Its *train-dense, transfer-poorly* asymmetry belongs in the Discussion of why our holdout was hit so hard. Its external-tile ROS gain is the one published hint of a spatial, same-year version of the effect.
 
 **Bearing on the to-do list.**
 

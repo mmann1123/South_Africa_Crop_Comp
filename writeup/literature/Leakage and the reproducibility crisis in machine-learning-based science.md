@@ -262,7 +262,7 @@ caused.
   specifically, although remote sensing is represented (reference 24, hyperspectral segmentation).
 - **The case study is one subfield with 12 papers.** The reversal of the
   ML-versus-logistic-regression claim is demonstrated in civil war prediction and should not be
-  generalized to "ML never beats simple baselines"; the authors cite other fields where ML does
+  generalized to *ML never beats simple baselines*; the authors cite other fields where ML does
   help.
 - **Before/after AUC values are mostly in the figure and supplement.** The main text gives only
   Wang's 0.14 to 0.01 gap and Blair and Sambanis's 0.85 with CI 0.66 to 0.95; the Muchlinski and

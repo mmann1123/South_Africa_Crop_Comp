@@ -164,7 +164,7 @@ models reach about 0.65 at 100 %, logistic regression plateaus at 0.61.
 **TimeMatch is the strongest published demonstration that a dense temporal attention model can fail
 catastrophically across regions, and it attributes the failure to the data, not the architecture.**
 The old version of our manuscript could have cited the 39.2-versus-82.0 source-only collapse of
-PSE+LTAE as support for "dense temporal nets overfit the training region." Reading the paper
+PSE+LTAE as support for *dense temporal nets overfit the training region.* Reading the paper
 carefully, that would have been a mistake of the same kind as the one we have just corrected. Nyborg
 et al. diagnose the collapse as a *temporal shift* of 30–35 days between Denmark and France, show
 that it is largely removable by shifting the day-of-year axis (ShiftAug alone recovers 10 points;

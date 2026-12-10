@@ -1,6 +1,6 @@
 # Land Cover Classification via Multitemporal Spatial Data by Deep Recurrent Neural Networks
 
-**Citation:** Dino Ienco, Raffaele Gaetano, Claire Dupaquier, Pierre Maurel (2017). "Land Cover Classification via Multitemporal Spatial Data by Deep Recurrent Neural Networks." *IEEE Geoscience and Remote Sensing Letters*, 14(10), 1685–1689. DOI: `10.1109/lgrs.2017.2728698` (verified via Crossref; the PDF is the arXiv preprint `1704.04055`, whose title omits "Deep" but matches the same work).
+**Citation:** Dino Ienco, Raffaele Gaetano, Claire Dupaquier, Pierre Maurel (2017). Land Cover Classification via Multitemporal Spatial Data by Deep Recurrent Neural Networks. *IEEE Geoscience and Remote Sensing Letters*, 14(10), 1685–1689. DOI: `10.1109/lgrs.2017.2728698` (verified via Crossref; the PDF is the arXiv preprint `1704.04055`, whose title omits "Deep" but matches the same work).
 **Key:** `ieee2017`
 **PDF:** `ieee2017_Ienco_RNN.pdf`
 **PDF sha256:** `4a72822d8e73b1d6`
@@ -24,7 +24,7 @@ Sensor/feature design: optical-only, multispectral reflectance plus vegetation/w
 
 - LSTM matched or modestly beat RF/SVM on aggregate metrics. THAU: LSTM F-measure 74.63% vs SVM 71.35%, RF 71.58%; Accuracy 75.15%; Kappa 0.69. REUNION: LSTM F-measure 83.56%, but `SVM(LSTM)` won at 84.41% — i.e., the LSTM's biggest contribution was as a feature extractor feeding SVM, not as an end-to-end classifier.
 - The headline strength is on **rare and mixed classes**: for THAU classes with few samples (Tree crops, Summer crops, Truck farming) RF/SVM sometimes scored ~0 (missed the class entirely) while the LSTM recovered them. The authors used average and per-class F-measure precisely because the data are imbalanced — a balanced-metric choice worth noting.
-- Feeding the LSTM's learned 512-d representation into RF/SVM improved those classifiers over the raw features, supporting the "learned temporal embedding as features" idea.
+- Feeding the LSTM's learned 512-d representation into RF/SVM improved those classifiers over the raw features, supporting the *learned temporal embedding as features* idea.
 
 ## Relevance to Our Crop-Classification Study
 

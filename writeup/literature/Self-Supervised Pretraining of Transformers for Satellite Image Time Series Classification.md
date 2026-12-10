@@ -30,7 +30,7 @@ in BERT, to keep observation and time distinguishable; concatenation also conver
 size `d_m = 256`; standard transformer encoder blocks with 8 heads of dimension 32, feed-forward width
 1024, residual connections and layer normalization. Using DOY rather than sequence index is meant to
 make the model "trainable and transferable across different years" and to handle irregular sampling
-"so no smoothing, gap filling, or compositing method is needed." Sequence-level representation by a
+so "no smoothing, gap filling, or compositing method is needed" (p. 4). Sequence-level representation by a
 `[CLS]` token, average pooling, or max pooling (three variants); max pooling is adopted as default.
 
 **Pretext task (Sec. V-A).** 15 % of the observations in each series are selected at random. Each
@@ -72,18 +72,7 @@ RF receive the series as a flat vector *zero-padded to the maximum length* (miss
 filled with zeros, consistently in training and test). The deep baselines share SITS-BERT's observation
 embedding. Baselines are trained from scratch for 300 epochs.
 
-**Evaluation protocol.** For each dataset, 100 samples per class are drawn at random for training and
-another 100 per class for validation; *all remaining labeled pixels in the same tile* form the test
-set. The authors explicitly reject a proportional train/validation/test split: "the data distributions
-of training samples and test samples may be different," with the aim of "verifying the effectiveness
-of the proposed pretraining scheme under small-sample conditions." Pixels are sampled on a regular
-10-pixel grid with no field or parcel information, so training and test pixels can come from the same
-field. On our manuscript's spectrum this is **pooled random pixel sampling within a single scene**,
-below field-wise k-fold; it does not measure spatial transfer of the *classifier*. The one transfer
-element is that for datasets 2 and 3 the *pretrained representation* comes from a different region,
-but the labels used for fine-tuning and testing are always from the target tile. Metrics: overall
-accuracy, kappa, and average (per-class mean producer's) accuracy, reported in Tables II–IV, which are
-embedded as images in the PDF; the numbers quoted below are those stated in the text.
+**Evaluation protocol.** For each dataset, 100 samples per class are drawn at random for training and another 100 per class for validation; *all remaining labeled pixels in the same tile* form the test set. The authors explicitly reject a proportional train/validation/test split: "the data distributions of training samples and test samples may be different," with the aim "to verify the effectiveness of the proposed pretraining scheme under small-sample conditions" (p. 9). Pixels are sampled on a regular 10-pixel grid with no field or parcel information, so training and test pixels can come from the same field. On our manuscript's spectrum this is **pooled random pixel sampling within a single scene**, below field-wise k-fold; it does not measure spatial transfer of the *classifier*. The one transfer element is that for datasets 2 and 3 the *pretrained representation* comes from a different region, but the labels used for fine-tuning and testing are always from the target tile. Metrics: overall accuracy, kappa, and average (per-class mean producer's) accuracy, reported in Tables II–IV, which are embedded as images in the PDF; the numbers quoted below are those stated in the text.
 
 **Label-fraction experiment (Sec. VII-E).** Pretrained CNN-1D, Bi-LSTM, and SITS-BERT are fine-tuned
 with 50 to 500 labeled samples per class and compared with RF (300 trees) and with the non-pretrained

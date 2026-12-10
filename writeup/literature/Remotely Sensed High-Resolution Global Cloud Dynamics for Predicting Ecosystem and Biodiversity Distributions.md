@@ -41,7 +41,7 @@ Note: the 51% is a median of the pixel-level mean annual cloud frequency map (Fi
 - p. 4: "Away from the poles, the biomes with the highest mean annual cloud frequency are the tropical and subtropical forests (80.1% ± 9.5 mean and standard deviation of monthly cloud frequencies across the biomes; see [35], Fig 1, and S3 Table)."
 - p. 4: "The same biomes also have extremely low intra-annual variability (defined here as the standard deviation of the 12 monthly mean cloud frequencies) of 5.6% ± 3.3 and 5.9% ± 2.4, respectively."
 - p. 4: "Cloud intra-annual variability is highest over the monsoonal biomes of India (29.6% ± 3.1) as well as the Sahel and southern mid-latitudes (Fig 1D)."
-- p. 4 to 5: "The largest inter-annual variability (defined here as the mean of the inter-annual standard deviations for each month) outside Antarctica occurs in the tropical and subtropical savannas and the shrublands of Oceania (14.4% ± 2.2) and Australasia (13.2% ± 1) (Fig 1B)."
+- p. 4 to 5: "The largest inter-annual variability (defined as the mean of the inter-annual standard deviations for each month) outside Antarctica occurs in ... the tropical and subtropical savannas and the shrublands of Oceania (14.4% ± 2.2) and Australasia (13.2% ± 1) (Fig 1B)."
 - p. 5 (seasonality metric): "We quantify the often dramatic fine-scale spatiotemporal dynamics in cloud cover through a metric of cloud “seasonal concentration” [36] that combines the magnitude and timing of seasonal fluctuations in cloud frequency."
 - p. 5 (South Africa, directly relevant to our Western Cape study area): "In another region, the gradient from the winter rainfall Mediterranean climate of southwestern South Africa (blue colors) to the summer rainfall region in the northeast (reds and yellows) is apparent, as well as the band of low seasonality (black) between them (Fig 2D)."
 - p. 5 (Panama example): "a gradient from peak cloudiness in June–August in the west to December–February in the east (Fig 2C)."
@@ -58,7 +58,7 @@ The paper does not state that cloud is an obstacle to optical remote sensing, no
 - p. 11 (observation gaps, orbit): "The MODIS orbit results in systematic gaps in the daily global coverage near the equator [62] that results in nearly longitudinal orbital artifacts (15° for Terra and 345° for Aqua) in the long-term cloud frequencies."
 - p. 12 (high-latitude winter no-data): see the quote in (2) above.
 
-Do not cite this paper for "cloud obstructs optical imagery". It supports only the quantitative claims above (median 51%, at least 80% in the wettest tropics, regional seasonality).
+Do not cite this paper for *cloud obstructs optical imagery*. It supports only the quantitative claims above (median 51%, at least 80% in the wettest tropics, regional seasonality).
 
 ## Evaluation Caveats
 

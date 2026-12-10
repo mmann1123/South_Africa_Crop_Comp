@@ -37,7 +37,7 @@ This review is the methodological backbone for our classical-ML side and pre-sta
 
 ## Evaluation Caveats
 
-- **In-region, single-scene random splits (Indian Pines)** with no spatial-block or FID-disjoint constraint: neighboring same-field pixels can appear in both train and test, so the demonstration accuracies embed spatial autocorrelation. The review teaches "test on unseen data" but does not operationalize *spatial* independence — the gap our study closes with a disjoint holdout tile.
+- **In-region, single-scene random splits (Indian Pines)** with no spatial-block or FID-disjoint constraint: neighboring same-field pixels can appear in both train and test, so the demonstration accuracies embed spatial autocorrelation. The review teaches *test on unseen data* but does not operationalize *spatial* independence — the gap our study closes with a disjoint holdout tile.
 - **The review explicitly flags one leakage mode** — tuning parameters on the accuracy-assessment data inflates accuracy ~2% — which is a useful, if narrower, version of our leakage concern.
 - **Demonstration datasets are small and within one image/region**; conclusions about algorithm ranking are acknowledged to be case-specific and are not transfer tests.
 - **Excludes deep learning** by design, so it offers no direct evidence on the dense-net side of our comparison; its value is establishing the classical-ML priors, not adjudicating CNNs/RNNs.

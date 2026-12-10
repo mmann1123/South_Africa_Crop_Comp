@@ -90,7 +90,7 @@ At 500 shots per class (roughly 25,000 parcels after capping by class size) the 
 
 **Pre-training from Latvia (LV to EE).** Standard transfer learning is worse than training from scratch at every shot count in overall accuracy (0.575 vs 0.632 at 500 shots) but better on minority classes at low shots (`a_MCA` 0.15 vs 0.05 at 1 shot, 0.295 vs 0.142 at 20 shots).
 The MAML family gives the best overall accuracy from 20 shots upward: MAML 0.507 at 20, 0.552 at 100, 0.611 at 200, 0.648 at 500; ANIL 0.652 at 500.
-The abstract summarises this as "MAML-family algorithms show on average a 31% higher overall accuracy for a 20-shot benchmark task" relative to transfer learning (0.367).
+The abstract summarises this as "algorithms belonging to the MAML-family show on average a 31% higher overall accuracy for a 20-shot benchmark task" (p. 1) relative to transfer learning (0.367).
 Kappa confirms the ordering: ANIL 0.556 and MAML 0.534 at 500 shots versus 0.529 from scratch and 0.482 for transfer learning.
 The gains over scratch are modest (about 0.02 OA and 0.03 kappa at 500 shots) and come with 3.8 to 5.4 hours of pre-training versus 0.73 hours for transfer learning (Table C.24, RTX 4090).
 
@@ -133,7 +133,7 @@ Any citation of this paper must be limited to the within-deep-learning compariso
 
 **Transfer difficulty, but of a different kind.** Finding 5 (geographic transfer is hard for all supervised algorithms) is often read as supporting the claim that deep models overfit their training region.
 That reading is not what the paper shows.
-The Transformer here is always fine-tuned on target-region parcels; the question is whether source-region pre-training helps, and the answer is "a little, if the source is geographically similar, and not at all for classes the source does not contain".
+The Transformer here is always fine-tuned on target-region parcels; the question is whether source-region pre-training helps, and the answer is *a little, if the source is geographically similar, and not at all for classes the source does not contain*.
 Our setting is zero-shot transfer to an adjacent tile with shared crop classes, where the deep models lead.
 The two results are compatible: shared classes and adjacent geography are exactly the regime where Reuss et al. also see pre-training help (EE intersect LV classes, MAML 0.556 at 20 shots).
 

@@ -129,7 +129,7 @@ This paper is the tree-only, long-distance end of the transfer literature and is
 mainly as a scale reference and as a source of two mechanisms, not as evidence on the
 deep-versus-tree question.
 
-**Missingness handling.** Their pipeline is the "gap-free by construction" design: cloud-masked
+**Missingness handling.** Their pipeline is the *gap-free by construction* design: cloud-masked
 monthly medians from two sensors, then linear interpolation of any remaining monthly gap, applied
 identically across continents. This is the standard against which our original pipeline failed:
 we had a month absent for 41 percent of holdout pixels and present for all training pixels, and
@@ -146,7 +146,7 @@ model under identical complete inputs when the task is easy: 88 to 97 OA on a bi
 distinct winter-wheat versus summer-corn phenology, within 2 points of a locally trained model.
 Our five winter crops with overlapping calendars are a different problem class, and the paper
 should not be cited as evidence that trees transfer well in general; the authors' own
-supplementary note that transferability "varies by model type" is the honest summary.
+supplementary note that transferability *varies by model type* is the honest summary.
 
 **Transfer distance and gap magnitude.** Cross-continent, cross-year, with a transferred-minus-
 local gap of 0.5 to 2.0 OA points. Two lessons for our adjacent-tile setting. First, the choice of
