@@ -28,7 +28,7 @@ from sklearn.impute import SimpleImputer
 from sklearn.metrics import accuracy_score, f1_score, cohen_kappa_score
 import torch.nn as nn
 import torch.nn.functional as F
-from pytorch_tabnet.tab_model import TabNetClassifier
+from pytorch_tabnet import TabNetClassifier  # 4.6 path; tab_model is gone
 from pytorch_tabnet.metrics import Metric
 from report import ModelReport
 
@@ -40,7 +40,8 @@ class WeightedFocalLoss(nn.Module):
         self.alpha = alpha
         self.gamma = gamma
 
-    def forward(self, input, target):
+    def forward(self, input, target, weight=None):
+        # pytorch_tabnet 4.6 passes weight=; ignored, the class weights are our own alpha
         alpha = self.alpha.to(input.device)
         ce = F.cross_entropy(input, target, reduction='none')
         pt = torch.exp(-ce)
@@ -55,7 +56,12 @@ class F1MacroMetric(Metric):
         self._name = "f1_macro"
         self._maximize = True
 
-    def __call__(self, y_true, y_score):
+    def __call__(self, y_true, y_score, *args, **kwargs):
+        # pytorch_tabnet 4.6 passes torch tensors
+        if hasattr(y_score, "detach"):
+            y_score = y_score.detach().cpu().numpy()
+        if hasattr(y_true, "detach"):
+            y_true = y_true.detach().cpu().numpy()
         preds = np.argmax(y_score, axis=1)
         return f1_score(y_true, preds, average='macro')
 

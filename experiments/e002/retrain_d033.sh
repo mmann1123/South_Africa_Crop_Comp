@@ -44,6 +44,10 @@ lane_dl() {
     bash -c "cd '$SRC' && FORCE_RETRAIN=1 '$DF' '$PX/TabTransformer_Final_Field.py'" || return 1
 }
 
+case "${1:-both}" in  # one lane only: retrain_d033.sh ml | dl
+  ml) lane_ml; exit $? ;;
+  dl) lane_dl; exit $? ;;
+esac
 lane_ml & P1=$!
 lane_dl & P2=$!
 wait $P1; R1=$?

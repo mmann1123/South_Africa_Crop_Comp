@@ -87,7 +87,11 @@ def main():
     # Load models
     print("\nLoading models...")
     try:
-        from pytorch_tabnet.tab_model import TabNetClassifier
+        # pytorch-tabnet moved the class from tab_model -> tab_models in 4.6.0
+        try:
+            from pytorch_tabnet.tab_model import TabNetClassifier
+        except ImportError:
+            from pytorch_tabnet.tab_models import TabNetClassifier
     except ImportError:
         raise ImportError("pytorch-tabnet not installed. Run: pip install pytorch-tabnet")
 
