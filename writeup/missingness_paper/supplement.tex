@@ -59,7 +59,7 @@ The five crop classes are heavily imbalanced (Fig.~\ref{sfig:fields}a). Lucerne/
 
 \subsection{\texttt{xr\_fresh} Feature Set}
 %% from cea-supplement.tex:74 (kept, duplicate-feature note added)
-Table~\ref{stab:features} lists the \texttt{xr\_fresh} time-series descriptors \citep{mann2023} extracted from each pixel's ten-month profile, forming the per-pixel vector used by the classical learners (Fig.~\ref{sfig:tsfeat}). The vector has 174 columns, 29 descriptors for each of six bands; the three autocorrelation columns per band duplicate the absolute-sum-of-changes column because the extraction looked up a key that is not in the library's function map, so 156 columns are distinct. The descriptors are NaN-aware: for holdout pixels missing the cloudy month they are computed on the nine observed months. The published feature files were reproduced from the pixel series for this study, duplicates included, and the consistent-fill variants were rebuilt from the filled series in the same way.
+Table~\ref{stab:features} lists the \texttt{xr\_fresh} time-series descriptors \citep{mann2023} extracted from each pixel's ten-month profile, forming the per-pixel vector used by the classical learners (Fig.~\ref{sfig:tsfeat}). The vector has \nFeatN{} columns, 29 descriptors for each of six bands; the three autocorrelation columns per band duplicate the absolute-sum-of-changes column because the extraction looked up a key that is not in the library's function map, so \nFeatDistinct{} columns are distinct. The descriptors are NaN-aware: for holdout pixels missing the cloudy month they are computed on the nine observed months. The published feature files were reproduced from the pixel series for this study, duplicates included, and the consistent-fill variants were rebuilt from the filled series in the same way.
 \begin{table}[!t]
 \centering
 \footnotesize
@@ -94,7 +94,7 @@ Time Series Complexity & Complexity-invariant distance metric of irregularity. \
 \par\vspace{3pt}
 \begin{minipage}{\linewidth}
 \footnotesize
-Each descriptor is computed independently for every band and index from a pixel's ten-month series; stacked across the six bands they form the 174-column per-pixel vector fed to the classical learners. $^{\dagger}$Duplicated columns (see text); 156 of the 174 columns are distinct.
+Each descriptor is computed independently for every band and index from a pixel's ten-month series; stacked across the six bands they form the \nFeatN-column per-pixel vector fed to the classical learners. $^{\dagger}$Duplicated columns (see text); \nFeatDistinct{} of the \nFeatN{} columns are distinct.
 \end{minipage}
 \end{table}
 \begin{figure}[htbp]

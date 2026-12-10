@@ -1023,6 +1023,10 @@ def macros_descriptive():
     num("BTwoDarkerMonths", str(int((b2["shift_sd"] < 0).sum()))); num("BTwoMonths", str(len(b2)))
     num("BTwoDryShiftMin", f(dry.abs().min(), 1)); num("BTwoDryShiftMax", f(dry.abs().max(), 1))
     num("BTwoMarTrain", f(b2.loc["March", "train_mean"], 3)); num("BTwoMarHoldout", f(b2.loc["March", "holdout_mean"], 3))
+    fc = S.load("feature_columns").iloc[0]
+    assert fc["n_autocorr_duplicate"] == fc["n_autocorr"], "text says every autocorrelation column is a duplicate"
+    num("FeatN", str(int(fc["n_features"]))); num("FeatDistinct", str(int(fc["n_distinct"])))
+    num("FeatDup", str(int(fc["n_autocorr_duplicate"]))); num("MeanFieldHa", f(fc["mean_field_ha"], 0))
     cc = S.load("class_counts")
     tr_col, ho_col = cc.columns[1], cc.columns[2]
     num("TrainFieldsLabelled", f"{int(cc[tr_col].sum()):,}"); num("HoldoutFieldsLabelled", f"{int(cc[ho_col].sum()):,}")

@@ -1,0 +1,26 @@
+{
+ "id": "RUN-20261210-102930-b89111",
+ "experiment": "E-001",
+ "command": [
+  "python",
+  "experiments/e001/feature_columns.py"
+ ],
+ "cwd": ".",
+ "seed": 1,
+ "git": {
+  "head": "c24074034dd3db0b7ec4226e1d285ddb9848edff",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ff978a32084c",
+ "inputs": {
+  "data/final_data.parquet": "4db35a9a0b847c0665fbb4a9d5e9f1d88d2c0048ce94a775c20abe85a373e362"
+ },
+ "start": "2026-12-10T10:29:31",
+ "seconds": 4.7,
+ "exit": 0,
+ "end": "2026-12-10T10:29:36",
+ "outputs": {
+  "experiments/e001/results/feature_columns.csv": "2947553848e9db32ac139f9ba212af2d8b6a7edc8c94a9a6aaecc39715e4304f"
+ }
+}

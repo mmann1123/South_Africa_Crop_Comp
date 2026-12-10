@@ -1,20 +1,26 @@
 {
- "retrain_noise": {
-  "path": "experiments/e001/retrain_noise.csv",
-  "script": "experiments/e001/retrain_noise.py",
-  "feeds": "F-004: per-cell retraining shift of the paired low-data sweep (TempCNN, CNN-BiLSTM vs others)",
-  "experiment": "E-001"
- },
- "retrain_noise_contrasts": {
-  "path": "experiments/e001/retrain_noise_contrasts.csv",
-  "script": "experiments/e001/retrain_noise.py",
-  "feeds": "F-004: paired contrasts flagged within retraining noise",
-  "experiment": "E-001"
- },
- "band_shift": {
-  "path": "experiments/e001/results/band_shift.csv",
-  "script": "experiments/e001/band_shift.py",
-  "feeds": "Data section: raw holdout vs training band means by month (audit M6, holdout B2 darker)",
-  "experiment": "E-001"
- }
+  "retrain_noise": {
+    "path": "experiments/e001/retrain_noise.csv",
+    "script": "experiments/e001/retrain_noise.py",
+    "feeds": "F-004: per-cell retraining shift of the paired low-data sweep (TempCNN, CNN-BiLSTM vs others)",
+    "experiment": "E-001"
+  },
+  "retrain_noise_contrasts": {
+    "path": "experiments/e001/retrain_noise_contrasts.csv",
+    "script": "experiments/e001/retrain_noise.py",
+    "feeds": "F-004: paired contrasts flagged within retraining noise",
+    "experiment": "E-001"
+  },
+  "band_shift": {
+    "path": "experiments/e001/results/band_shift.csv",
+    "script": "experiments/e001/band_shift.py",
+    "feeds": "Data section: raw holdout vs training band means by month (audit M6, holdout B2 darker)",
+    "experiment": "E-001"
+  },
+  "feature_columns": {
+    "path": "experiments/e001/results/feature_columns.csv",
+    "script": "experiments/e001/feature_columns.py",
+    "feeds": "Data and Methods: feature counts, mean field size",
+    "experiment": "E-001"
+  }
 }

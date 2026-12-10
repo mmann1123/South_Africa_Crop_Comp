@@ -7,5 +7,13 @@
    "SAME     experiments/e001/retrain_noise.csv",
    "SAME     experiments/e001/retrain_noise_contrasts.csv"
   ]
+ },
+ "RUN-20261210-102930-b89111": {
+  "date": "2026-12-10",
+  "ok": true,
+  "lines": [
+   "replay exit code 0 (recorded 0)",
+   "SAME     experiments/e001/results/feature_columns.csv"
+  ]
  }
 }
