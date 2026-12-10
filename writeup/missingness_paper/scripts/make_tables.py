@@ -111,6 +111,7 @@ def write(frag, s):
     os.makedirs(TAB, exist_ok=True)
     with open(os.path.join(TAB, frag + ".tex"), "w", encoding="utf-8") as fh:
         fh.write(s)
+    S.register_output(os.path.join(TAB, frag + ".tex"), __file__)
     print("wrote tables/" + frag + ".tex")
 
 

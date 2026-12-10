@@ -12,11 +12,14 @@ Run: python scripts/make_figures.py [--check]
 import hashlib
 import json
 import os
+import re
 import shutil
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PAPER = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+import sources as S  # noqa: E402
 REPO = os.path.abspath(os.path.join(PAPER, "..", ".."))
 FIG = os.path.join(PAPER, "figures")
 LOCK = os.path.join(FIG, "manifest.lock")
@@ -73,13 +76,19 @@ def main(check):
         sp, dp = os.path.join(REPO, src), os.path.join(FIG, dest)
         if not os.path.exists(sp):
             print(f"MISSING source {src}"); bad += 1; continue
+        # in-place figures name their own generator; copied ones are registered by this script
+        gen = re.search(r"\((make_\w+\.py)\)", why) if src.startswith(LOCAL) else None
+        script = os.path.join(HERE, gen.group(1)) if gen else __file__
         if check:
             if not os.path.exists(dp) or dest not in lock or sha256(dp) != lock[dest]["sha256"]:
                 print(f"STALE or unlocked {dest}"); bad += 1
+            else:
+                S.register_output(dp, script)
             continue
         if os.path.abspath(sp) != os.path.abspath(dp):
             shutil.copyfile(sp, dp)
         lock[dest] = {"source": src, "sha256": sha256(dp), "why": why}
+        S.register_output(dp, script)
     if check:
         extra = sorted(f for f in os.listdir(FIG) if f not in MANIFEST and f != "manifest.lock")
         if extra:

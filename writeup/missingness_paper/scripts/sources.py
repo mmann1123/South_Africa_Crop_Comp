@@ -134,6 +134,20 @@ def sha256(path):
     return h.hexdigest()
 
 
+def register_output(path, script):
+    """Record a generated table or figure in labcoat/manifest.json (lc check numbers, N1).
+    Skips the write when the file's hash is unchanged, so a no-op rebuild leaves the manifest alone."""
+    sys.path.insert(0, os.path.join(REPO, "labcoat"))
+    import prov
+    os.environ.setdefault("LABCOAT_ROOT", REPO)
+    rel = os.path.relpath(os.path.abspath(path), REPO)
+    mp = os.path.join(REPO, "labcoat", "manifest.json")
+    man = json.load(open(mp)) if os.path.exists(mp) else {"outputs": {}}
+    if man.get("outputs", {}).get(rel, {}).get("sha256") == sha256(path):
+        return rel
+    return prov.record_output(path, script=script)
+
+
 def read_lock():
     return json.load(open(LOCK)) if os.path.exists(LOCK) else None
 

@@ -153,7 +153,7 @@ Top five of 150 Optuna trials, ranked by in-region validation accuracy (Acc.); t
 \mathbf{P}[i]&=\textstyle\prod_{j=1}^{i}\big(\gamma-\mathbf{M}[j]\big),
 \end{aligned}
 \end{equation}
-with relaxation $\gamma=1.5$; the masked features are handled by a feature transformer, and the mask-entropy penalty $\lambda_{\text{sparse}}\sum_i\sum_j -M_{j}[i]\log M_{j}[i]$ ($\lambda_{\text{sparse}}=10^{-3}$, library default) adds sparsity pressure. We use $n_d=n_a=64$, five decision steps, batch size 1024, and ensemble five seeds by averaging softmax outputs. The pixel pipeline standardizes with a training-fitted scaler after filling missing values with the holdout's own column medians (its native rule).
+with relaxation $\gamma=1.5$; the masked features are handled by a feature transformer, and the mask-entropy penalty $\lambda_{\text{sparse}}\sum_i\sum_j -M_{j}[i]\log M_{j}[i]$ ($\lambda_{\text{sparse}}=10^{-3}$, library default) adds sparsity pressure. We use $n_d=n_a=64$, five decision steps, batch size 1024, and ensemble five seeds by averaging softmax outputs. The pixel pipeline standardizes with a training-fitted scaler after filling missing values with the holdout's own column medians (its native rule). % lit-ok: hyperparameter gamma
 \paragraph{L-TAE} Given an embedded sequence $\{\mathbf{z}_t\}_{t=1}^{T}$, a learned master query attends over time; for a single head
 \begin{equation}
 \mathbf{o} = \sum_{t=1}^{T}\alpha_t\,\mathbf{v}_t, \qquad \alpha_t = \frac{\exp(\mathbf{q}^\top\mathbf{k}_t/\sqrt{d})}{\sum_{t'}\exp(\mathbf{q}^\top\mathbf{k}_{t'}/\sqrt{d})},
@@ -163,11 +163,11 @@ with channel grouping keeping the encoder lightweight \citep{ltae2020}. Evaluate
 \begin{equation}
 \mathbf{m}_{h,t}=\operatorname{sparsemax}\!\big(\mathbf{P}_{h,t}\odot \operatorname{BN}(W_h\mathbf{z}_t)\big),\quad \tilde{\mathbf{z}}_{h,t}=\mathbf{m}_{h,t}\odot\mathbf{z}_t, \qquad \mathbf{P}_{h+1,t}=\mathbf{P}_{h,t}\odot\max(\gamma-\mathbf{m}_{h,t},\,0), \quad \mathbf{P}_{1,t}=\mathbf{1};
 \end{equation}
-head $h$ then forms its keys and values from $\tilde{\mathbf{z}}_{h,t}$ before applying L-TAE attention. Because sparsemax projects onto the probability simplex, most channels of $\mathbf{m}_{h,t}$ are exactly zero, and the relaxation prior ($\gamma=1.5$) discourages successive heads from re-selecting the same channels. The implementation also adds a penalty $\lambda\sum_{h,t}\lVert\mathbf{m}_{h,t}\rVert_{1}$ ($\lambda=10^{-3}$), but because each sparsemax mask sums to one this term is constant and has zero gradient. The same gate, with the same settings, is attached to TempCNN and CNN-BiLSTM in the month-dropout design (main Table~3) and to MiniRocket features (Section~\ref{sec:recent}).
+head $h$ then forms its keys and values from $\tilde{\mathbf{z}}_{h,t}$ before applying L-TAE attention. Because sparsemax projects onto the probability simplex, most channels of $\mathbf{m}_{h,t}$ are exactly zero, and the relaxation prior ($\gamma=1.5$) discourages successive heads from re-selecting the same channels. The implementation also adds a penalty $\lambda\sum_{h,t}\lVert\mathbf{m}_{h,t}\rVert_{1}$ ($\lambda=10^{-3}$), but because each sparsemax mask sums to one this term is constant and has zero gradient. The same gate, with the same settings, is attached to TempCNN and CNN-BiLSTM in the month-dropout design (main Table~3) and to MiniRocket features (Section~\ref{sec:recent}). % lit-ok: hyperparameter gamma
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.72\columnwidth,height=0.8\textheight,keepaspectratio]{ltae_s.pdf}
-\caption{Architecture of the sparse-gated L-TAE-S. Before the multi-head temporal attention, a TabNet-style sparse feature gate (highlighted) applies a per-head sparsemax mask that selects a small subset of embedding channels, with a relaxation prior ($\gamma=1.5$) discouraging heads from re-selecting the same channels. This block is the only architectural difference from the L-TAE.}
+\caption{Architecture of the sparse-gated L-TAE-S. Before the multi-head temporal attention, a TabNet-style sparse feature gate (highlighted) applies a per-head sparsemax mask that selects a small subset of embedding channels, with a relaxation prior ($\gamma=1.5$) discouraging heads from re-selecting the same channels. This block is the only architectural difference from the L-TAE.} % lit-ok: hyperparameter gamma
 \label{sfig:ltae_s}
 \end{figure}
 \paragraph{Transformer encoder} After the same band embedding and month-aware positional encoding as L-TAE, the sequence passes three pre-norm multi-head self-attention layers ($d_{\text{model}}=128$, 8 heads, feed-forward width 256), is mean-pooled, and classified \citep{vaswani2017, russwurm2020}. Five-seed ensemble under the same weighted-focal objective.
@@ -204,7 +204,7 @@ Let $N$ be the number of samples, $C$ the classes, and $n_c$ the support of clas
 \begin{equation}
 \mathrm{F1}_{m} = \frac{1}{C}\sum_{c=1}^{C}\mathrm{F1}_c, \quad \mathrm{F1}_{\text{w}} = \sum_{c=1}^{C}\frac{n_c}{N}\,\mathrm{F1}_c,
 \end{equation}
-with $\mathrm{F1}_c = 2\,\mathrm{Prec}_c\,\mathrm{Rec}_c/(\mathrm{Prec}_c+\mathrm{Rec}_c)$. Confidence intervals are percentile intervals from a nonparametric bootstrap over holdout fields ($B=10{,}000$, fixed seed); paired intervals resample the same fields for both models; the McNemar test is the exact binomial test on the discordant fields.
+with $\mathrm{F1}_c = 2\,\mathrm{Prec}_c\,\mathrm{Rec}_c/(\mathrm{Prec}_c+\mathrm{Rec}_c)$. Confidence intervals are percentile intervals from a nonparametric bootstrap over holdout fields ($B=10{,}000$, fixed seed); paired intervals resample the same fields for both models; the McNemar test is the exact binomial test on the discordant fields. % lit-ok: bootstrap resample count
 
 \section{Training Cost}
 \label{sec:cost}
@@ -215,7 +215,7 @@ Table~\ref{stab:cost} reports training time per model on one RTX 3080 Ti. The mo
 
 \section{Ablation Studies}
 \label{sec:ablations}
-\emph{Supports main paper Sections~4.1, 4.2 and~4.6.}
+\emph{Supports main paper Sections~4.1, 4.2 and~4.6.} % lit-ok: section numbers of the main paper (cross-file reference)
 \subsection{Aggregation level}
 %% from new
 Table~\ref{stab:pixfield} gives the pixel- and field-level out-of-region scores of the nine architectures run at both levels under both fills, with the paired contrast on the consistent fill. On consistent inputs aggregation lowers macro-F1 for \nAggLowersCount{} of \nAggPairs{} architectures (\nAggLowersSig{} significantly) and raises it only for XGBoost, whose field model is the separately tuned configuration. Under the native fill, field averaging had appeared to help the dense networks; averaging zero-filled pixels with observed pixels inside a field pulls the field mean back toward the training range, which is the likely reason, though we did not measure it directly.
@@ -259,7 +259,7 @@ Table~\ref{stab:distance} checks whether the holdout result depends on the field
 
 \section{Merged Cereal Classes}
 \label{sec:cereal}
-\emph{Supports main paper Sections~4.3 and~5.4.}
+\emph{Supports main paper Sections~4.3 and~5.4.} % lit-ok: section numbers of the main paper (cross-file reference)
 %% from cea-supplement.tex:452 (rewritten)
 Table~\ref{stab:cereal} re-scores the consistent-fill predictions of every model with wheat and barley merged into one class (four classes) and with wheat, barley and small-grain grazing merged (three classes), without retraining. Merging all cereals raises macro-F1 by \nCerealGainMin{} to \nCerealGainMax{} for every model, to \nCerealTopMax{} for the best dense pixel models, and the leaders do not change. This is consistent with most of the remaining error being confusion among the cereals rather than between cereals and the other crops.
 \input{tables/stab_cereal}
@@ -284,9 +284,9 @@ This shift is larger than the differences among the cereals, so it adds to their
 
 \section{Recent Time-Series Baselines and the Gate on MiniRocket Features}
 \label{sec:recent}
-\emph{Supports main paper Sections~3, 4.1 and~4.6.}
+\emph{Supports main paper Sections~3, 4.1 and~4.6.} % lit-ok: section numbers of the main paper (cross-file reference)
 %% from cea-supplement.tex:565 (implementation kept, comparison rewritten)
-TimesNet \citep{timesnet2023} is a high-capacity network that reshapes a series into two dimensions by its dominant periods. MiniRocket \citep{minirocket2021} passes about 10{,}000 features from fixed convolution kernels to a linear classifier and comes close to the most accurate methods on the UCR archive at a fraction of their compute. For a fair comparison both use the same 60 inputs, field-wise split, scaler, five seeds, field aggregation and holdout scoring as the other models, and we checked that their inputs are identical. TimesNet uses the L-TAE-S training settings. MiniRocket uses a logistic-regression head with the penalty chosen on the validation split; at the pixel level it trains on at most 50 pixels per field because of memory limitations. Both pipelines received a zero for the missing cloudy month under their native rule and are re-scored under the consistent fill like the others. On consistent inputs TimesNet behaves like the other dense temporal networks (pixel \nTimesNetFilled, field \nTimesNetFieldFilled), and MiniRocket with a linear head (\nMiniRocketFilled{} pixel) is level with logistic regression on \texttt{xr\_fresh} statistics (\nLrFilled); the paired difference is \nDMiniRocketLr{} (Table~\ref{stab:paired}).
+TimesNet \citep{timesnet2023} is a high-capacity network that reshapes a series into two dimensions by its dominant periods. MiniRocket \citep{minirocket2021} passes about 10{,}000 features from fixed convolution kernels to a linear classifier and comes close to the most accurate methods on the UCR archive at a fraction of their compute. For a fair comparison both use the same 60 inputs, field-wise split, scaler, five seeds, field aggregation and holdout scoring as the other models, and we checked that their inputs are identical. TimesNet uses the L-TAE-S training settings. MiniRocket uses a logistic-regression head with the penalty chosen on the validation split; at the pixel level it trains on at most 50 pixels per field because of memory limitations. Both pipelines received a zero for the missing cloudy month under their native rule and are re-scored under the consistent fill like the others. On consistent inputs TimesNet behaves like the other dense temporal networks (pixel \nTimesNetFilled, field \nTimesNetFieldFilled), and MiniRocket with a linear head (\nMiniRocketFilled{} pixel) is level with logistic regression on \texttt{xr\_fresh} statistics (\nLrFilled); the paired difference is \nDMiniRocketLr{} (Table~\ref{stab:paired}). % lit-ok: design setting (MiniRocket kernel count)
 
 %% from cea-supplement.tex:567 (rewritten)
 Table~\ref{stab:mrsparse} keeps each seed's MiniRocket features fixed and changes only the classifier: the L2 logistic head of the main table, an L1 logistic head, the canonical ridge head, and two gated heads identical except for sparsemax or softmax in the gate (the L-TAE-S gate settings). Under the native zero fill the sparsemax gate was the best head at the pixel level (\nMrSparsePixelNative{} against \nMrSoftmaxPixelNative{} for the softmax gate) and level with the softmax gate at the field level (\nMrSparseFieldNative{} against \nMrSoftmaxFieldNative), which the earlier version reported as a second backbone on which sparse selection helped. Under the consistent fill every head lands within a few hundredths of each other (pixel \nMrLtwoPixelFilled{} to \nMrSoftmaxPixelFilled; sparsemax \nMrSparsePixelFilled{} against softmax \nMrSoftmaxPixelFilled; field sparsemax \nMrSparseFieldFilled{} against softmax \nMrSoftmaxFieldFilled). The sparsemax gate's pixel-level advantage was robustness to the zero fill: it lost less to the fill than the softmax gate did, and once the fill is consistent it is level with the other heads at the pixel level and the lowest head at the field level.
@@ -328,7 +328,7 @@ Table~\ref{stab:vote} scores majority votes over the five tree learners, the fiv
 \input{tables/stab_ensemble_vote}
 \subsection{Paired comparisons, per-class scores and learning curves on the consistent fill}
 %% from new
-Table~\ref{stab:paired} lists every paired comparison referred to in the main text, Table~\ref{stab:perclass} the per-class F1 of all \nNModels{} models, and Table~\ref{stab:lc} the paired data-efficiency sweep at 5 to 15\% of the training fields with the 100\% points.
+Table~\ref{stab:paired} lists every paired comparison referred to in the main text, Table~\ref{stab:perclass} the per-class F1 of all \nNModels{} models, and Table~\ref{stab:lc} the paired data-efficiency sweep at 5 to 15\% of the training fields with the 100\% points. % lit-ok: design setting (training-field fractions)
 \input{tables/stab_paired_filled}
 \input{tables/stab_per_class}
 \input{tables/stab_learning_curve}
