@@ -226,6 +226,14 @@ def tab_gap():
     num("GapFilledMax", f(t["gap_filled"].abs().max(), 2))
     num("GapFilledMaxModel", esc(t.loc[t["gap_filled"].abs().idxmax(), "short"]))
     num("NTopDense", str(int((t.head(6)["family"] == "deep temporal").sum())))
+    six = ti.loc[["cnn_bilstm", "tempcnn", "ltae", "ltae_s", "transformer", "timesnet"]]
+    big = six[six["gap_filled"].abs() >= 0.12]
+    assert set(six.index) - set(big.index) == {"cnn_bilstm"}, "text names CNN-BiLSTM as the one small loss"
+    num("DenseSixN", str(len(six)))
+    num("DenseBigLossN", str(len(big)))
+    rho = spearmanr(t["in_region_f1m"], t["gap_filled"].abs())
+    num("LossFitSpearman", f(rho.statistic, 2))
+    num("LossFitP", f(rho.pvalue, 3))
 
 
 def stab_pixfield():
