@@ -1,0 +1,25 @@
+{
+ "id": "RUN-20261210-105701-c70857",
+ "experiment": "E-002",
+ "command": [
+  "bash",
+  "-c",
+  "cd '/home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src' && FORCE_RETRAIN=1 '/home/mmann1123/miniconda3/envs/deep_field/bin/python' '/home/mmann1123/Documents/github/South_Africa_Crop_Comp/deep_learn/src/Deep Learning/Pixel_Field_Level/TabTransformer_Final_Field.py'"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "800aa80ab8d79c87246034f5a78acce7cb13335b",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "215a17bc8b28",
+ "inputs": {},
+ "start": "2026-12-10T10:57:01",
+ "seconds": 13343.0,
+ "exit": 0,
+ "end": "2026-12-10T14:39:24",
+ "outputs": {
+  "deep_learn/src/saved_models_tabnet_v2/tabnet_feature_columns.joblib": "35531005913b5c73e5dea31fda9804db231ca81484e308a73ed8862754cb489f"
+ }
+}
