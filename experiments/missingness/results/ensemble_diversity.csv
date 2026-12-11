@@ -3,44 +3,44 @@ train_median,within deep,"CNN-BiLSTM, pixel","TempCNN, pixel",0.12,0.2116
 train_median,within deep,"CNN-BiLSTM, pixel","L-TAE, pixel",0.1274,0.2094
 train_median,within deep,"CNN-BiLSTM, pixel","Transformer, pixel",0.1156,0.212
 train_median,within deep,"CNN-BiLSTM, pixel","TimesNet, pixel",0.1427,0.2129
-train_median,deep x tree,"CNN-BiLSTM, pixel","XGBoost, field",0.216,0.192
-train_median,deep x tree,"CNN-BiLSTM, pixel","LightGBM, field",0.2077,0.1902
+train_median,deep x tree,"CNN-BiLSTM, pixel","XGBoost, field",0.199,0.1937
+train_median,deep x tree,"CNN-BiLSTM, pixel","LightGBM, field",0.2203,0.1915
 train_median,deep x tree,"CNN-BiLSTM, pixel","Random Forest, pixel",0.1946,0.1955
 train_median,deep x tree,"CNN-BiLSTM, pixel","LightGBM, pixel",0.2195,0.1885
 train_median,deep x tree,"CNN-BiLSTM, pixel","XGBoost, pixel",0.2971,0.1942
 train_median,within deep,"TempCNN, pixel","L-TAE, pixel",0.1034,0.219
 train_median,within deep,"TempCNN, pixel","Transformer, pixel",0.1099,0.2164
 train_median,within deep,"TempCNN, pixel","TimesNet, pixel",0.1353,0.2134
-train_median,deep x tree,"TempCNN, pixel","XGBoost, field",0.1998,0.199
-train_median,deep x tree,"TempCNN, pixel","LightGBM, field",0.1972,0.1955
+train_median,deep x tree,"TempCNN, pixel","XGBoost, field",0.1955,0.1963
+train_median,deep x tree,"TempCNN, pixel","LightGBM, field",0.2134,0.1955
 train_median,deep x tree,"TempCNN, pixel","Random Forest, pixel",0.1928,0.1972
 train_median,deep x tree,"TempCNN, pixel","LightGBM, pixel",0.2099,0.1928
 train_median,deep x tree,"TempCNN, pixel","XGBoost, pixel",0.281,0.199
 train_median,within deep,"L-TAE, pixel","Transformer, pixel",0.0925,0.2247
 train_median,within deep,"L-TAE, pixel","TimesNet, pixel",0.1558,0.2081
-train_median,deep x tree,"L-TAE, pixel","XGBoost, field",0.2072,0.1972
-train_median,deep x tree,"L-TAE, pixel","LightGBM, field",0.2024,0.1955
+train_median,deep x tree,"L-TAE, pixel","XGBoost, field",0.1994,0.1963
+train_median,deep x tree,"L-TAE, pixel","LightGBM, field",0.219,0.1946
 train_median,deep x tree,"L-TAE, pixel","Random Forest, pixel",0.1963,0.1968
 train_median,deep x tree,"L-TAE, pixel","LightGBM, pixel",0.212,0.1937
 train_median,deep x tree,"L-TAE, pixel","XGBoost, pixel",0.2862,0.1976
 train_median,within deep,"Transformer, pixel","TimesNet, pixel",0.1366,0.2151
-train_median,deep x tree,"Transformer, pixel","XGBoost, field",0.2125,0.1937
-train_median,deep x tree,"Transformer, pixel","LightGBM, field",0.2051,0.1937
+train_median,deep x tree,"Transformer, pixel","XGBoost, field",0.2016,0.1937
+train_median,deep x tree,"Transformer, pixel","LightGBM, field",0.219,0.1933
 train_median,deep x tree,"Transformer, pixel","Random Forest, pixel",0.1894,0.2007
 train_median,deep x tree,"Transformer, pixel","LightGBM, pixel",0.2103,0.1942
 train_median,deep x tree,"Transformer, pixel","XGBoost, pixel",0.3015,0.192
-train_median,deep x tree,"TimesNet, pixel","XGBoost, field",0.2186,0.2033
-train_median,deep x tree,"TimesNet, pixel","LightGBM, field",0.2164,0.1998
+train_median,deep x tree,"TimesNet, pixel","XGBoost, field",0.2103,0.2011
+train_median,deep x tree,"TimesNet, pixel","LightGBM, field",0.2277,0.2016
 train_median,deep x tree,"TimesNet, pixel","Random Forest, pixel",0.2107,0.2033
 train_median,deep x tree,"TimesNet, pixel","LightGBM, pixel",0.2269,0.1981
 train_median,deep x tree,"TimesNet, pixel","XGBoost, pixel",0.3002,0.2033
-train_median,within tree,"XGBoost, field","LightGBM, field",0.0864,0.2596
-train_median,within tree,"XGBoost, field","Random Forest, pixel",0.1802,0.2199
-train_median,within tree,"XGBoost, field","LightGBM, pixel",0.1584,0.236
-train_median,within tree,"XGBoost, field","XGBoost, pixel",0.2203,0.25
-train_median,within tree,"LightGBM, field","Random Forest, pixel",0.154,0.226
-train_median,within tree,"LightGBM, field","LightGBM, pixel",0.1392,0.24
-train_median,within tree,"LightGBM, field","XGBoost, pixel",0.2487,0.2308
+train_median,within tree,"XGBoost, field","LightGBM, field",0.065,0.2718
+train_median,within tree,"XGBoost, field","Random Forest, pixel",0.1483,0.2291
+train_median,within tree,"XGBoost, field","LightGBM, pixel",0.1217,0.2478
+train_median,within tree,"XGBoost, field","XGBoost, pixel",0.2491,0.2304
+train_median,within tree,"LightGBM, field","Random Forest, pixel",0.1619,0.2295
+train_median,within tree,"LightGBM, field","LightGBM, pixel",0.1318,0.2487
+train_median,within tree,"LightGBM, field","XGBoost, pixel",0.2491,0.2378
 train_median,within tree,"Random Forest, pixel","LightGBM, pixel",0.1143,0.2408
 train_median,within tree,"Random Forest, pixel","XGBoost, pixel",0.2731,0.2147
 train_median,within tree,"LightGBM, pixel","XGBoost, pixel",0.2247,0.2404
@@ -48,44 +48,44 @@ zero,within deep,"CNN-BiLSTM, pixel","TempCNN, pixel",0.3264,0.2509
 zero,within deep,"CNN-BiLSTM, pixel","L-TAE, pixel",0.291,0.3312
 zero,within deep,"CNN-BiLSTM, pixel","Transformer, pixel",0.274,0.26
 zero,within deep,"CNN-BiLSTM, pixel","TimesNet, pixel",0.3128,0.2675
-zero,deep x tree,"CNN-BiLSTM, pixel","XGBoost, field",0.4075,0.2003
-zero,deep x tree,"CNN-BiLSTM, pixel","LightGBM, field",0.4184,0.2064
+zero,deep x tree,"CNN-BiLSTM, pixel","XGBoost, field",0.4088,0.2011
+zero,deep x tree,"CNN-BiLSTM, pixel","LightGBM, field",0.4158,0.2038
 zero,deep x tree,"CNN-BiLSTM, pixel","Random Forest, pixel",0.4092,0.2059
 zero,deep x tree,"CNN-BiLSTM, pixel","LightGBM, pixel",0.4219,0.2003
 zero,deep x tree,"CNN-BiLSTM, pixel","XGBoost, pixel",0.4241,0.2212
 zero,within deep,"TempCNN, pixel","L-TAE, pixel",0.2548,0.2544
 zero,within deep,"TempCNN, pixel","Transformer, pixel",0.2046,0.2347
 zero,within deep,"TempCNN, pixel","TimesNet, pixel",0.2064,0.2421
-zero,deep x tree,"TempCNN, pixel","XGBoost, field",0.2439,0.2103
-zero,deep x tree,"TempCNN, pixel","LightGBM, field",0.2487,0.2182
+zero,deep x tree,"TempCNN, pixel","XGBoost, field",0.2465,0.2134
+zero,deep x tree,"TempCNN, pixel","LightGBM, field",0.2531,0.2134
 zero,deep x tree,"TempCNN, pixel","Random Forest, pixel",0.2299,0.2225
 zero,deep x tree,"TempCNN, pixel","LightGBM, pixel",0.2487,0.2134
 zero,deep x tree,"TempCNN, pixel","XGBoost, pixel",0.2771,0.2212
 zero,within deep,"L-TAE, pixel","Transformer, pixel",0.2391,0.2592
 zero,within deep,"L-TAE, pixel","TimesNet, pixel",0.2766,0.2613
-zero,deep x tree,"L-TAE, pixel","XGBoost, field",0.3691,0.2003
-zero,deep x tree,"L-TAE, pixel","LightGBM, field",0.3896,0.2016
+zero,deep x tree,"L-TAE, pixel","XGBoost, field",0.3826,0.1976
+zero,deep x tree,"L-TAE, pixel","LightGBM, field",0.3831,0.2011
 zero,deep x tree,"L-TAE, pixel","Random Forest, pixel",0.3743,0.2029
 zero,deep x tree,"L-TAE, pixel","LightGBM, pixel",0.3892,0.1968
 zero,deep x tree,"L-TAE, pixel","XGBoost, pixel",0.3704,0.2243
 zero,within deep,"Transformer, pixel","TimesNet, pixel",0.2299,0.2321
-zero,deep x tree,"Transformer, pixel","XGBoost, field",0.257,0.2029
-zero,deep x tree,"Transformer, pixel","LightGBM, field",0.2723,0.2064
+zero,deep x tree,"Transformer, pixel","XGBoost, field",0.2679,0.2003
+zero,deep x tree,"Transformer, pixel","LightGBM, field",0.2666,0.2055
 zero,deep x tree,"Transformer, pixel","Random Forest, pixel",0.2653,0.2077
 zero,deep x tree,"Transformer, pixel","LightGBM, pixel",0.2779,0.2003
 zero,deep x tree,"Transformer, pixel","XGBoost, pixel",0.2853,0.216
-zero,deep x tree,"TimesNet, pixel","XGBoost, field",0.2749,0.2134
-zero,deep x tree,"TimesNet, pixel","LightGBM, field",0.291,0.216
+zero,deep x tree,"TimesNet, pixel","XGBoost, field",0.2766,0.2151
+zero,deep x tree,"TimesNet, pixel","LightGBM, field",0.2849,0.2155
 zero,deep x tree,"TimesNet, pixel","Random Forest, pixel",0.2784,0.2168
 zero,deep x tree,"TimesNet, pixel","LightGBM, pixel",0.2954,0.2107
 zero,deep x tree,"TimesNet, pixel","XGBoost, pixel",0.3032,0.226
-zero,within tree,"XGBoost, field","LightGBM, field",0.0694,0.274
-zero,within tree,"XGBoost, field","Random Forest, pixel",0.1339,0.2504
-zero,within tree,"XGBoost, field","LightGBM, pixel",0.1156,0.2561
-zero,within tree,"XGBoost, field","XGBoost, pixel",0.1688,0.2513
-zero,within tree,"LightGBM, field","Random Forest, pixel",0.1195,0.264
-zero,within tree,"LightGBM, field","LightGBM, pixel",0.1025,0.2692
-zero,within tree,"LightGBM, field","XGBoost, pixel",0.1959,0.25
+zero,within tree,"XGBoost, field","LightGBM, field",0.0502,0.2827
+zero,within tree,"XGBoost, field","Random Forest, pixel",0.1217,0.257
+zero,within tree,"XGBoost, field","LightGBM, pixel",0.0938,0.2679
+zero,within tree,"XGBoost, field","XGBoost, pixel",0.1824,0.2474
+zero,within tree,"LightGBM, field","Random Forest, pixel",0.1226,0.2605
+zero,within tree,"LightGBM, field","LightGBM, pixel",0.096,0.2701
+zero,within tree,"LightGBM, field","XGBoost, pixel",0.1854,0.25
 zero,within tree,"Random Forest, pixel","LightGBM, pixel",0.1065,0.2648
 zero,within tree,"Random Forest, pixel","XGBoost, pixel",0.2155,0.2395
 zero,within tree,"LightGBM, pixel","XGBoost, pixel",0.1745,0.2522

@@ -1,0 +1,22 @@
+{
+ "id": "RUN-20261210-191759-85e639",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/holdout_fill_check/in_region_f1.py"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "84e367b18fc035f9529f50e1a2e415668596acc4",
+  "dirty": true,
+  "diff_sha": "b98d4495e233"
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-10T19:17:59",
+ "seconds": 0.2,
+ "exit": 1,
+ "end": "2026-12-10T19:17:59",
+ "outputs": {}
+}

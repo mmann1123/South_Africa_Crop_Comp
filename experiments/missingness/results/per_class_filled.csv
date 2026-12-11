@@ -1,9 +1,9 @@
 model,class,f1,f1_lo,f1_hi,support
-"TabNet (raw), pixel",Barley,0.5378,0.4738,0.5984,165
-"TabNet (raw), pixel",Canola,0.8108,0.7557,0.8595,133
-"TabNet (raw), pixel",Lucerne/Medics,0.8501,0.8353,0.8644,1312
-"TabNet (raw), pixel",Small grain grazing,0.386,0.342,0.4282,401
-"TabNet (raw), pixel",Wheat,0.4545,0.4,0.5069,281
+"TabNet (raw), pixel",Barley,0.5414,0.4765,0.6022,165
+"TabNet (raw), pixel",Canola,0.8133,0.7549,0.8641,133
+"TabNet (raw), pixel",Lucerne/Medics,0.8549,0.8402,0.869,1312
+"TabNet (raw), pixel",Small grain grazing,0.4206,0.3784,0.4612,401
+"TabNet (raw), pixel",Wheat,0.4379,0.3818,0.4894,281
 "L-TAE-S, field",Barley,0.484,0.4101,0.5533,165
 "L-TAE-S, field",Canola,0.8315,0.7795,0.8766,133
 "L-TAE-S, field",Lucerne/Medics,0.8648,0.8504,0.8784,1312
@@ -34,11 +34,11 @@ model,class,f1,f1_lo,f1_hi,support
 "TimesNet, pixel",Lucerne/Medics,0.868,0.8539,0.8811,1312
 "TimesNet, pixel",Small grain grazing,0.4227,0.3781,0.465,401
 "TimesNet, pixel",Wheat,0.4936,0.4416,0.5444,281
-"XGBoost, field",Barley,0.4844,0.4054,0.5564,165
-"XGBoost, field",Canola,0.8255,0.7692,0.8754,133
-"XGBoost, field",Lucerne/Medics,0.8453,0.8305,0.8597,1312
-"XGBoost, field",Small grain grazing,0.4019,0.3603,0.4427,401
-"XGBoost, field",Wheat,0.4834,0.4305,0.5345,281
+"XGBoost, field",Barley,0.4202,0.3364,0.498,165
+"XGBoost, field",Canola,0.822,0.7658,0.8718,133
+"XGBoost, field",Lucerne/Medics,0.8594,0.8453,0.873,1312
+"XGBoost, field",Small grain grazing,0.357,0.3128,0.4021,401
+"XGBoost, field",Wheat,0.5208,0.472,0.5673,281
 "LightGBM, pixel",Barley,0.3769,0.2991,0.4498,165
 "LightGBM, pixel",Canola,0.827,0.7712,0.8755,133
 "LightGBM, pixel",Lucerne/Medics,0.8642,0.8506,0.8774,1312
@@ -49,11 +49,11 @@ model,class,f1,f1_lo,f1_hi,support
 "Logistic Regression, pixel",Lucerne/Medics,0.8115,0.7942,0.828,1312
 "Logistic Regression, pixel",Small grain grazing,0.419,0.3819,0.4551,401
 "Logistic Regression, pixel",Wheat,0.4221,0.3655,0.4758,281
-"LightGBM, field",Barley,0.4906,0.4118,0.5625,165
-"LightGBM, field",Canola,0.8087,0.75,0.861,133
-"LightGBM, field",Lucerne/Medics,0.855,0.8407,0.8684,1312
-"LightGBM, field",Small grain grazing,0.3609,0.3164,0.405,401
-"LightGBM, field",Wheat,0.5122,0.4585,0.563,281
+"LightGBM, field",Barley,0.418,0.339,0.4921,165
+"LightGBM, field",Canola,0.8053,0.7467,0.8584,133
+"LightGBM, field",Lucerne/Medics,0.8475,0.8326,0.8616,1312
+"LightGBM, field",Small grain grazing,0.3255,0.2806,0.3691,401
+"LightGBM, field",Wheat,0.5295,0.4799,0.5761,281
 "Voting, pixel",Barley,0.3158,0.2368,0.3913,165
 "Voting, pixel",Canola,0.8549,0.8051,0.8973,133
 "Voting, pixel",Lucerne/Medics,0.8628,0.8492,0.876,1312
@@ -79,11 +79,11 @@ model,class,f1,f1_lo,f1_hi,support
 "TempCNN, field",Lucerne/Medics,0.8438,0.8283,0.859,1312
 "TempCNN, field",Small grain grazing,0.44,0.4,0.4791,401
 "TempCNN, field",Wheat,0.4745,0.4224,0.5248,281
-"Stacking, field",Barley,0.5062,0.4356,0.5722,165
-"Stacking, field",Canola,0.5886,0.5263,0.6458,133
-"Stacking, field",Lucerne/Medics,0.8456,0.8301,0.8604,1312
-"Stacking, field",Small grain grazing,0.4236,0.3816,0.465,401
-"Stacking, field",Wheat,0.3852,0.3289,0.4396,281
+"Stacking, field",Barley,0.5047,0.4348,0.5696,165
+"Stacking, field",Canola,0.5928,0.5309,0.6515,133
+"Stacking, field",Lucerne/Medics,0.841,0.8256,0.8561,1312
+"Stacking, field",Small grain grazing,0.44,0.399,0.481,401
+"Stacking, field",Wheat,0.3975,0.3412,0.4515,281
 "TimesNet, field",Barley,0.5063,0.4369,0.5706,165
 "TimesNet, field",Canola,0.6917,0.624,0.7509,133
 "TimesNet, field",Lucerne/Medics,0.8672,0.8535,0.8802,1312
@@ -109,11 +109,11 @@ model,class,f1,f1_lo,f1_hi,support
 "MiniRocket, pixel",Lucerne/Medics,0.7857,0.7671,0.8035,1312
 "MiniRocket, pixel",Small grain grazing,0.3996,0.3615,0.4361,401
 "MiniRocket, pixel",Wheat,0.4866,0.4341,0.5369,281
-"SMOTE Stacked, field",Barley,0.393,0.3191,0.465,165
-"SMOTE Stacked, field",Canola,0.7188,0.6514,0.7791,133
-"SMOTE Stacked, field",Lucerne/Medics,0.8532,0.8394,0.8667,1312
-"SMOTE Stacked, field",Small grain grazing,0.2591,0.2134,0.3044,401
-"SMOTE Stacked, field",Wheat,0.4767,0.4262,0.5261,281
+"SMOTE Stacked, field",Barley,0.3913,0.3166,0.4621,165
+"SMOTE Stacked, field",Canola,0.7364,0.672,0.7938,133
+"SMOTE Stacked, field",Lucerne/Medics,0.8582,0.8443,0.8717,1312
+"SMOTE Stacked, field",Small grain grazing,0.2792,0.2321,0.3248,401
+"SMOTE Stacked, field",Wheat,0.4886,0.4389,0.5365,281
 "MiniRocket, field",Barley,0.4,0.3258,0.4706,165
 "MiniRocket, field",Canola,0.8203,0.7671,0.8681,133
 "MiniRocket, field",Lucerne/Medics,0.8301,0.8137,0.8452,1312
@@ -129,8 +129,8 @@ model,class,f1,f1_lo,f1_hi,support
 "TabNet (raw, field-avg), field",Lucerne/Medics,0.7793,0.7608,0.7969,1312
 "TabNet (raw, field-avg), field",Small grain grazing,0.2994,0.2612,0.3368,401
 "TabNet (raw, field-avg), field",Wheat,0.3272,0.2757,0.3777,281
-"TabNet (xr_fresh), field",Barley,0.2519,0.1965,0.3067,165
-"TabNet (xr_fresh), field",Canola,0.5,0.4235,0.5714,133
-"TabNet (xr_fresh), field",Lucerne/Medics,0.7082,0.6868,0.7286,1312
-"TabNet (xr_fresh), field",Small grain grazing,0.2414,0.2038,0.2783,401
-"TabNet (xr_fresh), field",Wheat,0.2872,0.2447,0.3288,281
+"TabNet (xr_fresh), field",Barley,0.3387,0.28,0.395,165
+"TabNet (xr_fresh), field",Canola,0.5067,0.4229,0.5837,133
+"TabNet (xr_fresh), field",Lucerne/Medics,0.7246,0.7039,0.7444,1312
+"TabNet (xr_fresh), field",Small grain grazing,0.313,0.2743,0.3504,401
+"TabNet (xr_fresh), field",Wheat,0.2665,0.2202,0.3115,281

@@ -7,5 +7,5 @@ model,fill,n_seeds,seed_mean_f1m,seed_sd_f1m,seed_min_f1m,seed_max_f1m,ensemble_
 "L-TAE, pixel",training median,5,0.6362,0.0083,0.6225,0.6433,0.6453
 "L-TAE, field",published,5,0.5617,0.0283,0.5294,0.6041,0.5883
 "L-TAE, field",training median,5,0.5608,0.0174,0.5437,0.5847,0.5959
-"TabNet (raw), pixel",published,5,0.5827,0.011,0.566,0.5966,0.6238
-"TabNet (raw), pixel",training median,5,0.5721,0.0154,0.5453,0.5812,0.6078
+"TabNet (raw), pixel",published,5,0.5825,0.0117,0.5727,0.6009,0.6216
+"TabNet (raw), pixel",training median,5,0.5775,0.0131,0.5672,0.6002,0.6136

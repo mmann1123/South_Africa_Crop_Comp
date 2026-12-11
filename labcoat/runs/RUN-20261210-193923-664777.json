@@ -1,0 +1,49 @@
+{
+ "id": "RUN-20261210-193923-664777",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/ml_field/bin/python",
+  "holdout_fill_check/run_sweep.py",
+  "--script",
+  "seed_sweep_classical",
+  "--variant",
+  "trainmed",
+  "--",
+  "--models",
+  "xgboost_field",
+  "base_lr_pixel",
+  "--fractions",
+  "0.05",
+  "0.10",
+  "0.15",
+  "--subsample-seeds",
+  "42",
+  "101",
+  "202",
+  "303",
+  "404",
+  "505",
+  "606",
+  "707",
+  "808",
+  "909",
+  "--out",
+  "/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/results/classical.csv"
+ ],
+ "cwd": "experiments",
+ "seed": null,
+ "git": {
+  "head": "132dc82bb0dd01941cabaf85cfee9a330ec04198",
+  "dirty": true,
+  "diff_sha": "059d3b917f4c"
+ },
+ "env": "922e4cc681fe",
+ "inputs": {},
+ "start": "2026-12-10T19:39:23",
+ "seconds": 1657.9,
+ "exit": 0,
+ "end": "2026-12-10T20:07:01",
+ "outputs": {
+  "experiments/missingness/learning_curves/paired/results/classical.csv": "681b67248c2414058c5e2ed5b83bc8f9672d18e545a64c05be775ec3656b6818"
+ }
+}

@@ -1,10 +1,10 @@
 fid,pred
 185471,Barley
-185472,Barley
+185472,Wheat
 185488,Lucerne/Medics
 185489,Lucerne/Medics
 185490,Wheat
-185493,Barley
+185493,Wheat
 185494,Barley
 185495,Lucerne/Medics
 185502,Lucerne/Medics
@@ -25,11 +25,11 @@ fid,pred
 185551,Lucerne/Medics
 185552,Lucerne/Medics
 185553,Lucerne/Medics
-185555,Wheat
+185555,Lucerne/Medics
 185556,Lucerne/Medics
 185557,Wheat
 185558,Wheat
-185559,Lucerne/Medics
+185559,Wheat
 185560,Lucerne/Medics
 185561,Lucerne/Medics
 185588,Lucerne/Medics
@@ -37,12 +37,12 @@ fid,pred
 185590,Lucerne/Medics
 185591,Canola
 185592,Barley
-185593,Barley
+185593,Wheat
 185594,Canola
 185595,Wheat
 185596,Barley
 185597,Barley
-185599,Small grain grazing
+185599,Barley
 185600,Lucerne/Medics
 185601,Lucerne/Medics
 185602,Wheat
@@ -67,7 +67,7 @@ fid,pred
 185668,Canola
 185670,Canola
 185671,Barley
-185672,Small grain grazing
+185672,Wheat
 185673,Small grain grazing
 185674,Barley
 185675,Wheat
@@ -75,22 +75,22 @@ fid,pred
 185677,Lucerne/Medics
 185684,Lucerne/Medics
 185686,Canola
-185687,Wheat
-185689,Wheat
+185687,Small grain grazing
+185689,Barley
 185690,Wheat
 185691,Lucerne/Medics
 185692,Lucerne/Medics
-185693,Barley
+185693,Wheat
 185694,Barley
 185695,Wheat
 185696,Lucerne/Medics
-185697,Barley
+185697,Wheat
 185698,Barley
 185699,Canola
 185700,Canola
 185701,Lucerne/Medics
 185702,Lucerne/Medics
-185703,Wheat
+185703,Barley
 185704,Lucerne/Medics
 185705,Lucerne/Medics
 185706,Lucerne/Medics
@@ -125,21 +125,21 @@ fid,pred
 186030,Lucerne/Medics
 186031,Lucerne/Medics
 186032,Lucerne/Medics
-186033,Barley
+186033,Wheat
 186034,Canola
 186035,Lucerne/Medics
 186036,Barley
-186037,Canola
+186037,Barley
 186038,Lucerne/Medics
 186039,Lucerne/Medics
-186040,Wheat
+186040,Barley
 186041,Wheat
 186042,Wheat
 186043,Lucerne/Medics
 186044,Lucerne/Medics
 186045,Lucerne/Medics
 186046,Lucerne/Medics
-186047,Wheat
+186047,Lucerne/Medics
 186048,Lucerne/Medics
 186049,Lucerne/Medics
 186050,Lucerne/Medics
@@ -148,8 +148,8 @@ fid,pred
 186053,Canola
 186054,Wheat
 186055,Wheat
-186056,Wheat
-186057,Barley
+186056,Small grain grazing
+186057,Small grain grazing
 186058,Wheat
 186059,Lucerne/Medics
 186060,Lucerne/Medics
@@ -190,8 +190,8 @@ fid,pred
 186096,Lucerne/Medics
 186097,Lucerne/Medics
 186098,Lucerne/Medics
-186099,Small grain grazing
-186100,Small grain grazing
+186099,Wheat
+186100,Lucerne/Medics
 186101,Wheat
 186102,Lucerne/Medics
 186103,Lucerne/Medics
@@ -201,7 +201,7 @@ fid,pred
 186107,Canola
 186108,Canola
 186109,Lucerne/Medics
-186110,Lucerne/Medics
+186110,Wheat
 186111,Lucerne/Medics
 186112,Lucerne/Medics
 186113,Lucerne/Medics
@@ -211,15 +211,15 @@ fid,pred
 186117,Wheat
 186118,Barley
 186119,Wheat
-186120,Barley
+186120,Wheat
 186121,Canola
 186122,Lucerne/Medics
-186123,Wheat
-186124,Barley
-186125,Wheat
+186123,Canola
+186124,Small grain grazing
+186125,Small grain grazing
 186127,Lucerne/Medics
 186128,Wheat
-186129,Wheat
+186129,Lucerne/Medics
 186130,Lucerne/Medics
 186131,Lucerne/Medics
 186132,Wheat
@@ -227,9 +227,9 @@ fid,pred
 186134,Barley
 186135,Lucerne/Medics
 186136,Canola
-186137,Barley
+186137,Wheat
 186138,Canola
-186139,Wheat
+186139,Barley
 186140,Wheat
 186141,Wheat
 186142,Lucerne/Medics
@@ -240,7 +240,7 @@ fid,pred
 186149,Wheat
 186150,Barley
 186151,Wheat
-186152,Barley
+186152,Wheat
 186153,Lucerne/Medics
 186154,Lucerne/Medics
 186155,Lucerne/Medics
@@ -253,16 +253,16 @@ fid,pred
 186162,Lucerne/Medics
 186163,Lucerne/Medics
 186164,Wheat
-186166,Wheat
+186166,Barley
 186167,Lucerne/Medics
 186168,Wheat
 186169,Wheat
 186170,Lucerne/Medics
 186171,Lucerne/Medics
 186172,Lucerne/Medics
-186174,Wheat
+186174,Barley
 186175,Barley
-186176,Wheat
+186176,Barley
 186177,Lucerne/Medics
 186178,Lucerne/Medics
 186179,Lucerne/Medics
@@ -285,7 +285,7 @@ fid,pred
 186196,Lucerne/Medics
 186197,Barley
 186198,Barley
-186199,Wheat
+186199,Barley
 186200,Wheat
 186202,Wheat
 186203,Barley
@@ -329,15 +329,15 @@ fid,pred
 186242,Wheat
 186243,Lucerne/Medics
 186249,Lucerne/Medics
-186250,Wheat
+186250,Lucerne/Medics
 186251,Wheat
 186291,Lucerne/Medics
-186292,Barley
+186292,Wheat
 186293,Lucerne/Medics
 186302,Lucerne/Medics
 186304,Lucerne/Medics
 186305,Lucerne/Medics
-186306,Lucerne/Medics
+186306,Wheat
 186308,Lucerne/Medics
 186320,Wheat
 186321,Wheat
@@ -346,7 +346,7 @@ fid,pred
 186324,Lucerne/Medics
 186325,Lucerne/Medics
 186326,Lucerne/Medics
-186327,Wheat
+186327,Lucerne/Medics
 186328,Lucerne/Medics
 186329,Wheat
 186330,Barley
@@ -363,7 +363,7 @@ fid,pred
 186345,Wheat
 186346,Small grain grazing
 186347,Lucerne/Medics
-186348,Wheat
+186348,Small grain grazing
 186349,Lucerne/Medics
 186350,Wheat
 186351,Wheat
@@ -371,9 +371,9 @@ fid,pred
 186353,Canola
 186354,Lucerne/Medics
 186355,Lucerne/Medics
-186356,Barley
+186356,Wheat
 186357,Lucerne/Medics
-186358,Wheat
+186358,Barley
 186359,Lucerne/Medics
 186360,Wheat
 186361,Barley
@@ -390,13 +390,13 @@ fid,pred
 186526,Small grain grazing
 186527,Barley
 186528,Lucerne/Medics
-186529,Wheat
+186529,Lucerne/Medics
 186530,Lucerne/Medics
 186531,Wheat
 186532,Wheat
-186533,Wheat
+186533,Lucerne/Medics
 186534,Lucerne/Medics
-186535,Wheat
+186535,Lucerne/Medics
 186536,Lucerne/Medics
 186538,Lucerne/Medics
 186546,Lucerne/Medics
@@ -418,7 +418,7 @@ fid,pred
 186657,Lucerne/Medics
 186658,Lucerne/Medics
 186661,Wheat
-186662,Canola
+186662,Small grain grazing
 186663,Lucerne/Medics
 186665,Lucerne/Medics
 186666,Lucerne/Medics
@@ -442,7 +442,7 @@ fid,pred
 186998,Lucerne/Medics
 186999,Lucerne/Medics
 187011,Lucerne/Medics
-187012,Lucerne/Medics
+187012,Small grain grazing
 187013,Lucerne/Medics
 187016,Lucerne/Medics
 187017,Lucerne/Medics
@@ -459,7 +459,7 @@ fid,pred
 187034,Lucerne/Medics
 187035,Lucerne/Medics
 187036,Lucerne/Medics
-187037,Barley
+187037,Lucerne/Medics
 187038,Lucerne/Medics
 187039,Lucerne/Medics
 187040,Lucerne/Medics
@@ -472,7 +472,7 @@ fid,pred
 187047,Lucerne/Medics
 187048,Lucerne/Medics
 187049,Lucerne/Medics
-187050,Wheat
+187050,Barley
 187051,Lucerne/Medics
 187052,Lucerne/Medics
 187053,Lucerne/Medics
@@ -482,7 +482,7 @@ fid,pred
 187057,Lucerne/Medics
 187060,Lucerne/Medics
 187061,Lucerne/Medics
-187062,Small grain grazing
+187062,Lucerne/Medics
 187064,Lucerne/Medics
 187065,Lucerne/Medics
 187074,Small grain grazing
@@ -491,20 +491,20 @@ fid,pred
 187077,Lucerne/Medics
 187078,Lucerne/Medics
 187079,Lucerne/Medics
-187080,Wheat
+187080,Small grain grazing
 187081,Lucerne/Medics
 187082,Lucerne/Medics
 187083,Lucerne/Medics
 187085,Lucerne/Medics
 187087,Lucerne/Medics
 187088,Lucerne/Medics
-187089,Lucerne/Medics
+187089,Wheat
 187090,Lucerne/Medics
 187092,Wheat
 187095,Wheat
 187096,Barley
 187097,Barley
-187099,Barley
+187099,Small grain grazing
 187100,Small grain grazing
 187101,Wheat
 187104,Wheat
@@ -514,7 +514,7 @@ fid,pred
 187108,Lucerne/Medics
 187109,Lucerne/Medics
 187110,Lucerne/Medics
-187111,Barley
+187111,Canola
 187112,Barley
 187113,Lucerne/Medics
 187114,Lucerne/Medics
@@ -525,7 +525,7 @@ fid,pred
 187119,Lucerne/Medics
 187120,Lucerne/Medics
 187121,Lucerne/Medics
-187122,Lucerne/Medics
+187122,Small grain grazing
 187123,Lucerne/Medics
 187124,Small grain grazing
 187125,Lucerne/Medics
@@ -546,10 +546,10 @@ fid,pred
 187141,Lucerne/Medics
 187142,Lucerne/Medics
 187143,Lucerne/Medics
-187144,Wheat
-187145,Barley
+187144,Small grain grazing
+187145,Small grain grazing
 187146,Lucerne/Medics
-187148,Barley
+187148,Small grain grazing
 187149,Lucerne/Medics
 187150,Lucerne/Medics
 187151,Lucerne/Medics
@@ -566,7 +566,7 @@ fid,pred
 187164,Lucerne/Medics
 187165,Lucerne/Medics
 187166,Lucerne/Medics
-187167,Barley
+187167,Lucerne/Medics
 187173,Lucerne/Medics
 187174,Lucerne/Medics
 187178,Lucerne/Medics
@@ -574,10 +574,10 @@ fid,pred
 187184,Lucerne/Medics
 187185,Lucerne/Medics
 187186,Lucerne/Medics
-187187,Wheat
+187187,Barley
 187188,Wheat
 187189,Lucerne/Medics
-187190,Wheat
+187190,Barley
 187191,Barley
 187192,Wheat
 187193,Lucerne/Medics
@@ -587,8 +587,8 @@ fid,pred
 187197,Wheat
 187198,Wheat
 187199,Small grain grazing
-187200,Lucerne/Medics
-187201,Lucerne/Medics
+187200,Small grain grazing
+187201,Small grain grazing
 187202,Lucerne/Medics
 187203,Lucerne/Medics
 187204,Lucerne/Medics
@@ -618,7 +618,7 @@ fid,pred
 187505,Wheat
 187506,Small grain grazing
 187507,Wheat
-187508,Wheat
+187508,Lucerne/Medics
 187509,Lucerne/Medics
 187510,Lucerne/Medics
 187511,Wheat
@@ -631,7 +631,7 @@ fid,pred
 187519,Lucerne/Medics
 187520,Lucerne/Medics
 187521,Lucerne/Medics
-187522,Lucerne/Medics
+187522,Wheat
 187523,Lucerne/Medics
 187524,Lucerne/Medics
 187525,Wheat
@@ -642,31 +642,31 @@ fid,pred
 187530,Wheat
 187531,Lucerne/Medics
 187532,Wheat
-187533,Wheat
+187533,Small grain grazing
 187534,Lucerne/Medics
 187535,Wheat
 187536,Wheat
 187537,Wheat
 187538,Wheat
 187539,Lucerne/Medics
-187540,Wheat
+187540,Barley
 187541,Wheat
-187542,Wheat
+187542,Small grain grazing
 187543,Wheat
 187544,Lucerne/Medics
 187545,Wheat
 187546,Lucerne/Medics
 187547,Barley
 187548,Lucerne/Medics
-187549,Lucerne/Medics
+187549,Wheat
 187550,Wheat
-187551,Wheat
+187551,Barley
 187552,Wheat
 187553,Wheat
 187554,Wheat
 187555,Wheat
 187556,Wheat
-187557,Small grain grazing
+187557,Wheat
 187558,Lucerne/Medics
 187559,Wheat
 187560,Wheat
@@ -676,7 +676,7 @@ fid,pred
 187564,Lucerne/Medics
 187565,Lucerne/Medics
 187566,Lucerne/Medics
-187567,Lucerne/Medics
+187567,Wheat
 187568,Lucerne/Medics
 187569,Lucerne/Medics
 187570,Small grain grazing
@@ -684,7 +684,7 @@ fid,pred
 187572,Wheat
 187573,Wheat
 187574,Lucerne/Medics
-187575,Wheat
+187575,Lucerne/Medics
 187576,Wheat
 187577,Wheat
 187578,Barley
@@ -698,19 +698,19 @@ fid,pred
 187586,Small grain grazing
 187587,Lucerne/Medics
 187588,Lucerne/Medics
-187589,Wheat
+187589,Small grain grazing
 187590,Lucerne/Medics
 187591,Lucerne/Medics
 187592,Lucerne/Medics
 187593,Wheat
 187594,Small grain grazing
-187595,Wheat
+187595,Small grain grazing
 187596,Wheat
 187597,Lucerne/Medics
 187598,Wheat
 187599,Wheat
-187600,Wheat
-187601,Wheat
+187600,Lucerne/Medics
+187601,Lucerne/Medics
 187602,Wheat
 187603,Wheat
 187604,Wheat
@@ -812,7 +812,7 @@ fid,pred
 187805,Lucerne/Medics
 187806,Wheat
 187808,Lucerne/Medics
-187809,Barley
+187809,Wheat
 187812,Wheat
 187813,Wheat
 187815,Wheat
@@ -834,7 +834,7 @@ fid,pred
 187833,Wheat
 187834,Wheat
 187835,Lucerne/Medics
-187836,Canola
+187836,Small grain grazing
 187837,Wheat
 187838,Lucerne/Medics
 187839,Lucerne/Medics
@@ -842,7 +842,7 @@ fid,pred
 187846,Lucerne/Medics
 187848,Lucerne/Medics
 187850,Lucerne/Medics
-187851,Wheat
+187851,Lucerne/Medics
 187852,Lucerne/Medics
 187853,Lucerne/Medics
 187854,Lucerne/Medics
@@ -863,7 +863,7 @@ fid,pred
 187874,Lucerne/Medics
 187875,Lucerne/Medics
 187879,Small grain grazing
-187880,Lucerne/Medics
+187880,Small grain grazing
 187881,Lucerne/Medics
 187882,Lucerne/Medics
 187883,Wheat
@@ -871,15 +871,15 @@ fid,pred
 187885,Lucerne/Medics
 187886,Wheat
 187887,Lucerne/Medics
-187888,Wheat
+187888,Small grain grazing
 187889,Lucerne/Medics
 187890,Lucerne/Medics
 187891,Lucerne/Medics
 187892,Lucerne/Medics
 187893,Lucerne/Medics
 187894,Lucerne/Medics
-187895,Wheat
-187896,Lucerne/Medics
+187895,Small grain grazing
+187896,Small grain grazing
 187897,Lucerne/Medics
 187898,Small grain grazing
 187899,Lucerne/Medics
@@ -910,15 +910,15 @@ fid,pred
 187926,Lucerne/Medics
 187927,Wheat
 187928,Wheat
-187929,Canola
+187929,Small grain grazing
 187930,Lucerne/Medics
 187931,Canola
 187932,Barley
 187933,Lucerne/Medics
 187934,Lucerne/Medics
-187935,Small grain grazing
+187935,Barley
 187936,Lucerne/Medics
-187937,Wheat
+187937,Canola
 187941,Lucerne/Medics
 187942,Wheat
 187943,Lucerne/Medics
@@ -927,15 +927,15 @@ fid,pred
 187946,Wheat
 187947,Wheat
 187949,Small grain grazing
-187950,Small grain grazing
+187950,Wheat
 187951,Lucerne/Medics
-187952,Wheat
+187952,Lucerne/Medics
 187953,Lucerne/Medics
-187954,Barley
+187954,Wheat
 187955,Wheat
 187956,Lucerne/Medics
 187961,Small grain grazing
-187962,Wheat
+187962,Small grain grazing
 187963,Wheat
 187964,Wheat
 187965,Wheat
@@ -946,21 +946,21 @@ fid,pred
 187970,Lucerne/Medics
 187971,Lucerne/Medics
 187972,Lucerne/Medics
-187973,Lucerne/Medics
-187974,Lucerne/Medics
+187973,Small grain grazing
+187974,Wheat
 187975,Wheat
 187976,Lucerne/Medics
 187977,Lucerne/Medics
 187979,Lucerne/Medics
 187980,Lucerne/Medics
 187981,Lucerne/Medics
-187982,Wheat
+187982,Small grain grazing
 187983,Lucerne/Medics
 187984,Wheat
 187985,Lucerne/Medics
 187986,Lucerne/Medics
 187987,Barley
-187988,Wheat
+187988,Barley
 187989,Wheat
 187990,Lucerne/Medics
 187991,Canola
@@ -976,20 +976,20 @@ fid,pred
 188001,Wheat
 188002,Canola
 188003,Lucerne/Medics
-188004,Wheat
+188004,Small grain grazing
 188005,Lucerne/Medics
 188006,Lucerne/Medics
 188007,Lucerne/Medics
 188009,Small grain grazing
 188010,Barley
-188011,Barley
-188012,Wheat
-188013,Wheat
+188011,Small grain grazing
+188012,Barley
+188013,Barley
 188014,Canola
 188015,Wheat
 188016,Lucerne/Medics
 188017,Lucerne/Medics
-188018,Wheat
+188018,Small grain grazing
 188019,Lucerne/Medics
 188020,Wheat
 188021,Lucerne/Medics
@@ -997,7 +997,7 @@ fid,pred
 188025,Lucerne/Medics
 188026,Wheat
 188027,Wheat
-188028,Wheat
+188028,Small grain grazing
 188029,Wheat
 188030,Wheat
 188031,Wheat
@@ -1012,25 +1012,25 @@ fid,pred
 188040,Lucerne/Medics
 188043,Lucerne/Medics
 188048,Canola
-188126,Wheat
+188126,Small grain grazing
 188130,Small grain grazing
 188131,Small grain grazing
 188132,Small grain grazing
-188133,Barley
+188133,Small grain grazing
 188134,Small grain grazing
-188135,Barley
+188135,Small grain grazing
 188136,Wheat
-188137,Wheat
+188137,Small grain grazing
 188138,Wheat
-188139,Wheat
+188139,Small grain grazing
 188140,Lucerne/Medics
 188141,Lucerne/Medics
 188142,Lucerne/Medics
 188143,Lucerne/Medics
-188145,Lucerne/Medics
-188146,Barley
+188145,Small grain grazing
+188146,Lucerne/Medics
 188147,Lucerne/Medics
-188148,Wheat
+188148,Canola
 188149,Lucerne/Medics
 188150,Lucerne/Medics
 188151,Small grain grazing
@@ -1039,19 +1039,19 @@ fid,pred
 188155,Lucerne/Medics
 188156,Lucerne/Medics
 188158,Lucerne/Medics
-188159,Lucerne/Medics
+188159,Small grain grazing
 188160,Lucerne/Medics
 188161,Lucerne/Medics
 188164,Small grain grazing
 188168,Small grain grazing
 188169,Small grain grazing
-188384,Lucerne/Medics
-188385,Lucerne/Medics
+188384,Small grain grazing
+188385,Small grain grazing
 188387,Lucerne/Medics
 188388,Lucerne/Medics
 188389,Lucerne/Medics
 188454,Lucerne/Medics
-188528,Wheat
+188528,Lucerne/Medics
 188529,Lucerne/Medics
 188530,Lucerne/Medics
 188531,Lucerne/Medics
@@ -1079,8 +1079,8 @@ fid,pred
 188566,Wheat
 188567,Wheat
 188568,Lucerne/Medics
-188569,Wheat
-188570,Wheat
+188569,Small grain grazing
+188570,Small grain grazing
 188571,Lucerne/Medics
 188572,Lucerne/Medics
 188574,Lucerne/Medics
@@ -1135,15 +1135,15 @@ fid,pred
 188702,Small grain grazing
 188703,Wheat
 188704,Wheat
-188705,Wheat
+188705,Lucerne/Medics
 188706,Small grain grazing
-188707,Wheat
-188708,Small grain grazing
-188709,Wheat
-188710,Wheat
+188707,Small grain grazing
+188708,Barley
+188709,Small grain grazing
+188710,Small grain grazing
 188711,Small grain grazing
 188712,Lucerne/Medics
-188713,Wheat
+188713,Barley
 188714,Wheat
 188715,Small grain grazing
 188718,Small grain grazing
@@ -1208,7 +1208,7 @@ fid,pred
 188837,Lucerne/Medics
 188855,Lucerne/Medics
 188856,Lucerne/Medics
-188857,Lucerne/Medics
+188857,Small grain grazing
 188875,Lucerne/Medics
 188877,Lucerne/Medics
 188914,Lucerne/Medics
@@ -1240,7 +1240,7 @@ fid,pred
 189011,Lucerne/Medics
 189012,Lucerne/Medics
 189013,Lucerne/Medics
-189014,Lucerne/Medics
+189014,Small grain grazing
 189015,Lucerne/Medics
 189016,Wheat
 189017,Lucerne/Medics
@@ -1263,12 +1263,12 @@ fid,pred
 189037,Lucerne/Medics
 189038,Lucerne/Medics
 189047,Lucerne/Medics
-189048,Canola
+189048,Small grain grazing
 189049,Lucerne/Medics
 189051,Lucerne/Medics
-189055,Wheat
+189055,Lucerne/Medics
 189056,Lucerne/Medics
-189057,Wheat
+189057,Lucerne/Medics
 189062,Lucerne/Medics
 189063,Lucerne/Medics
 189064,Lucerne/Medics
@@ -1384,13 +1384,13 @@ fid,pred
 189186,Lucerne/Medics
 189187,Lucerne/Medics
 189188,Lucerne/Medics
-189190,Lucerne/Medics
+189190,Small grain grazing
 189191,Lucerne/Medics
 189192,Lucerne/Medics
 189193,Lucerne/Medics
-189194,Small grain grazing
+189194,Lucerne/Medics
 189195,Small grain grazing
-189196,Canola
+189196,Wheat
 189197,Lucerne/Medics
 189198,Lucerne/Medics
 189200,Lucerne/Medics
@@ -1400,7 +1400,7 @@ fid,pred
 189204,Lucerne/Medics
 189206,Lucerne/Medics
 189207,Lucerne/Medics
-189209,Wheat
+189209,Small grain grazing
 189210,Small grain grazing
 189211,Lucerne/Medics
 189212,Lucerne/Medics
@@ -1408,18 +1408,18 @@ fid,pred
 189214,Lucerne/Medics
 189215,Lucerne/Medics
 189216,Wheat
-189218,Wheat
+189218,Lucerne/Medics
 189219,Lucerne/Medics
 189220,Lucerne/Medics
 189221,Lucerne/Medics
 189222,Lucerne/Medics
 189226,Lucerne/Medics
-189227,Wheat
+189227,Lucerne/Medics
 189229,Lucerne/Medics
 189230,Lucerne/Medics
 189231,Lucerne/Medics
 189232,Small grain grazing
-189233,Wheat
+189233,Lucerne/Medics
 189235,Lucerne/Medics
 189236,Lucerne/Medics
 189237,Lucerne/Medics
@@ -1438,17 +1438,17 @@ fid,pred
 189357,Lucerne/Medics
 189361,Small grain grazing
 189363,Lucerne/Medics
-189364,Wheat
+189364,Small grain grazing
 189404,Lucerne/Medics
 189410,Lucerne/Medics
 189411,Lucerne/Medics
 189412,Lucerne/Medics
-189413,Wheat
+189413,Small grain grazing
 189414,Lucerne/Medics
-189415,Wheat
-189416,Wheat
+189415,Lucerne/Medics
+189416,Small grain grazing
 189433,Lucerne/Medics
-189437,Lucerne/Medics
+189437,Small grain grazing
 189581,Lucerne/Medics
 189582,Lucerne/Medics
 189583,Lucerne/Medics
@@ -1465,7 +1465,7 @@ fid,pred
 189597,Lucerne/Medics
 189598,Lucerne/Medics
 189599,Lucerne/Medics
-189600,Small grain grazing
+189600,Lucerne/Medics
 189601,Small grain grazing
 189602,Small grain grazing
 189603,Lucerne/Medics
@@ -1474,12 +1474,12 @@ fid,pred
 189629,Lucerne/Medics
 189634,Barley
 189635,Lucerne/Medics
-189636,Wheat
+189636,Barley
 189637,Lucerne/Medics
 189638,Lucerne/Medics
 189639,Barley
 189640,Lucerne/Medics
-189641,Wheat
+189641,Barley
 189642,Barley
 189643,Lucerne/Medics
 189644,Lucerne/Medics
@@ -1489,7 +1489,7 @@ fid,pred
 189657,Lucerne/Medics
 189658,Lucerne/Medics
 189706,Lucerne/Medics
-189805,Wheat
+189805,Lucerne/Medics
 189806,Lucerne/Medics
 189807,Lucerne/Medics
 189808,Wheat
@@ -1555,8 +1555,8 @@ fid,pred
 189922,Lucerne/Medics
 189923,Barley
 189924,Small grain grazing
-189925,Lucerne/Medics
-189926,Wheat
+189925,Small grain grazing
+189926,Small grain grazing
 189927,Small grain grazing
 189929,Lucerne/Medics
 189931,Lucerne/Medics
@@ -1586,7 +1586,7 @@ fid,pred
 189964,Lucerne/Medics
 189965,Lucerne/Medics
 189966,Lucerne/Medics
-189967,Barley
+189967,Small grain grazing
 189968,Lucerne/Medics
 189969,Lucerne/Medics
 189970,Lucerne/Medics
@@ -1594,7 +1594,7 @@ fid,pred
 189972,Wheat
 189978,Lucerne/Medics
 189979,Small grain grazing
-189980,Small grain grazing
+189980,Barley
 189983,Lucerne/Medics
 189984,Lucerne/Medics
 189985,Wheat
@@ -1618,7 +1618,7 @@ fid,pred
 190005,Lucerne/Medics
 190006,Lucerne/Medics
 190007,Lucerne/Medics
-190008,Lucerne/Medics
+190008,Small grain grazing
 190009,Lucerne/Medics
 190010,Lucerne/Medics
 190011,Lucerne/Medics
@@ -1629,11 +1629,11 @@ fid,pred
 190016,Small grain grazing
 190017,Lucerne/Medics
 190018,Lucerne/Medics
-190019,Wheat
+190019,Lucerne/Medics
 190020,Lucerne/Medics
 190021,Lucerne/Medics
 190022,Small grain grazing
-190024,Wheat
+190024,Barley
 190025,Wheat
 190026,Wheat
 190027,Wheat
@@ -1647,8 +1647,8 @@ fid,pred
 190035,Lucerne/Medics
 190036,Lucerne/Medics
 190037,Lucerne/Medics
-190038,Lucerne/Medics
-190039,Wheat
+190038,Wheat
+190039,Barley
 190040,Lucerne/Medics
 190041,Lucerne/Medics
 190042,Wheat
@@ -1670,26 +1670,26 @@ fid,pred
 190058,Wheat
 190059,Lucerne/Medics
 190060,Wheat
-190061,Wheat
-190062,Small grain grazing
-190063,Lucerne/Medics
+190061,Barley
+190062,Lucerne/Medics
+190063,Small grain grazing
 190064,Small grain grazing
 190065,Lucerne/Medics
 190066,Lucerne/Medics
 190085,Lucerne/Medics
 190086,Lucerne/Medics
-190087,Small grain grazing
-190088,Wheat
+190087,Lucerne/Medics
+190088,Lucerne/Medics
 190089,Lucerne/Medics
 190090,Small grain grazing
 190091,Lucerne/Medics
 190092,Lucerne/Medics
-190093,Wheat
+190093,Lucerne/Medics
 190094,Lucerne/Medics
 190096,Lucerne/Medics
 190097,Lucerne/Medics
 190098,Canola
-190099,Wheat
+190099,Canola
 190100,Lucerne/Medics
 190101,Small grain grazing
 190102,Small grain grazing
@@ -1701,11 +1701,11 @@ fid,pred
 190108,Lucerne/Medics
 190109,Wheat
 190110,Wheat
-190111,Barley
+190111,Wheat
 190112,Lucerne/Medics
 190113,Lucerne/Medics
 190114,Wheat
-190115,Wheat
+190115,Barley
 190116,Lucerne/Medics
 190117,Lucerne/Medics
 190118,Lucerne/Medics
@@ -1716,15 +1716,15 @@ fid,pred
 190123,Lucerne/Medics
 190124,Lucerne/Medics
 190125,Lucerne/Medics
-190126,Small grain grazing
+190126,Lucerne/Medics
 190127,Lucerne/Medics
 190128,Lucerne/Medics
 190129,Lucerne/Medics
 190130,Lucerne/Medics
-190131,Barley
+190131,Small grain grazing
 190132,Canola
 190133,Canola
-190134,Wheat
+190134,Small grain grazing
 190135,Wheat
 190136,Lucerne/Medics
 190137,Lucerne/Medics
@@ -1736,29 +1736,29 @@ fid,pred
 190143,Lucerne/Medics
 190144,Small grain grazing
 190145,Small grain grazing
-190147,Canola
+190147,Small grain grazing
 190148,Canola
-190149,Barley
+190149,Canola
 190150,Lucerne/Medics
 190151,Lucerne/Medics
-190152,Wheat
+190152,Canola
 190153,Lucerne/Medics
-190154,Lucerne/Medics
+190154,Small grain grazing
 190155,Lucerne/Medics
 190156,Wheat
-190157,Wheat
+190157,Small grain grazing
 190158,Lucerne/Medics
-190159,Wheat
+190159,Lucerne/Medics
 190160,Wheat
 190161,Lucerne/Medics
 190162,Lucerne/Medics
 190163,Lucerne/Medics
 190164,Lucerne/Medics
-190165,Wheat
+190165,Canola
 190166,Lucerne/Medics
-190167,Wheat
+190167,Small grain grazing
 190168,Lucerne/Medics
-190169,Wheat
+190169,Canola
 190170,Canola
 190172,Lucerne/Medics
 190174,Canola
@@ -1785,7 +1785,7 @@ fid,pred
 190196,Lucerne/Medics
 190198,Lucerne/Medics
 190199,Lucerne/Medics
-190200,Wheat
+190200,Lucerne/Medics
 190205,Lucerne/Medics
 190206,Lucerne/Medics
 190208,Lucerne/Medics
@@ -1793,31 +1793,31 @@ fid,pred
 190210,Lucerne/Medics
 190211,Wheat
 190212,Lucerne/Medics
-190213,Wheat
+190213,Small grain grazing
 190214,Lucerne/Medics
 190215,Lucerne/Medics
 190216,Lucerne/Medics
 190219,Barley
 190220,Wheat
 190221,Wheat
-190224,Barley
+190224,Canola
 190225,Barley
 190226,Lucerne/Medics
 190227,Canola
 190228,Lucerne/Medics
-190229,Wheat
-190230,Wheat
-190231,Barley
-190232,Wheat
+190229,Small grain grazing
+190230,Canola
+190231,Small grain grazing
+190232,Small grain grazing
 190237,Lucerne/Medics
 190240,Lucerne/Medics
 190241,Lucerne/Medics
 190242,Wheat
 190243,Lucerne/Medics
 190244,Lucerne/Medics
-190245,Barley
-190246,Barley
-190247,Barley
+190245,Wheat
+190246,Wheat
+190247,Lucerne/Medics
 190248,Wheat
 190249,Canola
 190250,Lucerne/Medics
@@ -1825,37 +1825,37 @@ fid,pred
 190254,Lucerne/Medics
 190255,Canola
 190256,Lucerne/Medics
-190257,Barley
+190257,Wheat
 190258,Wheat
 190259,Wheat
 190260,Wheat
 190261,Wheat
 190262,Wheat
-190263,Barley
+190263,Wheat
 190264,Barley
-190265,Wheat
+190265,Barley
 190266,Lucerne/Medics
 190267,Lucerne/Medics
-190268,Wheat
+190268,Barley
 190269,Wheat
 190270,Lucerne/Medics
 190271,Lucerne/Medics
-190273,Barley
+190273,Wheat
 190297,Lucerne/Medics
 190298,Lucerne/Medics
 190299,Lucerne/Medics
 190302,Lucerne/Medics
 190303,Lucerne/Medics
-190304,Wheat
+190304,Small grain grazing
 190305,Lucerne/Medics
-190306,Barley
-190307,Wheat
-190308,Wheat
+190306,Wheat
+190307,Small grain grazing
+190308,Small grain grazing
 190309,Wheat
 190310,Lucerne/Medics
 190311,Lucerne/Medics
 190312,Lucerne/Medics
-190313,Small grain grazing
+190313,Canola
 190314,Small grain grazing
 190315,Lucerne/Medics
 190316,Lucerne/Medics
@@ -1877,19 +1877,19 @@ fid,pred
 190522,Lucerne/Medics
 190523,Lucerne/Medics
 190524,Lucerne/Medics
-190526,Lucerne/Medics
+190526,Small grain grazing
 190527,Lucerne/Medics
 190528,Lucerne/Medics
-190529,Lucerne/Medics
+190529,Wheat
 190530,Lucerne/Medics
 190531,Lucerne/Medics
 190532,Lucerne/Medics
 190533,Lucerne/Medics
-190534,Wheat
+190534,Small grain grazing
 190535,Lucerne/Medics
 190536,Wheat
-190537,Wheat
-190538,Lucerne/Medics
+190537,Small grain grazing
+190538,Wheat
 190539,Wheat
 190540,Lucerne/Medics
 190541,Small grain grazing
@@ -1905,9 +1905,9 @@ fid,pred
 190551,Lucerne/Medics
 190552,Lucerne/Medics
 190553,Small grain grazing
-190554,Barley
+190554,Wheat
 190555,Lucerne/Medics
-190556,Small grain grazing
+190556,Wheat
 190557,Lucerne/Medics
 190558,Wheat
 190559,Small grain grazing
@@ -1918,16 +1918,16 @@ fid,pred
 190564,Lucerne/Medics
 190565,Wheat
 190566,Wheat
-190567,Lucerne/Medics
-190568,Barley
+190567,Small grain grazing
+190568,Wheat
 190569,Wheat
 190570,Lucerne/Medics
 190571,Wheat
 190572,Wheat
-190573,Wheat
+190573,Barley
 190574,Lucerne/Medics
 190575,Barley
-190576,Lucerne/Medics
+190576,Wheat
 190577,Lucerne/Medics
 190578,Wheat
 190579,Lucerne/Medics
@@ -1937,9 +1937,9 @@ fid,pred
 190584,Wheat
 190585,Barley
 190586,Wheat
-190587,Barley
+190587,Wheat
 190588,Wheat
-190589,Barley
+190589,Wheat
 190590,Lucerne/Medics
 190591,Wheat
 190592,Small grain grazing
@@ -1954,8 +1954,8 @@ fid,pred
 190601,Lucerne/Medics
 190602,Lucerne/Medics
 190603,Lucerne/Medics
-190604,Barley
-190605,Barley
+190604,Wheat
+190605,Wheat
 190606,Canola
 190607,Wheat
 190608,Wheat
@@ -1969,7 +1969,7 @@ fid,pred
 190616,Wheat
 190617,Wheat
 190618,Lucerne/Medics
-190619,Wheat
+190619,Small grain grazing
 190620,Wheat
 190621,Wheat
 190622,Wheat
@@ -1977,7 +1977,7 @@ fid,pred
 190624,Wheat
 190625,Wheat
 190626,Wheat
-190627,Small grain grazing
+190627,Lucerne/Medics
 190628,Wheat
 190629,Wheat
 190630,Wheat
@@ -1985,18 +1985,18 @@ fid,pred
 190632,Wheat
 190633,Wheat
 190634,Wheat
-190635,Wheat
-190636,Lucerne/Medics
+190635,Small grain grazing
+190636,Small grain grazing
 190637,Wheat
-190638,Lucerne/Medics
+190638,Wheat
 190639,Wheat
 190640,Lucerne/Medics
 190641,Lucerne/Medics
 190642,Lucerne/Medics
-190643,Small grain grazing
+190643,Barley
 190644,Wheat
 190645,Wheat
-190646,Wheat
+190646,Small grain grazing
 190647,Lucerne/Medics
 190648,Barley
 190649,Wheat
@@ -2027,7 +2027,7 @@ fid,pred
 190674,Lucerne/Medics
 190675,Lucerne/Medics
 190676,Canola
-190677,Lucerne/Medics
+190677,Wheat
 190678,Lucerne/Medics
 190679,Lucerne/Medics
 190680,Lucerne/Medics
@@ -2057,18 +2057,18 @@ fid,pred
 190704,Lucerne/Medics
 190705,Canola
 190706,Lucerne/Medics
-190707,Barley
+190707,Wheat
 190708,Canola
 190709,Lucerne/Medics
 190710,Lucerne/Medics
-190711,Lucerne/Medics
+190711,Wheat
 190712,Lucerne/Medics
-190713,Lucerne/Medics
+190713,Wheat
 190714,Wheat
 190715,Small grain grazing
-190716,Barley
+190716,Wheat
 190717,Wheat
-190718,Barley
+190718,Wheat
 190719,Wheat
 190720,Wheat
 190721,Wheat
@@ -2086,18 +2086,18 @@ fid,pred
 190733,Wheat
 190734,Wheat
 190735,Wheat
-190736,Wheat
+190736,Lucerne/Medics
 190737,Lucerne/Medics
 190738,Lucerne/Medics
 190739,Lucerne/Medics
 190740,Lucerne/Medics
 190741,Wheat
-190742,Barley
+190742,Wheat
 190743,Lucerne/Medics
 190744,Wheat
 190745,Barley
 190746,Small grain grazing
-190747,Wheat
+190747,Lucerne/Medics
 190748,Lucerne/Medics
 190749,Lucerne/Medics
 190750,Lucerne/Medics
@@ -2116,7 +2116,7 @@ fid,pred
 190768,Canola
 190769,Wheat
 190770,Wheat
-190790,Lucerne/Medics
+190790,Barley
 190791,Lucerne/Medics
 190792,Lucerne/Medics
 190793,Lucerne/Medics
@@ -2142,7 +2142,7 @@ fid,pred
 190816,Lucerne/Medics
 190817,Lucerne/Medics
 190818,Lucerne/Medics
-190819,Wheat
+190819,Barley
 190820,Lucerne/Medics
 190821,Lucerne/Medics
 190822,Lucerne/Medics
@@ -2163,7 +2163,7 @@ fid,pred
 190839,Lucerne/Medics
 190840,Lucerne/Medics
 190841,Lucerne/Medics
-190842,Wheat
+190842,Barley
 190843,Canola
 190844,Wheat
 190848,Lucerne/Medics
@@ -2177,7 +2177,7 @@ fid,pred
 190874,Lucerne/Medics
 190875,Wheat
 190876,Lucerne/Medics
-190877,Lucerne/Medics
+190877,Wheat
 190878,Lucerne/Medics
 190879,Lucerne/Medics
 190880,Lucerne/Medics
@@ -2207,7 +2207,7 @@ fid,pred
 191006,Wheat
 191007,Wheat
 191008,Wheat
-191009,Wheat
+191009,Small grain grazing
 191011,Small grain grazing
 191012,Small grain grazing
 191013,Wheat
@@ -2216,17 +2216,17 @@ fid,pred
 191016,Wheat
 191017,Wheat
 191018,Wheat
-191019,Wheat
+191019,Lucerne/Medics
 191020,Wheat
 191021,Wheat
 191022,Wheat
 191023,Wheat
 191024,Lucerne/Medics
 191025,Wheat
-191026,Lucerne/Medics
+191026,Wheat
 191027,Wheat
 191028,Wheat
-191029,Lucerne/Medics
+191029,Small grain grazing
 191030,Lucerne/Medics
 191031,Lucerne/Medics
 191032,Wheat
@@ -2244,13 +2244,13 @@ fid,pred
 191045,Wheat
 191046,Wheat
 191049,Wheat
-191059,Wheat
+191059,Small grain grazing
 191060,Lucerne/Medics
 191061,Wheat
 191077,Canola
-191078,Barley
-191079,Wheat
-191085,Lucerne/Medics
+191078,Wheat
+191079,Barley
+191085,Wheat
 191086,Wheat
 191087,Small grain grazing
 191088,Wheat
@@ -2266,25 +2266,25 @@ fid,pred
 191104,Wheat
 191105,Wheat
 191106,Wheat
-191107,Barley
-191108,Wheat
-191109,Wheat
-191110,Barley
+191107,Small grain grazing
+191108,Barley
+191109,Small grain grazing
+191110,Wheat
 191115,Lucerne/Medics
-191116,Wheat
+191116,Small grain grazing
 191117,Wheat
 191118,Wheat
 191119,Wheat
 191120,Wheat
 191122,Wheat
 191123,Lucerne/Medics
-191124,Lucerne/Medics
+191124,Small grain grazing
 191125,Wheat
 191126,Wheat
 191127,Wheat
 191128,Lucerne/Medics
 191129,Canola
-191130,Lucerne/Medics
+191130,Wheat
 191132,Small grain grazing
 191133,Lucerne/Medics
 191134,Lucerne/Medics
@@ -2298,9 +2298,9 @@ fid,pred
 191145,Lucerne/Medics
 191148,Lucerne/Medics
 191149,Wheat
-191150,Small grain grazing
+191150,Lucerne/Medics
 191152,Wheat
-191165,Lucerne/Medics
+191165,Barley
 191167,Lucerne/Medics
 191168,Wheat
 191169,Lucerne/Medics
@@ -2314,19 +2314,19 @@ fid,pred
 191177,Lucerne/Medics
 191178,Lucerne/Medics
 191179,Lucerne/Medics
-191180,Wheat
+191180,Lucerne/Medics
 191181,Lucerne/Medics
 191182,Canola
-191183,Small grain grazing
+191183,Wheat
 191184,Wheat
-191185,Wheat
+191185,Small grain grazing
 191186,Lucerne/Medics
 191188,Lucerne/Medics
 191189,Lucerne/Medics
 191190,Lucerne/Medics
 191191,Lucerne/Medics
 191192,Lucerne/Medics
-191193,Lucerne/Medics
+191193,Wheat
 191196,Lucerne/Medics
 191198,Lucerne/Medics
 191209,Lucerne/Medics
@@ -2356,7 +2356,7 @@ fid,pred
 191263,Lucerne/Medics
 191264,Wheat
 191265,Lucerne/Medics
-191266,Small grain grazing
+191266,Wheat
 191267,Wheat
 191268,Wheat
 191269,Lucerne/Medics
@@ -2409,7 +2409,7 @@ fid,pred
 270020,Lucerne/Medics
 270021,Lucerne/Medics
 270529,Lucerne/Medics
-272354,Wheat
+272354,Lucerne/Medics
 272355,Lucerne/Medics
 272429,Lucerne/Medics
 272640,Wheat

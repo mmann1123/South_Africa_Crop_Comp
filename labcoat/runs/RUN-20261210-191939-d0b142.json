@@ -1,0 +1,24 @@
+{
+ "id": "RUN-20261210-191939-d0b142",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/e002/refresh_in_region.py"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "132dc82bb0dd01941cabaf85cfee9a330ec04198",
+  "dirty": true,
+  "diff_sha": "553073d461bc"
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-10T19:19:39",
+ "seconds": 2.3,
+ "exit": 0,
+ "end": "2026-12-10T19:19:41",
+ "outputs": {
+  "out_of_sample/scoring_results/f1_macro_train_vs_oos.csv": "1960a4f9d4ba62cd4344a0e82774a2460d62b9aaa03044bb9761cbacb4b4d1ea"
+ }
+}

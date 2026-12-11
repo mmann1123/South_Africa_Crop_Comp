@@ -1,25 +1,25 @@
 Model A,Model B,metric,A,B,Delta,Delta_lo,Delta_hi,p_two_sided,significant_95,A_only_correct,B_only_correct,mcnemar_p
-"CNN-BiLSTM, pixel","TabNet (raw), pixel",macro_f1,0.6533,0.6078,0.0454,0.0248,0.0664,0.0,True,193,90,0.0
-"CNN-BiLSTM, pixel","TabNet (raw), pixel",kappa,0.5717,0.5077,0.064,0.0416,0.0869,0.0,True,193,90,0.0
-"CNN-BiLSTM, pixel","TabNet (raw), pixel",accuracy,0.7421,0.6972,0.0449,0.031,0.0593,0.0,True,193,90,0.0
-"TempCNN, pixel","TabNet (raw), pixel",macro_f1,0.6516,0.6078,0.0437,0.0206,0.067,0.0,True,202,103,0.0
-"TempCNN, pixel","TabNet (raw), pixel",kappa,0.5673,0.5077,0.0596,0.036,0.0827,0.0,True,202,103,0.0
-"TempCNN, pixel","TabNet (raw), pixel",accuracy,0.7404,0.6972,0.0432,0.0284,0.0576,0.0,True,202,103,0.0
-"L-TAE, pixel","TabNet (raw), pixel",macro_f1,0.6453,0.6078,0.0375,0.0131,0.0611,0.003,True,216,121,0.0
-"L-TAE, pixel","TabNet (raw), pixel",kappa,0.564,0.5077,0.0562,0.0312,0.081,0.0,True,216,121,0.0
-"L-TAE, pixel","TabNet (raw), pixel",accuracy,0.7387,0.6972,0.0414,0.0257,0.0572,0.0,True,216,121,0.0
-"L-TAE-S, pixel","TabNet (raw), pixel",macro_f1,0.6386,0.6078,0.0307,0.0063,0.0554,0.014,True,236,136,0.0
-"L-TAE-S, pixel","TabNet (raw), pixel",kappa,0.5569,0.5077,0.0491,0.0223,0.0757,0.0004,True,236,136,0.0
-"L-TAE-S, pixel","TabNet (raw), pixel",accuracy,0.7408,0.6972,0.0436,0.0271,0.0598,0.0,True,236,136,0.0
-"CNN-BiLSTM, pixel","XGBoost, field",macro_f1,0.6533,0.6081,0.0452,0.019,0.0712,0.0008,True,251,151,0.0
-"CNN-BiLSTM, pixel","XGBoost, field",kappa,0.5717,0.4979,0.0738,0.0456,0.1021,0.0,True,251,151,0.0
-"CNN-BiLSTM, pixel","XGBoost, field",accuracy,0.7421,0.6985,0.0436,0.0262,0.0611,0.0,True,251,151,0.0
-"TempCNN, pixel","XGBoost, field",macro_f1,0.6516,0.6081,0.0435,0.0189,0.0688,0.0004,True,235,139,0.0
-"TempCNN, pixel","XGBoost, field",kappa,0.5673,0.4979,0.0694,0.0427,0.0962,0.0,True,235,139,0.0
-"TempCNN, pixel","XGBoost, field",accuracy,0.7404,0.6985,0.0419,0.0257,0.0585,0.0,True,235,139,0.0
-"L-TAE, pixel","XGBoost, field",macro_f1,0.6453,0.6081,0.0372,0.0107,0.0636,0.006,True,239,147,0.0
-"L-TAE, pixel","XGBoost, field",kappa,0.564,0.4979,0.0661,0.0382,0.0935,0.0,True,239,147,0.0
-"L-TAE, pixel","XGBoost, field",accuracy,0.7387,0.6985,0.0401,0.0231,0.0572,0.0,True,239,147,0.0
+"CNN-BiLSTM, pixel","TabNet (raw), pixel",macro_f1,0.6533,0.6136,0.0397,0.0178,0.0623,0.0,True,195,100,0.0
+"CNN-BiLSTM, pixel","TabNet (raw), pixel",kappa,0.5717,0.5158,0.056,0.0327,0.0792,0.0,True,195,100,0.0
+"CNN-BiLSTM, pixel","TabNet (raw), pixel",accuracy,0.7421,0.7007,0.0414,0.0266,0.0563,0.0,True,195,100,0.0
+"TempCNN, pixel","TabNet (raw), pixel",macro_f1,0.6516,0.6136,0.038,0.017,0.0601,0.0002,True,188,97,0.0
+"TempCNN, pixel","TabNet (raw), pixel",kappa,0.5673,0.5158,0.0516,0.0288,0.0743,0.0,True,188,97,0.0
+"TempCNN, pixel","TabNet (raw), pixel",accuracy,0.7404,0.7007,0.0397,0.0257,0.0537,0.0,True,188,97,0.0
+"L-TAE, pixel","TabNet (raw), pixel",macro_f1,0.6453,0.6136,0.0317,0.0091,0.0544,0.0064,True,210,123,0.0
+"L-TAE, pixel","TabNet (raw), pixel",kappa,0.564,0.5158,0.0482,0.0237,0.0721,0.0004,True,210,123,0.0
+"L-TAE, pixel","TabNet (raw), pixel",accuracy,0.7387,0.7007,0.038,0.0223,0.0532,0.0,True,210,123,0.0
+"L-TAE-S, pixel","TabNet (raw), pixel",macro_f1,0.6386,0.6136,0.025,0.0006,0.0499,0.0458,True,239,147,0.0
+"L-TAE-S, pixel","TabNet (raw), pixel",kappa,0.5569,0.5158,0.0411,0.014,0.0683,0.0028,True,239,147,0.0
+"L-TAE-S, pixel","TabNet (raw), pixel",accuracy,0.7408,0.7007,0.0401,0.0235,0.0567,0.0,True,239,147,0.0
+"CNN-BiLSTM, pixel","XGBoost, field",macro_f1,0.6533,0.5959,0.0574,0.0305,0.0845,0.0002,True,221,147,0.0001
+"CNN-BiLSTM, pixel","XGBoost, field",kappa,0.5717,0.5075,0.0642,0.0369,0.0914,0.0,True,221,147,0.0001
+"CNN-BiLSTM, pixel","XGBoost, field",accuracy,0.7421,0.7099,0.0323,0.0161,0.0489,0.0,True,221,147,0.0001
+"TempCNN, pixel","XGBoost, field",macro_f1,0.6516,0.5959,0.0557,0.0294,0.0824,0.0,True,215,145,0.0003
+"TempCNN, pixel","XGBoost, field",kappa,0.5673,0.5075,0.0598,0.033,0.0867,0.0,True,215,145,0.0003
+"TempCNN, pixel","XGBoost, field",accuracy,0.7404,0.7099,0.0305,0.0144,0.0467,0.0,True,215,145,0.0003
+"L-TAE, pixel","XGBoost, field",macro_f1,0.6453,0.5959,0.0494,0.0225,0.0767,0.0004,True,215,149,0.0006
+"L-TAE, pixel","XGBoost, field",kappa,0.564,0.5075,0.0565,0.0294,0.0834,0.0002,True,215,149,0.0006
+"L-TAE, pixel","XGBoost, field",accuracy,0.7387,0.7099,0.0288,0.0127,0.0449,0.0008,True,215,149,0.0006
 "CNN-BiLSTM, pixel","Logistic Regression, pixel",macro_f1,0.6533,0.5988,0.0544,0.0277,0.0805,0.0002,True,343,158,0.0
 "CNN-BiLSTM, pixel","Logistic Regression, pixel",kappa,0.5717,0.4682,0.1035,0.0744,0.1315,0.0,True,343,158,0.0
 "CNN-BiLSTM, pixel","Logistic Regression, pixel",accuracy,0.7421,0.6614,0.0807,0.0615,0.099,0.0,True,343,158,0.0
@@ -32,27 +32,27 @@ Model A,Model B,metric,A,B,Delta,Delta_lo,Delta_hi,p_two_sided,significant_95,A_
 "Transformer, pixel","Logistic Regression, pixel",macro_f1,0.6353,0.5988,0.0365,0.0105,0.0623,0.0062,True,340,162,0.0
 "Transformer, pixel","Logistic Regression, pixel",kappa,0.5599,0.4682,0.0917,0.0629,0.1198,0.0,True,340,162,0.0
 "Transformer, pixel","Logistic Regression, pixel",accuracy,0.7391,0.6614,0.0777,0.0585,0.096,0.0,True,340,162,0.0
-"TabNet (raw), pixel","Logistic Regression, pixel",macro_f1,0.6078,0.5988,0.009,-0.0179,0.0367,0.5112,False,290,208,0.0003
-"TabNet (raw), pixel","Logistic Regression, pixel",kappa,0.5077,0.4682,0.0395,0.0115,0.0682,0.006,True,290,208,0.0003
-"TabNet (raw), pixel","Logistic Regression, pixel",accuracy,0.6972,0.6614,0.0358,0.017,0.055,0.0004,True,290,208,0.0003
-"XGBoost, field","Logistic Regression, pixel",macro_f1,0.6081,0.5988,0.0092,-0.0149,0.0332,0.457,False,228,143,0.0
-"XGBoost, field","Logistic Regression, pixel",kappa,0.4979,0.4682,0.0297,0.0045,0.0547,0.0208,True,228,143,0.0
-"XGBoost, field","Logistic Regression, pixel",accuracy,0.6985,0.6614,0.0371,0.0205,0.0537,0.0,True,228,143,0.0
+"TabNet (raw), pixel","Logistic Regression, pixel",macro_f1,0.6136,0.5988,0.0148,-0.0113,0.0403,0.2592,False,282,192,0.0
+"TabNet (raw), pixel","Logistic Regression, pixel",kappa,0.5158,0.4682,0.0475,0.0195,0.0759,0.0018,True,282,192,0.0
+"TabNet (raw), pixel","Logistic Regression, pixel",accuracy,0.7007,0.6614,0.0393,0.0209,0.058,0.0,True,282,192,0.0
+"XGBoost, field","Logistic Regression, pixel",macro_f1,0.5959,0.5988,-0.003,-0.0279,0.0218,0.8054,False,271,160,0.0
+"XGBoost, field","Logistic Regression, pixel",kappa,0.5075,0.4682,0.0393,0.0124,0.0661,0.0028,True,271,160,0.0
+"XGBoost, field","Logistic Regression, pixel",accuracy,0.7099,0.6614,0.0484,0.031,0.0659,0.0,True,271,160,0.0
 "MiniRocket, pixel","Logistic Regression, pixel",macro_f1,0.5982,0.5988,-0.0006,-0.0255,0.0238,0.9506,False,196,237,0.0544
 "MiniRocket, pixel","Logistic Regression, pixel",kappa,0.4555,0.4682,-0.0127,-0.0379,0.0129,0.3162,False,196,237,0.0544
 "MiniRocket, pixel","Logistic Regression, pixel",accuracy,0.6435,0.6614,-0.0179,-0.0353,0.0,0.0548,False,196,237,0.0544
-"TimesNet, pixel","TabNet (raw), pixel",macro_f1,0.6278,0.6078,0.0199,-0.0029,0.0425,0.0864,False,195,134,0.0009
-"TimesNet, pixel","TabNet (raw), pixel",kappa,0.5411,0.5077,0.0334,0.0089,0.0585,0.0076,True,195,134,0.0009
-"TimesNet, pixel","TabNet (raw), pixel",accuracy,0.7238,0.6972,0.0266,0.0109,0.0423,0.0002,True,195,134,0.0009
+"TimesNet, pixel","TabNet (raw), pixel",macro_f1,0.6278,0.6136,0.0142,-0.007,0.0354,0.1814,False,171,118,0.0022
+"TimesNet, pixel","TabNet (raw), pixel",kappa,0.5411,0.5158,0.0254,0.0024,0.0482,0.0302,True,171,118,0.0022
+"TimesNet, pixel","TabNet (raw), pixel",accuracy,0.7238,0.7007,0.0231,0.0087,0.0375,0.002,True,171,118,0.0022
 "TimesNet, pixel","Logistic Regression, pixel",macro_f1,0.6278,0.5988,0.0289,0.0039,0.0531,0.0262,True,316,173,0.0
 "TimesNet, pixel","Logistic Regression, pixel",kappa,0.5411,0.4682,0.0729,0.0438,0.1011,0.0,True,316,173,0.0
 "TimesNet, pixel","Logistic Regression, pixel",accuracy,0.7238,0.6614,0.0624,0.0432,0.0812,0.0,True,316,173,0.0
-"Transformer, pixel","TabNet (raw), pixel",macro_f1,0.6353,0.6078,0.0275,0.0053,0.0503,0.015,True,206,110,0.0
-"Transformer, pixel","TabNet (raw), pixel",kappa,0.5599,0.5077,0.0522,0.0284,0.0761,0.0,True,206,110,0.0
-"Transformer, pixel","TabNet (raw), pixel",accuracy,0.7391,0.6972,0.0419,0.0271,0.0572,0.0,True,206,110,0.0
-"TabNet (raw), pixel","CNN-BiLSTM, pixel",macro_f1,0.6078,0.6533,-0.0454,-0.0665,-0.0249,0.0,True,90,193,0.0
-"TabNet (raw), pixel","CNN-BiLSTM, pixel",kappa,0.5077,0.5717,-0.064,-0.0865,-0.0409,0.0,True,90,193,0.0
-"TabNet (raw), pixel","CNN-BiLSTM, pixel",accuracy,0.6972,0.7421,-0.0449,-0.0593,-0.0305,0.0,True,90,193,0.0
+"Transformer, pixel","TabNet (raw), pixel",macro_f1,0.6353,0.6136,0.0217,0.0012,0.0422,0.0392,True,188,100,0.0
+"Transformer, pixel","TabNet (raw), pixel",kappa,0.5599,0.5158,0.0442,0.0216,0.0664,0.0002,True,188,100,0.0
+"Transformer, pixel","TabNet (raw), pixel",accuracy,0.7391,0.7007,0.0384,0.0236,0.0528,0.0,True,188,100,0.0
+"TabNet (raw), pixel","CNN-BiLSTM, pixel",macro_f1,0.6136,0.6533,-0.0397,-0.0615,-0.0176,0.0004,True,100,195,0.0
+"TabNet (raw), pixel","CNN-BiLSTM, pixel",kappa,0.5158,0.5717,-0.056,-0.079,-0.0329,0.0,True,100,195,0.0
+"TabNet (raw), pixel","CNN-BiLSTM, pixel",accuracy,0.7007,0.7421,-0.0414,-0.0563,-0.0271,0.0,True,100,195,0.0
 "L-TAE-S, pixel","L-TAE, pixel",macro_f1,0.6386,0.6453,-0.0068,-0.0232,0.0091,0.4086,False,89,84,0.7611
 "L-TAE-S, pixel","L-TAE, pixel",kappa,0.5569,0.564,-0.0071,-0.0256,0.0115,0.4492,False,89,84,0.7611
 "L-TAE-S, pixel","L-TAE, pixel",accuracy,0.7408,0.7387,0.0022,-0.0092,0.0135,0.7456,False,89,84,0.7611
@@ -83,12 +83,12 @@ Model A,Model B,metric,A,B,Delta,Delta_lo,Delta_hi,p_two_sided,significant_95,A_
 "MiniRocket, field","MiniRocket, pixel",macro_f1,0.5726,0.5982,-0.0257,-0.0472,-0.0048,0.0156,True,193,150,0.0232
 "MiniRocket, field","MiniRocket, pixel",kappa,0.4625,0.4555,0.0071,-0.0159,0.0298,0.5302,False,193,150,0.0232
 "MiniRocket, field","MiniRocket, pixel",accuracy,0.6623,0.6435,0.0188,0.0026,0.0349,0.0242,True,193,150,0.0232
-"TabNet (raw, field-avg), field","TabNet (raw), pixel",macro_f1,0.4855,0.6078,-0.1223,-0.1526,-0.0916,0.0,True,196,448,0.0
-"TabNet (raw, field-avg), field","TabNet (raw), pixel",kappa,0.3602,0.5077,-0.1475,-0.1798,-0.1147,0.0,True,196,448,0.0
-"TabNet (raw, field-avg), field","TabNet (raw), pixel",accuracy,0.5873,0.6972,-0.1099,-0.1309,-0.0886,0.0,True,196,448,0.0
-"XGBoost, field","XGBoost, pixel",macro_f1,0.6081,0.5542,0.0539,0.0288,0.0786,0.0,True,286,118,0.0
-"XGBoost, field","XGBoost, pixel",kappa,0.4979,0.4182,0.0797,0.0538,0.1054,0.0,True,286,118,0.0
-"XGBoost, field","XGBoost, pixel",accuracy,0.6985,0.6252,0.0733,0.0567,0.0903,0.0,True,286,118,0.0
-"LightGBM, field","LightGBM, pixel",macro_f1,0.6055,0.583,0.0225,0.0001,0.0447,0.0498,True,121,109,0.4683
-"LightGBM, field","LightGBM, pixel",kappa,0.503,0.5056,-0.0026,-0.0242,0.0187,0.817,False,121,109,0.4683
-"LightGBM, field","LightGBM, pixel",accuracy,0.7125,0.7072,0.0052,-0.0074,0.0179,0.4372,False,121,109,0.4683
+"TabNet (raw, field-avg), field","TabNet (raw), pixel",macro_f1,0.4855,0.6136,-0.1281,-0.1578,-0.0982,0.0,True,194,454,0.0
+"TabNet (raw, field-avg), field","TabNet (raw), pixel",kappa,0.3602,0.5158,-0.1555,-0.1877,-0.1234,0.0,True,194,454,0.0
+"TabNet (raw, field-avg), field","TabNet (raw), pixel",accuracy,0.5873,0.7007,-0.1134,-0.1348,-0.0921,0.0,True,194,454,0.0
+"XGBoost, field","XGBoost, pixel",macro_f1,0.5959,0.5542,0.0417,0.0168,0.0661,0.0006,True,331,137,0.0
+"XGBoost, field","XGBoost, pixel",kappa,0.5075,0.4182,0.0893,0.0616,0.1168,0.0,True,331,137,0.0
+"XGBoost, field","XGBoost, pixel",accuracy,0.7099,0.6252,0.0846,0.0667,0.103,0.0,True,331,137,0.0
+"LightGBM, field","LightGBM, pixel",macro_f1,0.5852,0.583,0.0022,-0.0189,0.0236,0.8346,False,101,124,0.1423
+"LightGBM, field","LightGBM, pixel",kappa,0.4857,0.5056,-0.0199,-0.0406,0.0013,0.0652,False,101,124,0.1423
+"LightGBM, field","LightGBM, pixel",accuracy,0.6972,0.7072,-0.01,-0.0227,0.0026,0.1362,False,101,124,0.1423

@@ -6,7 +6,7 @@ model,key,level,in_region_f1m,source_file,source_column,source_row,note
 "3D CNN, patch",cnn3d,patch,0.6997,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),3D CNN (patch),fill-independent (training tiles miss only May)
 "CNN-BiLSTM, pixel",cnn_bilstm,pixel,0.7227,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),CNN-BiLSTM (pixel),fill-independent (training tiles miss only May)
 "CNN-BiLSTM, field",cnn_bilstm_field,field,0.6429,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),CNN-BiLSTM Field (field),fill-independent (training tiles miss only May)
-"LightGBM, field",lgbm,field,0.6794,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),LightGBM (field),fill-independent (training tiles miss only May)
+"LightGBM, field",lgbm,field,0.6848,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),LightGBM (field),fill-independent (training tiles miss only May)
 "L-TAE, pixel",ltae,pixel,0.7755,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),L-TAE (pixel),fill-independent (training tiles miss only May)
 "L-TAE, field",ltae_field,field,0.6657,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),L-TAE Field (field),fill-independent (training tiles miss only May)
 "L-TAE-S, pixel",ltae_s,pixel,0.7722,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),L-TAE-S (pixel),fill-independent (training tiles miss only May)
@@ -14,10 +14,10 @@ model,key,level,in_region_f1m,source_file,source_column,source_row,note
 "Multi-Channel 2D CNN, patch",mc2d,patch,0.626,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),Multi-Ch CNN (patch),fill-independent (training tiles miss only May)
 "MiniRocket, pixel",minirocket,pixel,0.7224,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),MiniRocket (pixel),fill-independent (training tiles miss only May)
 "MiniRocket, field",minirocket_field,field,0.6698,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),MiniRocket Field (field),fill-independent (training tiles miss only May)
-"SMOTE Stacked, field",smote_stacked,field,0.6945,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),SMOTE Stacked (field),fill-independent (training tiles miss only May)
+"SMOTE Stacked, field",smote_stacked,field,0.6773,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),SMOTE Stacked (field),fill-independent (training tiles miss only May)
 "Stacking, field",stacking,field,0.6428,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),Stacking (field),fill-independent (training tiles miss only May)
-"TabNet (raw), pixel",tabnet,pixel,0.7487,deep_learn/src/reports/TabTransformer_Ensemble__Field-Level_20261203_131017/metrics.csv,f1_macro,TabTransformer Ensemble (Field-Level),v2 retrain (fill and scaler fitted on training fields); fill-independent
-"TabNet (xr_fresh), field",tabnet_field,field,0.5148,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),TabNet Field (field),fill-independent (training tiles miss only May)
+"TabNet (raw), pixel",tabnet,pixel,0.7743,deep_learn/src/reports/TabTransformer_Ensemble__Field-Level_20261210_143922/metrics.csv,f1_macro,TabTransformer Ensemble (Field-Level),v2 retrain (fill and scaler fitted on training fields); fill-independent
+"TabNet (xr_fresh), field",tabnet_field,field,0.5345,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),TabNet Field (field),fill-independent (training tiles miss only May)
 "TabNet (raw, field-avg), field",tabnet_temporal_field,field,0.6241,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),TabNet Temporal Field (field),fill-independent (training tiles miss only May)
 "TempCNN, pixel",tempcnn,pixel,0.7749,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),TempCNN (pixel),fill-independent (training tiles miss only May)
 "TempCNN, field",tempcnn_field,field,0.6749,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),TempCNN Field (field),fill-independent (training tiles miss only May)
@@ -25,4 +25,4 @@ model,key,level,in_region_f1m,source_file,source_column,source_row,note
 "TimesNet, field",timesnet_field,field,0.7003,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),TimesNet Field (field),fill-independent (training tiles miss only May)
 "Transformer, pixel",transformer,pixel,0.781,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),Transformer (pixel),fill-independent (training tiles miss only May)
 "Voting, pixel",voting,pixel,0.6854,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),Voting (pixel),fill-independent (training tiles miss only May)
-"XGBoost, field",xgboost,field,0.6957,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),XGBoost (field),fill-independent (training tiles miss only May)
+"XGBoost, field",xgboost,field,0.6794,out_of_sample/scoring_results/f1_macro_train_vs_oos.csv,Train F1 (macro),XGBoost (field),fill-independent (training tiles miss only May)

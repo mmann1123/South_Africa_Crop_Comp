@@ -1,0 +1,26 @@
+{
+ "id": "RUN-20261210-193510-f51143",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/ablations/loss_sampler_ablation.py",
+  "--models",
+  "TabNet (field)"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "132dc82bb0dd01941cabaf85cfee9a330ec04198",
+  "dirty": true,
+  "diff_sha": "b4a9f1097231"
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-10T19:35:10",
+ "seconds": 198.5,
+ "exit": 0,
+ "end": "2026-12-10T19:38:28",
+ "outputs": {
+  "experiments/ablations/results/loss_sampler_ablation.csv": "bd0791a2ca8013279f9d5e9d7edfcc6bc9624214c5741ec29bfb17c552b8db3b"
+ }
+}

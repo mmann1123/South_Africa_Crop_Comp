@@ -1,0 +1,34 @@
+{
+ "id": "RUN-20261210-191242-cc387c",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/holdout_fill_check/run_deep_field.py",
+  "--models",
+  "tabnet_field",
+  "--variants",
+  "fill_zero",
+  "fill_self_median",
+  "fill_train_mean",
+  "fill_interp"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "84e367b18fc035f9529f50e1a2e415668596acc4",
+  "dirty": true,
+  "diff_sha": "26f4bf68c00f"
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-10T19:12:42",
+ "seconds": 3.6,
+ "exit": 0,
+ "end": "2026-12-10T19:12:46",
+ "outputs": {
+  "experiments/holdout_fill_check/predictions/tabnet_field_fill_interp.csv": "54ef9fe4435cc188ebdc297047adf77fb594311334c2bd7951339121932f61a3",
+  "experiments/holdout_fill_check/predictions/tabnet_field_fill_self_median.csv": "6acf4422f5f4150afa5c115cecf3437fe11fe1f6162824d15ff43022c6caa8a9",
+  "experiments/holdout_fill_check/predictions/tabnet_field_fill_train_mean.csv": "5ec473e1dd56ec8cc9c9ac946cdb5648c7b2ea1ab21021cefb05bb2130d5090b",
+  "experiments/holdout_fill_check/predictions/tabnet_field_fill_zero.csv": "bd7871b217a8fe8af01617f549e9376575e041ac9394eb5bc625deaeb13ca213"
+ }
+}

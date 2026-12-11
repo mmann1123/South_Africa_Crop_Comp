@@ -2,240 +2,240 @@ fill,kind,members,f1m,gain_vs_mean,gain_vs_best
 train_median,deep-only,"CNN-BiLSTM, pixel | TempCNN, pixel | L-TAE, pixel",0.6568,0.0068,0.0036
 train_median,deep-only,"CNN-BiLSTM, pixel | TempCNN, pixel | Transformer, pixel",0.6543,0.0076,0.0011
 train_median,deep-only,"CNN-BiLSTM, pixel | TempCNN, pixel | TimesNet, pixel",0.6664,0.0222,0.0131
-train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TempCNN, pixel | XGBoost, field",0.6608,0.0231,0.0075
-train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TempCNN, pixel | LightGBM, field",0.6566,0.0198,0.0033
+train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TempCNN, pixel | XGBoost, field",0.6604,0.0268,0.0071
+train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TempCNN, pixel | LightGBM, field",0.6599,0.0299,0.0067
 train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TempCNN, pixel | Random Forest, pixel",0.6595,0.0282,0.0062
 train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TempCNN, pixel | LightGBM, pixel",0.6599,0.0306,0.0066
 train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TempCNN, pixel | XGBoost, pixel",0.6532,0.0335,-0.0001
 train_median,deep-only,"CNN-BiLSTM, pixel | L-TAE, pixel | Transformer, pixel",0.6542,0.0096,0.001
 train_median,deep-only,"CNN-BiLSTM, pixel | L-TAE, pixel | TimesNet, pixel",0.6604,0.0182,0.0071
-train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | L-TAE, pixel | XGBoost, field",0.6551,0.0196,0.0019
-train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | L-TAE, pixel | LightGBM, field",0.6538,0.0191,0.0005
+train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | L-TAE, pixel | XGBoost, field",0.655,0.0235,0.0018
+train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | L-TAE, pixel | LightGBM, field",0.6549,0.027,0.0016
 train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | L-TAE, pixel | Random Forest, pixel",0.6524,0.0231,-0.0009
 train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | L-TAE, pixel | LightGBM, pixel",0.6563,0.0291,0.003
 train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | L-TAE, pixel | XGBoost, pixel",0.6514,0.0339,-0.0018
 train_median,deep-only,"CNN-BiLSTM, pixel | Transformer, pixel | TimesNet, pixel",0.6493,0.0105,-0.004
-train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | Transformer, pixel | XGBoost, field",0.6489,0.0167,-0.0043
-train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | Transformer, pixel | LightGBM, field",0.6498,0.0184,-0.0035
+train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | Transformer, pixel | XGBoost, field",0.6479,0.0197,-0.0054
+train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | Transformer, pixel | LightGBM, field",0.6493,0.0247,-0.0039
 train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | Transformer, pixel | Random Forest, pixel",0.6448,0.0189,-0.0085
 train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | Transformer, pixel | LightGBM, pixel",0.6489,0.025,-0.0044
 train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | Transformer, pixel | XGBoost, pixel",0.6433,0.029,-0.01
-train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TimesNet, pixel | XGBoost, field",0.6416,0.0119,-0.0117
-train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TimesNet, pixel | LightGBM, field",0.638,0.0091,-0.0153
+train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TimesNet, pixel | XGBoost, field",0.6398,0.0142,-0.0134
+train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TimesNet, pixel | LightGBM, field",0.6378,0.0157,-0.0155
 train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TimesNet, pixel | Random Forest, pixel",0.6509,0.0275,-0.0024
 train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TimesNet, pixel | LightGBM, pixel",0.6429,0.0215,-0.0104
 train_median,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TimesNet, pixel | XGBoost, pixel",0.6431,0.0314,-0.0102
-train_median,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | XGBoost, field | LightGBM, field",0.6272,0.0049,-0.026
-train_median,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | XGBoost, field | Random Forest, pixel",0.6458,0.029,-0.0074
-train_median,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | XGBoost, field | LightGBM, pixel",0.6328,0.0181,-0.0204
-train_median,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | XGBoost, field | XGBoost, pixel",0.6418,0.0367,-0.0114
-train_median,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | LightGBM, field | Random Forest, pixel",0.6396,0.0237,-0.0136
-train_median,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | LightGBM, field | LightGBM, pixel",0.6323,0.0184,-0.0209
-train_median,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | LightGBM, field | XGBoost, pixel",0.6469,0.0425,-0.0064
+train_median,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | XGBoost, field | LightGBM, field",0.6108,-0.0006,-0.0425
+train_median,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | XGBoost, field | Random Forest, pixel",0.638,0.0253,-0.0152
+train_median,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | XGBoost, field | LightGBM, pixel",0.6257,0.015,-0.0275
+train_median,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | XGBoost, field | XGBoost, pixel",0.6411,0.04,-0.0122
+train_median,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | LightGBM, field | Random Forest, pixel",0.637,0.0278,-0.0163
+train_median,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | LightGBM, field | LightGBM, pixel",0.6178,0.0107,-0.0354
+train_median,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | LightGBM, field | XGBoost, pixel",0.6331,0.0355,-0.0202
 train_median,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | Random Forest, pixel | LightGBM, pixel",0.6164,0.008,-0.0368
 train_median,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | Random Forest, pixel | XGBoost, pixel",0.6318,0.033,-0.0214
 train_median,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | LightGBM, pixel | XGBoost, pixel",0.6255,0.0287,-0.0277
 train_median,deep-only,"TempCNN, pixel | L-TAE, pixel | Transformer, pixel",0.6508,0.0067,-0.0008
 train_median,deep-only,"TempCNN, pixel | L-TAE, pixel | TimesNet, pixel",0.6571,0.0156,0.0055
-train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | L-TAE, pixel | XGBoost, field",0.6542,0.0192,0.0026
-train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | L-TAE, pixel | LightGBM, field",0.6514,0.0173,-0.0002
+train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | L-TAE, pixel | XGBoost, field",0.6526,0.0217,0.001
+train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | L-TAE, pixel | LightGBM, field",0.654,0.0266,0.0024
 train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | L-TAE, pixel | Random Forest, pixel",0.6493,0.0206,-0.0023
 train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | L-TAE, pixel | LightGBM, pixel",0.6524,0.0257,0.0008
 train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | L-TAE, pixel | XGBoost, pixel",0.6472,0.0302,-0.0043
 train_median,deep-only,"TempCNN, pixel | Transformer, pixel | TimesNet, pixel",0.6535,0.0153,0.0019
-train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | Transformer, pixel | XGBoost, field",0.6469,0.0152,-0.0047
-train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | Transformer, pixel | LightGBM, field",0.647,0.0162,-0.0046
+train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | Transformer, pixel | XGBoost, field",0.6503,0.0227,-0.0013
+train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | Transformer, pixel | LightGBM, field",0.6484,0.0243,-0.0032
 train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | Transformer, pixel | Random Forest, pixel",0.6405,0.0152,-0.0111
 train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | Transformer, pixel | LightGBM, pixel",0.6502,0.0269,-0.0014
 train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | Transformer, pixel | XGBoost, pixel",0.6469,0.0332,-0.0047
-train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | TimesNet, pixel | XGBoost, field",0.6553,0.0261,0.0037
-train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | TimesNet, pixel | LightGBM, field",0.6524,0.0241,0.0008
+train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | TimesNet, pixel | XGBoost, field",0.6516,0.0266,0.0001
+train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | TimesNet, pixel | LightGBM, field",0.6543,0.0328,0.0027
 train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | TimesNet, pixel | Random Forest, pixel",0.6523,0.0294,0.0007
 train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | TimesNet, pixel | LightGBM, pixel",0.658,0.0372,0.0064
 train_median,mixed 2 deep + 1 tree,"TempCNN, pixel | TimesNet, pixel | XGBoost, pixel",0.654,0.0428,0.0024
-train_median,mixed 1 deep + 2 tree,"TempCNN, pixel | XGBoost, field | LightGBM, field",0.6236,0.0018,-0.028
-train_median,mixed 1 deep + 2 tree,"TempCNN, pixel | XGBoost, field | Random Forest, pixel",0.6399,0.0237,-0.0117
-train_median,mixed 1 deep + 2 tree,"TempCNN, pixel | XGBoost, field | LightGBM, pixel",0.6325,0.0183,-0.0191
-train_median,mixed 1 deep + 2 tree,"TempCNN, pixel | XGBoost, field | XGBoost, pixel",0.6352,0.0306,-0.0164
-train_median,mixed 1 deep + 2 tree,"TempCNN, pixel | LightGBM, field | Random Forest, pixel",0.6326,0.0172,-0.0189
-train_median,mixed 1 deep + 2 tree,"TempCNN, pixel | LightGBM, field | LightGBM, pixel",0.6274,0.0141,-0.0241
-train_median,mixed 1 deep + 2 tree,"TempCNN, pixel | LightGBM, field | XGBoost, pixel",0.6399,0.0362,-0.0116
+train_median,mixed 1 deep + 2 tree,"TempCNN, pixel | XGBoost, field | LightGBM, field",0.6109,0.0,-0.0407
+train_median,mixed 1 deep + 2 tree,"TempCNN, pixel | XGBoost, field | Random Forest, pixel",0.6291,0.0169,-0.0225
+train_median,mixed 1 deep + 2 tree,"TempCNN, pixel | XGBoost, field | LightGBM, pixel",0.6231,0.0129,-0.0285
+train_median,mixed 1 deep + 2 tree,"TempCNN, pixel | XGBoost, field | XGBoost, pixel",0.6348,0.0343,-0.0168
+train_median,mixed 1 deep + 2 tree,"TempCNN, pixel | LightGBM, field | Random Forest, pixel",0.6275,0.0189,-0.024
+train_median,mixed 1 deep + 2 tree,"TempCNN, pixel | LightGBM, field | LightGBM, pixel",0.6165,0.0099,-0.0351
+train_median,mixed 1 deep + 2 tree,"TempCNN, pixel | LightGBM, field | XGBoost, pixel",0.6297,0.0327,-0.0219
 train_median,mixed 1 deep + 2 tree,"TempCNN, pixel | Random Forest, pixel | LightGBM, pixel",0.6084,0.0005,-0.0432
 train_median,mixed 1 deep + 2 tree,"TempCNN, pixel | Random Forest, pixel | XGBoost, pixel",0.626,0.0277,-0.0256
 train_median,mixed 1 deep + 2 tree,"TempCNN, pixel | LightGBM, pixel | XGBoost, pixel",0.6234,0.0272,-0.0281
 train_median,deep-only,"L-TAE, pixel | Transformer, pixel | TimesNet, pixel",0.6499,0.0137,0.0045
-train_median,mixed 2 deep + 1 tree,"L-TAE, pixel | Transformer, pixel | XGBoost, field",0.6555,0.026,0.0102
-train_median,mixed 2 deep + 1 tree,"L-TAE, pixel | Transformer, pixel | LightGBM, field",0.6533,0.0246,0.008
+train_median,mixed 2 deep + 1 tree,"L-TAE, pixel | Transformer, pixel | XGBoost, field",0.6524,0.0269,0.0071
+train_median,mixed 2 deep + 1 tree,"L-TAE, pixel | Transformer, pixel | LightGBM, field",0.6513,0.0293,0.006
 train_median,mixed 2 deep + 1 tree,"L-TAE, pixel | Transformer, pixel | Random Forest, pixel",0.6453,0.022,-0.0
 train_median,mixed 2 deep + 1 tree,"L-TAE, pixel | Transformer, pixel | LightGBM, pixel",0.6493,0.0281,0.004
 train_median,mixed 2 deep + 1 tree,"L-TAE, pixel | Transformer, pixel | XGBoost, pixel",0.6517,0.0401,0.0064
-train_median,mixed 2 deep + 1 tree,"L-TAE, pixel | TimesNet, pixel | XGBoost, field",0.6574,0.0303,0.0121
-train_median,mixed 2 deep + 1 tree,"L-TAE, pixel | TimesNet, pixel | LightGBM, field",0.6521,0.0259,0.0068
+train_median,mixed 2 deep + 1 tree,"L-TAE, pixel | TimesNet, pixel | XGBoost, field",0.6504,0.0274,0.0051
+train_median,mixed 2 deep + 1 tree,"L-TAE, pixel | TimesNet, pixel | LightGBM, field",0.6518,0.0324,0.0065
 train_median,mixed 2 deep + 1 tree,"L-TAE, pixel | TimesNet, pixel | Random Forest, pixel",0.6559,0.0352,0.0106
 train_median,mixed 2 deep + 1 tree,"L-TAE, pixel | TimesNet, pixel | LightGBM, pixel",0.6594,0.0407,0.0141
 train_median,mixed 2 deep + 1 tree,"L-TAE, pixel | TimesNet, pixel | XGBoost, pixel",0.6526,0.0436,0.0073
-train_median,mixed 1 deep + 2 tree,"L-TAE, pixel | XGBoost, field | LightGBM, field",0.6267,0.007,-0.0187
-train_median,mixed 1 deep + 2 tree,"L-TAE, pixel | XGBoost, field | Random Forest, pixel",0.6427,0.0285,-0.0026
-train_median,mixed 1 deep + 2 tree,"L-TAE, pixel | XGBoost, field | LightGBM, pixel",0.6336,0.0215,-0.0117
-train_median,mixed 1 deep + 2 tree,"L-TAE, pixel | XGBoost, field | XGBoost, pixel",0.633,0.0305,-0.0123
-train_median,mixed 1 deep + 2 tree,"L-TAE, pixel | LightGBM, field | Random Forest, pixel",0.6378,0.0245,-0.0075
-train_median,mixed 1 deep + 2 tree,"L-TAE, pixel | LightGBM, field | LightGBM, pixel",0.6287,0.0174,-0.0166
-train_median,mixed 1 deep + 2 tree,"L-TAE, pixel | LightGBM, field | XGBoost, pixel",0.6365,0.0348,-0.0088
+train_median,mixed 1 deep + 2 tree,"L-TAE, pixel | XGBoost, field | LightGBM, field",0.6094,0.0006,-0.0359
+train_median,mixed 1 deep + 2 tree,"L-TAE, pixel | XGBoost, field | Random Forest, pixel",0.636,0.0259,-0.0093
+train_median,mixed 1 deep + 2 tree,"L-TAE, pixel | XGBoost, field | LightGBM, pixel",0.6294,0.0214,-0.0159
+train_median,mixed 1 deep + 2 tree,"L-TAE, pixel | XGBoost, field | XGBoost, pixel",0.6323,0.0339,-0.013
+train_median,mixed 1 deep + 2 tree,"L-TAE, pixel | LightGBM, field | Random Forest, pixel",0.6322,0.0257,-0.0131
+train_median,mixed 1 deep + 2 tree,"L-TAE, pixel | LightGBM, field | LightGBM, pixel",0.6154,0.0109,-0.0299
+train_median,mixed 1 deep + 2 tree,"L-TAE, pixel | LightGBM, field | XGBoost, pixel",0.6248,0.0299,-0.0205
 train_median,mixed 1 deep + 2 tree,"L-TAE, pixel | Random Forest, pixel | LightGBM, pixel",0.6167,0.0109,-0.0286
 train_median,mixed 1 deep + 2 tree,"L-TAE, pixel | Random Forest, pixel | XGBoost, pixel",0.6281,0.0319,-0.0172
 train_median,mixed 1 deep + 2 tree,"L-TAE, pixel | LightGBM, pixel | XGBoost, pixel",0.6216,0.0275,-0.0237
-train_median,mixed 2 deep + 1 tree,"Transformer, pixel | TimesNet, pixel | XGBoost, field",0.6516,0.0278,0.0162
-train_median,mixed 2 deep + 1 tree,"Transformer, pixel | TimesNet, pixel | LightGBM, field",0.6457,0.0228,0.0103
+train_median,mixed 2 deep + 1 tree,"Transformer, pixel | TimesNet, pixel | XGBoost, field",0.6448,0.0251,0.0094
+train_median,mixed 2 deep + 1 tree,"Transformer, pixel | TimesNet, pixel | LightGBM, field",0.6449,0.0288,0.0095
 train_median,mixed 2 deep + 1 tree,"Transformer, pixel | TimesNet, pixel | Random Forest, pixel",0.651,0.0335,0.0156
 train_median,mixed 2 deep + 1 tree,"Transformer, pixel | TimesNet, pixel | LightGBM, pixel",0.6522,0.0368,0.0169
 train_median,mixed 2 deep + 1 tree,"Transformer, pixel | TimesNet, pixel | XGBoost, pixel",0.6513,0.0455,0.016
-train_median,mixed 1 deep + 2 tree,"Transformer, pixel | XGBoost, field | LightGBM, field",0.6211,0.0048,-0.0142
-train_median,mixed 1 deep + 2 tree,"Transformer, pixel | XGBoost, field | Random Forest, pixel",0.6338,0.0229,-0.0016
-train_median,mixed 1 deep + 2 tree,"Transformer, pixel | XGBoost, field | LightGBM, pixel",0.6303,0.0215,-0.005
-train_median,mixed 1 deep + 2 tree,"Transformer, pixel | XGBoost, field | XGBoost, pixel",0.6334,0.0342,-0.0019
-train_median,mixed 1 deep + 2 tree,"Transformer, pixel | LightGBM, field | Random Forest, pixel",0.6287,0.0187,-0.0067
-train_median,mixed 1 deep + 2 tree,"Transformer, pixel | LightGBM, field | LightGBM, pixel",0.6215,0.0135,-0.0139
-train_median,mixed 1 deep + 2 tree,"Transformer, pixel | LightGBM, field | XGBoost, pixel",0.6315,0.0331,-0.0039
+train_median,mixed 1 deep + 2 tree,"Transformer, pixel | XGBoost, field | LightGBM, field",0.6087,0.0032,-0.0267
+train_median,mixed 1 deep + 2 tree,"Transformer, pixel | XGBoost, field | Random Forest, pixel",0.6263,0.0195,-0.009
+train_median,mixed 1 deep + 2 tree,"Transformer, pixel | XGBoost, field | LightGBM, pixel",0.6209,0.0162,-0.0144
+train_median,mixed 1 deep + 2 tree,"Transformer, pixel | XGBoost, field | XGBoost, pixel",0.6309,0.0358,-0.0044
+train_median,mixed 1 deep + 2 tree,"Transformer, pixel | LightGBM, field | Random Forest, pixel",0.6237,0.0205,-0.0116
+train_median,mixed 1 deep + 2 tree,"Transformer, pixel | LightGBM, field | LightGBM, pixel",0.6136,0.0124,-0.0217
+train_median,mixed 1 deep + 2 tree,"Transformer, pixel | LightGBM, field | XGBoost, pixel",0.6262,0.0346,-0.0092
 train_median,mixed 1 deep + 2 tree,"Transformer, pixel | Random Forest, pixel | LightGBM, pixel",0.6099,0.0074,-0.0254
 train_median,mixed 1 deep + 2 tree,"Transformer, pixel | Random Forest, pixel | XGBoost, pixel",0.6238,0.0309,-0.0115
 train_median,mixed 1 deep + 2 tree,"Transformer, pixel | LightGBM, pixel | XGBoost, pixel",0.6189,0.028,-0.0165
-train_median,mixed 1 deep + 2 tree,"TimesNet, pixel | XGBoost, field | LightGBM, field",0.6177,0.0039,-0.0101
-train_median,mixed 1 deep + 2 tree,"TimesNet, pixel | XGBoost, field | Random Forest, pixel",0.6248,0.0165,-0.003
-train_median,mixed 1 deep + 2 tree,"TimesNet, pixel | XGBoost, field | LightGBM, pixel",0.6158,0.0095,-0.012
-train_median,mixed 1 deep + 2 tree,"TimesNet, pixel | XGBoost, field | XGBoost, pixel",0.6172,0.0205,-0.0106
-train_median,mixed 1 deep + 2 tree,"TimesNet, pixel | LightGBM, field | Random Forest, pixel",0.6169,0.0094,-0.0109
-train_median,mixed 1 deep + 2 tree,"TimesNet, pixel | LightGBM, field | LightGBM, pixel",0.616,0.0106,-0.0118
-train_median,mixed 1 deep + 2 tree,"TimesNet, pixel | LightGBM, field | XGBoost, pixel",0.6243,0.0285,-0.0035
+train_median,mixed 1 deep + 2 tree,"TimesNet, pixel | XGBoost, field | LightGBM, field",0.6064,0.0035,-0.0213
+train_median,mixed 1 deep + 2 tree,"TimesNet, pixel | XGBoost, field | Random Forest, pixel",0.6189,0.0146,-0.0089
+train_median,mixed 1 deep + 2 tree,"TimesNet, pixel | XGBoost, field | LightGBM, pixel",0.6118,0.0096,-0.016
+train_median,mixed 1 deep + 2 tree,"TimesNet, pixel | XGBoost, field | XGBoost, pixel",0.6171,0.0244,-0.0107
+train_median,mixed 1 deep + 2 tree,"TimesNet, pixel | LightGBM, field | Random Forest, pixel",0.614,0.0134,-0.0137
+train_median,mixed 1 deep + 2 tree,"TimesNet, pixel | LightGBM, field | LightGBM, pixel",0.6026,0.004,-0.0251
+train_median,mixed 1 deep + 2 tree,"TimesNet, pixel | LightGBM, field | XGBoost, pixel",0.6093,0.0202,-0.0185
 train_median,mixed 1 deep + 2 tree,"TimesNet, pixel | Random Forest, pixel | LightGBM, pixel",0.6071,0.0072,-0.0206
 train_median,mixed 1 deep + 2 tree,"TimesNet, pixel | Random Forest, pixel | XGBoost, pixel",0.6166,0.0263,-0.0111
 train_median,mixed 1 deep + 2 tree,"TimesNet, pixel | LightGBM, pixel | XGBoost, pixel",0.6126,0.0243,-0.0152
-train_median,tree-only,"XGBoost, field | LightGBM, field | Random Forest, pixel",0.6126,0.0117,0.0045
-train_median,tree-only,"XGBoost, field | LightGBM, field | LightGBM, pixel",0.6022,0.0034,-0.0059
-train_median,tree-only,"XGBoost, field | LightGBM, field | XGBoost, pixel",0.6102,0.0209,0.0021
-train_median,tree-only,"XGBoost, field | Random Forest, pixel | LightGBM, pixel",0.594,0.0006,-0.0141
-train_median,tree-only,"XGBoost, field | Random Forest, pixel | XGBoost, pixel",0.6044,0.0206,-0.0037
-train_median,tree-only,"XGBoost, field | LightGBM, pixel | XGBoost, pixel",0.5935,0.0117,-0.0146
-train_median,tree-only,"LightGBM, field | Random Forest, pixel | LightGBM, pixel",0.5933,0.0008,-0.0122
-train_median,tree-only,"LightGBM, field | Random Forest, pixel | XGBoost, pixel",0.5987,0.0158,-0.0068
-train_median,tree-only,"LightGBM, field | LightGBM, pixel | XGBoost, pixel",0.5902,0.0093,-0.0153
+train_median,tree-only,"XGBoost, field | LightGBM, field | Random Forest, pixel",0.5943,0.0043,-0.0016
+train_median,tree-only,"XGBoost, field | LightGBM, field | LightGBM, pixel",0.5884,0.0004,-0.0074
+train_median,tree-only,"XGBoost, field | LightGBM, field | XGBoost, pixel",0.5894,0.0109,-0.0065
+train_median,tree-only,"XGBoost, field | Random Forest, pixel | LightGBM, pixel",0.5876,-0.0017,-0.0083
+train_median,tree-only,"XGBoost, field | Random Forest, pixel | XGBoost, pixel",0.5923,0.0126,-0.0036
+train_median,tree-only,"XGBoost, field | LightGBM, pixel | XGBoost, pixel",0.5927,0.015,-0.0032
+train_median,tree-only,"LightGBM, field | Random Forest, pixel | LightGBM, pixel",0.5862,0.0005,-0.0029
+train_median,tree-only,"LightGBM, field | Random Forest, pixel | XGBoost, pixel",0.5908,0.0146,0.0017
+train_median,tree-only,"LightGBM, field | LightGBM, pixel | XGBoost, pixel",0.5874,0.0133,0.0023
 train_median,tree-only,"Random Forest, pixel | LightGBM, pixel | XGBoost, pixel",0.5938,0.0184,0.0047
 zero,deep-only,"CNN-BiLSTM, pixel | TempCNN, pixel | L-TAE, pixel",0.5412,0.0106,-0.0228
 zero,deep-only,"CNN-BiLSTM, pixel | TempCNN, pixel | Transformer, pixel",0.58,0.0348,0.0117
 zero,deep-only,"CNN-BiLSTM, pixel | TempCNN, pixel | TimesNet, pixel",0.5722,0.0316,0.0082
-zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TempCNN, pixel | XGBoost, field",0.57,0.0228,-0.0044
-zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TempCNN, pixel | LightGBM, field",0.5683,0.0277,0.0043
+zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TempCNN, pixel | XGBoost, field",0.5689,0.0258,0.0049
+zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TempCNN, pixel | LightGBM, field",0.5696,0.0312,0.0056
 zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TempCNN, pixel | Random Forest, pixel",0.5643,0.028,0.0003
 zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TempCNN, pixel | LightGBM, pixel",0.5677,0.0295,0.0038
 zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TempCNN, pixel | XGBoost, pixel",0.5626,0.0362,-0.0014
 zero,deep-only,"CNN-BiLSTM, pixel | L-TAE, pixel | Transformer, pixel",0.5518,0.0199,-0.0164
 zero,deep-only,"CNN-BiLSTM, pixel | L-TAE, pixel | TimesNet, pixel",0.5434,0.0159,-0.0113
-zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | L-TAE, pixel | XGBoost, field",0.5414,0.0073,-0.033
-zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | L-TAE, pixel | LightGBM, field",0.5398,0.0123,-0.0149
+zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | L-TAE, pixel | XGBoost, field",0.5417,0.0117,-0.0204
+zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | L-TAE, pixel | LightGBM, field",0.5423,0.0171,-0.0055
 zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | L-TAE, pixel | Random Forest, pixel",0.5367,0.0135,-0.0051
 zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | L-TAE, pixel | LightGBM, pixel",0.5425,0.0175,-0.0048
 zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | L-TAE, pixel | XGBoost, pixel",0.5373,0.0241,0.0129
 zero,deep-only,"CNN-BiLSTM, pixel | Transformer, pixel | TimesNet, pixel",0.5751,0.0331,0.0069
-zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | Transformer, pixel | XGBoost, field",0.5802,0.0316,0.0058
-zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | Transformer, pixel | LightGBM, field",0.5784,0.0364,0.0102
+zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | Transformer, pixel | XGBoost, field",0.5797,0.0352,0.0115
+zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | Transformer, pixel | LightGBM, field",0.5811,0.0413,0.0129
 zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | Transformer, pixel | Random Forest, pixel",0.5737,0.0359,0.0054
 zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | Transformer, pixel | LightGBM, pixel",0.5783,0.0387,0.0101
 zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | Transformer, pixel | XGBoost, pixel",0.5729,0.045,0.0046
-zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TimesNet, pixel | XGBoost, field",0.5607,0.0166,-0.0137
-zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TimesNet, pixel | LightGBM, field",0.5602,0.0227,0.0055
+zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TimesNet, pixel | XGBoost, field",0.5631,0.0231,0.0011
+zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TimesNet, pixel | LightGBM, field",0.5608,0.0255,0.0061
 zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TimesNet, pixel | Random Forest, pixel",0.5657,0.0325,0.011
 zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TimesNet, pixel | LightGBM, pixel",0.5623,0.0272,0.0076
 zero,mixed 2 deep + 1 tree,"CNN-BiLSTM, pixel | TimesNet, pixel | XGBoost, pixel",0.5591,0.0358,0.0045
-zero,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | XGBoost, field | LightGBM, field",0.5551,0.011,-0.0193
-zero,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | XGBoost, field | Random Forest, pixel",0.5717,0.0319,-0.0027
-zero,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | XGBoost, field | LightGBM, pixel",0.5623,0.0206,-0.0121
-zero,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | XGBoost, field | XGBoost, pixel",0.5521,0.0222,-0.0223
-zero,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | LightGBM, field | Random Forest, pixel",0.5623,0.029,0.0076
-zero,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | LightGBM, field | LightGBM, pixel",0.55,0.0149,-0.0047
-zero,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | LightGBM, field | XGBoost, pixel",0.5444,0.021,-0.0103
+zero,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | XGBoost, field | LightGBM, field",0.5529,0.0152,-0.0091
+zero,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | XGBoost, field | Random Forest, pixel",0.5688,0.0331,0.0068
+zero,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | XGBoost, field | LightGBM, pixel",0.5552,0.0177,-0.0068
+zero,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | XGBoost, field | XGBoost, pixel",0.5454,0.0196,-0.0167
+zero,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | LightGBM, field | Random Forest, pixel",0.5595,0.0285,0.0117
+zero,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | LightGBM, field | LightGBM, pixel",0.5403,0.0075,-0.0075
+zero,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | LightGBM, field | XGBoost, pixel",0.5428,0.0218,-0.005
 zero,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | Random Forest, pixel | LightGBM, pixel",0.5589,0.028,0.0115
 zero,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | Random Forest, pixel | XGBoost, pixel",0.5473,0.0283,0.0055
 zero,mixed 1 deep + 2 tree,"CNN-BiLSTM, pixel | LightGBM, pixel | XGBoost, pixel",0.539,0.0181,-0.0084
 zero,deep-only,"TempCNN, pixel | L-TAE, pixel | Transformer, pixel",0.5607,0.0085,-0.0075
 zero,deep-only,"TempCNN, pixel | L-TAE, pixel | TimesNet, pixel",0.5635,0.0158,-0.0005
-zero,mixed 2 deep + 1 tree,"TempCNN, pixel | L-TAE, pixel | XGBoost, field",0.5708,0.0165,-0.0036
-zero,mixed 2 deep + 1 tree,"TempCNN, pixel | L-TAE, pixel | LightGBM, field",0.5655,0.0178,0.0015
+zero,mixed 2 deep + 1 tree,"TempCNN, pixel | L-TAE, pixel | XGBoost, field",0.5687,0.0186,0.0047
+zero,mixed 2 deep + 1 tree,"TempCNN, pixel | L-TAE, pixel | LightGBM, field",0.5683,0.0229,0.0043
 zero,mixed 2 deep + 1 tree,"TempCNN, pixel | L-TAE, pixel | Random Forest, pixel",0.56,0.0166,-0.004
 zero,mixed 2 deep + 1 tree,"TempCNN, pixel | L-TAE, pixel | LightGBM, pixel",0.5632,0.018,-0.0008
 zero,mixed 2 deep + 1 tree,"TempCNN, pixel | L-TAE, pixel | XGBoost, pixel",0.5627,0.0293,-0.0012
 zero,deep-only,"TempCNN, pixel | Transformer, pixel | TimesNet, pixel",0.5709,0.0086,0.0026
-zero,mixed 2 deep + 1 tree,"TempCNN, pixel | Transformer, pixel | XGBoost, field",0.5834,0.0145,0.009
-zero,mixed 2 deep + 1 tree,"TempCNN, pixel | Transformer, pixel | LightGBM, field",0.5821,0.0198,0.0139
+zero,mixed 2 deep + 1 tree,"TempCNN, pixel | Transformer, pixel | XGBoost, field",0.589,0.0242,0.0208
+zero,mixed 2 deep + 1 tree,"TempCNN, pixel | Transformer, pixel | LightGBM, field",0.5823,0.0223,0.014
 zero,mixed 2 deep + 1 tree,"TempCNN, pixel | Transformer, pixel | Random Forest, pixel",0.5665,0.0085,-0.0017
 zero,mixed 2 deep + 1 tree,"TempCNN, pixel | Transformer, pixel | LightGBM, pixel",0.5824,0.0226,0.0142
 zero,mixed 2 deep + 1 tree,"TempCNN, pixel | Transformer, pixel | XGBoost, pixel",0.5853,0.0372,0.0171
-zero,mixed 2 deep + 1 tree,"TempCNN, pixel | TimesNet, pixel | XGBoost, field",0.5717,0.0074,-0.0027
-zero,mixed 2 deep + 1 tree,"TempCNN, pixel | TimesNet, pixel | LightGBM, field",0.5686,0.0108,0.0046
+zero,mixed 2 deep + 1 tree,"TempCNN, pixel | TimesNet, pixel | XGBoost, field",0.5701,0.0099,0.0061
+zero,mixed 2 deep + 1 tree,"TempCNN, pixel | TimesNet, pixel | LightGBM, field",0.572,0.0165,0.008
 zero,mixed 2 deep + 1 tree,"TempCNN, pixel | TimesNet, pixel | Random Forest, pixel",0.5623,0.0088,-0.0017
 zero,mixed 2 deep + 1 tree,"TempCNN, pixel | TimesNet, pixel | LightGBM, pixel",0.5679,0.0126,0.0039
 zero,mixed 2 deep + 1 tree,"TempCNN, pixel | TimesNet, pixel | XGBoost, pixel",0.5726,0.0291,0.0086
-zero,mixed 1 deep + 2 tree,"TempCNN, pixel | XGBoost, field | LightGBM, field",0.5672,0.0028,-0.0072
-zero,mixed 1 deep + 2 tree,"TempCNN, pixel | XGBoost, field | Random Forest, pixel",0.5757,0.0156,0.0013
-zero,mixed 1 deep + 2 tree,"TempCNN, pixel | XGBoost, field | LightGBM, pixel",0.5732,0.0113,-0.0012
-zero,mixed 1 deep + 2 tree,"TempCNN, pixel | XGBoost, field | XGBoost, pixel",0.573,0.0229,-0.0014
-zero,mixed 1 deep + 2 tree,"TempCNN, pixel | LightGBM, field | Random Forest, pixel",0.5642,0.0107,0.0002
-zero,mixed 1 deep + 2 tree,"TempCNN, pixel | LightGBM, field | LightGBM, pixel",0.5589,0.0035,-0.0051
-zero,mixed 1 deep + 2 tree,"TempCNN, pixel | LightGBM, field | XGBoost, pixel",0.5682,0.0246,0.0042
+zero,mixed 1 deep + 2 tree,"TempCNN, pixel | XGBoost, field | LightGBM, field",0.5678,0.0099,0.0038
+zero,mixed 1 deep + 2 tree,"TempCNN, pixel | XGBoost, field | Random Forest, pixel",0.5688,0.0128,0.0048
+zero,mixed 1 deep + 2 tree,"TempCNN, pixel | XGBoost, field | LightGBM, pixel",0.5628,0.0051,-0.0012
+zero,mixed 1 deep + 2 tree,"TempCNN, pixel | XGBoost, field | XGBoost, pixel",0.57,0.0239,0.006
+zero,mixed 1 deep + 2 tree,"TempCNN, pixel | LightGBM, field | Random Forest, pixel",0.5569,0.0057,-0.0071
+zero,mixed 1 deep + 2 tree,"TempCNN, pixel | LightGBM, field | LightGBM, pixel",0.5506,-0.0024,-0.0134
+zero,mixed 1 deep + 2 tree,"TempCNN, pixel | LightGBM, field | XGBoost, pixel",0.5633,0.022,-0.0007
 zero,mixed 1 deep + 2 tree,"TempCNN, pixel | Random Forest, pixel | LightGBM, pixel",0.5573,0.0062,-0.0067
 zero,mixed 1 deep + 2 tree,"TempCNN, pixel | Random Forest, pixel | XGBoost, pixel",0.5584,0.0192,-0.0056
 zero,mixed 1 deep + 2 tree,"TempCNN, pixel | LightGBM, pixel | XGBoost, pixel",0.5613,0.0202,-0.0027
 zero,deep-only,"L-TAE, pixel | Transformer, pixel | TimesNet, pixel",0.5572,0.0081,-0.0111
-zero,mixed 2 deep + 1 tree,"L-TAE, pixel | Transformer, pixel | XGBoost, field",0.5657,0.01,-0.0087
-zero,mixed 2 deep + 1 tree,"L-TAE, pixel | Transformer, pixel | LightGBM, field",0.5658,0.0167,-0.0024
+zero,mixed 2 deep + 1 tree,"L-TAE, pixel | Transformer, pixel | XGBoost, field",0.5664,0.0149,-0.0018
+zero,mixed 2 deep + 1 tree,"L-TAE, pixel | Transformer, pixel | LightGBM, field",0.5654,0.0186,-0.0028
 zero,mixed 2 deep + 1 tree,"L-TAE, pixel | Transformer, pixel | Random Forest, pixel",0.5614,0.0166,-0.0068
 zero,mixed 2 deep + 1 tree,"L-TAE, pixel | Transformer, pixel | LightGBM, pixel",0.5632,0.0165,-0.0051
 zero,mixed 2 deep + 1 tree,"L-TAE, pixel | Transformer, pixel | XGBoost, pixel",0.5639,0.029,-0.0044
-zero,mixed 2 deep + 1 tree,"L-TAE, pixel | TimesNet, pixel | XGBoost, field",0.5641,0.0129,-0.0103
-zero,mixed 2 deep + 1 tree,"L-TAE, pixel | TimesNet, pixel | LightGBM, field",0.5592,0.0146,0.0045
+zero,mixed 2 deep + 1 tree,"L-TAE, pixel | TimesNet, pixel | XGBoost, field",0.563,0.0159,0.0009
+zero,mixed 2 deep + 1 tree,"L-TAE, pixel | TimesNet, pixel | LightGBM, field",0.5633,0.021,0.0086
 zero,mixed 2 deep + 1 tree,"L-TAE, pixel | TimesNet, pixel | Random Forest, pixel",0.5615,0.0212,0.0068
 zero,mixed 2 deep + 1 tree,"L-TAE, pixel | TimesNet, pixel | LightGBM, pixel",0.5643,0.0221,0.0096
 zero,mixed 2 deep + 1 tree,"L-TAE, pixel | TimesNet, pixel | XGBoost, pixel",0.5619,0.0315,0.0072
-zero,mixed 1 deep + 2 tree,"L-TAE, pixel | XGBoost, field | LightGBM, field",0.5681,0.0169,-0.0063
-zero,mixed 1 deep + 2 tree,"L-TAE, pixel | XGBoost, field | Random Forest, pixel",0.5697,0.0228,-0.0047
-zero,mixed 1 deep + 2 tree,"L-TAE, pixel | XGBoost, field | LightGBM, pixel",0.5732,0.0245,-0.0012
-zero,mixed 1 deep + 2 tree,"L-TAE, pixel | XGBoost, field | XGBoost, pixel",0.5676,0.0307,-0.0068
-zero,mixed 1 deep + 2 tree,"L-TAE, pixel | LightGBM, field | Random Forest, pixel",0.5592,0.0189,0.0045
-zero,mixed 1 deep + 2 tree,"L-TAE, pixel | LightGBM, field | LightGBM, pixel",0.5587,0.0166,0.004
-zero,mixed 1 deep + 2 tree,"L-TAE, pixel | LightGBM, field | XGBoost, pixel",0.5638,0.0335,0.0092
+zero,mixed 1 deep + 2 tree,"L-TAE, pixel | XGBoost, field | LightGBM, field",0.5658,0.021,0.0037
+zero,mixed 1 deep + 2 tree,"L-TAE, pixel | XGBoost, field | Random Forest, pixel",0.5658,0.0231,0.0038
+zero,mixed 1 deep + 2 tree,"L-TAE, pixel | XGBoost, field | LightGBM, pixel",0.5675,0.0229,0.0054
+zero,mixed 1 deep + 2 tree,"L-TAE, pixel | XGBoost, field | XGBoost, pixel",0.5653,0.0325,0.0033
+zero,mixed 1 deep + 2 tree,"L-TAE, pixel | LightGBM, field | Random Forest, pixel",0.5541,0.0161,0.0063
+zero,mixed 1 deep + 2 tree,"L-TAE, pixel | LightGBM, field | LightGBM, pixel",0.55,0.0102,0.0022
+zero,mixed 1 deep + 2 tree,"L-TAE, pixel | LightGBM, field | XGBoost, pixel",0.5595,0.0315,0.0117
 zero,mixed 1 deep + 2 tree,"L-TAE, pixel | Random Forest, pixel | LightGBM, pixel",0.5636,0.0258,0.0163
 zero,mixed 1 deep + 2 tree,"L-TAE, pixel | Random Forest, pixel | XGBoost, pixel",0.5572,0.0311,0.0153
 zero,mixed 1 deep + 2 tree,"L-TAE, pixel | LightGBM, pixel | XGBoost, pixel",0.5618,0.0339,0.0145
-zero,mixed 2 deep + 1 tree,"Transformer, pixel | TimesNet, pixel | XGBoost, field",0.5848,0.019,0.0104
-zero,mixed 2 deep + 1 tree,"Transformer, pixel | TimesNet, pixel | LightGBM, field",0.5797,0.0206,0.0115
+zero,mixed 2 deep + 1 tree,"Transformer, pixel | TimesNet, pixel | XGBoost, field",0.5862,0.0245,0.018
+zero,mixed 2 deep + 1 tree,"Transformer, pixel | TimesNet, pixel | LightGBM, field",0.5838,0.0269,0.0156
 zero,mixed 2 deep + 1 tree,"Transformer, pixel | TimesNet, pixel | Random Forest, pixel",0.5755,0.0205,0.0072
 zero,mixed 2 deep + 1 tree,"Transformer, pixel | TimesNet, pixel | LightGBM, pixel",0.583,0.0263,0.0148
 zero,mixed 2 deep + 1 tree,"Transformer, pixel | TimesNet, pixel | XGBoost, pixel",0.586,0.0411,0.0178
-zero,mixed 1 deep + 2 tree,"Transformer, pixel | XGBoost, field | LightGBM, field",0.5581,-0.0077,-0.0163
-zero,mixed 1 deep + 2 tree,"Transformer, pixel | XGBoost, field | Random Forest, pixel",0.5738,0.0123,-0.0006
-zero,mixed 1 deep + 2 tree,"Transformer, pixel | XGBoost, field | LightGBM, pixel",0.5608,-0.0026,-0.0136
-zero,mixed 1 deep + 2 tree,"Transformer, pixel | XGBoost, field | XGBoost, pixel",0.5633,0.0117,-0.0111
-zero,mixed 1 deep + 2 tree,"Transformer, pixel | LightGBM, field | Random Forest, pixel",0.5603,0.0054,-0.0079
-zero,mixed 1 deep + 2 tree,"Transformer, pixel | LightGBM, field | LightGBM, pixel",0.5491,-0.0077,-0.0191
-zero,mixed 1 deep + 2 tree,"Transformer, pixel | LightGBM, field | XGBoost, pixel",0.5536,0.0087,-0.0146
+zero,mixed 1 deep + 2 tree,"Transformer, pixel | XGBoost, field | LightGBM, field",0.5596,0.0003,-0.0086
+zero,mixed 1 deep + 2 tree,"Transformer, pixel | XGBoost, field | Random Forest, pixel",0.5702,0.0128,0.002
+zero,mixed 1 deep + 2 tree,"Transformer, pixel | XGBoost, field | LightGBM, pixel",0.5536,-0.0056,-0.0146
+zero,mixed 1 deep + 2 tree,"Transformer, pixel | XGBoost, field | XGBoost, pixel",0.5566,0.0092,-0.0116
+zero,mixed 1 deep + 2 tree,"Transformer, pixel | LightGBM, field | Random Forest, pixel",0.56,0.0074,-0.0082
+zero,mixed 1 deep + 2 tree,"Transformer, pixel | LightGBM, field | LightGBM, pixel",0.543,-0.0115,-0.0253
+zero,mixed 1 deep + 2 tree,"Transformer, pixel | LightGBM, field | XGBoost, pixel",0.5524,0.0097,-0.0158
 zero,mixed 1 deep + 2 tree,"Transformer, pixel | Random Forest, pixel | LightGBM, pixel",0.5656,0.0132,-0.0026
 zero,mixed 1 deep + 2 tree,"Transformer, pixel | Random Forest, pixel | XGBoost, pixel",0.5618,0.0211,-0.0065
 zero,mixed 1 deep + 2 tree,"Transformer, pixel | LightGBM, pixel | XGBoost, pixel",0.5496,0.0071,-0.0186
-zero,mixed 1 deep + 2 tree,"TimesNet, pixel | XGBoost, field | LightGBM, field",0.5607,-0.0006,-0.0137
-zero,mixed 1 deep + 2 tree,"TimesNet, pixel | XGBoost, field | Random Forest, pixel",0.5659,0.009,-0.0085
-zero,mixed 1 deep + 2 tree,"TimesNet, pixel | XGBoost, field | LightGBM, pixel",0.5643,0.0055,-0.0101
-zero,mixed 1 deep + 2 tree,"TimesNet, pixel | XGBoost, field | XGBoost, pixel",0.5677,0.0206,-0.0067
-zero,mixed 1 deep + 2 tree,"TimesNet, pixel | LightGBM, field | Random Forest, pixel",0.5559,0.0055,0.0012
-zero,mixed 1 deep + 2 tree,"TimesNet, pixel | LightGBM, field | LightGBM, pixel",0.5576,0.0054,0.003
-zero,mixed 1 deep + 2 tree,"TimesNet, pixel | LightGBM, field | XGBoost, pixel",0.5594,0.0189,0.0047
+zero,mixed 1 deep + 2 tree,"TimesNet, pixel | XGBoost, field | LightGBM, field",0.563,0.0082,0.001
+zero,mixed 1 deep + 2 tree,"TimesNet, pixel | XGBoost, field | Random Forest, pixel",0.5654,0.0125,0.0033
+zero,mixed 1 deep + 2 tree,"TimesNet, pixel | XGBoost, field | LightGBM, pixel",0.5613,0.0066,-0.0007
+zero,mixed 1 deep + 2 tree,"TimesNet, pixel | XGBoost, field | XGBoost, pixel",0.5598,0.0168,-0.0023
+zero,mixed 1 deep + 2 tree,"TimesNet, pixel | LightGBM, field | Random Forest, pixel",0.5553,0.0072,0.0006
+zero,mixed 1 deep + 2 tree,"TimesNet, pixel | LightGBM, field | LightGBM, pixel",0.5476,-0.0023,-0.007
+zero,mixed 1 deep + 2 tree,"TimesNet, pixel | LightGBM, field | XGBoost, pixel",0.5524,0.0143,-0.0022
 zero,mixed 1 deep + 2 tree,"TimesNet, pixel | Random Forest, pixel | LightGBM, pixel",0.5616,0.0136,0.0069
 zero,mixed 1 deep + 2 tree,"TimesNet, pixel | Random Forest, pixel | XGBoost, pixel",0.5535,0.0173,-0.0012
 zero,mixed 1 deep + 2 tree,"TimesNet, pixel | LightGBM, pixel | XGBoost, pixel",0.554,0.016,-0.0007
-zero,tree-only,"XGBoost, field | LightGBM, field | Random Forest, pixel",0.5683,0.0113,-0.0061
-zero,tree-only,"XGBoost, field | LightGBM, field | LightGBM, pixel",0.5623,0.0034,-0.0121
-zero,tree-only,"XGBoost, field | LightGBM, field | XGBoost, pixel",0.5722,0.0252,-0.0022
-zero,tree-only,"XGBoost, field | Random Forest, pixel | LightGBM, pixel",0.5541,-0.0004,-0.0203
-zero,tree-only,"XGBoost, field | Random Forest, pixel | XGBoost, pixel",0.5633,0.0205,-0.0111
-zero,tree-only,"XGBoost, field | LightGBM, pixel | XGBoost, pixel",0.559,0.0145,-0.0154
-zero,tree-only,"LightGBM, field | Random Forest, pixel | LightGBM, pixel",0.5507,0.0028,-0.004
-zero,tree-only,"LightGBM, field | Random Forest, pixel | XGBoost, pixel",0.5474,0.0113,-0.0072
-zero,tree-only,"LightGBM, field | LightGBM, pixel | XGBoost, pixel",0.543,0.0049,-0.0117
+zero,tree-only,"XGBoost, field | LightGBM, field | Random Forest, pixel",0.5547,0.0041,-0.0073
+zero,tree-only,"XGBoost, field | LightGBM, field | LightGBM, pixel",0.5531,0.0007,-0.0089
+zero,tree-only,"XGBoost, field | LightGBM, field | XGBoost, pixel",0.5513,0.0107,-0.0107
+zero,tree-only,"XGBoost, field | Random Forest, pixel | LightGBM, pixel",0.5518,0.0014,-0.0102
+zero,tree-only,"XGBoost, field | Random Forest, pixel | XGBoost, pixel",0.5523,0.0137,-0.0097
+zero,tree-only,"XGBoost, field | LightGBM, pixel | XGBoost, pixel",0.554,0.0135,-0.0081
+zero,tree-only,"LightGBM, field | Random Forest, pixel | LightGBM, pixel",0.5442,-0.0014,-0.0036
+zero,tree-only,"LightGBM, field | Random Forest, pixel | XGBoost, pixel",0.5444,0.0105,-0.0034
+zero,tree-only,"LightGBM, field | LightGBM, pixel | XGBoost, pixel",0.5466,0.0108,-0.0013
 zero,tree-only,"Random Forest, pixel | LightGBM, pixel | XGBoost, pixel",0.5503,0.0166,0.003

@@ -1,0 +1,25 @@
+{
+ "id": "RUN-20261210-221553-21760c",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/missingness/learning_curves/paired/summarize.py"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "132dc82bb0dd01941cabaf85cfee9a330ec04198",
+  "dirty": true,
+  "diff_sha": "d3ed84d4797f"
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-10T22:15:54",
+ "seconds": 1.2,
+ "exit": 0,
+ "end": "2026-12-10T22:15:55",
+ "outputs": {
+  "experiments/missingness/learning_curves/paired/results/paired_contrasts.csv": "15dade70e0dda8e571eefaaf1ac9d0fcaae1d21ac2c32d6ad5e5f166a126fd8b",
+  "experiments/missingness/learning_curves/paired/results/paired_summary.csv": "e62cdd6b0a3f4df6f581072aaee6b1f9d7706b9b2f090593ac676972321e7a7a"
+ }
+}

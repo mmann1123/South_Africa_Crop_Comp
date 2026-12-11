@@ -23,22 +23,22 @@ TempCNN,training-median fill,False,False,1013,71.67
 TempCNN,training-median fill,False,True,392,81.63
 TempCNN,training-median fill,True,False,216,70.83
 TempCNN,training-median fill,True,True,671,74.22
-TabNet (pixel),published inputs,False,False,1013,70.78
+TabNet (pixel),published inputs,False,False,1013,70.19
 TabNet (pixel),published inputs,False,True,392,82.4
-TabNet (pixel),published inputs,True,False,216,69.44
-TabNet (pixel),published inputs,True,True,671,72.88
-TabNet (pixel),training-median fill,False,False,1013,70.78
-TabNet (pixel),training-median fill,False,True,392,74.49
-TabNet (pixel),training-median fill,True,False,216,69.44
-TabNet (pixel),training-median fill,True,True,671,65.42
-XGBoost (field),published inputs,False,False,1013,70.38
-XGBoost (field),published inputs,False,True,392,73.72
-XGBoost (field),published inputs,True,False,216,67.59
-XGBoost (field),published inputs,True,True,671,70.19
-XGBoost (field),training-median fill,False,False,1013,70.38
-XGBoost (field),training-median fill,False,True,392,76.02
-XGBoost (field),training-median fill,True,False,216,67.59
-XGBoost (field),training-median fill,True,True,671,66.17
+TabNet (pixel),published inputs,True,False,216,69.91
+TabNet (pixel),published inputs,True,True,671,70.64
+TabNet (pixel),training-median fill,False,False,1013,70.19
+TabNet (pixel),training-median fill,False,True,392,75.51
+TabNet (pixel),training-median fill,True,False,216,69.91
+TabNet (pixel),training-median fill,True,True,671,66.77
+XGBoost (field),published inputs,False,False,1013,70.19
+XGBoost (field),published inputs,False,True,392,74.74
+XGBoost (field),published inputs,True,False,216,64.81
+XGBoost (field),published inputs,True,True,671,69.75
+XGBoost (field),training-median fill,False,False,1013,70.19
+XGBoost (field),training-median fill,False,True,392,76.53
+XGBoost (field),training-median fill,True,False,216,64.81
+XGBoost (field),training-median fill,True,True,671,70.94
 L-TAE-S,published inputs,False,False,1013,69.99
 L-TAE-S,published inputs,False,True,392,77.04
 L-TAE-S,published inputs,True,False,216,69.44

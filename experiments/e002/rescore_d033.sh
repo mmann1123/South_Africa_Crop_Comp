@@ -74,10 +74,10 @@ summarize() {
 }
 
 stage() {
-  local s=$1
-  if [ -f $DONE/rescore_$s ]; then echo "[skip] $s"; return 0; fi
-  echo "[start] $s $(date)"
-  if $s > $LOG/d033_rescore_$s.log 2>&1; then touch $DONE/rescore_$s; echo "[done] $s $(date)"; else echo "[FAILED] $s $(date)"; return 1; fi
+  local st=$1
+  if [ -f $DONE/rescore_$st ]; then echo "[skip] $st"; return 0; fi
+  echo "[start] $st $(date)"
+  if $st > $LOG/d033_rescore_$st.log 2>&1; then touch $DONE/rescore_$st; echo "[done] $st $(date)"; else echo "[FAILED] $st $(date)"; return 1; fi
 }
 
 case "${1:-all}" in

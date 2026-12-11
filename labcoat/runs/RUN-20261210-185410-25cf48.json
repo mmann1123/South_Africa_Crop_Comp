@@ -1,0 +1,36 @@
+{
+ "id": "RUN-20261210-185410-25cf48",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/ml_field/bin/python",
+  "experiments/holdout_fill_check/run_classical.py",
+  "--models",
+  "xgboost",
+  "lgbm",
+  "smote_stacked",
+  "stacking"
+ ],
+ "cwd": ".",
+ "seed": null,
+ "git": {
+  "head": "84e367b18fc035f9529f50e1a2e415668596acc4",
+  "dirty": true,
+  "diff_sha": "156105c297a4"
+ },
+ "env": "922e4cc681fe",
+ "inputs": {},
+ "start": "2026-12-10T18:54:11",
+ "seconds": 300.8,
+ "exit": 0,
+ "end": "2026-12-10T18:59:11",
+ "outputs": {
+  "experiments/holdout_fill_check/predictions/lgbm_orig.csv": "b3ad6897a4eafd782657f61f8ec13b85aab6ee5528a6cf35e4ddcf584e6b3ecc",
+  "experiments/holdout_fill_check/predictions/lgbm_trainmed.csv": "7386c78b2af097830e37a488f61a337fa67b4f328b2323146ec4474502a4000a",
+  "experiments/holdout_fill_check/predictions/smote_stacked_orig.csv": "8f03354c53533197508b8a5ff26b5ee88b9fc3ca85841595d2211e38051e056e",
+  "experiments/holdout_fill_check/predictions/smote_stacked_trainmed.csv": "a62f5a391db68f0e44a02200c68b621fa425ec0904f0ad3e5e8efe97a3980fae",
+  "experiments/holdout_fill_check/predictions/stacking_orig.csv": "3554aa4b244e5f7b4561601981450f8d964c66587e66bd53243133485317bb73",
+  "experiments/holdout_fill_check/predictions/stacking_trainmed.csv": "7651e2b03957f7fdd35ebf1d212571c391b4a7a1260522401857323659a4bac2",
+  "experiments/holdout_fill_check/predictions/xgboost_orig.csv": "7676ed72a3367ead3d7273b7976ee6f4bf88aeb9b224ebf3db667c4a8cfbcfd1",
+  "experiments/holdout_fill_check/predictions/xgboost_trainmed.csv": "bd2e9f7920877b48916821a5880bb9d1aeeb03558e0f637b000f4d63a34dd1dd"
+ }
+}

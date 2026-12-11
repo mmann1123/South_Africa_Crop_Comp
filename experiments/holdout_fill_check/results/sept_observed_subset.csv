@@ -1,28 +1,28 @@
 model,all,sept_observed,sept_missing,rank_all,rank_observed
 "CNN-BiLSTM, pixel",0.5033,0.6543,0.2965,19,1
 "TempCNN, pixel",0.564,0.65,0.3438,6,2
-"MiniRocket, pixel",0.486,0.6479,0.2097,22,3
+"MiniRocket, pixel",0.486,0.6479,0.2097,23,3
 "L-TAE, field",0.5883,0.6386,0.5075,4,4
-"TempCNN, field",0.5171,0.6345,0.2614,17,5
-"TimesNet, pixel",0.5547,0.6345,0.3594,10,6
-"CNN-BiLSTM, field",0.4942,0.6305,0.2944,20,7
-"L-TAE, pixel",0.5244,0.6263,0.3075,15,8
-"Transformer, pixel",0.5682,0.6253,0.4438,5,9
-"L-TAE-S, field",0.5974,0.6253,0.5476,1,10
-"L-TAE-S, pixel",0.5914,0.6233,0.5353,3,11
-"MiniRocket, field",0.4639,0.6227,0.188,24,12
-"LightGBM, field",0.5547,0.6184,0.3576,9,13
+"TabNet (raw), pixel",0.6216,0.6347,0.6053,1,5
+"TempCNN, field",0.5171,0.6345,0.2614,17,6
+"TimesNet, pixel",0.5547,0.6345,0.3594,9,7
+"CNN-BiLSTM, field",0.4942,0.6305,0.2944,20,8
+"L-TAE, pixel",0.5244,0.6263,0.3075,16,9
+"Transformer, pixel",0.5682,0.6253,0.4438,5,10
+"L-TAE-S, field",0.5974,0.6253,0.5476,2,11
+"L-TAE-S, pixel",0.5914,0.6233,0.5353,3,12
+"MiniRocket, field",0.4639,0.6227,0.188,24,13
 "3D CNN, patch",0.4937,0.6177,0.2876,21,14
-"XGBoost, field",0.558,0.6158,0.3753,7,15
-"TabNet (raw), pixel",0.5949,0.607,0.5751,2,16
-"Logistic Regression, pixel",0.5566,0.6047,0.4391,8,17
-"LightGBM, pixel",0.5496,0.5986,0.406,11,18
+"XGBoost, field",0.5621,0.6125,0.4087,7,15
+"Logistic Regression, pixel",0.5566,0.6047,0.4391,8,16
+"LightGBM, pixel",0.5496,0.5986,0.406,10,17
+"LightGBM, field",0.5478,0.5984,0.3772,12,18
 "XGBoost, pixel",0.5313,0.5932,0.4023,14,19
 "TimesNet, field",0.5074,0.5929,0.317,18,20
 "Multi-Channel 2D CNN, patch",0.4325,0.5893,0.2766,25,21
 "Random Forest, pixel",0.5355,0.5743,0.4242,13,22
-"Voting, pixel",0.5489,0.5729,0.4571,12,23
-"Stacking, field",0.5242,0.5597,0.409,16,24
-"SMOTE Stacked, field",0.4819,0.5483,0.341,23,25
+"Voting, pixel",0.5489,0.5729,0.4571,11,23
+"SMOTE Stacked, field",0.4897,0.5659,0.3323,22,24
+"Stacking, field",0.5297,0.5658,0.4145,15,25
 "TabNet (raw, field-avg), field",0.4255,0.5178,0.2761,26,26
-"TabNet (xr_fresh), field",0.3625,0.4249,0.2051,27,27
+"TabNet (xr_fresh), field",0.4187,0.4867,0.274,27,27
