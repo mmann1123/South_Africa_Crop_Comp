@@ -336,6 +336,7 @@ def stab_cost():
     trees = [t[(m, "field")].seconds for m in ("XGBoost", "LightGBM")]
     num("CostFieldTreeMinS", f"{min(trees):.0f}"); num("CostFieldTreeMaxS", f"{max(trees):.0f}")
     search = [t[(m, "field")].search_seconds / 60 for m in ("XGBoost", "LightGBM")]
+    assert min(search) > 5 * min(dense) / 60, "supplement says the search outlasts the cheapest five-seed dense ensemble"
     num("CostTreeSearchMinMin", f"{min(search):.0f}"); num("CostTreeSearchMaxMin", f"{max(search):.0f}")
     fnets = [r.seconds for k, r in t.items() if k[1] == "field" and r.features == "raw"]
     num("CostFieldNetMinS", f"{min(fnets):.0f}"); num("CostFieldNetMaxS", f"{max(fnets):.0f}")
