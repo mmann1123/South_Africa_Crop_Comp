@@ -7,6 +7,9 @@ Each row names the record it comes from. Rules:
     in the report's hyperparameters; classical models are one fit.
   * field XGBoost and LightGBM: the report's training time includes the Optuna search, so the time of
     the final best-configuration fit is taken from the report notes (final_fit_seconds, D-033 retrain).
+    Their search time (search_seconds) is the summed duration of every trial, completed and pruned, in
+    the D-033 Optuna study databases (copied to experiments/e002/results/optuna_*_field.db). The
+    searches shared the GPU with the pixel TabNet retrain for part of their run.
   * Voting and Stacking are trained by one script; its time is given once for both.
   * pixel TabNet: the D-033 retrain shared the GPU with the XGBoost search, so its report overstates
     the time; one seed was re-timed alone (experiments/e002/time_tabnet_pixel.sh ->
@@ -21,6 +24,7 @@ import glob
 import json
 import os
 import re
+import sqlite3
 import statistics
 
 import pandas as pd
@@ -54,16 +58,27 @@ def seeds(m):
 rows = []
 
 
-def add(model, level, features, seconds, basis, source):
-    rows.append(dict(model=model, level=level, features=features, seconds=round(float(seconds), 1), basis=basis, source=source))
+def add(model, level, features, seconds, basis, source, search_seconds=None):
+    rows.append(dict(model=model, level=level, features=features, seconds=round(float(seconds), 1), basis=basis, source=source,
+                     search_seconds=None if search_seconds is None else round(search_seconds, 1)))
 
 
-def from_report(model, level, features, prefix, final_fit=False):
+def search_seconds(name):
+    db = os.path.join(ROOT, "experiments", "e002", "results", f"optuna_{name}_field.db")
+    c = sqlite3.connect(db)
+    n, s = c.execute("select count(*), sum((julianday(datetime_complete) - julianday(datetime_start)) * 86400) "
+                     "from trials where state in ('COMPLETE', 'PRUNED')").fetchone()
+    assert n == 150, f"{db}: {n} finished trials, expected 150"
+    return s
+
+
+def from_report(model, level, features, prefix, final_fit=None):
     m, src = report(prefix)
     if final_fit:
         x = re.search(r"final_fit_seconds=([\d.]+)", m.get("notes") or "")
         assert x, f"{prefix}: no final_fit_seconds in the report notes (retrain with the D-033 script)"
-        add(model, level, features, float(x.group(1)), "final best-configuration fit (Optuna search excluded)", src)
+        add(model, level, features, float(x.group(1)), "final best-configuration fit (Optuna search in search_seconds)", src,
+            search_seconds(final_fit))
         return
     n = seeds(m)
     add(model, level, features, m["training_time_seconds"] / n,
@@ -71,8 +86,8 @@ def from_report(model, level, features, prefix, final_fit=False):
 
 
 X, R = "xr_fresh", "raw"
-from_report("XGBoost", "field", X, "XGBoost_Field-Level", final_fit=True)
-from_report("LightGBM", "field", X, "LightGBM_Field-Level", final_fit=True)
+from_report("XGBoost", "field", X, "XGBoost_Field-Level", final_fit="xgb")
+from_report("LightGBM", "field", X, "LightGBM_Field-Level", final_fit="lgbm")
 from_report("Voting and Stacking", "field", X, "Voting_Ensemble")
 from_report("SMOTE Stacked", "field", X, "SMOTE_Stacked_Ensemble")
 from_report("XGBoost", "pixel", X, "XGBoost__Pixel-Level")
