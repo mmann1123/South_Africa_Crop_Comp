@@ -1,0 +1,8 @@
+{
+ "model": "TabNet (raw), pixel",
+ "seed_train_seconds": {
+  "42": 2421.5683603286743
+ },
+ "gpu": "NVIDIA GeForce RTX 3080 Ti",
+ "note": "one seed, GPU otherwise idle (waited for <1.5 GB in use)"
+}
