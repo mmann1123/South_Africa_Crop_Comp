@@ -1,0 +1,26 @@
+{
+ "id": "RUN-20261211-154400-1441be",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/missingness/sept_gap_map.py"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "4ad0a49121ebdcfa75f9d1dfdceb92e039c5d186",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "4d855a34baa9",
+ "inputs": {},
+ "start": "2026-12-11T15:44:00",
+ "seconds": 235.6,
+ "exit": 0,
+ "end": "2026-12-11T15:47:55",
+ "outputs": {
+  "experiments/missingness/results/sept_gap_zone.csv": "4d7eaf07ec1994532fa642b3b8fd781342b01c2be81926e8bdcf9c126cbb3e96",
+  "experiments/missingness/results/sept_gap_logit.csv": "1b88f577952b33ed82446ad6fe3b7b12c713cf49a82273ecb46eb97d1b7ab7d8",
+  "experiments/missingness/results/sept_gap_zone_share.csv": "6a84de95ff81a5de3753380501b8fb21e7b46da9316007129714b34ec0ec17d6"
+ }
+}
