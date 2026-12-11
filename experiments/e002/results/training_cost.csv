@@ -1,27 +1,27 @@
-model,level,features,seconds,basis,source
-XGBoost,field,xr_fresh,15.7,final best-configuration fit (Optuna search excluded),deep_learn/src/reports/XGBoost_Field-Level_20261210_165342/metadata.json
-LightGBM,field,xr_fresh,6.8,final best-configuration fit (Optuna search excluded),deep_learn/src/reports/LightGBM_Field-Level_20261210_184638/metadata.json
-Voting and Stacking,field,xr_fresh,108.7,training script wall-clock (one fit),deep_learn/src/reports/Voting_Ensemble_20260218_164521/metadata.json
-SMOTE Stacked,field,xr_fresh,127.3,training script wall-clock (one fit),deep_learn/src/reports/SMOTE_Stacked_Ensemble_20261210_184905/metadata.json
-XGBoost,pixel,xr_fresh,31.0,training script wall-clock (one fit),deep_learn/src/reports/XGBoost__Pixel-Level_20260218_180834/metadata.json
-LightGBM,pixel,xr_fresh,30.5,training script wall-clock (one fit),deep_learn/src/reports/LightGBM__Pixel-Level_20260218_180802/metadata.json
-Logistic Regression,pixel,xr_fresh,479.5,training script wall-clock (one fit),deep_learn/src/reports/Logistic_Regression__Pixel-Level_20260218_165404/metadata.json
-Random Forest,pixel,xr_fresh,4406.7,training script wall-clock (one fit),deep_learn/src/reports/Random_Forest__Pixel-Level_20260218_180730/metadata.json
-TabNet (xr_fresh),field,xr_fresh,8.0,training script wall-clock / 5 seeds,deep_learn/src/reports/TabNet_Field-Level__xr_fresh_20261210_105550/metadata.json
-"TabNet (raw, field-avg)",field,raw,7.7,training script wall-clock / 5 seeds,deep_learn/src/reports/TabNet_Field-Level__temporal_20260220_105131/metadata.json
-CNN-BiLSTM,field,raw,10.5,training script wall-clock / 5 seeds,deep_learn/src/reports/CNN-BiLSTM_Field-Level__temporal_20260616_121818/metadata.json
-L-TAE,field,raw,12.2,training script wall-clock / 5 seeds,deep_learn/src/reports/L-TAE_Field-Level__temporal_20260218_094354/metadata.json
-TempCNN,field,raw,12.7,training script wall-clock / 5 seeds,deep_learn/src/reports/TempCNN_Field-Level__temporal_20260218_094501/metadata.json
-CNN-BiLSTM,pixel,raw,621.3,training script wall-clock / 5 seeds,deep_learn/src/reports/CNN-BiLSTM_Ensemble__5-seed_20260217_184034/metadata.json
-TempCNN,pixel,raw,352.7,training script wall-clock / 5 seeds,deep_learn/src/reports/TempCNN_Temporal_Conv_20260217_194914/metadata.json
-L-TAE,pixel,raw,453.6,training script wall-clock / 5 seeds,deep_learn/src/reports/L-TAE_Temporal_Attention_20260217_191947/metadata.json
-Transformer,pixel,raw,1160.5,training script wall-clock / 5 seeds,deep_learn/src/reports/Transformer_Encoder__SITS_20260618_000706/metadata.json
-TabNet (raw),pixel,raw,2667.9,training script wall-clock / 5 seeds,deep_learn/src/reports/TabTransformer_Ensemble__Field-Level_20261210_143922/metadata.json
-3D CNN,patch,raw,1301.5,training script wall-clock / 5 seeds,deep_learn/src/reports/3D_CNN_Patch-Level__5-seed_ensemble_20260623_081155/metadata.json
-Multi-Channel 2D CNN,patch,raw,2257.7,training script wall-clock / 5 seeds,deep_learn/src/reports/Multi-Channel_CNN_Patch-Level__5-seed_ensemble_20260622_133127/metadata.json
-TimesNet,field,raw,26.1,recorded per-seed training time,experiments/recent_baselines/results/summary.csv
-TimesNet,pixel,raw,1784.7,recorded per-seed training time,experiments/recent_baselines/results/summary.csv
-MiniRocket,field,raw,29.7,recorded per-seed training time,experiments/recent_baselines/results/summary.csv
-MiniRocket,pixel,raw,1721.7,recorded per-seed training time,experiments/recent_baselines/results/summary.csv
-L-TAE-S,field,raw,19.9,log total / 5 seeds,experiments/field_reduction/ltae_s_field.log
-L-TAE-S,pixel,raw,4511.3,mean epochs per seed (44.6) x median logged epoch time (101.2 s),"experiments/field_reduction/ltae_s_full.log, ltae_s_full_resume.log"
+model,level,features,seconds,basis,source,search_seconds
+XGBoost,field,xr_fresh,15.7,final best-configuration fit (Optuna search in search_seconds),deep_learn/src/reports/XGBoost_Field-Level_20261210_165342/metadata.json,5673.1
+LightGBM,field,xr_fresh,6.8,final best-configuration fit (Optuna search in search_seconds),deep_learn/src/reports/LightGBM_Field-Level_20261210_184638/metadata.json,6745.3
+Voting and Stacking,field,xr_fresh,108.7,training script wall-clock (one fit),deep_learn/src/reports/Voting_Ensemble_20260218_164521/metadata.json,
+SMOTE Stacked,field,xr_fresh,127.3,training script wall-clock (one fit),deep_learn/src/reports/SMOTE_Stacked_Ensemble_20261210_184905/metadata.json,
+XGBoost,pixel,xr_fresh,31.0,training script wall-clock (one fit),deep_learn/src/reports/XGBoost__Pixel-Level_20260218_180834/metadata.json,
+LightGBM,pixel,xr_fresh,30.5,training script wall-clock (one fit),deep_learn/src/reports/LightGBM__Pixel-Level_20260218_180802/metadata.json,
+Logistic Regression,pixel,xr_fresh,479.5,training script wall-clock (one fit),deep_learn/src/reports/Logistic_Regression__Pixel-Level_20260218_165404/metadata.json,
+Random Forest,pixel,xr_fresh,4406.7,training script wall-clock (one fit),deep_learn/src/reports/Random_Forest__Pixel-Level_20260218_180730/metadata.json,
+TabNet (xr_fresh),field,xr_fresh,8.0,training script wall-clock / 5 seeds,deep_learn/src/reports/TabNet_Field-Level__xr_fresh_20261210_105550/metadata.json,
+"TabNet (raw, field-avg)",field,raw,7.7,training script wall-clock / 5 seeds,deep_learn/src/reports/TabNet_Field-Level__temporal_20260220_105131/metadata.json,
+CNN-BiLSTM,field,raw,10.5,training script wall-clock / 5 seeds,deep_learn/src/reports/CNN-BiLSTM_Field-Level__temporal_20260616_121818/metadata.json,
+L-TAE,field,raw,12.2,training script wall-clock / 5 seeds,deep_learn/src/reports/L-TAE_Field-Level__temporal_20260218_094354/metadata.json,
+TempCNN,field,raw,12.7,training script wall-clock / 5 seeds,deep_learn/src/reports/TempCNN_Field-Level__temporal_20260218_094501/metadata.json,
+CNN-BiLSTM,pixel,raw,621.3,training script wall-clock / 5 seeds,deep_learn/src/reports/CNN-BiLSTM_Ensemble__5-seed_20260217_184034/metadata.json,
+TempCNN,pixel,raw,352.7,training script wall-clock / 5 seeds,deep_learn/src/reports/TempCNN_Temporal_Conv_20260217_194914/metadata.json,
+L-TAE,pixel,raw,453.6,training script wall-clock / 5 seeds,deep_learn/src/reports/L-TAE_Temporal_Attention_20260217_191947/metadata.json,
+Transformer,pixel,raw,1160.5,training script wall-clock / 5 seeds,deep_learn/src/reports/Transformer_Encoder__SITS_20260618_000706/metadata.json,
+TabNet (raw),pixel,raw,2421.6,"model fit, 1 seed re-timed with the GPU otherwise idle",experiments/e002/results/tabnet_pixel_timing.json,
+3D CNN,patch,raw,1301.5,training script wall-clock / 5 seeds,deep_learn/src/reports/3D_CNN_Patch-Level__5-seed_ensemble_20260623_081155/metadata.json,
+Multi-Channel 2D CNN,patch,raw,2257.7,training script wall-clock / 5 seeds,deep_learn/src/reports/Multi-Channel_CNN_Patch-Level__5-seed_ensemble_20260622_133127/metadata.json,
+TimesNet,field,raw,26.1,recorded per-seed training time,experiments/recent_baselines/results/summary.csv,
+TimesNet,pixel,raw,1784.7,recorded per-seed training time,experiments/recent_baselines/results/summary.csv,
+MiniRocket,field,raw,29.7,recorded per-seed training time,experiments/recent_baselines/results/summary.csv,
+MiniRocket,pixel,raw,1721.7,recorded per-seed training time,experiments/recent_baselines/results/summary.csv,
+L-TAE-S,field,raw,19.9,log total / 5 seeds,experiments/field_reduction/ltae_s_field.log,
+L-TAE-S,pixel,raw,4511.3,mean epochs per seed (44.6) x median logged epoch time (101.2 s),"experiments/field_reduction/ltae_s_full.log, ltae_s_full_resume.log",

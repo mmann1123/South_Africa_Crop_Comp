@@ -1,0 +1,24 @@
+{
+ "id": "RUN-20261211-154211-125dbe",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/e002/training_cost.py"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "b913bfd92469423f28d7de221e0a3485f4ebbeae",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "4d855a34baa9",
+ "inputs": {},
+ "start": "2026-12-11T15:42:11",
+ "seconds": 0.3,
+ "exit": 0,
+ "end": "2026-12-11T15:42:11",
+ "outputs": {
+  "experiments/e002/results/training_cost.csv": "52b7b09653c03bc1463ce8c8e2ae25fc01e90958d2ce4dc038d913cf9f2bb1a5"
+ }
+}
