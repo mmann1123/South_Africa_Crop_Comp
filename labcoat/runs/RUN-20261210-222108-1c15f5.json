@@ -1,0 +1,24 @@
+{
+ "id": "RUN-20261210-222108-1c15f5",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/holdout_fill_check/score.py"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "7b2568ababf08092148a1a2f617a0a7ae38e2341",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-10T22:21:08",
+ "seconds": 11.3,
+ "exit": 0,
+ "end": "2026-12-10T22:21:20",
+ "outputs": {
+  "experiments/holdout_fill_check/results/fill_comparison.csv": "48287b6e44e32a6b277b3e414678d43787397ddb44a357806fc4ede7467ef56c"
+ }
+}
