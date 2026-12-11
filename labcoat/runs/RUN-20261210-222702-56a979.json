@@ -1,0 +1,24 @@
+{
+ "id": "RUN-20261210-222702-56a979",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/missingness/c1c2_fill_robustness.py"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "7e516f2906bbc14b6e3ce9dc753a26f9faecc997",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-10T22:27:02",
+ "seconds": 88.9,
+ "exit": 0,
+ "end": "2026-12-10T22:28:31",
+ "outputs": {
+  "experiments/missingness/results/c1c2_fill_robustness.csv": "c7580d7903811c3d6cace126bfa628648b586659b10daad7a429be51bcb1fe11"
+ }
+}
