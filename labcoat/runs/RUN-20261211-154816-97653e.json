@@ -1,0 +1,25 @@
+{
+ "id": "RUN-20261211-154816-97653e",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/e001/distance_sensitivity.py"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "65dda215966d7a8ac1ec78d9f163184840c665b0",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "4d855a34baa9",
+ "inputs": {},
+ "start": "2026-12-11T15:48:16",
+ "seconds": 7.0,
+ "exit": 0,
+ "end": "2026-12-11T15:48:23",
+ "outputs": {
+  "experiments/e001/results/distance_rank.csv": "2fd1afc218b6a43e5e58b1c7cdd1988fcde78b6ab7d5e856dda224fd3c0e9d34",
+  "experiments/e001/results/distance_sensitivity.csv": "3d90b4f624605a541631aafc19ea3246acc489db2b2347d541c4d461e950a59e"
+ }
+}
