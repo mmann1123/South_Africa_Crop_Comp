@@ -64,7 +64,7 @@
   "hue_December"
  ],
  "n_rows": 4802658,
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "script": "experiments/e001/capture_inputs.py",
  "columns": {
   "B2_January": {

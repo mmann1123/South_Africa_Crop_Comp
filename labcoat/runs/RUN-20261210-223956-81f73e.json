@@ -1,0 +1,27 @@
+{
+ "id": "RUN-20261210-223956-81f73e",
+ "experiment": "E-001",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/e001/capture_inputs.py"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "c8d2ef00818cfca65edd1eeadfa19f2a2a0f5bb3",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-10T22:39:56",
+ "seconds": 23.7,
+ "exit": 0,
+ "end": "2026-12-10T22:40:20",
+ "outputs": {
+  "labcoat/inputs/ltae_pixel_trainmed/holdout.json": "9ff1335c155fe91de74ae1b9b6a8e17467389db1fa6bfc9768d9f1cf30b4dacd",
+  "labcoat/inputs/ltae_pixel_trainmed/train.json": "f6b677359d61704bc502c113b1b4d3a4e0e905faf5eec4e971625ebbc2de835c",
+  "labcoat/inputs/tabnet_pixel_trainmed/holdout.json": "9a7de482d3708da728e74686281534a2d1ebf942d0ff6c3b715dedb07eab25f8",
+  "labcoat/inputs/tabnet_pixel_trainmed/train.json": "6c18447156d903856a3879d9572093fb5a6f6ae6d8b4dbade41b5dda832d0bf9"
+ }
+}
