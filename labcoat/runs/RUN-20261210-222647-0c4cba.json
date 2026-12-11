@@ -1,0 +1,24 @@
+{
+ "id": "RUN-20261210-222647-0c4cba",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/e001/dumb_baselines.py"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "cf177d7adc86631723d3376b66a0befd57c1c8ef",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-10T22:26:47",
+ "seconds": 1.6,
+ "exit": 0,
+ "end": "2026-12-10T22:26:48",
+ "outputs": {
+  "experiments/e001/results/dumb_baselines.csv": "6de9d57c38ad066e8e2f4ca0b7d98871021846d0d5b5139c08376b6405c55576"
+ }
+}
