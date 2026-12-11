@@ -325,13 +325,18 @@ def stab_cost():
     body = " \\\\\n".join(rows).replace("\\\\\n\\midrule \\\\\n", "\\\\\n\\midrule\n")
     note = (r"Time to train one model on one RTX 3080 Ti, read from the run records (source column of "
             r"\texttt{training\_cost.csv}). Five-seed ensembles: the training script's wall-clock divided by five. "
-            r"Field XGBoost and LightGBM: the final best-configuration fit, excluding the Optuna search. Voting and Stacking "
-            r"are trained by one script, and its time is given once. L-TAE-S has no training report; its times come from the "
+            r"Field XGBoost and LightGBM: the final best-configuration fit; the 150-trial Optuna search before it took a further "
+            + f"{t[('XGBoost', 'field')].search_seconds / 60:.0f}" + r"\,min (XGBoost) and "
+            + f"{t[('LightGBM', 'field')].search_seconds / 60:.0f}" + r"\,min (LightGBM). Pixel TabNet: one seed re-timed with the GPU "
+            r"otherwise idle. Voting and Stacking are trained together by one script and its time is given once; the "
+            r"Stacking predictions scored in the benchmark come from a different script, so this time is indicative. L-TAE-S has no training report; its times come from the "
             r"training logs (pixel: mean epochs per seed times the median epoch time). $\S$Trained on at most 50 pixels per field.")
     dense = [t[(m, "pixel")].seconds for m in ("CNN-BiLSTM", "TempCNN", "L-TAE", "L-TAE-S", "Transformer", "TimesNet")]
     num("CostDensePixelMinMin", f"{min(dense) / 60:.0f}"); num("CostDensePixelMaxMin", f"{max(dense) / 60:.0f}")
     trees = [t[(m, "field")].seconds for m in ("XGBoost", "LightGBM")]
     num("CostFieldTreeMinS", f"{min(trees):.0f}"); num("CostFieldTreeMaxS", f"{max(trees):.0f}")
+    search = [t[(m, "field")].search_seconds / 60 for m in ("XGBoost", "LightGBM")]
+    num("CostTreeSearchMinMin", f"{min(search):.0f}"); num("CostTreeSearchMaxMin", f"{max(search):.0f}")
     fnets = [r.seconds for k, r in t.items() if k[1] == "field" and r.features == "raw"]
     num("CostFieldNetMinS", f"{min(fnets):.0f}"); num("CostFieldNetMaxS", f"{max(fnets):.0f}")
     USED["stab_cost"] = ["training_cost"]
