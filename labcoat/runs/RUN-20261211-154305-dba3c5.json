@@ -1,0 +1,27 @@
+{
+ "id": "RUN-20261211-154305-dba3c5",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/missingness/filled_rescoring.py"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "b484833c38a7a48ea85d1e42e84c965f581f4946",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "4d855a34baa9",
+ "inputs": {},
+ "start": "2026-12-11T15:43:05",
+ "seconds": 19.3,
+ "exit": 0,
+ "end": "2026-12-11T15:43:24",
+ "outputs": {
+  "experiments/missingness/results/paired_bootstrap_filled.csv": "736ee5d4630e70e3df581dcb3a3392e699abd5056c13f4051240b59ed650953c",
+  "experiments/missingness/results/per_class_filled.csv": "68eaa8622b4bdf89d8677252698c7ca5a838f5d4d815ac33a78ea357cda72b82",
+  "experiments/missingness/results/cereal_merge_filled.csv": "be697ccbc6098cad4f319c21e71fd0b0862318350e69192026a781a2ddbbb515",
+  "experiments/missingness/results/per_seed_sd_filled.csv": "75a841c41abfecdfa75cb5397a3f2e4bf544e47ec97077e18d109682b08608a3"
+ }
+}
