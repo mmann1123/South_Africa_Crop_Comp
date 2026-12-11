@@ -1,0 +1,24 @@
+{
+ "id": "RUN-20261211-154331-523e7e",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/missingness/best_of_family_bootstrap.py"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "7387cd9cfa23f62d8d58435da294ff69dbe2865f",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "4d855a34baa9",
+ "inputs": {},
+ "start": "2026-12-11T15:43:31",
+ "seconds": 3.5,
+ "exit": 0,
+ "end": "2026-12-11T15:43:35",
+ "outputs": {
+  "experiments/missingness/results/best_of_family_bootstrap.csv": "57c41d7c9ca4cc99439c871aa302b692fd8799761bd14316e36fccb3259543fb"
+ }
+}
