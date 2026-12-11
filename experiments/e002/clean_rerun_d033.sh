@@ -23,7 +23,7 @@ TIMING_DIR=/tmp/claude-1000/tabnet_pixel_timing_models
 shopt -s nullglob
 
 commit() {  # commit tracked changes (outputs overwritten in place) and the run records
-  git add -u -- experiments out_of_sample deep_learn/src 2>/dev/null
+  git add -u -- experiments out_of_sample deep_learn/src 2>/dev/null; git add -- experiments/missingness/learning_curves/paired experiments/missingness/fill_sweep/predictions 2>/dev/null
   git add labcoat/runs labcoat/envs experiments/e002/results experiments/e002/d033_first 2>/dev/null
   if ! git diff --cached --quiet; then
     local changed; changed=$(git diff --cached --name-only -- experiments out_of_sample deep_learn/src | grep -v '^experiments/e002/d033_first' | wc -l)
