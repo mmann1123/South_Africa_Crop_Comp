@@ -1,0 +1,24 @@
+{
+ "id": "RUN-20261211-155001-55f52a",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/missingness/learning_curves/single_seed_100.py"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "3a8faafe7b7da41273a0b482487136ad576ca008",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "4d855a34baa9",
+ "inputs": {},
+ "start": "2026-12-11T15:50:01",
+ "seconds": 471.3,
+ "exit": 0,
+ "end": "2026-12-11T15:57:52",
+ "outputs": {
+  "experiments/missingness/results/learning_curve_100pct.csv": "44f1f61eed678d1801996973713f3b90b4c09745457cec3357f304f0ae07bb47"
+ }
+}
