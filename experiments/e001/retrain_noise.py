@@ -8,6 +8,11 @@ per-field predictions on the full holdout labels, so the two runs can be compare
   retrain_shift = retrained run, full labels  - first run, full labels    (retraining only)
   buffer_shift  = retrained run, buffered labels - retrained run, full labels (the 1 km exclusion only)
 
+D-033 changed the inputs of field XGBoost and pixel TabNet (and the sweep re-ran logistic regression with
+them), so for those three models the first run is the D-033 sweep (its predictions copied to
+experiments/e002/d033_first/paired/predictions before the clean re-run) and the second is that clean
+re-run on the same draws (experiments/e002/clean_rerun_d033.sh).
+
 Writes experiments/e001/retrain_noise.csv (one row per model and fraction) and
 experiments/e001/retrain_noise_contrasts.csv (each paired contrast against the reference, with the
 larger retraining shift of its two models). Reads saved predictions only; no training.
@@ -28,6 +33,8 @@ from config import HOLDOUT_LABELS_BUFFERED, TEST_LABELS_GEOJSON_FULL  # noqa: E4
 
 PAIRED = os.path.join(REPO, "experiments", "missingness", "learning_curves", "paired")
 BACKUP = os.path.join(HERE, "full_holdout_backup", "paired")
+D033_FIRST = os.path.join(REPO, "experiments", "e002", "d033_first", "paired", "predictions")
+D033_MODELS = {"xgboost_field", "base_lr_pixel", "tabnet_pixel"}
 
 
 def labels(path):
@@ -40,18 +47,26 @@ def f1(pred, gt):
     return f1_score(j["t"], j["p"], average="macro")
 
 
-def main():
-    full, buf = labels(TEST_LABELS_GEOJSON_FULL), labels(HOLDOUT_LABELS_BUFFERED)
+def scored(pred_dir, full, buf):
     rows = []
-    for p in sorted(glob.glob(os.path.join(PAIRED, "predictions", "*.csv"))):
+    for p in sorted(glob.glob(os.path.join(pred_dir, "*.csv"))):
         model, f, d = os.path.basename(p)[:-4].split("__")
         pr = pd.read_csv(p).drop_duplicates("fid").set_index("fid")["pred"]
         rows.append({"model": model, "fraction": round(float(f[1:]), 4), "subsample_seed": int(d[1:]),
                      "f1_full": f1(pr, full), "f1_buffered": f1(pr, buf)})
-    now = pd.DataFrame(rows)
+    return pd.DataFrame(rows)
+
+
+def main():
+    full, buf = labels(TEST_LABELS_GEOJSON_FULL), labels(HOLDOUT_LABELS_BUFFERED)
+    now = scored(os.path.join(PAIRED, "predictions"), full, buf)
     old = pd.concat([pd.read_csv(f) for f in glob.glob(os.path.join(BACKUP, "*.csv"))])
     old["fraction"] = old["fraction"].round(4)
     old = old.drop_duplicates(["model", "fraction", "subsample_seed"], keep="last")
+    old = old[~old["model"].isin(D033_MODELS)]
+    first = scored(D033_FIRST, full, buf).rename(columns={"f1_full": "oos_f1_macro"})
+    assert set(first["model"]) == D033_MODELS and len(first) == 90, "D-033 first-run predictions incomplete"
+    old = pd.concat([old, first[["model", "fraction", "subsample_seed", "oos_f1_macro"]]])
     d = now.merge(old[["model", "fraction", "subsample_seed", "oos_f1_macro"]].rename(
         columns={"oos_f1_macro": "f1_first_full"}), on=["model", "fraction", "subsample_seed"], how="inner")
     d["draw_retrain_shift"] = d["f1_full"] - d["f1_first_full"]

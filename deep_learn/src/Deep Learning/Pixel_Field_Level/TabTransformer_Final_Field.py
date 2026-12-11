@@ -111,6 +111,13 @@ print(f"[TIMER] Split done: train={len(X_train)}, val={len(X_val)}, test={len(X_
 # =================== Step 4: Ensemble of TabTransformer ===================
 n_models = 5
 seeds = [42, 101, 202, 303, 404]
+# Timing-only run for the supplement's cost table (experiments/e002/time_tabnet_pixel.sh):
+# TABNET_TIMING_OUT=<json> trains the first seed into TABNET_TIMING_DIR, writes its training time
+# and exits before any artifact, prediction or report is written; the saved ensemble is untouched.
+TIMING_OUT = os.environ.get("TABNET_TIMING_OUT")
+if TIMING_OUT:
+    seeds, n_models = seeds[:1], 1
+train_seconds = {}
 
 # Compute class weights for focal loss
 class_counts = np.bincount(targets[train_mask], minlength=len(label_encoder.classes_)).astype(np.float64)
@@ -121,7 +128,7 @@ alpha_tensor = torch.tensor(alpha_weights, dtype=torch.float32)
 print(f"Class weights (alpha): {alpha_weights.tolist()}")
 
 val_preds_all, test_preds_all = [], []
-model_dir = TABNET_DIR
+model_dir = os.environ["TABNET_TIMING_DIR"] if TIMING_OUT else TABNET_DIR
 os.makedirs(model_dir, exist_ok=True)
 
 for i, seed in enumerate(seeds):
@@ -159,6 +166,7 @@ for i, seed in enumerate(seeds):
             drop_last=False
         )
         print(f"[TIMER] Training done in {time.time()-t_train:.1f}s")
+        train_seconds[seed] = time.time() - t_train
         model.save_model(model_path)
         print(f"Saved model to {model_path}")
 
@@ -171,6 +179,17 @@ for i, seed in enumerate(seeds):
     test_preds_all.append(model.predict_proba(X_test))
     print(f"[TIMER] Test prediction: {time.time()-t_pred2:.1f}s")
     print(f"[TIMER] Model {i+1} total: {time.time()-t_model:.1f}s")
+
+if TIMING_OUT:
+    import json
+    import subprocess
+    gpu = subprocess.run(["nvidia-smi", "--query-gpu=name", "--format=csv,noheader"],
+                         capture_output=True, text=True).stdout.strip()
+    with open(TIMING_OUT, "w") as fh:
+        json.dump({"model": "TabNet (raw), pixel", "seed_train_seconds": train_seconds,
+                   "gpu": gpu, "note": "one seed, GPU otherwise idle (waited for <1.5 GB in use)"}, fh, indent=1)
+    print(f"[TIMER] timing written to {TIMING_OUT}")
+    raise SystemExit(0)
 
 # Save preprocessing artifacts for inference
 joblib.dump(scaler, os.path.join(model_dir, "tabnet_scaler.joblib"))

@@ -8,6 +8,9 @@ Each row names the record it comes from. Rules:
   * field XGBoost and LightGBM: the report's training time includes the Optuna search, so the time of
     the final best-configuration fit is taken from the report notes (final_fit_seconds, D-033 retrain).
   * Voting and Stacking are trained by one script; its time is given once for both.
+  * pixel TabNet: the D-033 retrain shared the GPU with the XGBoost search, so its report overstates
+    the time; one seed was re-timed alone (experiments/e002/time_tabnet_pixel.sh ->
+    results/tabnet_pixel_timing.json, model fit only).
   * TimesNet and MiniRocket: per-seed training seconds recorded by experiments/recent_baselines.
   * L-TAE-S: no training report. Field: the log's total over five seeds, divided by five. Pixel: mean
     epochs run per seed times the median logged epoch time (the run was interrupted and resumed, so
@@ -85,7 +88,10 @@ from_report("CNN-BiLSTM", "pixel", R, "CNN-BiLSTM_Ensemble__5-seed")
 from_report("TempCNN", "pixel", R, "TempCNN_Temporal_Conv")
 from_report("L-TAE", "pixel", R, "L-TAE_Temporal_Attention")
 from_report("Transformer", "pixel", R, "Transformer_Encoder__SITS")
-from_report("TabNet (raw)", "pixel", R, "TabTransformer_Ensemble__Field-Level")
+TT = os.path.join(ROOT, "experiments", "e002", "results", "tabnet_pixel_timing.json")
+tt = json.load(open(TT))["seed_train_seconds"]
+add("TabNet (raw)", "pixel", R, statistics.mean(tt.values()),
+    f"model fit, {len(tt)} seed re-timed with the GPU otherwise idle", os.path.relpath(TT, ROOT))
 from_report("3D CNN", "patch", R, "3D_CNN_Patch-Level__5-seed_ensemble")
 from_report("Multi-Channel 2D CNN", "patch", R, "Multi-Channel_CNN_Patch-Level__5-seed_ensemble")
 
