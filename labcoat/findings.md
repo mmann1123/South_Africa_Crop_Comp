@@ -65,9 +65,9 @@ and a headline finding also needs a review (R-###).
 - review: R-004
 - headline: yes
 - date: 2026-12-09
-- 2026-12-10 D-033 update: evidence re-pointed after the retrain without identifier and geometry inputs: best_of_family@57c41d7c9ca4 (RUN-20261209-095552-523e7e), paired_filled@736ee5d4630e (RUN-20261209-095509-dba3c5), table1@17102865a8ee (RUN-20261209-095458-6d2e23). The claim was re-read against the regenerated macros.
+- 2026-12-10 D-033 update: evidence re-pointed after the retrain without identifier and geometry inputs: best_of_family@57c41d7c9ca4 (RUN-20261210-222219-523e7e), paired_filled@736ee5d4630e (RUN-20261210-222153-dba3c5), table1@17102865a8ee (RUN-20261210-222123-6d2e23). The claim was re-read against the regenerated macros.
 
-## F-006 In-region ranking predicts the holdout ranking across feature sets, weakly within xr_fresh (H2)
+## F-006 In-region ranking predicts the holdout ranking across feature sets, not detectably within xr_fresh (H2)
 - status: confirmed
 - claim: Spearman between in-region and filled-holdout macro-F1 is \nSpearmanInregFilled (field-bootstrap 95% CI \nSpearmanInregFilledCI, 27 models); within the raw-sequence models \nSpearmanInregFilledRaw (\nSpearmanInregFilledRawCI), within the xr_fresh models \nSpearmanInregFilledXrFresh (\nSpearmanInregFilledXrFreshCI; p over models \nSpearmanInregFilledXrFreshP). Against the native-fill holdout it is \nSpearmanInregNative. The intervals hold the model set fixed and the models are not independent (R-004 O-2); H2's wrong-if cannot fail on the 27-model correlation (R-003 O-2), so the within-set values carry the claim
 - evidence: rank_bootstrap@f70befd0c8a9, rank_corr@3d727bb18988, table1@17102865a8ee (RUN-20261209-100327-80640f, RUN-20261209-095458-6d2e23)
@@ -76,7 +76,7 @@ and a headline finding also needs a review (R-###).
 - review: R-004
 - headline: yes
 - date: 2026-12-09
-- 2026-12-10 D-033 update: evidence re-pointed after the retrain without identifier and geometry inputs: rank_bootstrap@f70befd0c8a9 (RUN-20261209-100327-80640f), rank_corr@3d727bb18988 (RUN-20261209-095458-6d2e23), table1@17102865a8ee (RUN-20261209-095458-6d2e23). The claim was re-read against the regenerated macros.
+- 2026-12-10 D-033 update: evidence re-pointed after the retrain without identifier and geometry inputs: rank_bootstrap@f70befd0c8a9 (RUN-20261210-222641-80640f), rank_corr@3d727bb18988 (RUN-20261210-222123-6d2e23), table1@17102865a8ee (RUN-20261210-222123-6d2e23). The claim was re-read against the regenerated macros. The within-xr_fresh correlation fell (0.32 to 0.19) and its interval now includes zero, so the title and the paper say the agreement is not detected within xr_fresh (was: weak); the across-family claim, which carries H2, is unchanged.
 
 ## F-007 The native-fill reordering is caused by the fill value, not the missing information (H3)
 - status: confirmed
@@ -87,7 +87,7 @@ and a headline finding also needs a review (R-###).
 - review: R-004
 - headline: yes
 - date: 2026-12-09
-- 2026-12-10 D-033 update: evidence re-pointed after the retrain without identifier and geometry inputs: f1_by_fill@b79e936e0da5 (RUN-20261209-095634-f342de), sept_observed_subset@e4e8f91c8ca6 (RUN-20261209-095548-87754b), zero_vs_median@83adb088876c (RUN-20261209-095634-f342de). The claim was re-read against the regenerated macros.
+- 2026-12-10 D-033 update: evidence re-pointed after the retrain without identifier and geometry inputs: f1_by_fill@b79e936e0da5 (RUN-20261210-222139-f342de), sept_observed_subset@e4e8f91c8ca6 (RUN-20261210-222134-87754b), zero_vs_median@83adb088876c (RUN-20261210-222139-f342de). The claim was re-read against the regenerated macros.
 
 ## F-008 Aggregating pixels to fields before modelling lowers holdout accuracy for most architectures (H4)
 - status: confirmed
@@ -98,7 +98,7 @@ and a headline finding also needs a review (R-###).
 - review: R-004
 - headline: yes
 - date: 2026-12-09
-- 2026-12-10 D-033 update: evidence re-pointed after the retrain without identifier and geometry inputs: paired_contrasts@15dade70e0dd (RUN-20261210-221553-21760c), paired_filled@736ee5d4630e (RUN-20261209-095509-dba3c5), table1@17102865a8ee (RUN-20261209-095458-6d2e23). The claim was re-read against the regenerated macros.
+- 2026-12-10 D-033 update: evidence re-pointed after the retrain without identifier and geometry inputs: paired_contrasts@15dade70e0dd (RUN-20261210-221553-21760c), paired_filled@736ee5d4630e (RUN-20261210-222153-dba3c5), table1@17102865a8ee (RUN-20261210-222123-6d2e23). The claim was re-read against the regenerated macros.
 
 ## F-009 Month dropout removes the zero-fill damage, but no-cost on filled input is not shown (H5 refuted as stated)
 - status: confirmed
@@ -120,7 +120,7 @@ and a headline finding also needs a review (R-###).
 - review: R-007
 - headline: no (supports F-005)
 - date: 2026-12-09
-- 2026-12-10 D-033 update: evidence re-pointed after the retrain without identifier and geometry inputs: c1c2_robust@c7580d790381 (RUN-20261209-154552-c4d0d9). The claim was re-read against the regenerated macros.
+- 2026-12-10 D-033 update: evidence re-pointed after the retrain without identifier and geometry inputs: c1c2_robust@c7580d790381 (RUN-20261210-222702-56a979). The claim was re-read against the regenerated macros.
 
 ## F-011 In-region selection beats a random pick under every fill; it is near-best only when the fill is consistent and in range (H2 robustness, R-007 O-2)
 - status: confirmed
@@ -132,5 +132,5 @@ and a headline finding also needs a review (R-###).
 - review: R-007
 - headline: no (supports F-006)
 - date: 2026-12-09
-- 2026-12-10 D-033 update: evidence re-pointed after the retrain without identifier and geometry inputs: c1c2_robust@c7580d790381 (RUN-20261209-154552-c4d0d9). The claim was re-read against the regenerated macros.
+- 2026-12-10 D-033 update: evidence re-pointed after the retrain without identifier and geometry inputs: c1c2_robust@c7580d790381 (RUN-20261210-222702-56a979). The claim was re-read against the regenerated macros.
 
