@@ -28,5 +28,11 @@
     "script": "experiments/e001/study_area.py",
     "feeds": "Data section: labelled field area per region",
     "experiment": "E-001"
+  },
+  "training_cost": {
+    "path": "experiments/e002/results/training_cost.csv",
+    "script": "experiments/e002/training_cost.py",
+    "feeds": "supplement Table S (training cost)",
+    "experiment": "E-002"
   }
 }
