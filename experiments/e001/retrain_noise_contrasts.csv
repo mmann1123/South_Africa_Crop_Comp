@@ -1,32 +1,32 @@
 fraction,model,reference,draws,mean_diff,ci_lo,ci_hi,wilcoxon_p,draws_favouring_model,max_abs_retrain_shift,within_retrain_noise
-0.05,XGBoost (field),Logistic regression (pixel),10,-0.02415,-0.04926,0.00096,0.01953,2,5e-05,False
-0.05,CNN-BiLSTM,Logistic regression (pixel),10,0.00602,-0.00927,0.02131,0.49219,6,0.00433,False
-0.05,"CNN-BiLSTM, gated",Logistic regression (pixel),10,-0.00144,-0.01781,0.01493,0.49219,4,0.00467,True
-0.05,L-TAE,Logistic regression (pixel),10,0.01474,-0.0068,0.03628,0.16016,6,5e-05,False
-0.05,L-TAE-S,Logistic regression (pixel),10,0.01887,0.00355,0.03419,0.02734,8,5e-05,False
-0.05,TabNet (pixel),Logistic regression (pixel),10,-0.05437,-0.07993,-0.02881,0.00391,1,5e-05,False
-0.05,TempCNN,Logistic regression (pixel),10,0.0155,-0.00201,0.03301,0.10547,7,0.00121,False
-0.05,"TempCNN, gated",Logistic regression (pixel),10,0.01582,-0.0066,0.03824,0.15234,7,0.00673,False
+0.05,XGBoost (field),Logistic regression (pixel),10,0.00468,-0.02327,0.03263,0.69531,7,0.0,False
+0.05,CNN-BiLSTM,Logistic regression (pixel),10,0.00605,-0.00927,0.02137,0.49219,6,0.00433,False
+0.05,"CNN-BiLSTM, gated",Logistic regression (pixel),10,-0.00141,-0.01776,0.01494,0.49219,4,0.00467,True
+0.05,L-TAE,Logistic regression (pixel),10,0.01477,-0.00679,0.03633,0.16016,6,0.0,False
+0.05,L-TAE-S,Logistic regression (pixel),10,0.0189,0.00355,0.03425,0.02734,8,2e-05,False
+0.05,TabNet (pixel),Logistic regression (pixel),10,-0.03597,-0.04944,-0.0225,0.00195,0,0.0,False
+0.05,TempCNN,Logistic regression (pixel),10,0.01553,-0.00202,0.03308,0.10547,7,0.00121,False
+0.05,"TempCNN, gated",Logistic regression (pixel),10,0.01585,-0.0066,0.0383,0.15234,7,0.00673,False
 0.05,"TempCNN, gated",TempCNN,10,0.00032,-0.02087,0.02151,0.92188,4,0.00673,True
 0.05,"CNN-BiLSTM, gated",CNN-BiLSTM,10,-0.00746,-0.02424,0.00932,0.375,4,0.00467,False
 0.05,L-TAE-S,L-TAE,10,0.00413,-0.01257,0.02083,0.76953,6,2e-05,False
-0.1,XGBoost (field),Logistic regression (pixel),10,-0.02072,-0.05147,0.01003,0.23242,3,1e-05,False
+0.1,XGBoost (field),Logistic regression (pixel),10,0.00868,-0.02105,0.03841,0.55664,7,0.0,False
 0.1,CNN-BiLSTM,Logistic regression (pixel),10,0.0053,-0.01864,0.02924,0.375,7,0.0047,False
 0.1,"CNN-BiLSTM, gated",Logistic regression (pixel),10,0.00874,-0.02383,0.04131,0.76953,6,0.01847,True
-0.1,L-TAE,Logistic regression (pixel),10,0.02368,-0.00582,0.05318,0.16016,6,1e-05,False
+0.1,L-TAE,Logistic regression (pixel),10,0.02368,-0.00582,0.05318,0.16016,6,0.0,False
 0.1,L-TAE-S,Logistic regression (pixel),10,0.02684,0.00525,0.04843,0.02734,8,1e-05,False
-0.1,TabNet (pixel),Logistic regression (pixel),10,-0.04577,-0.06743,-0.02411,0.00391,1,1e-05,False
+0.1,TabNet (pixel),Logistic regression (pixel),10,-0.0229,-0.04626,0.00046,0.08398,3,0.0,False
 0.1,TempCNN,Logistic regression (pixel),10,0.02005,0.00014,0.03996,0.04883,7,0.0062,False
 0.1,"TempCNN, gated",Logistic regression (pixel),10,0.03587,0.01294,0.0588,0.00195,10,0.01035,False
 0.1,"TempCNN, gated",TempCNN,10,0.01582,0.00342,0.02822,0.03711,7,0.01035,False
 0.1,"CNN-BiLSTM, gated",CNN-BiLSTM,10,0.00344,-0.02923,0.03611,0.8457,6,0.01847,True
 0.1,L-TAE-S,L-TAE,10,0.00316,-0.00975,0.01607,0.92188,4,1e-05,False
-0.15,XGBoost (field),Logistic regression (pixel),10,-0.0259,-0.04547,-0.00633,0.01953,2,2e-05,False
+0.15,XGBoost (field),Logistic regression (pixel),10,0.0006,-0.02556,0.02676,0.92188,5,0.0,False
 0.15,CNN-BiLSTM,Logistic regression (pixel),10,-0.01621,-0.03479,0.00237,0.04883,2,0.01803,True
 0.15,"CNN-BiLSTM, gated",Logistic regression (pixel),10,0.00506,-0.02157,0.03169,0.8457,5,0.00105,False
-0.15,L-TAE,Logistic regression (pixel),10,0.01544,-0.00476,0.03564,0.16016,6,2e-05,False
-0.15,L-TAE-S,Logistic regression (pixel),10,0.0122,-0.00741,0.03181,0.23242,6,2e-05,False
-0.15,TabNet (pixel),Logistic regression (pixel),10,-0.04819,-0.0693,-0.02708,0.00195,0,2e-05,False
+0.15,L-TAE,Logistic regression (pixel),10,0.01544,-0.00476,0.03564,0.16016,6,0.0,False
+0.15,L-TAE-S,Logistic regression (pixel),10,0.0122,-0.00741,0.03181,0.23242,6,0.0,False
+0.15,TabNet (pixel),Logistic regression (pixel),10,-0.04084,-0.05358,-0.0281,0.00195,0,0.0,False
 0.15,TempCNN,Logistic regression (pixel),10,0.03254,0.01858,0.0465,0.00391,9,0.00142,False
 0.15,"TempCNN, gated",Logistic regression (pixel),10,0.03576,0.02026,0.05126,0.00391,9,0.00548,False
 0.15,"TempCNN, gated",TempCNN,10,0.00322,-0.00613,0.01257,0.43164,6,0.00548,True

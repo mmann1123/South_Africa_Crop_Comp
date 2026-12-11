@@ -1,0 +1,25 @@
+{
+ "id": "RUN-20261211-154202-454bf7",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/e001/retrain_noise.py"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "6cb7f4ff755b69bbd93f560d4e94d2693740e8b4",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "4d855a34baa9",
+ "inputs": {},
+ "start": "2026-12-11T15:42:02",
+ "seconds": 4.8,
+ "exit": 0,
+ "end": "2026-12-11T15:42:07",
+ "outputs": {
+  "experiments/e001/retrain_noise.csv": "da48fab88415cb7ff28a5ff569ac85d3239d574c2a9406a61f072a7c41d827aa",
+  "experiments/e001/retrain_noise_contrasts.csv": "a6f1e8916bb917bba403cdbb82a69cc4cbfa56d9dc2d3ef50886e8f88ef758a5"
+ }
+}
