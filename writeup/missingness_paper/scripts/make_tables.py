@@ -300,7 +300,7 @@ def stab_cost():
 
     def row(name, level, label=None, mark=""):
         r = t[(name, level)]
-        return " & ".join([label or name, level, feat[r.features], tm(r.seconds) + mark])
+        return " & ".join([label or esc(name).replace(r"xr\_fresh", r"\texttt{xr\_fresh}"), level, feat[r.features], tm(r.seconds) + mark])
 
     def block(title, keys):
         return [r"\multicolumn{4}{l}{\emph{" + title + "}}"] + [row(*k) for k in keys]
@@ -324,6 +324,12 @@ def stab_cost():
             r"Field XGBoost and LightGBM: the final best-configuration fit, excluding the Optuna search. Voting and Stacking "
             r"are trained by one script, and its time is given once. L-TAE-S has no training report; its times come from the "
             r"training logs (pixel: mean epochs per seed times the median epoch time). $\S$Trained on at most 50 pixels per field.")
+    dense = [t[(m, "pixel")].seconds for m in ("CNN-BiLSTM", "TempCNN", "L-TAE", "L-TAE-S", "Transformer", "TimesNet")]
+    num("CostDensePixelMinMin", f"{min(dense) / 60:.0f}"); num("CostDensePixelMaxMin", f"{max(dense) / 60:.0f}")
+    trees = [t[(m, "field")].seconds for m in ("XGBoost", "LightGBM")]
+    num("CostFieldTreeMinS", f"{min(trees):.0f}"); num("CostFieldTreeMaxS", f"{max(trees):.0f}")
+    fnets = [r.seconds for k, r in t.items() if k[1] == "field" and r.features == "raw"]
+    num("CostFieldNetMinS", f"{min(fnets):.0f}"); num("CostFieldNetMaxS", f"{max(fnets):.0f}")
     USED["stab_cost"] = ["training_cost"]
     s = header("stab_cost", ["training_cost"])
     s += (r"\begin{table}[!t]" "\n" r"\centering" "\n" r"\footnotesize" "\n" r"\caption{Training time per model}" "\n"
@@ -739,8 +745,14 @@ def stab_learning_curve():
     cb = pd.concat([pcs.loc[(m, ref)]["mean_diff"] for m in ("CNN-BiLSTM", "CNN-BiLSTM, gated")])
     num("PairedCnnBilstmMaxAbs", f(cb.abs().max(), 3))
     xg = pcs.loc[("XGBoost (field)", ref)]["mean_diff"]; tb = pcs.loc[("TabNet (pixel)", ref)]["mean_diff"]
-    num("PairedXgbDeficitMin", f(xg.abs().min(), 3)); num("PairedXgbDeficitMax", f(xg.abs().max(), 3))
-    num("PairedTabNetDeficitMin", f(tb.abs().min(), 3)); num("PairedTabNetDeficitMax", f(tb.abs().max(), 3))
+    # signed: field XGBoost is above logistic regression at every fraction after D-033 (it trailed before)
+    xgc = pcs.loc[("XGBoost (field)", ref)]
+    num("PairedXgbMin", sg(xg.min(), 3)); num("PairedXgbMax", sg(xg.max(), 3))
+    num("PairedXgbSigCount", str(int(((xgc["ci_lo"] > 0) | (xgc["ci_hi"] < 0)).sum())))
+    assert (tb < 0).all(), "TabNet no longer trails logistic regression at every fraction; revise the prose"
+    num("PairedTabNetDeficitMin", f(-tb.max(), 3)); num("PairedTabNetDeficitMax", f(-tb.min(), 3))
+    tbc = pcs.loc[("TabNet (pixel)", ref)]
+    num("PairedTabNetSigFractions", " and ".join(f"{100 * fr:.0f}" for fr in tbc.index[tbc["ci_hi"] < 0]))
     gates = pd.concat([pcs.loc[(a, b)]["mean_diff"] for a, b in gp])
     num("PairedGateMaxAbs", f(gates.abs().max(), 3))
     gc = pd.concat([pcs.loc[(a, b)] for a, b in gp])

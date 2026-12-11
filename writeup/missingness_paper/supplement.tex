@@ -210,7 +210,7 @@ with $\mathrm{F1}_c = 2\,\mathrm{Prec}_c\,\mathrm{Rec}_c/(\mathrm{Prec}_c+\mathr
 \label{sec:cost}
 \emph{Supports main paper Sections~3 and~5.}
 %% from cea-supplement.tex:278 (table kept, lead rewritten)
-Table~\ref{stab:cost} reports training time per model on one RTX 3080 Ti. The models that lead the consistent-input benchmark are also the most expensive: the dense pixel networks cost ten to about a hundred minutes per seed, against seconds for the field-level tree learners and tens of seconds for the field-level networks. The earlier version's observation that the best-transferring models were the cheapest does not survive the consistent fill; what remains is that the field-level tree learners on \texttt{xr\_fresh} statistics reach within a few hundredths of the leaders at a small fraction of the cost. Training time is unaffected by the holdout fill, so these values are unchanged.
+Table~\ref{stab:cost} reports training time per model on one RTX 3080 Ti. The models that lead the consistent-input benchmark are also the most expensive: the dense pixel networks cost \nCostDensePixelMinMin{} to \nCostDensePixelMaxMin{} minutes per seed, against \nCostFieldTreeMinS{} to \nCostFieldTreeMaxS~s for a final fit of the field-level tree learners (their hyperparameter search excluded) and \nCostFieldNetMinS{} to \nCostFieldNetMaxS~s per seed for the field-level networks. The earlier version's observation that the best-transferring models were the cheapest does not survive the consistent fill; what remains is that the field-level tree learners on \texttt{xr\_fresh} statistics reach within a few hundredths of the leaders at a small fraction of the cost. Training time does not depend on the holdout fill.
 \input{tables/stab_cost}
 
 \section{Ablation Studies}
