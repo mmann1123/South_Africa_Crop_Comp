@@ -219,6 +219,10 @@ def tab_gap():
     dense = t[(t["family"] == "deep temporal") & (t["level"] == "pixel")]
     num("DensePixelMin", f(dense["oor_filled_f1m"].min(), 2))
     num("DensePixelMax", f(dense["oor_filled_f1m"].max(), 2))
+    trees = t[t["key"].isin(["xgboost", "lgbm"])]  # field-level tree learners on xr_fresh
+    num("TreeDenseGapMin", f(dense["oor_filled_f1m"].min() - trees["oor_filled_f1m"].max(), 2))
+    num("TreeDenseGapMax", f(dense["oor_filled_f1m"].max() - trees["oor_filled_f1m"].min(), 2))
+    assert dense["oor_filled_f1m"].min() > trees["oor_filled_f1m"].max(), "text says the trees sit below every dense network"
     num("BestFilledModel", esc(t.iloc[0]["short"]))
     num("BestFilledF", f(t.iloc[0]["oor_filled_f1m"]))
     others = t[~t["key"].isin(dense["key"])]
