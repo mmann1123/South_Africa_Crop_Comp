@@ -1,0 +1,40 @@
+{
+ "id": "RUN-20261211-121601-9a093a",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/holdout_fill_check/run_deep_field.py",
+  "--models",
+  "tabnet",
+  "tabnet_field"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "f3ff7eeaae6394c86e7645b064fb7c2258a16154",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-11T12:16:01",
+ "seconds": 238.2,
+ "exit": 0,
+ "end": "2026-12-11T12:19:59",
+ "outputs": {
+  "experiments/holdout_fill_check/predictions/tabnet_field_orig.csv": "6ccda5e54f55dc8de6973d2becfb62a189c47fa41ad14f1448fb2f92cb2f3933",
+  "experiments/holdout_fill_check/predictions/tabnet_field_trainmed.csv": "b95412a90a24c41815684281af9d093e422ba342416101b09754a00cd898f157",
+  "experiments/holdout_fill_check/predictions/tabnet_orig.csv": "a903894390a98eeece01d970de038188d30e177e79ba3dd58855f320696728c2",
+  "experiments/holdout_fill_check/predictions/tabnet_orig_seed101.csv": "79158fbb89783ca0f743ea3aa36252914cc435e2043c2d004fa03b951f1a5661",
+  "experiments/holdout_fill_check/predictions/tabnet_orig_seed202.csv": "cd422b455fbac46512852fbef39ed87203b5775c7b4dc186e143a90db1f6b8ac",
+  "experiments/holdout_fill_check/predictions/tabnet_orig_seed303.csv": "95bf4002a4c22237461e5bbb1fea50fcd8bbe19ec44c44ee4643ab31ba4581c9",
+  "experiments/holdout_fill_check/predictions/tabnet_orig_seed404.csv": "dcb045922076adbf3bfb0e3020fa7178b5ef79be3561182f2bdb08deaacc9288",
+  "experiments/holdout_fill_check/predictions/tabnet_orig_seed42.csv": "3f723a259b4371cf1393f8bdcfe5791ee4184726f511f111a69a6afb38f09f78",
+  "experiments/holdout_fill_check/predictions/tabnet_trainmed.csv": "e24f781897bc30c86903e918bbf5e5f07dc5ff88988f834b7f2445e135093e3f",
+  "experiments/holdout_fill_check/predictions/tabnet_trainmed_seed101.csv": "7d75444cb3546a883afced309d23fab97365655c92baaed0423cb69ab88f9709",
+  "experiments/holdout_fill_check/predictions/tabnet_trainmed_seed202.csv": "2a5991a1d262424a129a5483fa08553b7b43d9fd8707facf2f501cddabaafcaf",
+  "experiments/holdout_fill_check/predictions/tabnet_trainmed_seed303.csv": "d56a8c3faf3e979006bd35c297208d02ad478baf33651332f4e8a8bf6cbf8582",
+  "experiments/holdout_fill_check/predictions/tabnet_trainmed_seed404.csv": "1ac300d561fa515c2b46e7a9d75a0374d91d5dd2a3691b064f44b8e15025bb35",
+  "experiments/holdout_fill_check/predictions/tabnet_trainmed_seed42.csv": "453c43974e02decbf2a8ae4ec316416247895a9bd53a3388fc02612e3596c201"
+ }
+}
