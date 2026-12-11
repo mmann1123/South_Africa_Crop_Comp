@@ -1,0 +1,24 @@
+{
+ "id": "RUN-20261210-222215-04f7fc",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/missingness/fill_sheet.py"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "34ceda2930f96be1baf207a20756e3d8928f167c",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-10T22:22:15",
+ "seconds": 0.2,
+ "exit": 0,
+ "end": "2026-12-10T22:22:16",
+ "outputs": {
+  "experiments/missingness/results/fill_sheet.csv": "0900b1c9df224668ec992361f12769ec6abefca85aca69eeac5962d12f2598de"
+ }
+}
