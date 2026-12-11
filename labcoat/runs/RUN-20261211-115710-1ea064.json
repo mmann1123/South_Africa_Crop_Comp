@@ -1,0 +1,24 @@
+{
+ "id": "RUN-20261211-115710-1ea064",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/ml_field/bin/python",
+  "experiments/field_reduction/stacking_consistent_oos.py"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "35f6b9600054bc866f3fdecf60d7cad96fa304ae",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "922e4cc681fe",
+ "inputs": {},
+ "start": "2026-12-11T11:57:10",
+ "seconds": 154.1,
+ "exit": 0,
+ "end": "2026-12-11T11:59:44",
+ "outputs": {
+  "out_of_sample/predictions_stacking.csv": "3554aa4b244e5f7b4561601981450f8d964c66587e66bd53243133485317bb73"
+ }
+}
