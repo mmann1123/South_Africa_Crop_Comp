@@ -1,0 +1,25 @@
+{
+ "id": "RUN-20261211-122955-685544",
+ "experiment": "E-002",
+ "command": [
+  "bash",
+  "-c",
+  "export PAIRED_FID_FILE=/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/splits.json SWEEP_PRED_DIR=/home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/predictions; cd experiments && /home/mmann1123/miniconda3/envs/ml_field/bin/python holdout_fill_check/run_sweep.py --script seed_sweep_classical --variant trainmed --   --models xgboost_field base_lr_pixel --fractions 0.05 0.10 0.15 --subsample-seeds 42 101 202 303 404 505 606 707 808 909 --out /home/mmann1123/Documents/github/South_Africa_Crop_Comp/experiments/missingness/learning_curves/paired/results/classical.csv"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "32f262891a6bc8ae325dc238c22fde873a091659",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "215a17bc8b28",
+ "inputs": {},
+ "start": "2026-12-11T12:29:55",
+ "seconds": 1872.2,
+ "exit": 0,
+ "end": "2026-12-11T13:01:07",
+ "outputs": {
+  "experiments/missingness/learning_curves/paired/results/classical.csv": "681b67248c2414058c5e2ed5b83bc8f9672d18e545a64c05be775ec3656b6818"
+ }
+}
