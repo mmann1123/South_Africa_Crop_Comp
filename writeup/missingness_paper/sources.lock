@@ -1,5 +1,5 @@
 {
- "written": "2026-12-10",
+ "written": "2026-12-11",
  "sources": {
   "table1": "17102865a8eebb0db2e5ebea2fb5341811f8961b5f30bea8a788cf45c6b32a91",
   "fill_comparison": "48287b6e44e32a6b277b3e414678d43787397ddb44a357806fc4ede7467ef56c",
@@ -43,10 +43,10 @@
   "paired_summary": "e62cdd6b0a3f4df6f581072aaee6b1f9d7706b9b2f090593ac676972321e7a7a",
   "paired_contrasts": "15dade70e0dda8e571eefaaf1ac9d0fcaae1d21ac2c32d6ad5e5f166a126fd8b",
   "feature_columns": "2947553848e9db32ac139f9ba212af2d8b6a7edc8c94a9a6aaecc39715e4304f",
-  "training_cost": "bb692c71fbf5a14db774a2e671a57433be765a97d8b4dd86059ff202782f2c8a",
+  "training_cost": "52b7b09653c03bc1463ce8c8e2ae25fc01e90958d2ce4dc038d913cf9f2bb1a5",
   "study_area": "b931d61667e26581913f35532b7145356348c2f6823600ac967e7242824e5ee0",
   "band_shift": "521c7dac10fcc87b839a624e70d0ce819fcaa50a976f6e6309fcfaecc3dcddc9",
-  "retrain_noise": "fa05210c192adac3d08677aa1b3fa8b2053309782111ff8ae016c5efb2f49b9b",
+  "retrain_noise": "da48fab88415cb7ff28a5ff569ac85d3239d574c2a9406a61f072a7c41d827aa",
   "ens_size": "44d9a91bddfb870f64a8258bf1e13d7aead85c18ff0b442e1b89589627bae123",
   "loss_sampler": "f13e8da67cc2216f4908ca12ee606aa8fc0c56b1dba6e03d05bdb797a6c860c5",
   "minirocket": "214277b2ea727e13a4a160f47a38aed163f923949450a78d36e1a3009c93a392"

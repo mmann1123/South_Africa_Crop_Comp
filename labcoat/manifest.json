@@ -226,13 +226,13 @@
    "date": "2026-12-10"
   },
   "writeup/missingness_paper/tables/stab_cost.tex": {
-   "sha256": "6994c7490991b0b2dbb539c2d770060711f75d810ae9774b17f5c3ccfa405c8f",
+   "sha256": "65fbeac537e9db38e964f7213accae0713bf0c082e81c05ed248255d0d895686",
    "script": "writeup/missingness_paper/scripts/make_tables.py",
-   "script_sha": "178470fd4ba0",
-   "head": "401029bbc574",
-   "dirty": true,
+   "script_sha": "c897a2e2d519",
+   "head": "31dc6f466094",
+   "dirty": false,
    "inputs": {},
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "writeup/missingness_paper/tables/stab_ens.tex": {
    "sha256": "f745f322f68081695829284a1d0813536c52738e4f21fedaba5b4c74d453d611",
@@ -325,13 +325,13 @@
    "date": "2026-12-10"
   },
   "writeup/missingness_paper/tables/stab_learning_curve.tex": {
-   "sha256": "c4bbd7e2cc1e93030c58cd78b918ef5b8824ac0eb8116a71e6eecf35d54e3665",
+   "sha256": "51ba0a436fe7f45198b7ec298d117d4c9c0bf782ddf0f992accc39f6e202686c",
    "script": "writeup/missingness_paper/scripts/make_tables.py",
-   "script_sha": "98f0eff6b0fd",
-   "head": "401029bbc574",
+   "script_sha": "c897a2e2d519",
+   "head": "31dc6f466094",
    "dirty": false,
    "inputs": {},
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "writeup/missingness_paper/tables/stab_ensemble_vote.tex": {
    "sha256": "9f39a64dac5f904cb0c4dc8a31c8422fafa94bd045c64ffa84a4b9c3a70c5283",
