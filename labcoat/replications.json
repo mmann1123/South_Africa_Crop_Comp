@@ -31,5 +31,59 @@
    "replay exit code 0 (recorded 0)",
    "SAME     experiments/e002/results/training_cost.csv"
   ]
+ },
+ "RUN-20261210-222123-6d2e23": {
+  "date": "2026-12-10",
+  "ok": true,
+  "lines": [
+   "replay exit code 0 (recorded 0)",
+   "SAME     experiments/holdout_fill_check/results/table1_filled.csv",
+   "SAME     experiments/holdout_fill_check/results/rank_correlations.csv"
+  ]
+ },
+ "RUN-20261210-222153-dba3c5": {
+  "date": "2026-12-10",
+  "ok": true,
+  "lines": [
+   "replay exit code 0 (recorded 0)",
+   "SAME     experiments/missingness/results/paired_bootstrap_filled.csv",
+   "SAME     experiments/missingness/results/per_class_filled.csv",
+   "SAME     experiments/missingness/results/cereal_merge_filled.csv",
+   "SAME     experiments/missingness/results/per_seed_sd_filled.csv"
+  ]
+ },
+ "RUN-20261210-222219-523e7e": {
+  "date": "2026-12-10",
+  "ok": true,
+  "lines": [
+   "replay exit code 0 (recorded 0)",
+   "SAME     experiments/missingness/results/best_of_family_bootstrap.csv"
+  ]
+ },
+ "RUN-20261210-222641-80640f": {
+  "date": "2026-12-10",
+  "ok": true,
+  "lines": [
+   "replay exit code 0 (recorded 0)",
+   "SAME     experiments/e003/results/rank_bootstrap.csv"
+  ]
+ },
+ "RUN-20261210-222139-f342de": {
+  "date": "2026-12-10",
+  "ok": true,
+  "lines": [
+   "replay exit code 0 (recorded 0)",
+   "SAME     experiments/missingness/fill_sweep/results/f1_by_fill.csv",
+   "SAME     experiments/missingness/fill_sweep/results/ranking.csv",
+   "SAME     experiments/missingness/fill_sweep/results/zero_vs_median.csv"
+  ]
+ },
+ "RUN-20261210-222702-56a979": {
+  "date": "2026-12-10",
+  "ok": true,
+  "lines": [
+   "replay exit code 0 (recorded 0)",
+   "SAME     experiments/missingness/results/c1c2_fill_robustness.csv"
+  ]
  }
 }

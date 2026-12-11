@@ -100,28 +100,28 @@
    "date": "2026-12-10"
   },
   "writeup/missingness_paper/figures/per_class_f1_filled.pdf": {
-   "sha256": "65032273137befae9c751f4910a16eabf0520a4557647a9683e20742676dbab0",
+   "sha256": "2363bf32d7ecc2c648f4bd5085882296f5d44dfb2687d8fd2d9853a0c9e0c1d2",
    "script": "writeup/missingness_paper/scripts/make_figures.py",
    "script_sha": "dca803a8bd7b",
-   "head": "401029bbc574",
+   "head": "943daee3ac3d",
    "dirty": false,
    "inputs": {},
    "date": "2026-12-10"
   },
   "writeup/missingness_paper/figures/sept_gap_error_map.pdf": {
-   "sha256": "4c857820b007df7b0f21cfe1b7cfd6ae1912cce169a9a9961f9793b8e356ff94",
+   "sha256": "f8401f1740a3d4537105f53af0ea4c209eb8ee7b2ae0c8cfccc8aaec7463b65b",
    "script": "writeup/missingness_paper/scripts/make_figures.py",
    "script_sha": "dca803a8bd7b",
-   "head": "401029bbc574",
+   "head": "943daee3ac3d",
    "dirty": false,
    "inputs": {},
    "date": "2026-12-10"
   },
   "writeup/missingness_paper/figures/holdout_error_maps_filled.pdf": {
-   "sha256": "609b5c67bea72bf1df0377e2f075830ee714abfcbb5dd9562a8039b0e8ef965b",
+   "sha256": "0e3af96054059e88111805089e4375f2a6e1f5f4f853683f529f911ab2f3332c",
    "script": "writeup/missingness_paper/scripts/make_figures.py",
    "script_sha": "dca803a8bd7b",
-   "head": "401029bbc574",
+   "head": "943daee3ac3d",
    "dirty": false,
    "inputs": {},
    "date": "2026-12-10"
