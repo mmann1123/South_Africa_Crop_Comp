@@ -1,0 +1,47 @@
+{
+ "id": "RUN-20261211-122011-09e294",
+ "experiment": "E-002",
+ "command": [
+  "/home/mmann1123/miniconda3/envs/deep_field/bin/python3",
+  "experiments/missingness/fill_sweep.py",
+  "--group",
+  "deep",
+  "--models",
+  "tabnet"
+ ],
+ "cwd": ".",
+ "seed": 42,
+ "git": {
+  "head": "a827c8e6aec4ea8b4d3c591012a08b5099475f6a",
+  "dirty": false,
+  "diff_sha": null
+ },
+ "env": "ec8dd25376f5",
+ "inputs": {},
+ "start": "2026-12-11T12:20:11",
+ "seconds": 313.6,
+ "exit": 0,
+ "end": "2026-12-11T12:25:25",
+ "outputs": {
+  "experiments/missingness/fill_sweep/predictions/tabnet_interp.csv": "d5a6808c2f1ad79ba6cc2e2e8c3f86000ad998752f43732bd6d07383e1275013",
+  "experiments/missingness/fill_sweep/predictions/tabnet_interp_seed101.csv": "93af06c54d1dac845417fdae6ef44daf449e0802fc90c1e381607dab759eaf26",
+  "experiments/missingness/fill_sweep/predictions/tabnet_interp_seed202.csv": "6d0d8a1d6676249a1202bb6dba9a6235c0110f5bbf5421f8c8048da0b96acf71",
+  "experiments/missingness/fill_sweep/predictions/tabnet_interp_seed303.csv": "4bab7c7bf1f8144edc810f594efb5b5f5653fc9e31b40f0304451c53df542381",
+  "experiments/missingness/fill_sweep/predictions/tabnet_interp_seed404.csv": "913b85c08a7c3da45ed2ef26fcfa83e2a3efc77537fc4f8d77cf25cf11234d5d",
+  "experiments/missingness/fill_sweep/predictions/tabnet_interp_seed42.csv": "68c8aea1f62cb48788ac01968b1abfeb8ffd3e988414daca946b74a47ebeee5b",
+  "experiments/missingness/fill_sweep/predictions/tabnet_self_median.csv": "a903894390a98eeece01d970de038188d30e177e79ba3dd58855f320696728c2",
+  "experiments/missingness/fill_sweep/predictions/tabnet_train_mean.csv": "4e629e9dda5f1183a2393458813ab66025f2b90af98a62123a5f187295f464e5",
+  "experiments/missingness/fill_sweep/predictions/tabnet_train_mean_seed101.csv": "ee033d7eb00fff63977a6ff4a5538c38f9279e751c1a40093f6137f2db7fe650",
+  "experiments/missingness/fill_sweep/predictions/tabnet_train_mean_seed202.csv": "70635ef63bfb32b408cd40cea5d4a29a738fce3bd8e0f8cac5aacaa6748eff2a",
+  "experiments/missingness/fill_sweep/predictions/tabnet_train_mean_seed303.csv": "9f2b8b143adf1df896815b92a1760d59e012682ff50a34cb8f1ca6431cf38d3f",
+  "experiments/missingness/fill_sweep/predictions/tabnet_train_mean_seed404.csv": "36d15ee2854a46114945b7c8f34df6edc979e33d87bb9503051721f0b4acba0e",
+  "experiments/missingness/fill_sweep/predictions/tabnet_train_mean_seed42.csv": "f154bd8b04a83d0a1c26ceffcd4dea55c220368c7e058b514ed7590e07dc0fd8",
+  "experiments/missingness/fill_sweep/predictions/tabnet_train_median.csv": "e24f781897bc30c86903e918bbf5e5f07dc5ff88988f834b7f2445e135093e3f",
+  "experiments/missingness/fill_sweep/predictions/tabnet_zero.csv": "80c69300dd379f18ebf5f4734c78da750c68ff5797a96832f353c1e8aa8e865b",
+  "experiments/missingness/fill_sweep/predictions/tabnet_zero_seed101.csv": "f70d74cd25f7fb310b17b54ac22edde7446f0b40b5952234af4efa638a62a516",
+  "experiments/missingness/fill_sweep/predictions/tabnet_zero_seed202.csv": "8f0d75b95c1ae1e2840e0fb1b4ac9e1992eb6c2496bde707479f520224366886",
+  "experiments/missingness/fill_sweep/predictions/tabnet_zero_seed303.csv": "68c47b972ba7dc8fd1ce38e941ae862497f7467c1809fda11540fae1b815951c",
+  "experiments/missingness/fill_sweep/predictions/tabnet_zero_seed404.csv": "a21a6e32d48e6bf9c5d28172cfd4777da09b4261147a309cb0eb0c096979dfad",
+  "experiments/missingness/fill_sweep/predictions/tabnet_zero_seed42.csv": "3dd41fb643b01e61ce7c0df1d32c829eeeacfe23999f653a27ec5642618c8b7a"
+ }
+}
