@@ -1,0 +1,96 @@
+{
+ "journal": "Computers and Electronics in Agriculture",
+ "url": "https://www.sciencedirect.com/journal/computers-and-electronics-in-agriculture/publish/guide-for-authors",
+ "fetched": "2026-12-12",
+ "source_file": "labcoat/venue/cea_guide_for_authors.pdf",
+ "source_sha256": "04b822ef01a62e72b1f2dc72733ead40eaf036bf21f1b358e72906275dffc071",
+ "note": "Saved from a browser by the author (the site refuses automated fetches). Rules the guide does not state are null: it gives no word limit for original research papers, no figure or table limit, no reference-count limit and no named reference style. Keys outside lc's checked set (highlights, graphical_abstract, abstract_content, tables, figures_files, maps, language) are recorded for manual checking.",
+ "rules": {
+  "main_words": {
+   "value": null,
+   "quote": ""
+  },
+  "display_items": {
+   "value": null,
+   "quote": ""
+  },
+  "references": {
+   "value": null,
+   "quote": ""
+  },
+  "reference_style": {
+   "value": null,
+   "quote": ""
+  },
+  "abstract_words": {
+   "value": 250,
+   "quote": "You are required to provide a concise and factual abstract that does not exceed 250 words."
+  },
+  "keywords": {
+   "value": 7,
+   "quote": "You are required to provide 1 to 7 keywords for indexing purposes. Keywords should be written in English. Avoid keywords consisting of multiple words (using \"and\" or \"of\"). [...] Only use abbreviations in keywords if they are firmly established in the field."
+  },
+  "statements": {
+   "value": [
+    "CRediT",
+    "Declaration of competing interest",
+    "Declaration of generative AI",
+    "Data availability",
+    "Acknowledgements"
+   ],
+   "quote": "Corresponding authors are required to acknowledge co-author contributions using CRediT (Contributor Roles Taxonomy) roles: [...] All authors must disclose any financial and personal relationships with other people or organizations that could inappropriately influence or bias their work. [...] The use of AI tools in the manuscript preparation process must be declared by adding a statement at the end of the manuscript when the paper is first submitted. The statement will appear in the published work and should be placed in a new section before the reference list. [...] Deposit your research data in a relevant data repository. [...] Provide a link to the dataset during the submission process. [...] Acknowledgments should be placed in a separate section that appears directly before the reference list. [...] If no funding has been provided for the research, please include the following sentence: [...] This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors."
+  },
+  "supplement": {
+   "value": true,
+   "quote": "We encourage the use of supplementary materials such as applications, images, and sound clips to enhance research. [...] Cite all supplementary files in the manuscript text. [...] Include a concise caption for each supplementary file, describing its content. [...] Be aware that all supplementary material provided will appear online exactly as received. These files will not be checked, formatted, or typeset by the production team."
+  },
+  "highlights": {
+   "value": {
+    "required": true,
+    "bullets": [
+     3,
+     5
+    ],
+    "max_chars": 85,
+    "separate_file": true
+   },
+   "quote": "You are required to provide article highlights at submission. [...] Submit highlights as a separate editable file in the online submission system with the word \"highlights\" included in the file name. [...] Highlights should consist of 3 to 5 bullet points, each a maximum of 85 characters, including spaces."
+  },
+  "graphical_abstract": {
+   "value": {
+    "required": false,
+    "min_width_px": 1328,
+    "readable_at_cm": 13
+   },
+   "quote": "You are encouraged to provide a graphical abstract at submission. [...] Submit your graphical abstract as a separate file in the online submission system. [...] Ensure the image is at least 1328 pixels wide, with the longest side horizontal, and is readable at a width of 13 cm. [...] Preferred file types for graphical abstracts are TIFF, EPS, PDF, or MS Office files."
+  },
+  "abstract_content": {
+   "value": "no references; define non-standard abbreviations",
+   "quote": "Avoid references. If any are essential to include, ensure that you cite the author(s) and year(s). [...] Avoid non-standard or uncommon abbreviations. If any are essential to include, ensure they are defined within your abstract at first mention."
+  },
+  "tables": {
+   "value": "editable; notes below; no vertical rules or shading",
+   "quote": "Tables must be submitted as editable text, not as images. [...] Place any table notes below the table body. [...] Avoid vertical rules and shading within table cells."
+  },
+  "figures_files": {
+   "value": "separate files; one image per file unless meant to be compared",
+   "quote": "Submit each image as a separate file using a logical naming convention for your files (for example, Figure_1, Figure_2 etc.). [...] Multiple images or graphs combined into one file, as this affects legibility and accessibility. An exception may be made for images that are intended to be compared to each other, such as before, during, and after photographs."
+  },
+  "maps": {
+   "value": "boundary disclaimer on maps",
+   "quote": "Authors should add a note clearly stating that \"map lines delineate study areas and do not necessarily depict accepted national boundaries.”"
+  },
+  "language": {
+   "value": "one English variant",
+   "quote": "We recommend that you write in American or British English but not a combination of both."
+  },
+  "file_format": {
+   "value": ".tex source; double column allowed for LaTeX",
+   "quote": "Submit files with .doc/.docx extensions for Word and .tex for LaTeX files. A PDF is not an acceptable source file. [...] Double-column formatting is only permitted for LaTeX submissions."
+  },
+  "research_data": {
+   "value": "Option C",
+   "quote": "For this journal, Option C instructions from our research data guidelines apply."
+  }
+ }
+}

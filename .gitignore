@@ -25,3 +25,4 @@ out_of_sample/predictions_*.csv
 .vscode/
 .idea/
 experiments/e002/logs/
+labcoat/venue/*.pdf
